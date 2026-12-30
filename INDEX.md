@@ -11,29 +11,11 @@ sha_публичная — фактический sha256 опубликован�
 | LP-PROT-VOPROSY | protokol_VOPROSY_AS_DOKAZATELSTVO | 208 | `9fa4566376a4ec2f178fa0ff61ebbaac65c27f8c5ecfc58df4394fcde1d7294f` | `9fa4566376a4ec2f178fa0ff61ebbaac65c27f8c5ecfc58df4394fcde1d7294f` | REG.DOVODY, REG.TEZISY | DOC.PAIR(G3) | protocol_legalpipe@S3 |
 | LP-PROT-PROVERKA | protokol_проверка_вопросов | 19 | `1e63b090afddfeecf14b9e696b49e54d5ac6c2188a9837f45ca5a8e9ecf04ade` | `1e63b090afddfeecf14b9e696b49e54d5ac6c2188a9837f45ca5a8e9ecf04ade` | DOC.PAIR | DOC.CHECK(G3) | protocol_legalpipe@S3 |
 | LP-PROT-TEZISY | протокол_ТЕЗИСЫ | 36 | `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479` | `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479` | DOC.SINGLE | REG.TEZISY(G1) | protocol_legalpipe@S1 |
-| LP-PROT-UMOLCH | протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | 125 | `MISSING` | `d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed` | DOC.SINGLE | REG.UMOLCH(G1), REG.ISKAZH(G1) | protocol_legalpipe@S1 |
-| LP-PROT-VOPROSY-STORONY | протокол_ВОПРОСЫ_СТОРОНЫ | 27 | `MISSING` | `d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed` | REG.TEZISY, REG.UMOLCH | DOC.VOPROSY(G2) | protocol_legalpipe@S2 |
-| LP-STD-REPORT | протокол_полного_ответа | 02 | `MISSING` | `d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed` | DOC.KOMPLEKT | META.LOG(G7) | protocol_legalpipe@G7 |
+| LP-PROT-UMOLCH | протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | 125 | `9eed2218f6b5eafc5c120a3d60a622e621c617ff3d18db7b628dcac8b4d570cd` | `9eed2218f6b5eafc5c120a3d60a622e621c617ff3d18db7b628dcac8b4d570cd` | DOC.SINGLE | REG.UMOLCH(G1), REG.ISKAZH(G1) | protocol_legalpipe@S1 |
+| LP-PROT-VOPROSY-STORONY | протокол_ВОПРОСЫ_СТОРОНЫ | 27 | `7bebfe9d4722f57dc66b3729768e647548d7109ecf266571328715238aeaa671` | `7bebfe9d4722f57dc66b3729768e647548d7109ecf266571328715238aeaa671` | REG.TEZISY, REG.UMOLCH | DOC.VOPROSY(G2) | protocol_legalpipe@S2 |
+| LP-STD-REPORT | протокол_полного_ответа | 02 | `f5fba1edc945cfd56d208c4176104045b8a53dfac24dacdde9bede721d76b5d5` | `997a59ed6e8b9003fb1b6132c3301fa948429a73a887e7da596f2a537f3648f2` | DOC.KOMPLEKT | META.LOG(G7) | protocol_legalpipe@G7 |
 | LP-STD-CARD | start_data.template | 16 | `28da044bdd404f9f01e7949b9e20389d2778b00196ee5a0cdfbc4d31263f9f37` | `28da044bdd404f9f01e7949b9e20389d2778b00196ee5a0cdfbc4d31263f9f37` | — | DOC.CARD(G0) | внешний |
 | LP-PROT-CHG | protokol_о_внесении_изменений_в_протоколы | 29 | `441b7e67aa4cd8dbce2fd405a65e2971b9fab8563542aa0564c674b8a7a85d07` | `c06ba80d58de06bafe13e103fa44dc9c793207d169dddf18ee80cb3822503326` | — | — | внешний |
-
-## Внешние зависимости
-
-| файл | sha_канон | sha_публичная | примечание |
-|---|---|---|---|
-| протокол_верстки_pdf_standart_46.md |  |  | без YAML-контракта; производитель REPR.PDF; вне набора 11 |
-
-## Внешние зависимости
-
-| файл | sha_канон | sha_публичная | примечание |
-|---|---|---|---|
-| протокол_верстки_pdf_standart_46.md |  |  | без YAML-контракта; производитель REPR.PDF; вне набора 11 |
-
-## Внешние зависимости
-
-| файл | sha_канон | sha_публичная | примечание |
-|---|---|---|---|
-| протокол_верстки_pdf_standart_46.md |  |  | без YAML-контракта; производитель REPR.PDF; вне набора 11 |
 
 ## Внешние зависимости
 
