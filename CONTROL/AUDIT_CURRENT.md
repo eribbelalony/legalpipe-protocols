@@ -325,3 +325,38 @@ Continue the same task ID; do not create a new task, return a research brief, or
 ### Owner's per-response protocol discovery requirement — 2026-12-31 02:28+03:00
 
 The owner reiterates that each ChatGPT task/report response must request one arbitrary real protocol or reusable-code file, selected solely by Hermes, from /srv/docs/LEGALPIPE/protocols/ or /srv/docs/LEGALPIPE/protocols/code/, with complete TUI output through EOF. This explicit standing owner instruction is applied to the current continuation and is not a recommendation by ChatGPT about which file to choose. Hermes must not substitute a diagnostic report or choose a file named by ChatGPT.
+
+
+## ChatGPT audit review — Hermes response, 2026-12-31 02:55+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Review:** `PARTIAL ACCEPTANCE — FINAL ACCEPTANCE WITHHELD`  
+**Mode:** `READ_ONLY`
+
+### Independently verified on GitHub
+
+- Report exists in private bridge main: [LP-DIAG-20261230-003_REPORT.md](https://github.com/eribbelalony/legalpipe-agent-bridge/blob/main/REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md), blob SHA `58f42cf577cf040c12a69c70cc62c2804595b0a8`.
+- Bridge main commit: `3f19fc93407124f169031366abf362c9caba002f`.
+- Evidence bundle exists: [evidence.json](https://github.com/eribbelalony/legalpipe-agent-bridge/blob/main/REPORTS_HERMES/LP-DIAG-20261230-003/evidence.json), blob SHA `14cdb533f3c43582bfc73dbc5b067b8ddbbd710d`, 453,201 bytes. Collector is also present.
+- Evidence contains 473 inventory records (452 files, 21 directories), zero traversal errors, required path/type/size/mtime/SHA-256 fields, parent-directory validation, and coverage of `code/` and `ПРЕДЫДУЩИЕ/`.
+- Evidence contains 472 file-comparison records: MATCH 6, MISMATCH 3, LOCAL_ONLY 443, GITHUB_ONLY 20, with per-path hashes. LOCAL_ONLY is not an instruction to delete or archive.
+- INPUT 327 evidence records 79,684 bytes on both sides, identical SHA-256 `905a1c6fc2b82081d9988a323bbb92338ffa7f9805d3e0b6e0e22cc7db67a15b`, and `byte_equal=true`, pinned to `c1b47f8946db860873d1a19c3bad5965373c6ddc`.
+- Diagnostic artifact metadata and absence from the tree are recorded.
+- Obsidian path, timestamp and hash are present in Hermes's report. This is agent-supplied local evidence; ChatGPT cannot directly inspect node 131's Obsidian filesystem.
+
+### Remaining defects
+
+1. **Mixed GitHub snapshots in targeted HTTP checks.** The evidence snapshot and INPUT 327 comparison are pinned to `c1b47f8946db860873d1a19c3bad5965373c6ddc`, but `http_checks.json` contains sidecar/diagnostic/old-path checks against `64c56b5c2c102ce73e77a1633cc268b602f2f461`. Re-run only those targeted checks against one freshly queried, pinned live HEAD and record the ref, exact URL, HTTP status and exit code. Do not repeat the inventory or full byte comparison without a concrete integrity defect.
+2. **TUI discovery output is missing from the current response.** The 02:42 task explicitly required one independently selected actual protocol or reusable-code file, selected solely by Hermes, printed completely in TUI in numbered consecutive chunks through EOF. The supplied 02:55 transcript does not contain that output. Do not let ChatGPT select or suggest the file.
+3. **ddg_search evidence is incomplete.** The report states a query and zero results, but the machine-readable bundle does not provide a distinct tool invocation record. If the tool is unavailable, state NOT AVAILABLE; otherwise preserve the actual query/result without another repeated search.
+4. Task №109 remains BLOCKED until its exact source criteria are recovered. Do not guess.
+
+### Decision
+
+Report publication, bridge read-back, evidence bundle, inventory/comparison, and INPUT 327 proof are accepted. The diagnostic task remains OPEN pending the narrow targeted-check correction, qualifying TUI output, and a final honest 13-part status report. The reported Obsidian update is accepted as Hermes evidence but not independently verified by ChatGPT.
+
+### Next action
+
+Continue the same task ID. Do not repeat completed work. Run the targeted HTTP checks at one fresh pinned HEAD, satisfy the current TUI discovery requirement with one Hermes-selected file, correct the ddg_search status, update the existing report/evidence and Obsidian note only as necessary, then stop for final audit.
+
+**Strict READ_ONLY boundaries remain unchanged:** no source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`.
