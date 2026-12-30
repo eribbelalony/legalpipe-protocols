@@ -157,7 +157,7 @@ This section supersedes every earlier instruction in this file that requires Qwe
 
 ### Current verified GitHub state
 
-- `legalpipe-protocols/main` HEAD: `7d3f718b3b8e84e959fe108f14ebfb72b11f2d2f`.
+- Baseline `legalpipe-protocols/main` immediately before the direct-workflow control update: `7d3f718b3b8e84e959fe108f14ebfb72b11f2d2f`. This is a historical baseline, not a claim about the current branch HEAD; always query `main` for the live HEAD before an audit.
 - `INDEX.md` declares current family-max revisions: CHG 34, DOVODY2 34, VOPROSY_AS_DOKAZATELSTVO 212, УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ 128; node-130 checksums for these four revisions remain `PENDING_130_SYNC`.
 - The current change-control protocol is LP-PROT-CHG-001 rev.34. The archive `protocols/ПРЕДЫДУЩИЕ/` exists in GitHub.
 - The content of this file previously retained obsolete Qwen-routing instructions and an older LP-SYNC-001 scope. This addendum is the current routing authority.
