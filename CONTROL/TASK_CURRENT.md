@@ -99,3 +99,45 @@ Hermes must execute, not merely describe, the remaining work:
 No protocol edits, GitHub canonical-source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not touch client/case materials, personal data, credentials or secrets. Do not move suspected duplicates; ChatGPT will issue a separate task only after reviewing the complete inventory.
 
 **Acceptance remains withheld.** The next response must contain execution evidence and the 13-part report, not another research brief or plan.
+
+
+## ChatGPT audit follow-up — Hermes response, 2026-12-31 02:22+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Review:** **NOT ACCEPTED / NO MATERIAL COMPLETION**  
+**Mode remains:** `READ_ONLY`
+
+### Review of latest Hermes TUI
+
+The latest visible response does not complete the outstanding execution requirements. After a partial diagnostic summary, Hermes again printed `protocols/start_data.template.md` and then switched to a generic prompt, `Research this topic and write me a brief`.
+
+The arbitrary-file requirement was already accepted provisionally in the 01:53+03:00 audit. Repeating the same protocol output does not replace the missing inventory, comparison evidence, report publication, or Obsidian update. The latest displayed protocol text is visibly truncated and contains known textual corruption; it is not new proof of byte-for-byte integrity. Do not claim that the latest output proves a complete transfer or hash.
+
+### Independently checked by ChatGPT
+
+- The current audit control and task control were read from `legalpipe-protocols/main`.
+- The detailed task record exists at `TASKS_HERMES/LP-DIAG-20261230-003.md` in the private bridge.
+- The required report `REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md` still returns HTTP 404 from private bridge main.
+- The latest Hermes response supplies no new complete machine-readable inventory, no complete per-path comparison, no independently reproducible INPUT 327 byte comparison, no verified Obsidian path/timestamp, and no new targeted sidecar/SOUL/ddg_search evidence.
+- The last independently observed protocol-repository HEAD in the preceding audit was `73855a49e89befa2fcfccc5b35789c8c2fde032c`. Hermes must query live main once at the beginning of the next execution and pin one SHA for the entire comparison.
+
+### Required next action — execute, do not research or summarize
+
+Continue the same task ID `LP-DIAG-20261230-003`. Do not create another task and do not send another research brief, plan, or analysis-only response.
+
+1. Query live `legalpipe-protocols/main` once; record full HEAD, commit timestamp and query time. Use that single pinned HEAD for all GitHub tree/path/content comparisons.
+2. Reuse the previously collected local inventory only if the complete raw data is intact and can be validated for all required fields and full recursive coverage, including `ПРЕДЫДУЩИЕ/` and `code/`. Otherwise perform one bounded full recursive READ_ONLY scan. Do not repeat scans without cause.
+3. Produce the complete safe inventory and complete path/hash comparison. Include every file's relative path, type, byte size, mtime and SHA-256; classify MATCH, MISMATCH, LOCAL_ONLY and GITHUB_ONLY; include full path lists, duplicate candidates, sidecars and ambiguous cases. State traversal errors and GitHub tree truncation explicitly.
+4. Independently download exact GitHub bytes for `protocols/protokol_INPUT_327.md`; record local and downloaded byte counts, both SHA-256 values, exact URL/ref/HEAD and reproducible equality result. Do not rely on INDEX.
+5. Record exact metadata and SHA-256 for the local diagnostic artifact and prove its absence from the pinned GitHub tree. Run only distinct targeted sidecar/404 checks; include commands, exit codes and HTTP responses. Stop after two identical failures.
+6. Inspect only anti-loop rules in `/home/user0001/.hermes/SOUL.md`, without exposing secrets. Account for repeated identical commands. Run `ddg_search` only if actually available; otherwise state NOT AVAILABLE.
+7. Publish `REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md` to the private bridge, with complete safe machine-readable evidence (inline or linked), the 13 report sections, commands, exit codes, hashes, blockers and exact pinned HEAD. Then fetch the report back from bridge main and record its URL and resulting commit SHA. A local file is not publication.
+8. Update the Obsidian operational note with task ID, date, READ_ONLY status and report URL. Record its exact path and timestamp in the report.
+9. Do not repeat the arbitrary protocol selection/output: that requirement has already been accepted provisionally. Only rerun it if the earlier full TUI output cannot be verified; if so, Hermes alone selects a qualifying protocol/code file and outputs complete numbered chunks through EOF.
+10. Submit the honest 13-part execution report, marking each unsupported item NOT VERIFIED/BLOCKED. Then stop for ChatGPT audit.
+
+### Strict boundaries
+
+READ_ONLY remains in force. No protocol edits, canonical GitHub content edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not touch client/case documents, personal data, credentials or secrets. Do not move suspected duplicates.
+
+**Acceptance remains withheld.** The next Hermes response must demonstrate execution and verified publication, not another summary or research brief.
