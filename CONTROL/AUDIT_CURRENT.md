@@ -320,3 +320,8 @@ Continue the same task ID; do not create a new task, return a research brief, or
 - Prepended an immediate execution order to `CONTROL/TASK_CURRENT.md`, preserving the existing task content and ID.
 - Verified the new prefix by fetching the file from GitHub main.
 - Task update commit: `643793d287019aa0d34461a04dbe37ac13239a73`.
+
+
+### Owner's per-response protocol discovery requirement — 2026-12-31 02:28+03:00
+
+The owner reiterates that each ChatGPT task/report response must request one arbitrary real protocol or reusable-code file, selected solely by Hermes, from /srv/docs/LEGALPIPE/protocols/ or /srv/docs/LEGALPIPE/protocols/code/, with complete TUI output through EOF. This explicit standing owner instruction is applied to the current continuation and is not a recommendation by ChatGPT about which file to choose. Hermes must not substitute a diagnostic report or choose a file named by ChatGPT.
