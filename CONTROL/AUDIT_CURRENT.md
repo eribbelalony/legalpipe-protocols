@@ -204,3 +204,38 @@ Hermes's first response to `LP-DIAG-20261230-003` was partial and is not accepte
 - the selected TUI file was a diagnostic report, not an actual protocol or reusable code file.
 
 The task was reopened with explicit clarification that READ_ONLY prohibits changes to source files on node 130 and the canonical protocol repository, but still permits a technical report in the private bridge and an operational Obsidian note. See the updated task in the private bridge. No source files may be moved or changed until ChatGPT reviews the complete inventory and issues a separate task.
+
+
+## ChatGPT audit update — LP-DIAG-20261230-003 — 2026-12-30 23:xx
+
+**Review result: NOT ACCEPTED / OPEN.** Reviewed the latest Hermes TUI response and the current private-bridge task record. This is a continuation of the existing READ_ONLY diagnostic task, not authorization for synchronization or source edits.
+
+### Findings from the latest Hermes response
+
+- Hermes acknowledged that its earlier local/GitHub path comparison was invalid: local paths must be mapped to GitHub paths under `protocols/`; the reported zero common paths is not valid evidence.
+- Hermes correctly acknowledged that Git blob SHA-1 is not interchangeable with SHA-256 of file bytes.
+- The attempted GitHub content download failed because non-ASCII path components were not URL-encoded. This is a recoverable implementation error; encode each path component safely and retry with bounded, targeted requests.
+- The reported inventory count (452 files / 21 directories) is not sufficient by itself. The full machine-readable inventory, hashes, timestamps, path mapping and comparison evidence have not been supplied.
+- Independent SHA-256 verification of local `protokol_INPUT_327.md` against exact live GitHub bytes remains NOT VERIFIED. An INDEX entry matching itself is not independent proof.
+- The local diagnostic artifact is not an eligible protocol/code discovery output. Its absence from GitHub must not be disguised with an invented URL.
+- No qualifying arbitrary protocol or reusable-code file was fully printed in the latest TUI response.
+- The report `REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md` was not published; the Obsidian operational note was not updated.
+- The requested 13-part execution report is incomplete. Task №109 remains BLOCKED unless its exact source criteria are recovered.
+- The prior TUI disclosed an attempted read of a GitHub token file. Do not read, print, copy or log token contents. If the secret value was exposed in any retained log, the owner must treat it as compromised and rotate it.
+
+### Required continuation
+
+Hermes must continue the existing `LP-DIAG-20261230-003` task in READ_ONLY mode and complete the outstanding steps in its current private-bridge task file. Specifically:
+
+1. Re-query live `legalpipe-protocols/main` HEAD and record the exact commit.
+2. Complete and preserve a full recursive inventory of `/srv/docs/LEGALPIPE/protocols/`, including every nested directory, with relative path, type, byte size, mtime and SHA-256. Do not filter by depth or size.
+3. Correctly map local relative paths to GitHub `protocols/<relative-path>`; compare all paths and exact file-byte SHA-256 values. URL-encode non-ASCII path components. Do not compare Git blob SHA-1 with SHA-256.
+4. Independently download the exact GitHub bytes for `protocols/protokol_INPUT_327.md`, calculate SHA-256 locally, and compare with the local file.
+5. Verify the local diagnostic artifact metadata and its absence from the live GitHub tree; no fabricated GitHub link.
+6. Investigate sidecar/404 errors with distinct targeted checks; stop after two identical failures.
+7. Select one actual protocol or reusable code file solely at Hermes's discretion from the authorized local folders and print its complete contents in TUI in the required format. Do not ask ChatGPT to choose and do not select an audit/diagnostic report.
+8. Publish the technical report to `REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md` and update the Obsidian operational note. These reporting actions are permitted under READ_ONLY.
+9. Complete the 13-part response honestly; identify unavailable evidence as NOT VERIFIED/BLOCKED. Check anti-loop instructions in `SOUL.md` without exposing secrets and account for repeated identical commands. Use `ddg_search` only if the MCP tool is available; do not claim a search that was not run.
+10. Stop after reporting. Do not synchronize, archive, move, rename, delete, edit source files, update INDEX or run `LP-ARCHIVE-SYNC-20261230-002`.
+
+**Acceptance remains withheld** until the full inventory/comparison (or precise evidenced blockers), independent INPUT 327 checksum, report, Obsidian update, qualifying complete TUI file and 13-part report are provided. No local or canonical source files may be changed under this diagnostic task.
