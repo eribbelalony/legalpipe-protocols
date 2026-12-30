@@ -15,8 +15,8 @@
 | DOC.CARD | карточка start_data (внешний вход, клиент) | start_data.template (шаблон), INSTANCE — клиент | protocol_legalpipe |
 | DOC.SINGLE | нормализованная единая зона (INPUT → ТЕЗИСЫ, УМОЛЧАНИЯ) | protokol_INPUT | протокол_ТЕЗИСЫ, протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ |
 | REG.TEZISY | реестр тезисов | протокол_ТЕЗИСЫ | protokol_DOVODY2, protokol_VOPROSY_AS_DOKAZATELSTVO, протокол_ВОПРОСЫ_СТОРОНЫ |
-| REG.UMOLCH | реестр умолчаний | протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | protokol_DOVODY2, протокол_ВОПРОСЫ_СТОРОНЫ |
-| REG.ISKAZH | реестр искажений | протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | (терминальный выход; выборка компетента) |
+| REG.UMOLCH | реестр умолчаний | протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | protokol_DOVODY2, protokol_VOPROSY_AS_DOKAZATELSTVO, протокол_ВОПРОСЫ_СТОРОНЫ |
+| REG.ISKAZH | реестр искажений | протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | protokol_VOPROSY_AS_DOKAZATELSTVO |
 | REG.DOVODY | атомарные доводы | protokol_DOVODY2 | protokol_VOPROSY_AS_DOKAZATELSTVO |
 | DOC.VOPROSY | блоки вопросов | протокол_ВОПРОСЫ_СТОРОНЫ | protokol_DOVODY2 |
 | DOC.PAIR | пара жалоба+вопросы | protokol_VOPROSY_AS_DOKAZATELSTVO | protokol_проверка_вопросов |
