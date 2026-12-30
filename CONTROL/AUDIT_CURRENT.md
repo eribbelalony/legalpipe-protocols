@@ -239,3 +239,26 @@ Hermes must continue the existing `LP-DIAG-20261230-003` task in READ_ONLY mode 
 10. Stop after reporting. Do not synchronize, archive, move, rename, delete, edit source files, update INDEX or run `LP-ARCHIVE-SYNC-20261230-002`.
 
 **Acceptance remains withheld** until the full inventory/comparison (or precise evidenced blockers), independent INPUT 327 checksum, report, Obsidian update, qualifying complete TUI file and 13-part report are provided. No local or canonical source files may be changed under this diagnostic task.
+
+
+## ChatGPT audit review — Hermes response, 2026-12-31 01:36+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Review:** `NOT ACCEPTED / PARTIAL EXECUTION`  
+**Mode remains:** `READ_ONLY`
+
+ChatGPT independently read this control document and queried the GitHub commit history. The live `legalpipe-protocols/main` HEAD is `c62bafe6fa47382f15f7303fdac0d6aa3abb5c54`, matching the HEAD reported by Hermes.
+
+Hermes's latest response shows progress: a recursive inventory is claimed, nine common paths are reported after normalization, six SHA-256 matches and three mismatches are reported, INPUT 327 is claimed to match, and Hermes selected a real protocol independently and displayed it in TUI.
+
+However, acceptance is withheld:
+- The complete machine-readable inventory and per-path comparison evidence have not been provided to ChatGPT; summary counts alone do not prove completeness.
+- The expected bridge report `REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md` is absent from bridge main (404 on direct file fetch). Local preparation is not publication.
+- The independent INPUT 327 SHA comparison needs exact local/GitHub byte hashes, byte count, live ref and reproducible comparison output in the report.
+- Complete TUI output through EOF is not independently established by the visible transcript; byte count/hash and numbered chunks with a final EOF marker are required.
+- Obsidian update, sidecar/404 tests, anti-loop accounting and ddg_search execution are not independently evidenced.
+- Task №109 remains BLOCKED unless its exact source criteria are recovered.
+
+The task continuation and exact requirements are recorded in `TASKS_HERMES/LP-DIAG-20261230-003.md` in the private bridge.
+
+**No synchronization, archival, file movement, deletion, rename, protocol edit, INDEX update, or execution of `LP-ARCHIVE-SYNC-20261230-002` is authorized.** The next Hermes response must complete the remaining evidence/reporting work and then stop for ChatGPT review.
