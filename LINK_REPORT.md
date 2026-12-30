@@ -21,7 +21,7 @@
 | протокол_ТЕЗИСЫ | REG.TEZISY | → протокол_ВОПРОСЫ_СТОРОНЫ | REG.TEZISY | СТЫК ОК (producer-declared) |
 | протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | REG.UMOLCH | → protokol_DOVODY2 | REG.UMOLCH | СТЫК ОК (producer-declared) |
 | протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | REG.UMOLCH | → протокол_ВОПРОСЫ_СТОРОНЫ | REG.UMOLCH | СТЫК ОК (producer-declared) |
-| протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | REG.UMOLCH | → protokol_VOPROSY_AS_DOKAZATELSTVO | REG.UMOLCH | СТЫК ОК (declared in revision 212) |
+| протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | REG.UMOLCH | → protokol_VOPROSY_AS_DOKAZATELSTVO | REG.UMOLCH | СТЫК ОБЪЯВЛЕН; НЕ ПРОВЕРЕН (revision 212) |
 | протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | REG.ISKAZH | → protokol_VOPROSY_AS_DOKAZATELSTVO | REG.ISKAZH | СТЫК ОК (declared in revision 212) |
 
 ## Правила линковки
