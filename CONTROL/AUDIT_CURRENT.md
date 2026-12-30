@@ -32,8 +32,8 @@ Qwen — диспетчер. Hermes — исполнитель синхрони�
 
 ### GitHub baseline
 
-- Protocol repository HEAD before this control update: `468ceebf784a6853dce563f0285e0ede450a9d37`.
-- Private bridge HEAD after publishing the sync task: `783ee34bcf959a83075b9e5ce295d78f3dedadcf`.
+- Protocol repository HEAD before this control update: `3b2c1bec054783f8cb95442f960212a5b2e8a75a`.
+- Private bridge HEAD after publishing the sync task: `04e7d9cae755d0ba7d946cb142b26b8f834915c4`.
 - При исполнении Hermes обязан повторно получить свежий HEAD ветки main. Не полагаться на указанные SHA как на текущие после публикации этого контрольного файла.
 
 ### Changes published by ChatGPT
