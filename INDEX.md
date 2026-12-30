@@ -1,9 +1,9 @@
 # INDEX.md — реестр модулей LegalPipe
 
 Модулей: 11. Файлов в protocols/: 12 (11 модулей + 1 внешняя зависимость).
-sha_публичная — фактический sha256 опубликованных байтов (raw GitHub).
+sha_130 — SHA-256 локальной копии на узле 130; sha_GitHub — SHA-256 эталонного файла из ветки main.
 
-| code | family | revision | sha_канон | sha_публичная | inputs | outputs | called_by |
+| code | family | revision | sha_130 | sha_GitHub | inputs | outputs | called_by |
 |---|---|---|---|---|---|---|---|
 | LP-ORCH-001 | protocol_legalpipe | 67 | `88830ac0312e0e716cd5475542274392ac60b5bd2394f42988a9f3a48d5c3d87` | `9e79e141bd5faf5ec0f2d9141430721b806fc55b09340ade690927c33c83557c` | DOC.CARD | META.MANIFEST(G0), META.LOG(G3), DOC.KOMPLEKT(G5) | основатель |
 | LP-PROT-INPUT | protokol_INPUT | 327 | `905a1c6fc2b82081d9988a323bbb92338ffa7f9805d3e0b6e0e22cc7db67a15b` | `905a1c6fc2b82081d9988a323bbb92338ffa7f9805d3e0b6e0e22cc7db67a15b` | DOC.RAW | DOC.SINGLE(G0) | protocol_legalpipe@S0 |
@@ -15,10 +15,13 @@ sha_публичная — фактический sha256 опубликован�
 | LP-PROT-VOPROSY-STORONY | протокол_ВОПРОСЫ_СТОРОНЫ | 27 | `7bebfe9d4722f57dc66b3729768e647548d7109ecf266571328715238aeaa671` | `7bebfe9d4722f57dc66b3729768e647548d7109ecf266571328715238aeaa671` | REG.TEZISY, REG.UMOLCH | DOC.VOPROSY(G2) | protocol_legalpipe@S2 |
 | LP-STD-REPORT | протокол_полного_ответа | 02 | `f5fba1edc945cfd56d208c4176104045b8a53dfac24dacdde9bede721d76b5d5` | `997a59ed6e8b9003fb1b6132c3301fa948429a73a887e7da596f2a537f3648f2` | DOC.KOMPLEKT | META.LOG(G7) | protocol_legalpipe@G7 |
 | LP-STD-CARD | start_data.template | 16 | `28da044bdd404f9f01e7949b9e20389d2778b00196ee5a0cdfbc4d31263f9f37` | `28da044bdd404f9f01e7949b9e20389d2778b00196ee5a0cdfbc4d31263f9f37` | — | DOC.CARD(G0) | внешний |
-| LP-PROT-CHG | protokol_о_внесении_изменений_в_протоколы | 29 | `441b7e67aa4cd8dbce2fd405a65e2971b9fab8563542aa0564c674b8a7a85d07` | `c06ba80d58de06bafe13e103fa44dc9c793207d169dddf18ee80cb3822503326` | — | — | внешний |
+| LP-PROT-CHG | protokol_о_внесении_изменений_в_протоколы | 30 | `PENDING_130_SYNC` | `78576a4854f2bc1f36aa4768371cafa73519c4ed307a9b08c15203a27eab78ea` | — | — | внешний |
 
 ## Внешние зависимости
 
 | файл | sha_канон | sha_публичная | примечание |
 |---|---|---|---|
 | протокол_верстки_pdf_standart_46.md | `2517331a99c23acea14efaba6d918b59a7e6c9312e13bfa69757d08c6e850744` | `2517331a99c23acea14efaba6d918b59a7e6c9312e13bfa69757d08c6e850744` | без YAML-контракта; производитель REPR.PDF; вне набора 11 |
+
+
+Примечание по синхронизации: для ревизии CHG 30 SHA-256 GitHub вычислен по опубликованным UTF-8 байтам; SHA-256 узла 130 остаётся PENDING до безопасной синхронизации и независимой проверки Hermes. Значение PENDING не является PASS.
