@@ -1,6 +1,6 @@
 # INDEX.md — реестр модулей LegalPipe
 
-Модулей: 11. Файлов в protocols/: 12 (11 модулей + 1 внешняя зависимость).
+Модулей: 11. Файлов в protocols/: 14 (11 текущих модулей + 1 внешняя зависимость + 2 сохранённые предыдущие ревизии).
 sha_130 — SHA-256 локальной копии на узле 130; sha_GitHub — SHA-256 эталонного файла из ветки main.
 
 | code | family | revision | sha_130 | sha_GitHub | inputs | outputs | called_by |
@@ -8,7 +8,7 @@ sha_130 — SHA-256 локальной копии на узле 130; sha_GitHub 
 | LP-ORCH-001 | protocol_legalpipe | 67 | `88830ac0312e0e716cd5475542274392ac60b5bd2394f42988a9f3a48d5c3d87` | `9e79e141bd5faf5ec0f2d9141430721b806fc55b09340ade690927c33c83557c` | DOC.CARD | META.MANIFEST(G0), META.LOG(G3), DOC.KOMPLEKT(G5) | основатель |
 | LP-PROT-INPUT | protokol_INPUT | 327 | `905a1c6fc2b82081d9988a323bbb92338ffa7f9805d3e0b6e0e22cc7db67a15b` | `905a1c6fc2b82081d9988a323bbb92338ffa7f9805d3e0b6e0e22cc7db67a15b` | DOC.RAW | DOC.SINGLE(G0) | protocol_legalpipe@S0 |
 | LP-PROT-DOVODY2 | protokol_DOVODY2 | 30 | `e163540ccd16f33526b427e7bf5bbe15a96d30c473ff64a086dbf8e8e97972d7` | `e163540ccd16f33526b427e7bf5bbe15a96d30c473ff64a086dbf8e8e97972d7` | REG.TEZISY, REG.UMOLCH, DOC.VOPROSY | REG.DOVODY(G2) | protocol_legalpipe@S2 |
-| LP-PROT-VOPROSY | protokol_VOPROSY_AS_DOKAZATELSTVO | 208 | `9fa4566376a4ec2f178fa0ff61ebbaac65c27f8c5ecfc58df4394fcde1d7294f` | `9fa4566376a4ec2f178fa0ff61ebbaac65c27f8c5ecfc58df4394fcde1d7294f` | REG.DOVODY, REG.TEZISY | DOC.PAIR(G3) | protocol_legalpipe@S3 |
+| LP-PROT-VOPROSY | protokol_VOPROSY_AS_DOKAZATELSTVO | 209 | `PENDING_130_SYNC` | `1cd11db900eba458b4999a5950293246d94cb398d5c9fcc41f340d8903c14537` | REG.DOVODY, REG.TEZISY, REG.UMOLCH, REG.ISKAZH | DOC.PAIR(G3) | protocol_legalpipe@S3 |
 | LP-PROT-PROVERKA | protokol_проверка_вопросов | 19 | `1e63b090afddfeecf14b9e696b49e54d5ac6c2188a9837f45ca5a8e9ecf04ade` | `1e63b090afddfeecf14b9e696b49e54d5ac6c2188a9837f45ca5a8e9ecf04ade` | DOC.PAIR | DOC.CHECK(G3) | protocol_legalpipe@S3 |
 | LP-PROT-TEZISY | протокол_ТЕЗИСЫ | 36 | `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479` | `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479` | DOC.SINGLE | REG.TEZISY(G1) | protocol_legalpipe@S1 |
 | LP-PROT-UMOLCH | протокол_УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ | 125 | `9eed2218f6b5eafc5c120a3d60a622e621c617ff3d18db7b628dcac8b4d570cd` | `9eed2218f6b5eafc5c120a3d60a622e621c617ff3d18db7b628dcac8b4d570cd` | DOC.SINGLE | REG.UMOLCH(G1), REG.ISKAZH(G1) | protocol_legalpipe@S1 |
@@ -19,9 +19,9 @@ sha_130 — SHA-256 локальной копии на узле 130; sha_GitHub 
 
 ## Внешние зависимости
 
-| файл | sha_канон | sha_публичная | примечание |
+| файл | sha_130 | sha_GitHub | примечание |
 |---|---|---|---|
 | протокол_верстки_pdf_standart_46.md | `2517331a99c23acea14efaba6d918b59a7e6c9312e13bfa69757d08c6e850744` | `2517331a99c23acea14efaba6d918b59a7e6c9312e13bfa69757d08c6e850744` | без YAML-контракта; производитель REPR.PDF; вне набора 11 |
 
 
-Примечание по синхронизации: для ревизии CHG 30 SHA-256 GitHub вычислен по опубликованным UTF-8 байтам; SHA-256 узла 130 остаётся PENDING до безопасной синхронизации и независимой проверки Hermes. Значение PENDING не является PASS.
+Примечание по синхронизации: SHA-256 GitHub вычислен по опубликованным UTF-8 байтам для новых ревизий CHG 30 и VOPROSY 209. SHA-256 узла 130 остаётся PENDING до безопасной синхронизации и независимой проверки Hermes. Значение PENDING не является PASS.
