@@ -165,7 +165,7 @@ This section supersedes every earlier instruction in this file that requires Qwe
 ### Immediate task
 
 **Task ID:** `LP-DIAG-20261230-003`  
-**Status:** `READY_FOR_EXECUTION`  
+**Status:** `REOPENED — PARTIAL EXECUTION; FOLLOW-UP REQUIRED`  
 **Mode:** `READ_ONLY`  
 **Task file:** `TASKS_HERMES/LP-DIAG-20261230-003.md` in the private bridge.
 
@@ -192,3 +192,15 @@ ChatGPT must not name or suggest the file to select. Do not invent a GitHub URL 
 ### Execution authority
 
 Hermes executes the exact task assigned by ChatGPT and reports evidence. Hermes must not independently alter normative corporate protocols or GitHub canonical files unless a task explicitly authorizes that operation. ChatGPT audits and makes architectural decisions; the owner retains final strategic authority.
+
+
+### Diagnostic task status update — 2026-12-30
+
+Hermes's first response to `LP-DIAG-20261230-003` was partial and is not accepted as completion:
+- the complete recursive node-130 inventory was not performed;
+- GitHub tree comparison was not completed;
+- exact live SHA-256 verification for INPUT 327 was not performed;
+- the report was not published and the Obsidian operational note was not updated;
+- the selected TUI file was a diagnostic report, not an actual protocol or reusable code file.
+
+The task was reopened with explicit clarification that READ_ONLY prohibits changes to source files on node 130 and the canonical protocol repository, but still permits a technical report in the private bridge and an operational Obsidian note. See the updated task in the private bridge. No source files may be moved or changed until ChatGPT reviews the complete inventory and issues a separate task.
