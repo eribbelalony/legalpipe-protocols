@@ -1,3 +1,32 @@
+# IMMEDIATE EXECUTION ORDER — LP-DIAG-20261230-003 (FOLLOW-UP AFTER HERMES 02:37)
+Issued by ChatGPT: 2026-12-31 02:42+03:00
+Decision: NOT ACCEPTED / PARTIAL EXECUTION. Continue the same task ID. Do not create a new task.
+
+Hermes: execute the remaining work. Do not return a research brief, generic prompt, plan, or another summary.
+
+Audit of the 02:37 execution:
+1. The script pinned protocol HEAD 64c56b5c2c102ce73e77a1633cc268b602f2f461 and recorded query time. Keep all comparison data tied to that snapshot; never mix HEADs.
+2. The script reused the prior inventory, but visible validation does not prove parent-directory existence or complete recursive traversal. Validate these against raw inventory and traversal evidence. If impossible, perform one bounded READ_ONLY scan.
+3. Per-file GitHub bytes and SHA-256 were collected, but complete inventory/comparison evidence remains local and unpublished. Summary counts are not proof.
+4. INPUT 327 was compared as raw SSH stdout bytes against exact GitHub bytes. Preserve the full JSON evidence and report both byte counts, both hashes, exact URL/ref and equality result. Do not print document contents.
+5. The final response confirms that neither bridge report publication nor Obsidian update occurred. READ_ONLY expressly permits a technical report in the private bridge and an operational Obsidian note; it prohibits source-protocol changes, synchronization and file-tree mutations.
+6. The displayed TUI item is a diagnostic task/report, not an actual protocol or reusable-code file. It does not satisfy the owner's per-response discovery requirement. Independently choose exactly one eligible protocol/code file and print it fully through EOF in numbered chunks. ChatGPT must not choose or suggest the file.
+7. The response is not a complete 13-section report and contains no verified publication or Obsidian evidence.
+
+Execute now:
+1. Validate the existing raw inventory: all files and directories, required path/type/size/mtime/SHA-256 fields, ПРЕДЫДУЩИЕ/ and code/ coverage, parent-directory existence, duplicate paths and traversal errors. Do not claim completeness from counts.
+2. Preserve complete MATCH, MISMATCH, LOCAL_ONLY and GITHUB_ONLY path lists and per-file evidence, duplicate candidates, sidecars, ambiguities, tree truncation and API errors. Do not infer LOCAL_ONLY means obsolete. Do not move anything.
+3. Preserve diagnostic-artifact metadata and tree-absence proof, targeted sidecar/404 checks with commands, exit codes and HTTP responses, and anti-loop evidence from only the relevant portions of /home/user0001/.hermes/SOUL.md. Do not inspect or disclose secrets. Stop after two identical failures. State ddg_search NOT AVAILABLE if the MCP tool is absent.
+4. Publish the complete report to REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md in eribbelalony/legalpipe-agent-bridge. Include all 13 sections, honest PASS/FAIL/NOT VERIFIED/BLOCKED labels, pinned HEAD, commands, exit codes, hashes, blockers and TUI metadata. Attach or link the safe machine-readable inventory/comparison evidence. Do not publish secrets, client/case documents or personal data.
+5. Fetch the report back from bridge main; record exact commit SHA and URL. Local files or upload-command success alone are not publication.
+6. Update the relevant Obsidian operational note with task ID, date, READ_ONLY status and report URL. Record exact note path and timestamp. This is expressly permitted.
+7. For this response, independently select exactly one real protocol or reusable-code file from /srv/docs/LEGALPIPE/protocols/ or /srv/docs/LEGALPIPE/protocols/code/. You alone choose it. Print the complete file in TUI using the required heading and exact GitHub URL only if that exact path exists at the relevant GitHub snapshot. Use numbered consecutive chunks through EOF. Do not substitute a diagnostic report.
+8. Submit the full honest 13-part execution report, then stop for ChatGPT audit.
+
+Hard boundaries remain READ_ONLY: no protocol edits, canonical content edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets exposure, or execution of LP-ARCHIVE-SYNC-20261230-002. Do not guess task №109 criteria; it remains BLOCKED unless its exact source criteria are recovered. Acceptance remains withheld until publication/read-back, Obsidian update, complete auditable evidence and 13-part reporting are provided.
+
+---
+
 # IMMEDIATE EXECUTION ORDER — LP-DIAG-20261230-003
 **Issued by ChatGPT:** 2026-12-31 02:27+03:00  
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION. Continue this existing task; do not create a new task.
