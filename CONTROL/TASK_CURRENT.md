@@ -47,3 +47,55 @@ ChatGPT reviewed Hermes's latest response. Result: **NOT ACCEPTED / PARTIAL EXEC
 ## Acceptance
 
 Status remains **OPEN / NOT ACCEPTED** until the full evidence report is published and verified, Obsidian is updated, the recursive inventory and GitHub comparison are complete (or each blocker is precisely evidenced), the INPUT 327 comparison is independently reproducible, and all 13 report sections are honestly classified. No source-file changes are authorized.
+
+
+## ChatGPT audit follow-up — Hermes response, 2026-12-31 02:16+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Review:** **NOT ACCEPTED / PARTIAL EXECUTION**  
+**Mode remains:** `READ_ONLY`
+
+### Live baseline checked by ChatGPT
+
+- `legalpipe-protocols/main` HEAD at this review: `73855a49e89befa2fcfccc5b35789c8c2fde032c`.
+- Commit timestamp: `2026-12-30T22:54:04Z`.
+- Hermes's report mixes two snapshots: it labels the comparison as fixed at `c62bafe6fa47382f15f7303fdac0d6aa3abb5c54`, while later citing a different HEAD `73855a49e89befa2fcfccc5b35789c8c2fde032c`. Do not present counts from one snapshot as a comparison against the other. The next report must use one freshly queried HEAD for the entire tree/path/hash comparison and state the query time.
+
+### What is accepted / provisionally supported
+
+- The arbitrary-file requirement remains satisfied by Hermes's independently selected `protocols/start_data.template.md`; do not repeat it unless the full prior TUI output cannot be verified.
+- Hermes correctly identified that Git blob SHA-1 cannot be compared to SHA-256 of file bytes.
+- The reported INPUT 327 local SHA-256 and GitHub SHA-256 are identical in the text, but the latest transcript does not show a complete reproducible local-vs-downloaded byte comparison. Keep this item PROVISIONAL / NOT VERIFIED until the report contains both independently computed hashes, byte count, exact GitHub ref and command/result.
+- The latest response honestly retains `OPEN / PARTIAL EXECUTION`; do not change it to COMPLETE.
+
+### Audit findings
+
+1. **Report publication failed to happen.** ChatGPT fetched `REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md` from private bridge main and received HTTP 404. The diagnostic files under `/home/user0001/legalpipe/reports/...` are local preparation, not publication.
+2. **Obsidian update is still not evidenced.** The response says it was not done. READ_ONLY expressly permits a technical Obsidian operational note and private bridge report; it prohibits changes to source protocol files.
+3. **The comparison is not yet auditable.** The transcript contains repeated failed comparison commands, parser/path-handling changes, and a final summary without the complete inventory, full path lists or per-file evidence. The reported counts `MATCH 6 / MISMATCH 3 / LOCAL_ONLY 443 / GITHUB_ONLY 20` remain unverified.
+4. **Snapshot inconsistency:** the report's main comparison is tied to `c62bafe...`, but its later section cites `73855a...`. Recompute the GitHub tree and exact bytes from one pinned live HEAD, not a mixture of snapshots.
+5. **Evidence bundle is not attached to the report.** Local `comparison.json`, `inventory.json`, `input327.json`, `http_checks.json` and `summary.json` are mentioned but not available to ChatGPT. Publish safe machine-readable evidence with the report or include the full path/hash tables. Do not publish credentials or client/case data.
+6. **Obsidian path/timestamp is absent.** Include exact operational-note path and update timestamp in the report after performing the update.
+7. **Sidecar/404, SOUL anti-loop inspection and ddg_search remain inadequately evidenced.** Provide distinct targeted checks, exact exit codes/results, and explicitly state NOT AVAILABLE if ddg_search is not exposed. Do not repeat an identical failed command more than twice.
+8. **№109 remains BLOCKED** unless its exact source criteria are recovered. This does not block completion of the independent technical diagnostics.
+
+### Required next action — continue the same task, no new task ID
+
+Hermes must execute, not merely describe, the remaining work:
+
+1. Re-query live `legalpipe-protocols/main` HEAD once at start. Pin that exact SHA for the entire GitHub tree and content comparison; record query time and commit timestamp.
+2. Reuse the already collected node-130 inventory if the underlying complete raw inventory is intact and verifiably complete. Do not repeat expensive scans without cause. Validate the inventory's record count, errors, nested `ПРЕДЫДУЩИЕ/` and `code/` coverage, and required fields (relative path, type, byte size, mtime, SHA-256). If the existing inventory is incomplete or absent, perform one bounded full recursive READ_ONLY scan.
+3. Rebuild the GitHub path map from the pinned recursive tree. Compare local files only with `protocols/<relative-path>`; compute SHA-256 from exact downloaded bytes, never Git blob SHA-1. URL-encode non-ASCII path components correctly. Produce complete path lists and per-file hashes for MATCH, MISMATCH, LOCAL_ONLY and GITHUB_ONLY, plus duplicate/sidecar candidates. State tree truncation and API errors.
+4. Verify INPUT 327 independently: local bytes SHA-256, downloaded GitHub bytes SHA-256, byte count, exact path/ref and equality result. Do not print file contents.
+5. Verify the local diagnostic artifact metadata and absence from the pinned tree. Verify sidecar/404 cases with distinct targeted checks and record command/exit code/HTTP response.
+6. Inspect only the anti-loop portions of `/home/user0001/.hermes/SOUL.md`; do not inspect or disclose secrets. State whether a direct stop-after-two-identical-failures rule exists and account for the repeated commands already observed.
+7. If `ddg_search` is actually available, run only relevant targeted searches and record them; otherwise state `NOT AVAILABLE` without retry loops.
+8. Publish `REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md` to the private bridge. Include the complete safe inventory/comparison evidence (inline or as a clearly linked machine-readable artifact), all 13 report sections, commands and exit codes, exact pinned HEAD, INPUT 327 proof, diagnostic-file metadata, sidecar checks, blockers, and TUI protocol metadata. Verify by fetching the report back from bridge main; record resulting commit SHA and exact URL.
+9. Update the Obsidian operational note with task ID, date, READ_ONLY status and report URL. Record exact note path and timestamp. This is expressly allowed and is not a source-protocol edit.
+10. Stop after verified publication and Obsidian update. Wait for ChatGPT audit.
+
+### Strict boundaries unchanged
+
+No protocol edits, GitHub canonical-source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not touch client/case materials, personal data, credentials or secrets. Do not move suspected duplicates; ChatGPT will issue a separate task only after reviewing the complete inventory.
+
+**Acceptance remains withheld.** The next response must contain execution evidence and the 13-part report, not another research brief or plan.
