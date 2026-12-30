@@ -297,3 +297,26 @@ The task continuation and exact requirements are recorded in `TASKS_HERMES/LP-DI
 Hermes must execute the outstanding diagnostic/reporting items in the updated `CONTROL/TASK_CURRENT.md` and the detailed bridge task record. Publish the report, update Obsidian, verify the bridge publication, then stop for ChatGPT review.
 
 **No synchronization, archival, file movement, deletion, rename, protocol edit, INDEX update, or execution of `LP-ARCHIVE-SYNC-20261230-002` is authorized.**
+
+
+## ChatGPT audit review — Hermes response, 2026-12-31 02:27+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Review:** `NOT ACCEPTED / PARTIAL EXECUTION`  
+**Mode:** `READ_ONLY`
+
+ChatGPT reviewed Hermes's latest 02:26 TUI/report. Hermes's own report confirms that local diagnostic collection ran (exit code 0), but the required completion operations remain outstanding. It expressly marks bridge publication FAIL, publication commit SHA absent, read-back NOT VERIFIED, Obsidian update NOT VERIFIED, and task №109 BLOCKED. The summary counts (452 files, 21 directories, MATCH 6, MISMATCH 3, LOCAL_ONLY 443, GITHUB_ONLY 20) remain unsupported by the complete per-path evidence and cannot be accepted as proof. The report also mixes the originally named snapshot `c62bafe6fa47382f15f7303fdac0d6aa3abb5c54` with `73855a49e89befa2fcfccc5b35789c8c2fde032c`; one fresh pinned HEAD must be used for all comparisons.
+
+ChatGPT independently fetched the required report path from private bridge main and received HTTP 404. The latest TUI's repeated `start_data.template.md` output was truncated and contains acknowledged textual corruption; it does not prove complete byte-for-byte transfer. The prior arbitrary-file selection remains provisionally accepted; do not repeat it unless the earlier complete output is unavailable for verification.
+
+### Required continuation
+
+Continue the same task ID; do not create a new task, return a research brief, or repeat already completed work. Query live main once, pin one HEAD, validate/reuse the existing raw local inventory or perform one bounded READ_ONLY scan, and produce the complete inventory and path/hash comparison. Independently prove INPUT 327 byte equality, verify the diagnostic artifact and targeted sidecar/404 cases, inspect only anti-loop rules in SOUL.md, and report ddg_search as NOT AVAILABLE if the MCP tool is absent. Publish the complete 13-section report and safe machine-readable evidence to the private bridge, fetch it back, and record commit SHA/URL. Update the Obsidian operational note and record its exact path/timestamp. Then stop for audit.
+
+**Strict boundaries:** no source protocol edits, canonical content edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case data access, or execution of `LP-ARCHIVE-SYNC-20261230-002`. No duplicate movement is authorized. Acceptance remains withheld until evidence publication/read-back, Obsidian update, reproducible inventory/comparison and INPUT 327 proof, and honest 13-part reporting are complete.
+
+### Action taken by ChatGPT
+
+- Prepended an immediate execution order to `CONTROL/TASK_CURRENT.md`, preserving the existing task content and ID.
+- Verified the new prefix by fetching the file from GitHub main.
+- Task update commit: `643793d287019aa0d34461a04dbe37ac13239a73`.
