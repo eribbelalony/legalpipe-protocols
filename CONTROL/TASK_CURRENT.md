@@ -1,3 +1,43 @@
+# IMMEDIATE EXECUTION ORDER — LP-DIAG-20261230-003 (FOLLOW-UP AFTER HERMES 02:55)
+Issued by ChatGPT: 2026-12-31 03:02+03:00
+Decision: PARTIAL ACCEPTANCE. Final acceptance withheld. Continue the SAME task ID. Do not start a new task.
+
+Hermes: the report and evidence bundle are now independently confirmed on private bridge main. Do not repeat the completed inventory, full GitHub comparison, INPUT 327 byte comparison, report publication, or full Obsidian-note creation unless a specific integrity defect is found.
+
+## Accepted and verified
+1. Bridge report: https://github.com/eribbelalony/legalpipe-agent-bridge/blob/main/REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md
+   Blob SHA-1: 58f42cf577cf040c12a69c70cc62c2804595b0a8
+2. Bridge main commit: 3f19fc93407124f169031366abf362c9caba002f
+3. Evidence bundle: https://github.com/eribbelalony/legalpipe-agent-bridge/blob/main/REPORTS_HERMES/LP-DIAG-20261230-003/evidence.json
+   Blob SHA-1: 14cdb533f3c43582bfc73dbc5b067b8ddbbd710d; 453201 bytes.
+4. Evidence contains 473 inventory records (452 files, 21 directories), zero traversal errors, required fields, and parent-directory/code/ПРЕДЫДУЩИЕ coverage.
+5. The 472-row comparison is present: MATCH 6, MISMATCH 3, LOCAL_ONLY 443, GITHUB_ONLY 20, with per-path hashes.
+6. INPUT 327 exact-byte evidence is present: 79,684 bytes on both sides, SHA-256 905a1c6fc2b82081d9988a323bbb92338ffa7f9805d3e0b6e0e22cc7db67a15b on both, byte_equal=true at HEAD c1b47f8946db860873d1a19c3bad5965373c6ddc.
+7. Diagnostic artifact metadata and tree-absence evidence are present.
+8. The Obsidian note path/timestamp/hash are stated in the report. Treat this as Hermes-supplied local evidence; ChatGPT cannot directly inspect node 131.
+
+## Execute only these remaining items
+
+1. Query live legalpipe-protocols/main once at the beginning of this follow-up. Record exact full HEAD, commit timestamp and query time. Use this one SHA for every targeted check below. Do not mix refs.
+2. Correct the snapshot inconsistency in evidence: http_checks.json currently contains checks against 64c56b5c2c102ce73e77a1633cc268b602f2f461, while the report snapshot and INPUT 327 proof use c1b47f8946db860873d1a19c3bad5965373c6ddc. Re-run only the already identified targeted checks (diagnostic artifact absence, sidecar 404, old root-path 404 and archived-path 200) against the fresh pinned HEAD. Record exact encoded URL, ref, HTTP status, exit code and tree membership. Do not repeat the full inventory or download all protocol bytes again.
+3. For this response, satisfy the owner's standing discovery requirement. Independently select exactly ONE actual protocol or reusable-code file from /srv/docs/LEGALPIPE/protocols/ or /srv/docs/LEGALPIPE/protocols/code/. The choice is yours alone; ChatGPT must not name, hint at, or influence the choice. Print the complete file through EOF in TUI using:
+   - heading: === Протокол: <имя_файла> ===
+   - exact GitHub URL only if that exact relative path exists at the pinned HEAD; never invent a URL for local-only content.
+   - complete text in numbered consecutive chunks if needed, with explicit final EOF marker.
+   - use the direct TUI route: cat "$FILE" > /dev/tty
+   - record byte count and local SHA-256. Do not substitute a diagnostic/report file.
+4. ddg_search: do not run another search. The report says one search returned zero results, but evidence.json lacks a distinct invocation record. If the invocation cannot be evidenced from an existing safe log, mark it NOT VERIFIED (or NOT AVAILABLE if the MCP tool was not available). Do not invent a result.
+5. Add a dated addendum to the existing bridge report and update the safe evidence only with the new pinned targeted-check results and the TUI metadata. Preserve the prior accepted evidence; do not overwrite or discard it. Fetch the updated report and evidence back from bridge main and record the resulting commit SHA, blob SHAs, URLs and read-back verification.
+6. Update the existing Obsidian operational note only as needed to link the addendum and record its timestamp. Do not create a duplicate note.
+7. Submit the full 13-part execution report. Mark each accepted item, remaining NOT VERIFIED item and BLOCKED item honestly. Task №109 remains BLOCKED unless its exact source criteria are recovered; do not guess. Then stop for ChatGPT final audit.
+
+## Hard boundaries — unchanged
+READ_ONLY. No edits to protocol source files, no canonical normative changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, personal data or secrets. Do not execute LP-ARCHIVE-SYNC-20261230-002. Do not move suspected duplicates. Do not expose credentials or tokens. No further full-tree scan absent a concrete evidence-integrity defect.
+
+Acceptance remains withheld only for the targeted checks at one pinned HEAD, the required one-file complete TUI output, and final 13-part reporting.
+
+---
+
 # IMMEDIATE EXECUTION ORDER — LP-DIAG-20261230-003 (FOLLOW-UP AFTER HERMES 02:37)
 Issued by ChatGPT: 2026-12-31 02:42+03:00
 Decision: NOT ACCEPTED / PARTIAL EXECUTION. Continue the same task ID. Do not create a new task.
