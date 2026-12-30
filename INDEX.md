@@ -15,7 +15,7 @@ sha_130 — SHA-256 локальной копии на узле 130; sha_GitHub 
 | LP-PROT-VOPROSY-STORONY | протокол_ВОПРОСЫ_СТОРОНЫ | 27 | `7bebfe9d4722f57dc66b3729768e647548d7109ecf266571328715238aeaa671` | `7bebfe9d4722f57dc66b3729768e647548d7109ecf266571328715238aeaa671` | REG.TEZISY, REG.UMOLCH | DOC.VOPROSY(G2) | protocol_legalpipe@S2 |
 | LP-STD-REPORT | протокол_полного_ответа | 02 | `f5fba1edc945cfd56d208c4176104045b8a53dfac24dacdde9bede721d76b5d5` | `997a59ed6e8b9003fb1b6132c3301fa948429a73a887e7da596f2a537f3648f2` | DOC.KOMPLEKT | META.LOG(G7) | protocol_legalpipe@G7 |
 | LP-STD-CARD | start_data.template | 16 | `28da044bdd404f9f01e7949b9e20389d2778b00196ee5a0cdfbc4d31263f9f37` | `28da044bdd404f9f01e7949b9e20389d2778b00196ee5a0cdfbc4d31263f9f37` | — | DOC.CARD(G0) | внешний |
-| LP-PROT-CHG | protokol_о_внесении_изменений_в_протоколы | 32 | `PENDING_130_SYNC` | `eca3272119d34dfb4360728adf0f180c4cabca9b9acf6ba9343851c5014b28f4` | — | — | внешний |
+| LP-PROT-CHG | protokol_о_внесении_изменений_в_протоколы | 33 | `PENDING_130_SYNC` | `a9dda061cb311c9a858764cc40ef42c717cd84401a59ac6665824be13b52c28e` | — | — | внешний |
 
 ## Внешние зависимости
 
