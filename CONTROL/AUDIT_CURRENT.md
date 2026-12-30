@@ -114,8 +114,8 @@ Never copy or publish client files, personal data, evidence, credentials, API ke
 
 ## New archive policy and synchronization task — 2026-12-30
 
-ChatGPT has published LP-PROT-CHG-001 rev.33. The current canonical file is:
-`protocols/protokol_о_внесении_изменений_в_протоколы_33.md`
+ChatGPT has published LP-PROT-CHG-001 rev.34. The current canonical file is:
+`protocols/protokol_о_внесении_изменений_в_протоколы_34.md`
 
 The new revision makes GitHub archival mandatory:
 - only family-max remains in the root of `protocols/`;
@@ -124,18 +124,21 @@ The new revision makes GitHub archival mandatory:
 - moves preserve the exact blob/content; no deletion or overwriting;
 - the initial migration of existing GitHub history must be audited and verified;
 - INDEX and links must be updated;
-- Hermes must reread rev.33 and synchronize node 130 to the new exact GitHub tree.
+- Hermes must reread rev.34 and synchronize node 130 to the new exact GitHub tree.
 
 **New task for Qwen → Hermes:** `LP-ARCHIVE-SYNC-20261230-002`
 
 Qwen must tell Hermes:
-1. Read the entire current LP-PROT-CHG-001 rev.33 from GitHub main, not a local or cached copy.
+1. Read the entire current LP-PROT-CHG-001 rev.34 from GitHub main, not a local or cached copy.
 2. Update the protocol layer on node 130 to match GitHub, including the new `protocols/ПРЕДЫДУЩИЕ/` structure. Do not touch client/case materials.
 3. Before any node-130 changes, inventory the complete protocol tree, create and verify an immutable backup outside the target tree, and preserve every local-only file. No deletion, no `rsync --delete`.
 4. Detect and report any local paths that differ from GitHub. Do not overwrite or move local-only files. Conflicts must be backed up and checksummed before replacement.
 5. Apply the exact GitHub paths and bytes, including archived previous revisions. Verify SHA-256 for every protocol and sidecar.
-6. Print the complete text of rev.33 in TUI, in numbered chunks if needed, with its GitHub URL and SHA-256. Also print any other newly changed protocols in full.
+6. Print the complete text of rev.34 in TUI, in numbered chunks if needed, with its GitHub URL and SHA-256. Also print any other newly changed protocols in full.
 7. Publish a report to the private bridge under `REPORTS_HERMES/LP-ARCHIVE-SYNC-20261230-002_REPORT.md`, with before/after inventories, backup path and checksum, changed paths, local-only files, SHA-256 results, and blockers.
 8. Do not edit GitHub or normative text. Stop and report if mapping, backup, or conflict handling is uncertain.
 
 Status: `READY_FOR_EXECUTION`. This is a synchronization instruction only, not permission for Hermes to change the GitHub canonical source.
+
+
+Correction: LP-PROT-CHG-001 rev.34 supersedes rev.33 and removes the remaining obsolete step-5 instruction to derive family-max from node 130. The only authority is GitHub main. Hermes must read rev.34, not rev.33.
