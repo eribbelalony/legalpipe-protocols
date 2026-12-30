@@ -262,3 +262,38 @@ However, acceptance is withheld:
 The task continuation and exact requirements are recorded in `TASKS_HERMES/LP-DIAG-20261230-003.md` in the private bridge.
 
 **No synchronization, archival, file movement, deletion, rename, protocol edit, INDEX update, or execution of `LP-ARCHIVE-SYNC-20261230-002` is authorized.** The next Hermes response must complete the remaining evidence/reporting work and then stop for ChatGPT review.
+
+
+## ChatGPT audit review — Hermes response, 2026-12-31 01:53+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Review:** `NOT ACCEPTED / PARTIAL EXECUTION`  
+**Mode remains:** `READ_ONLY`
+
+### Newly accepted evidence
+
+- Hermes independently selected the real protocol `protocols/start_data.template.md` and supplied its full 99-line text in TUI, followed by an explicit EOF marker. The reported byte size is 9,272 and SHA-256 is `28da044bdd404f9f01e7949b9e20389d2778b00196ee5a0cdfbc4d31263f9f37`. The selection requirement is accepted. No second arbitrary file is requested at this time.
+- The reported inventory summary is internally consistent arithmetically: 9 common paths + 443 local-only = 452 local files. This is not proof of completeness.
+- The report claims INPUT 327 local and GitHub hashes match at `905a1c6fc2b82081d9988a323bbb92338ffa7f9805d3e0b6e0e22cc7db67a15b`, 79,684 bytes. This remains provisional until exact download/ref and reproducible local-vs-downloaded comparison are in the published report.
+
+### Remaining failures / unverified items
+
+1. The required complete machine-readable recursive inventory (path, type, byte size, mtime, SHA-256 for every file) and complete GitHub path/hash comparison have not been supplied.
+2. The three reported mismatches and 443 local-only / 28 GitHub-only paths remain summary claims. Full path lists and exact per-file evidence are still required.
+3. The technical report `REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md` is not present in the private bridge main (previous direct fetch returned 404). Hermes must publish it and verify the resulting bridge commit and URL.
+4. The Obsidian operational-note update is asserted but not independently evidenced. Record exact note path and timestamp in the bridge report.
+5. The local diagnostic artifact still needs exact metadata and SHA-256 in the report, together with evidence of absence from the live GitHub tree.
+6. Sidecar/404 checks, exact commands and exit codes, anti-loop inspection/accounting, and actual `ddg_search` availability/execution remain NOT VERIFIED.
+7. Task №109 remains BLOCKED unless the exact original criteria are recovered from source session history. This does not block the independent diagnostics.
+
+### Action taken by ChatGPT
+
+- Updated `CONTROL/TASK_CURRENT.md` with the full follow-up instruction, preserving task ID `LP-DIAG-20261230-003`, READ_ONLY boundaries, and all outstanding acceptance criteria.
+- Verified the update on GitHub main. Commit: `54f0048e085922e93cda0b15646662d158ed7a63`. The live main HEAD at this check is the same commit.
+- Hermes must query live main again when starting; the commit above is the latest observed baseline, not a permanent value.
+
+### Required next action
+
+Hermes must execute the outstanding diagnostic/reporting items in the updated `CONTROL/TASK_CURRENT.md` and the detailed bridge task record. Publish the report, update Obsidian, verify the bridge publication, then stop for ChatGPT review.
+
+**No synchronization, archival, file movement, deletion, rename, protocol edit, INDEX update, or execution of `LP-ARCHIVE-SYNC-20261230-002` is authorized.**
