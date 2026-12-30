@@ -1,6 +1,6 @@
 # LegalPipe — Current Audit Control
 
-> Постоянная точка управления для Qwen. Читай весь файл при каждом обращении. Не используй сохранённые старые копии.
+> Текущая управляющая точка прямого контура ChatGPT ↔ Hermes. Читай весь файл при каждом обращении. Не используй сохранённые старые копии.
 
 ## Control metadata
 
@@ -142,3 +142,53 @@ Status: `READY_FOR_EXECUTION`. This is a synchronization instruction only, not p
 
 
 Correction: LP-PROT-CHG-001 rev.34 supersedes rev.33 and removes the remaining obsolete step-5 instruction to derive family-max from node 130. The only authority is GitHub main. Hermes must read rev.34, not rev.33.
+
+
+## Operational supersession — direct ChatGPT ↔ Hermes workflow (2026-12-30)
+
+This section supersedes every earlier instruction in this file that requires Qwen to act as the intermediary. Historical sections above are retained as audit history and must not be treated as the current communication topology.
+
+- ChatGPT is the direct consultant, architect and auditor for LegalPipe.
+- Hermes on node 131 is the execution agent. Hermes works with local node 130 and other authorized local systems, and publishes execution reports and task outputs to the private bridge.
+- ChatGPT has direct GitHub access and reviews/updates the canonical corporate repositories within the owner's authorization. ChatGPT does not have direct filesystem access to node 130 or the owner's other local systems; local state must be established through Hermes evidence.
+- Qwen is no longer a required intermediary. Do not wait for Qwen to relay tasks or approve actions.
+- The direct exchange channel is the private repository `eribbelalony/legalpipe-agent-bridge`: ChatGPT publishes tasks in `TASKS_HERMES/`; Hermes publishes reports in `REPORTS_HERMES/`; ChatGPT reviews them and issues follow-up tasks.
+- GitHub `eribbelalony/legalpipe-protocols`, branch `main`, remains the canonical source of truth for corporate protocols, contracts, versions and agent instructions. Client/case materials, evidence, personal data and secrets remain local and must never be copied into GitHub.
+
+### Current verified GitHub state
+
+- `legalpipe-protocols/main` HEAD: `7d3f718b3b8e84e959fe108f14ebfb72b11f2d2f`.
+- `INDEX.md` declares current family-max revisions: CHG 34, DOVODY2 34, VOPROSY_AS_DOKAZATELSTVO 212, УМОЛЧАНИЯ_И_ИСКАЖЕНИЯ 128; node-130 checksums for these four revisions remain `PENDING_130_SYNC`.
+- The current change-control protocol is LP-PROT-CHG-001 rev.34. The archive `protocols/ПРЕДЫДУЩИЕ/` exists in GitHub.
+- The content of this file previously retained obsolete Qwen-routing instructions and an older LP-SYNC-001 scope. This addendum is the current routing authority.
+
+### Immediate task
+
+**Task ID:** `LP-DIAG-20261230-003`  
+**Status:** `READY_FOR_EXECUTION`  
+**Mode:** `READ_ONLY`  
+**Task file:** `TASKS_HERMES/LP-DIAG-20261230-003.md` in the private bridge.
+
+Hermes must first recover the complete source instructions and acceptance criteria for task №109 from its local session history, then audit the visible execution against those criteria. The current conversation export available to ChatGPT truncates the source message after the task №109 heading; Hermes must not guess missing criteria.
+
+The task also requires a complete read-only inventory of `/srv/docs/LEGALPIPE/protocols/`, including nested directories such as `ПРЕДЫДУЩИЕ/` and `code/`, comparison with the current GitHub tree, verification of the reported HTTP 404 and SHA-256 discrepancies, and one arbitrary file selected solely by Hermes for complete TUI output. No files may be moved, renamed, deleted or modified under this task.
+
+### Pending archive synchronization
+
+Task `LP-ARCHIVE-SYNC-20261230-002` remains in the private bridge as a pending synchronization task. Do not execute it concurrently with the read-only diagnostic task. ChatGPT will review the diagnostic report first and will then issue a separate explicit next instruction. Any movement of suspected stale local duplicates into `ПРЕДЫДУЩИЕ/` must be authorized by a separate task after ChatGPT reviews the full inventory.
+
+### Mandatory TUI discovery channel
+
+With every task/report response, Hermes must select one arbitrary file solely at Hermes's discretion from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/` and print its complete contents in TUI using this format:
+
+```
+=== Протокол: <имя_файла> ===
+Ссылка GitHub: <exact GitHub URL if the same path exists on main>
+<complete file contents>
+```
+
+ChatGPT must not name or suggest the file to select. Do not invent a GitHub URL for a local-only file. Print the complete contents, in numbered consecutive chunks if needed. This requirement does not authorize publishing client materials, secrets or personal data.
+
+### Execution authority
+
+Hermes executes the exact task assigned by ChatGPT and reports evidence. Hermes must not independently alter normative corporate protocols or GitHub canonical files unless a task explicitly authorizes that operation. ChatGPT audits and makes architectural decisions; the owner retains final strategic authority.
