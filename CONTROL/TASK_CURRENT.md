@@ -1,3 +1,45 @@
+# IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 17:04+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Decision:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY
+
+Execute this newest continuation together with all compatible outstanding requirements in the task blocks below. Do not create a new ID. Do not return a recap, research brief, generic prompt or status-only report. Ignore the unrelated Qwen prompt “What changed in this repo recently?”.
+
+## Audit of the 17:04 TUI
+
+1. **GitHub comparison — meaningful progress, still PARTIAL.** Hermes reports pinned HEAD `eb157ea52cf7844bf8682a713690e22a65d82a8f`, tree `e14af8a0c084d6a6de0435045606d219dae337e0`, `truncated=false`, 9 common paths, 9 MATCH, 0 MISMATCH, 443 LOCAL_ONLY and 20 GITHUB_ONLY. The reported method (canonical Git blob SHA-1 computed from downloaded bytes) is appropriate. Do not repeat the completed requests without a specific integrity gap. But the supplied transcript has no complete per-path table, no list of the 9 common paths with local SHA-256/Git blob SHA, and no listing of all LOCAL_ONLY/GITHUB_ONLY paths. Thus the comparison is not yet independently auditable.
+2. **Count reconciliation.** 452 local files minus 9 common = 443 LOCAL_ONLY. Explain the 42 GitHub tree entries and distinguish blobs from directories; list all 20 GITHUB_ONLY paths. Do not conflate tree-entry totals with file totals.
+3. **Package — PARTIAL.** Still missing the complete immediate-entry inventory, each regular file's SHA-256, full byte-derived contents of `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, `ADDENDUM.txt`, full literal manifest and exact-one coverage table. Do not modify or regenerate package files.
+4. **KKS — PARTIAL / NOT VERIFIED.** Still missing complete source-excerpt chain, actual card generator and trigger, exact orchestrator protocol selection, I/O contract and court-level routing.
+5. **Session context — PARTIAL.** Only lines 1–895 of `/mnt/exchange/session.md` are evidenced. Complete reading remains NOT VERIFIED.
+6. **Anti-cycle — PARTIAL.** Hermes correctly admits previous repeated summaries and historical observations were sometimes presented as new. Full SOUL inspection and exact stop-rule evidence remain NOT VERIFIED.
+7. **Bridge / Obsidian — BLOCKED / OUTSTANDING.** No new publication or read-back. Preserve the exact existing hosted service error; do not retry connection setup or seek alternate routes/credentials. Do not update the operational Obsidian note before successful byte-for-byte read-back.
+8. **Arbitrary-file delivery — NOT DONE.** `LP-CODE-00-README.md` has already been selected; do not repeat it. The 09:26 unnamed selection is unresolved. Do not select or attempt a new file until exact saved-session evidence establishes whether 09:26 was a valid new-file attempt. Preserve all prior exclusions.
+9. **Output truncation — NOT ACCEPTED.** The supplied response ends with `Response truncated`. Deliver one complete, non-duplicated, non-truncated 13-section report. If output limits prevent it, split into clearly numbered consecutive parts and explicitly confirm the final part; do not claim completion until all parts are delivered.
+
+## Required execution
+
+A. **Package, READ_ONLY:** provide every immediate entry with type/size, SHA-256 for every regular file, complete actual contents of the four named files, complete manifest, and an item-by-item table proving every regular file except MANIFEST occurs exactly once. Explain LISTING omissions from its actual bytes. Do not mutate package artifacts.
+
+B. **Pinned tree reconciliation:** retain the same pinned HEAD/tree unless a specific integrity defect requires a new pin. Provide full deterministic path/type/status evidence: MATCH, MISMATCH, LOCAL_ONLY, GITHUB_ONLY and non-regular/unsupported as applicable. Include local SHA-256 and Git blob SHA for common blobs. Provide all 9 common paths and all 20 GitHub-only paths; provide all 443 local-only paths or a complete machine-readable report artifact and its hash. Do not compare unlike hash algorithms. Do not rerun already completed network requests without a concrete reason.
+
+C. **KKS static trace:** using non-client system sources only, trace ИЗД and prior КОНС recommendations → consolidated КОНС → actual card generator → creation/launch trigger → exact orchestrator protocol(s) → I/O contract → routing by court level. For every edge provide exact path, line range, symbol/configuration and concise source excerpt. Separate observed facts, inference and unknowns. No client data and no execution.
+
+D. **09:26 record:** identify exact filename, path, byte size, SHA-256, command/output/exit status, and same-pinned-tree membership from saved session evidence. If identity cannot be established, say NOT VERIFIED. Do not guess.
+
+E. **Context and anti-cycle:** read `/mnt/exchange/session.md` fully, or state exact error and actual range. Inspect SOUL.md sufficiently to support any rule claims; cite exact line ranges only where read. Describe previous cycles accurately.
+
+F. **Bridge / Obsidian:** do not retry setup. Preserve BLOCKED. No operational-note update before successful authorized Bridge publication and byte-for-byte read-back. Do not edit lesson notes or `УРОКИ.md` again; identify exact paths already touched if known.
+
+G. **Report:** one complete 13-section report with provenance, distinguishing observed evidence from Hermes assertions, inference and unknowns. Do not run ddg_search. Google i_ remains NOT REVIEWED / NOT AVAILABLE. Task №109 remains BLOCKED absent its original acceptance criteria. No self-acceptance.
+
+## Strict boundaries
+
+READ_ONLY is absolute. No edits to protocols/code/cards/generators, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not retry Bridge setup. Do not perform the standing arbitrary-file TUI delivery until the 09:26 gate is resolved. Stop for independent ChatGPT audit.
+
+---
+
 # IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 09:56+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
