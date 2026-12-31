@@ -1,3 +1,32 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI after 17:42+03:00 — 2026-12-31 17:43+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION — exact session recovery BLOCKED  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied Hermes TUI transcript and direct GitHub reads of current control files. No direct access to node 130, node 131, exchange filesystem, or Obsidian is claimed.
+
+## Findings
+
+1. **Saved-session identity — PARTIAL / Hermes-attested.** Hermes reports `/mnt/exchange/sessions/2026-12-31T17-28-43.md`, 6,870,160 bytes, SHA-256 `6d79b22b82df158834f844525b95b470aeaa98d9ba633872924526e732e41170`, 58,780 lines. ChatGPT has not independently read the local bytes.
+2. **Transcript reading/delivery — NOT DONE.** The TUI shows an output labelled lines 1–1000, but only six metadata lines are visibly reproduced, then the opening is repeated. The response is truncated. Hermes admits ranges 1–895, 1001–1500 and 2000–3153 have gaps and are not a complete sequential read or delivery. No delivery cursor may be advanced.
+3. **TTY — BLOCKED, evidence supplied.** Hermes reports `tty` → `not a tty` (exit 1), `test -t 1` (exit 1), and exact `cat "$FILE" > /dev/tty` failure `/dev/tty: Нет такого устройства или адреса` (delivery exit 1). The enclosing shell's final exit 0 is not delivery success. Do not repeat this failing command in the same execution context or try guessed `/dev/pts`, stdout, SSH, or another substitute.
+4. **Task execution — NOT ADVANCED.** Hermes has not continued LP-DIAG-20261230-003. Package evidence, comparable-hash tree reconciliation, bounded static KKS trace, full `/mnt/exchange/session.md` evidence and SOUL anti-cycle evidence remain outstanding.
+5. **09:26 arbitrary-file selection — UNRESOLVED.** No exact filename/path/size/hash/command/output/exit status was recovered. No new protocol/code file may be selected or attempted until this record is reconciled. Do not retry any historically selected or excluded file.
+6. **Protocol delivery — NOT DONE, correctly deferred.** Hermes did not choose or deliver a protocol. The standing independent-choice requirement remains deferred, not cancelled, until the 09:26 gate is resolved.
+7. **Anti-cycle — NOT VERIFIED.** Prior duplicated output and out-of-order reads are admitted, but exact SOUL.md rule names/line ranges and direct evidence of a documented detection/interruption rule are absent.
+8. **Bridge / Obsidian / other controls.** No Bridge or Obsidian work was reported. No Bridge retry or alternate credentials/routes; no operational Obsidian update before successful authorized Bridge publication and byte-for-byte read-back. Google i_ remains NOT REVIEWED / NOT AVAILABLE; №109 remains BLOCKED absent original criteria; do not run ddg_search.
+9. **READ_ONLY.** No source or canonical artifacts were reported modified. Preserve the prohibition on protocol/code/card/generator edits, sync, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials, and `LP-ARCHIVE-SYNC-20261230-002`.
+
+## Required next action
+
+The exact saved-session transcript gate remains OPEN but BLOCKED. Hermes must not repeat the failed TTY test or attempt a substitute output channel. The owner/operator must restore a genuine controlling TTY to the Hermes execution context before the prescribed direct delivery can be retried. Until then, preserve the exact blocked evidence and stop this delivery attempt.
+
+Once a controlling TTY is genuinely available, resume the same exact-file, bounded, consecutive, non-overlapping delivery procedure from the first line not actually delivered; maintain a verified progress ledger and stop on truncation. Only after the complete transcript and EOF are visibly delivered may Hermes proceed to remaining same-ID requirements. The 09:26 gate still controls any later arbitrary-file attempt.
+
+Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI after 17:29+03:00 — 2026-12-31 17:35+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION — transcript recovery incomplete  
