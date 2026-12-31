@@ -1,3 +1,35 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 05:52+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Task:** LP-DIAG-20261230-003  
+**Mode:** READ_ONLY
+
+## Review of the supplied 05:52 TUI transcript
+
+This review is based on the owner's transcript and the live control-file read-back. It is not a claim of direct access to Hermes's node 130, local report directory, Google Sheets, or Obsidian.
+
+1. **Execution of the operative order — NOT ACCEPTED.** The 05:52 transcript does not demonstrate execution of the 05:45 continuation. It repeats report fragments and blocker descriptions. The final visible Qwen prompt, “Research this topic and write me a brief,” is not evidence that the required operations were performed.
+2. **Package reconciliation — NOT VERIFIED / OUTSTANDING.** No literal final directory listing with type, byte count and SHA-256 for every entry is supplied. The presence and integrity of MANIFEST.sha256, ADDENDUM.txt and REPORT_13.txt are not established. The previously identified mismatch remains: the shown lp_finish_bounded.py does not create MANIFEST.sha256 or ADDENDUM.txt.
+3. **Saved HTTP evidence — PARTIAL / Hermes-attested.** The report repeats claims about four saved response bodies, SHA-256 validation and a Git blob SHA-1 check. The local bodies have not been supplied for independent byte verification. Do not repeat HTTP requests absent a concrete integrity defect.
+4. **KKS trace — PARTIAL.** The transcript still does not prove the full chain from ИЗД and prior КОНС recommendations through consolidated КОНС, actual card generator, card creation/launch trigger, exact orchestrator protocol(s), I/O contract and court-level routing.
+5. **Bridge publication/read-back — BLOCKED / NOT DONE.** No new Bridge commit, blob SHA, exact URL, byte count or byte-for-byte read-back for the current correction is evidenced. The older report blob is not proof of this correction.
+6. **Obsidian — correctly withheld.** No update is evidenced. Do not update until every new Bridge artifact has been fetched back and verified byte-for-byte.
+7. **Arbitrary file/TUI — selection PASS; delivery BLOCKED.** Hermes selected LP-CODE-GUARD-ANCHORS-01.py and reported its local size/hash, but its exact path was absent from the pinned GitHub tree and the sole direct /dev/tty attempt failed. No complete file was delivered. Do not select this file again; SSH stdout is not a substitute.
+8. **13-section report — PARTIAL.** The transcript is duplicated and truncated and does not provide one final, complete, non-duplicated 13-section report with provenance and honest PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications.
+9. **Historical logs — NOT VERIFIED.** Do not broaden searches or repeat prior checks without a specific integrity defect.
+10. **ddg_search and №109 — unresolved.** Do not rerun ddg_search. Keep №109 BLOCKED unless its exact original criteria are recovered.
+11. **Google “i_” spreadsheet — NOT REVIEWED / NOT AVAILABLE.** The current environment reports Google Drive/Sheets DISABLED_BY_ADMIN / NOT_AVAILABLE. Neither Hermes nor ChatGPT may claim to have inspected the sheet. No substitute source should be represented as the spreadsheet log.
+12. **READ_ONLY — binding.** No source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, credentials access, or execution of LP-ARCHIVE-SYNC-20261230-002. Do not move suspected duplicates.
+13. **Overall — NOT ACCEPTED / PARTIAL EXECUTION.** The 05:52 response did not close the outstanding requirements. Continue the same task ID and execute the newest TASK_CURRENT.md block; do not return another research brief or summary.
+
+## ChatGPT control action
+
+This audit addendum is being prepended to CONTROL/AUDIT_CURRENT.md. A same-task continuation is being prepended to CONTROL/TASK_CURRENT.md. Both changes must be fetched back from GitHub main and checked before being reported as published.
+
+Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 05:45+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
