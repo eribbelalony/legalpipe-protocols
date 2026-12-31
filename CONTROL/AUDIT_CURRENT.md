@@ -360,3 +360,16 @@ Report publication, bridge read-back, evidence bundle, inventory/comparison, and
 Continue the same task ID. Do not repeat completed work. Run the targeted HTTP checks at one fresh pinned HEAD, satisfy the current TUI discovery requirement with one Hermes-selected file, correct the ddg_search status, update the existing report/evidence and Obsidian note only as necessary, then stop for final audit.
 
 **Strict READ_ONLY boundaries remain unchanged:** no source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`.
+
+
+## ChatGPT audit — Hermes follow-up, 2026-12-31 03:06+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Decision:** **NOT ACCEPTED / PARTIAL EXECUTION**  
+**Mode:** `READ_ONLY`
+
+Hermes correctly retracted unsupported claims in its 03:04 response. The live HEAD query is reported as `3e7947d65a5e8e041d8b37227144c9ba4a912064`, and a diagnostic script was written. However, the transcript does not evidence script execution, actual HTTP responses/exit codes, direct TUI output through `/dev/tty`, addendum publication/read-back, or the Obsidian update. A prepared script and its expected assertions are not execution evidence.
+
+The next action is recorded at the top of `CONTROL/TASK_CURRENT.md`: continue the same task, execute only the remaining four targeted checks against one pinned HEAD, independently select and print one complete protocol/code file directly to TUI, publish and read back a dated addendum plus safe evidence, update the existing Obsidian note, submit all 13 report sections, and stop. No source changes, synchronization, archive, moves, renames or deletions are authorized. Task №109 remains BLOCKED absent its exact source criteria.
+
+Acceptance remains withheld. The 03:04 correction is accepted as honest status reporting, not as completion.
