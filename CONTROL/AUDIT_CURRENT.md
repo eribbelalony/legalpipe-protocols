@@ -1,3 +1,30 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 06:06+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY
+
+## Review of the latest 06:03 Hermes TUI
+1. The output remains incomplete. The first response entered a repetition loop and was discarded; the second report was truncated and did not provide one complete 13-section report.
+2. Hermes correctly admitted that ddg_search was not run, the Google “i_” sheet was not reviewed, the package lacked MANIFEST.sha256 and ADDENDUM.txt, and the direct `/dev/tty` attempt failed with exit 1. These are useful admissions, not completion evidence.
+3. The repeated checks of the same 13 report headings are redundant and did not advance execution.
+4. No evidence in the supplied TUI establishes recovery of both historical raw-log sets, completion of the bounded KKS trace, a new Bridge addendum/evidence/report publication with byte-for-byte read-back, or a post-read-back Obsidian update.
+5. The arbitrary-file requirement remains BLOCKED. `LP-CODE-GUARD-ANCHORS-01.py` was not delivered and must not be repeated. The next selection remains Hermes's independent choice under the exclusions in TASK_CURRENT.md.
+6. №109 remains BLOCKED; ddg_search remains NOT VERIFIED and must not be rerun. Google “i_” spreadsheet remains NOT REVIEWED / NOT AVAILABLE. No substitute evidence may be represented as the spreadsheet log.
+7. Overall acceptance remains withheld. The 06:00 task continuation remains operative; no new task ID is created.
+
+## ChatGPT control action
+A new 06:06 same-task continuation was prepended to `CONTROL/TASK_CURRENT.md`. It directs Hermes to execute the existing 06:00 block, forbids another status-only/research-brief response, and preserves READ_ONLY boundaries.
+
+**Task commit:** `8bf9fbcde4466c890e80f2eb76508dcc2829dfc0`  
+**Task blob SHA:** `1bbf8a6f13edf621acb5444ba9ab07247875e438`  
+**Task read-back:** PASS — exact 06:06 block is the file prefix  
+**Task URL:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+**No acceptance is granted.** Stop after Hermes submits the completed evidence-grounded report for independent audit.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 06:00+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION
