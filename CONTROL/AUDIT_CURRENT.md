@@ -1,3 +1,31 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 07:09+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Task:** `LP-DIAG-20261230-003` (same task; no new ID)  
+**Mode:** READ_ONLY  
+**Evidence:** Owner-supplied 07:01 and 07:09 TUI transcript; direct GitHub Connector reads of current control files. No direct access to node 130, Hermes local package, Google Sheets or Obsidian is claimed.
+
+## Findings
+
+1. **Execution of operative task — NOT DONE / NOT VERIFIED.** The 07:09 TUI contains a repeated 13-point report and a new local manifest-generation command, but does not execute the latest 07:01 continuation. It ends with a generic “Research this topic and write me a brief” prompt. Terminal output is truncated. No actual package inspection, static KKS completion, Bridge publication/read-back, or Obsidian update is evidenced.
+2. **Package / manifest — PARTIAL, completeness NOT VERIFIED.** The shown 07:09 command appears to rebuild MANIFEST.sha256 from files in the directory other than the manifest itself; unlike the earlier recorded command, this visible version does not explicitly exclude LISTING.txt. Hermes reports 12 manifest entries and 13 directory entries. However, the transcript does not show the actual complete listing, actual full manifest, each artifact's metadata, exact ADDENDUM/MANIFEST creation provenance, or item-by-item one-to-one coverage. Therefore the possible correction to the manifest-generation logic is useful but does not prove complete package integrity.
+3. **REPORT_13.txt — NOT VERIFIED.** The actual file was not read or supplied. The TUI report itself contains a duplicated section 5 block and a malformed “№1095” token, so the displayed report is not a clean canonical 13-section report. No claim is made about the unseen file contents.
+4. **KKS trace — PARTIAL.** Existing observations identify relevant protocol/template and generator/publisher files, but still do not establish the entire static chain: ИЗД and previous КОНС recommendations → consolidated КОНС → actual card generator → card creation and exact launch trigger → exact orchestrator protocol(s) → I/O contract → routing from city court to city ККС and higher-level courts to higher-level ККС. No component execution is authorized.
+5. **Bridge publication/read-back — BLOCKED / NOT DONE.** No new Bridge commit, blob SHA, exact artifact URL, byte count, or byte-for-byte read-back is evidenced. The earlier connection/setup service error remains the blocker. Do not repeat the same failed setup or use alternate credential routes.
+6. **Obsidian — OUTSTANDING.** No update is evidenced. Do not update the existing note unless every new Bridge artifact first passes byte-for-byte read-back.
+7. **Arbitrary local file TUI delivery — selection PASS; delivery BLOCKED.** Hermes independently selected `LP-CODE-GUARD-QWEN-ENHANCE-01.py`, recorded 13,488 bytes and SHA-256 `367552a8237b37fd80e7f48ed1a3c33dbe1d9252082d263572bb1aa877eb75e2`. This is a different file from the earlier selections. The required `cat "$FILE" > /dev/tty` attempt failed with `/usr/bin/bash: строка 1: /dev/tty: Нет такого устройства или адреса`, exit 1. No content was delivered; the stated local-only path has no verified GitHub URL at the pinned commit. Do not retry this file or substitute stdout/SSH/metadata/EOF.
+8. **Google “i_” Sheets — NOT REVIEWED / NOT AVAILABLE.** The control audit records the Google Drive connector as DISABLED_BY_ADMIN / NOT_AVAILABLE. The sheet has not been inspected. This is consistent with the TUI's NOT REVIEWED status; no substitute source is acceptable.
+9. **№109 and ddg_search — BLOCKED / NOT VERIFIED.** Keep №109 BLOCKED absent its exact original criteria. Do not run ddg_search.
+10. **READ_ONLY — binding.** No source protocol/code/card/generator edits; no canonical changes; no synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets access, or execution of LP-ARCHIVE-SYNC-20261230-002. Do not move suspected duplicates.
+
+## ChatGPT control action
+
+A new same-task continuation has been prepended to `CONTROL/TASK_CURRENT.md`. It preserves READ_ONLY and directs Hermes to finish only the outstanding artifact inspection, bounded static KKS trace, conditional Bridge/Obsidian branch, and one fresh independently selected local file attempt. It explicitly excludes all previously selected files and the failed /dev/tty retry.
+
+Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:01+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
