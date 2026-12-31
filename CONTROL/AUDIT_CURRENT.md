@@ -449,3 +449,17 @@ Continue `LP-DIAG-20261230-003`; do not create a new task and do not send a rese
 **Strict READ_ONLY boundaries remain unchanged:** no source protocol edits, canonical content edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not move suspected duplicates.
 
 **Acceptance remains withheld.**
+
+
+## OWNER CLARIFICATION — CARD-DRIVEN ORCHESTRATION — 2026-12-31 03:31+03:00
+
+The system owner clarified: **cards are used to launch orchestrator protocols**. Therefore, do not classify `start_kks.template.md` as a passive template or insignificant document. Treat it as a functional control/launch artifact in the LegalPipe orchestration pipeline, while keeping it distinct from the normative protocol and executable code catalogues.
+
+Within the existing READ_ONLY task, perform a bounded architecture trace (no edits):
+1. Identify how the KKS card is generated from consolidated КОНС, which is based on the ИЗД source set (usually four) and recommendations from the previous КОНС.
+2. Identify exactly which orchestrator protocol(s) the card launches and how the launch is triggered.
+3. Trace the input/output contract and the routing rule: city court → city ККС; court above city level → higher-level ККС.
+4. Identify the responsible generator/implementation and protocol references, using source paths and evidence. Do not infer missing links.
+5. Report any ambiguity as NOT VERIFIED and any inaccessible component as BLOCKED. Do not access or reproduce client materials, personal data, case evidence, credentials, or secrets.
+
+Do not modify the card, generator, protocols, code, INDEX, or any other source. The separate requirement to independently select and directly display one genuine protocol/code file in TUI remains in force; ChatGPT does not select or suggest that file. Preserve all existing READ_ONLY prohibitions.
