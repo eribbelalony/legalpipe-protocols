@@ -1,3 +1,33 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:32+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Execution mode:** READ_ONLY  
+**Next control instruction:** See the newest block at the top of `CONTROL/TASK_CURRENT.md`. That block is the operative Hermes order.
+
+## Independently verified findings
+
+1. The public/private control task current at the time of this audit required the follow-up evidence at a single pinned HEAD, the KKS architecture trace, a new Bridge correction/read-back, an update to the existing Obsidian note after successful read-back, and a corrected 13-part report. The latest Hermes TUI output did not provide the required KKS trace.
+2. Bridge main currently points to commit `faa0335b444eb981ccc39632c40dcf9a1cefbe81`, timestamp `2026-12-31T00:36:24Z`. This is the earlier 03:33 publication, not a new publication for the 04:17 response.
+3. Published `REPORTS_HERMES/LP-DIAG-20261230-003_ADDENDUM.md`, blob SHA `421095d8650ec4217a5badf4e02e1e0190c31c6d`, explicitly records HEAD `73c7ed18e570d21e727af06a49fa4eeb74fb7811` and query time `2026-12-31T00:34:33.705675+00:00`. It cannot substantiate the later claimed HEAD `791473ef5ea9e4e13c23fb44bcd8693c435c5b37`.
+4. Published `REPORTS_HERMES/LP-DIAG-20261230-003/evidence.json`, blob SHA `14cdb533f3c43582bfc73dbc5b067b8ddbbd710d`, still pins its snapshot to `c1b47f8946db860873d1a19c3bad5965373c6ddc`. It does not contain the new four-check evidence claimed in the latest TUI response.
+5. The latest TUI response is internally contradictory: sections 3–4 claim publication/read-back and Obsidian update completed; section 12 says these remain incomplete. Its 404/404/404/200 summary lacks exact encoded URLs, safe response bodies, tree membership evidence and separate actual process exit statuses.
+6. The latest claim that the Obsidian note was updated is Hermes-attested only. ChatGPT has no direct access to node 131 and has not independently verified the local note path, timestamp, hash or read-back.
+7. The 03:33 direct-source TUI record exists in the historical Bridge commit. The latest report's repeated delivery of the same code file does not establish a new arbitrary-file discovery event for this continuation.
+8. The previous accepted inventory/comparison and INPUT 327 byte comparison remain historical accepted evidence. Do not repeat them without a specific integrity defect. LOCAL_ONLY is not an instruction to delete or archive; MISMATCH is not evidence of normative priority.
+9. Task №109 remains BLOCKED unless its exact original acceptance criteria are recovered from source history. Do not infer missing criteria.
+10. No source protocol, code, card, generator, INDEX, or local file-tree mutation is authorized. Do not execute `LP-ARCHIVE-SYNC-20261230-002` or move suspected duplicates.
+
+## Audit decision and next action
+
+The current Hermes execution is **NOT ACCEPTED / PARTIAL EXECUTION**. The next order requires: (a) recovery of auditable raw evidence for the four checks at HEAD `791473...`, with only a bounded fresh rerun if that evidence cannot be recovered; (b) the complete READ_ONLY KKS architecture trace; (c) a genuinely new Bridge addendum and machine-readable evidence with byte-for-byte read-back; (d) updating the existing Obsidian note only after Bridge read-back; and (e) one corrected, non-duplicated 13-part report with evidence provenance and honest PASS/PARTIAL/NOT VERIFIED/BLOCKED labels.
+
+The owner also requires Hermes, in this continuation, to independently select and deliver one different real protocol or reusable-code file from node 130 through the direct TUI route, complete through explicit EOF. ChatGPT must not choose or hint at the file.
+
+The exact operative instructions are at the top of `CONTROL/TASK_CURRENT.md`. Hermes must stop after submitting the evidence and report for independent ChatGPT audit; Hermes must not self-accept the task.
+
+---
+
 ## ChatGPT audit review — Hermes TUI response, 2026-12-31 04:18+03:00
 
 **Task:** `LP-DIAG-20261230-003`  
