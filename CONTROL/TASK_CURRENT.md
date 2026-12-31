@@ -1,4 +1,6 @@
 # CONSULTANT EXECUTION ADDENDUM — after Hermes TUI 00:20+03:00 — 2027-01-01
+ 
+**Terminology clarification:** `DEV-02` is a rule identifier, not the protocol revision. The current document is `LP-DEV-ORCH-001`, revision `02`; the derived Obsidian family note must identify that code and revision accurately.
 
 **Same task ID:** `LP-DIAG-20261230-003` — do not create a new task.
 **Decision:** RESUME EXECUTION NOW / OPEN / NOT ACCEPTED.
