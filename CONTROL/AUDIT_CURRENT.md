@@ -1,3 +1,36 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 05:3x+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY
+
+## Independent review of the owner's supplied Hermes TUI transcript
+
+This review covers the supplied transcript ending at approximately 05:30 local time. It is an assessment of the transcript and the 05:15 control documents, not a claim that ChatGPT inspected Hermes's local filesystem.
+
+1. **Self-correction and evidence discipline — PARTIAL PASS.** Hermes now distinguishes the pinned commit from its tree, records the four saved response bodies, validates their hashes, checks Git blob identity for the 200 response, and honestly reports the TUI and Bridge blockers. These are useful improvements, but the claims remain Hermes-attested until safe artifacts are published and read back.
+2. **Safe evidence bundle — PARTIAL / NOT INDEPENDENTLY VERIFIED.** Hermes reports successful local validation of `safe_20261231T020734Z` and creation of `verified_20261231T022227Z`. The latter corrects manifest defects without modifying the original package. Neither bundle has been supplied to this audit or published to Bridge, so ChatGPT cannot independently verify its bytes, hashes, or contents.
+3. **Historical evidence — NOT VERIFIED.** The new pinned snapshot `9a8459db8fcb2c9b46b32622c2e979e83cdc4e9e` does not replace the required historical evidence for `791473ef5ea9e4e13c23fb44bcd8693c435c5b37` and `b7451cbba8afa5666592c2b115d40cd8ebf472a1`. Hermes reports that logs were not found in bounded locations, but the exact search locations and search evidence must be stated. Do not broaden searches.
+4. **KKS trace — PARTIAL.** The transcript provides useful source paths and line/function ranges for `gen_kks.py`, `publish_kks.py`, `accept_kks.py`, the card template, and two KKS protocol families. It does not prove the full chain from ИЗД and prior КОНС recommendations through consolidated КОНС, card creation, exact launch trigger, orchestrator protocol, I/O contract, and court-level routing. No inference from field copying or question prefixes is accepted as routing proof.
+5. **Minimization breach — FAIL as process discipline.** Hermes's own report acknowledges an earlier broad search/read that reached inappropriate system/archive material, including a generator with case-specific data. No case content is reproduced here. The boundary is absolute: do not repeat or expand that access; use only narrowly bounded, non-client system sources.
+6. **Bridge publication/read-back — BLOCKED / NOT DONE.** The supplied transcript reports a connector setup failure and no new Bridge commit, blob SHA, exact URL, byte count, or byte-for-byte read-back. The local verified package is not publication.
+7. **Obsidian — correctly withheld, still outstanding.** No update is authorized until all new Bridge artifacts have been fetched back and verified byte-for-byte. Then update the existing note only; do not create a duplicate.
+8. **Arbitrary-file discovery — PARTIAL; TUI delivery BLOCKED.** Hermes selected `LP-CODE-GUARD-OWNERSHIP-01.py`, recorded 6,977 bytes and SHA-256 `5d091b20837ff7ca7cc4a918534571ffcd257adf394e7b0fcc7a4fb0efb4951e`, and reports that its path is absent from the pinned GitHub tree. This is a new selection, but the complete file was not delivered to TUI. The exact `cat "$FILE" > /dev/tty` failure must remain BLOCKED; SSH stdout must not be substituted. On the next attempt Hermes must choose a different real file itself.
+9. **13-part report — PARTIAL.** The transcript includes repeated and truncated report material. It does not meet the requirement for one complete, non-duplicated 13-section report with provenance and status labels for every material claim.
+10. **ddg_search and №109 — correctly left unresolved.** Do not rerun `ddg_search`; keep it NOT VERIFIED. Keep №109 BLOCKED unless its exact original criteria are recovered.
+11. **Google “i_” spreadsheet — NOT REVIEWED.** The current environment does not provide an available Sheets/Drive action for this data. Do not claim inspection or substitute another source.
+12. **Scope and authorization — READ_ONLY remains binding.** No protocol/code/card/generator edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, credential access, or execution of `LP-ARCHIVE-SYNC-20261230-002` is authorized. Do not move suspected duplicates.
+13. **Overall decision — NOT ACCEPTED / PARTIAL EXECUTION.** The execution has made meaningful progress in evidence validation and candid reporting, but independent evidence, complete KKS trace, Bridge publication/read-back, Obsidian update, direct TUI delivery, and a clean 13-part report remain outstanding.
+
+## Consultant action
+
+- Read the current `CONTROL/TASK_CURRENT.md` and `CONTROL/AUDIT_CURRENT.md` from GitHub main before issuing this continuation.
+- A new, same-task continuation is being prepended to `CONTROL/TASK_CURRENT.md`; no task ID is changed.
+- Hermes must execute that newest block, not return another research brief or summary.
+- Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 05:15+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
