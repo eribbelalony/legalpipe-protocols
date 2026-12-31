@@ -1,3 +1,34 @@
+# CONSULTANT ADDENDUM — HERMES DROPBOX OAUTH CALLBACK RECOVERY — 2027-01-01
+
+**Task ID:** LP-DROPBOX-MCP-20270101-001
+**Status:** OPEN / EXECUTE NOW / NOT ACCEPTED.
+**This addendum applies only to the independent Dropbox MCP task. It does not alter or pause LP-DIAG-20261230-003.**
+
+## Established facts from the owner's latest TUI evidence
+
+1. The owner completed the Dropbox consent step and the browser redirected to http://127.0.0.1:43437/callback?code=…&state=…, but the Windows browser displayed ERR_CONNECTION_REFUSED.
+2. Hermes subsequently inspected node 131 and reported: no active hermes/dropbox/login process and no listener on port 43437 (connect_ex=111).
+3. Therefore, there is currently no live OAuth process to receive a pasted callback URL. Do not ask the owner to paste the old URL into a normal Hermes chat or another terminal command. Do not reuse the old authorization code: it has been exposed in chat and belongs to a prior attempt.
+4. The callback connection refusal is expected when a browser on the owner's Windows machine follows a loopback redirect for an OAuth process on remote node 131. It is not, by itself, evidence that Dropbox rejected the consent or that the Dropbox MCP endpoint is unavailable.
+
+## Required recovery — one controlled interactive attempt
+
+1. Keep this task ID. Do not change to LP-DIAG-20261230-003.
+2. On node 131, inspect the installed Hermes version, active profile/HERMES_HOME, and existing Dropbox MCP entry. Read the local hermes mcp login --help and relevant local docs before running anything. Do not duplicate an existing server entry.
+3. Use the supported interactive CLI OAuth flow on node 131. If the Dropbox MCP entry already exists, run hermes mcp login dropbox; only if it does not exist, add it exactly once using the documented official endpoint and OAuth mode, then login. Keep that process open in its interactive terminal.
+4. The supported Hermes remote-host paste-back flow displays an explicit prompt similar to “Or paste the redirect URL here…”. The owner opens the new authorize URL, signs in to the same Dropbox account already connected to ChatGPT, approves only the previously displayed scope set, and copies the new final redirect URL from the browser address bar. The owner pastes that URL directly into the active Hermes CLI paste-back prompt, not into ChatGPT, not into a normal Hermes chat message, not into GitHub, and not into Dropbox. A browser ERR_CONNECTION_REFUSED page at the loopback callback is expected in this paste-back flow.
+5. If the installed Hermes version does not expose a paste-back prompt, do not improvise or repeat the failed manage_connections action. Determine the installed version's documented remote-host alternative. Prefer the documented SSH local-port forward ssh -N -L <port>:127.0.0.1:<port> <ssh-user>@192.168.1.131, with the actual port and SSH user verified from the live login process / SSH configuration. Do not guess credentials or print them.
+6. Do not use the previously exposed callback code or state. Generate a fresh authorization request in the live process. Do not ask the owner to send any code, token, cookie, secret, or full callback URL to chat.
+7. Do not use VNC or the unrelated password 0 as an OAuth workaround. VNC availability and TTY-based artifact delivery are separate issues.
+8. The previously displayed consent scopes were account_info.read, file_requests.read, file_requests.write, files.content.read, files.content.write, files.metadata.read, files.metadata.write, sharing.read, and sharing.write. Do not request or approve any additional scope. These are broad Dropbox permissions, not a technical sandbox to /Exchange; after authentication, enforce the task's operational boundary and inspect only /Exchange. If a materially broader or different scope set is presented, stop at that permission gate and report it.
+9. After the new CLI process completes, verify the actual login exit status, hermes mcp status / tool discovery, and the account identity with WhoAmI. Do not claim connection from a browser success page alone.
+10. Select only the file/folder listing, metadata/content read, file creation/upload, and download/read-back tools required by the dedicated task. Exclude sharing, file requests, broad search, deletion, restore, and unrelated tools.
+11. If authentication succeeds, perform the single harmless /Exchange round-trip test required by the dedicated task, then verify ChatGPT can see the same object. Only after that, Hermes independently selects exactly one arbitrary protocol or code file from the authorized node-130 tree and delivers it through /Exchange; ChatGPT must not nominate or hint at a filename.
+12. If the single controlled CLI flow fails, capture the exact sanitized error and stop repeating the same route. Continue documentation and reporting work that does not require Dropbox. Submit the full evidence report for independent ChatGPT audit; no self-acceptance.
+
+**No task-wide stop is permitted. No reuse of exposed callback secrets. No repeated blind retries.**
+
+---
 # OWNER-DIRECTED INDEPENDENT WORKSTREAM — HERMES DROPBOX MCP — 2027-01-01
 
 **New independent Task ID:** `LP-DROPBOX-MCP-20270101-001`  
