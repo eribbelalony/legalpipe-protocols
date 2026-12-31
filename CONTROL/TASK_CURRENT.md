@@ -1,3 +1,30 @@
+# EVIDENCE INTAKE ADDENDUM — LP-DIAG-20261230-003 — 2026-12-31 17:29+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Purpose:** The owner supplied only the save command for the latest Hermes TUI, not its contents. Do not claim to have audited that execution.
+
+## First action — recover the exact saved TUI evidence
+
+Inspect this exact file, without modifying it:
+
+`/mnt/exchange/sessions/2026-12-31T17-28-43.md`
+
+1. Establish existence, file type, byte size and SHA-256.
+2. Read the complete file from beginning to end. If unavailable, report the exact command, error, exit status and any actual byte/line range read. Do not substitute `/mnt/exchange/session.md` or another session.
+3. Deliver the complete transcript to the owner in TUI in numbered consecutive parts if necessary. Preserve original bytes/text; do not summarize, truncate, rewrite or omit command output. Mark the final part explicitly.
+4. Do not report the transcript as delivered unless the TUI visibly contains the complete content. Do not use a guessed terminal device or substitute a different output route.
+
+## Then continue the operative task
+
+After recovering the transcript, execute the newest substantive continuation already present immediately below this addendum and all compatible outstanding requirements. In particular, preserve the pinned-tree correction, package evidence requirements, bounded READ_ONLY KKS trace, session/09:26 reconciliation, anti-cycle evidence, Bridge/Obsidian gates and complete 13-section report.
+
+**Arbitrary protocol/code-file delivery remains gated.** Do not select or attempt any protocol/code file until the exact 09:26 selection is reconciled from saved evidence as required by the operative task. If the gate is cleared, Hermes alone chooses exactly one genuinely new, non-excluded file and follows the standing direct-TUI format. ChatGPT must not name or hint at a choice. For any prescribed terminal output command, use exactly `cat "$FILE" > /dev/tty`; if the controlling TTY is unavailable, report the exact `tty`, `test -t 1` and command results without guessing a device or retrying.
+
+No protocol/code edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials, Bridge retry or other mutation. Do not self-accept. Stop for independent ChatGPT audit after the complete evidence report.
+
+---
+
 # IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 17:04+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
