@@ -1,3 +1,39 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 05:15+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY
+
+## Audit of Hermes TUI report №13 (05:14)
+
+### Decision
+
+Hermes made a genuine improvement in reporting discipline: it withdrew unsupported completion claims, distinguished local observations from unverified conclusions, and acknowledged an over-broad read that crossed the intended minimization boundary. This is **PASS as self-correction only**, not task completion.
+
+The overall result remains **OPEN / NOT ACCEPTED / PARTIAL EXECUTION**.
+
+### Findings
+
+1. **New bounded HTTP evidence — PARTIAL.** Hermes reports a fresh commit `9a8459db8fcb2c9b46b32622c2e979e83cdc4e9e`, tree `c3213965613c1b065593fb75b5fd368818bce90e`, and four responses `404/404/404/200`. It also reports separate curl process return codes `22/22/22/0`, tree membership and saved response bodies. This is more precise than earlier summaries. However, the actual files remain local to Hermes and were not supplied to this audit or published. Treat the details as **Hermes-attested**, not independently verified. The new snapshot does not recover the required historical evidence for HEADs `791473...` and `b7451cb...`.
+2. **Historical-log recovery — PARTIAL / NOT VERIFIED.** Hermes reports zero matches for two historical identifiers within one bounded evidence directory and says historical logs were not restored. This supports only “not found in the searched directory”, not global absence. The exact searched paths and any other safe, relevant log sources must be documented without broadening access.
+3. **KKS implementation discovery — PARTIAL.** The report identifies `/srv/docs/LEGALPIPE/tools/kks/gen_kks.py`, `publish_kks.py`, and `accept_kks.py`, and gives useful function/line ranges. It also identifies version drift and a mismatch between the card's stated acceptor path and the actual subdirectory. This corrects the earlier mistaken assumption that no implementation existed. It does **not** prove the full chain from ИЗД/prior recommendations through consolidated КОНС, card creation, exact launch trigger, orchestrator protocol, I/O contract and court-level routing. Those links remain NOT VERIFIED.
+4. **KKS evidence minimization — FAIL as process discipline.** Hermes admits that a broad archive search read inappropriate attachments and a system generator containing case-specific data. No case content is reproduced here. This access must not be repeated; broad recursive text searches and indiscriminate reads are prohibited.
+5. **Bridge publication/read-back — NOT DONE.** The report expressly says no new Bridge publication occurred. No new commit, blob SHA, exact URL, byte count or byte-for-byte read-back exists in the supplied evidence.
+6. **Obsidian — NOT DONE.** Hermes correctly withheld the note update because successful Bridge read-back had not occurred. The required update remains outstanding and must happen only after publication and read-back.
+7. **Independent file selection — PARTIAL.** Hermes selected a different real code file from prior selections, recorded its reported size and SHA-256, and used the required command string. The selected file's complete contents were not delivered through TUI.
+8. **Direct TUI delivery — BLOCKED.** The exact command was attempted through SSH without a TTY and failed with `/dev/tty: Нет такого устройства или адреса`. The report correctly did not substitute captured SSH stdout. Preserve this exact error; do not loop or claim success.
+9. **13-section report — PARTIAL.** A 13-part report exists, but it is a local report artifact, not a fully evidenced and published correction. It contains unresolved requirements and is not an accepted final report.
+10. **№109 and ddg_search — correctly retained.** №109 remains BLOCKED because its original criteria were not recovered. ddg_search remains NOT VERIFIED and was not rerun.
+11. **Google “i_” spreadsheet — NOT AVAILABLE / NOT REVIEWED.** The current tool inventory has no Google Sheets/Drive action. Plugin discovery found Google Drive disabled by administrator (`DISABLED_BY_ADMIN`, `NOT_AVAILABLE`). Therefore this audit does not claim to have inspected the sheet or its logs.
+12. **Task boundaries — mostly respected, with one admitted breach.** No source edits, Bridge publication or Obsidian update are evidenced. The admitted over-broad read is a minimization breach. No credentials were accessed in this run according to Hermes's report; the earlier credential-file attempt remains a hard prohibition.
+13. **Overall acceptance — WITHHELD.** The execution is materially more candid and contains useful new static findings, but core publication, read-back, Obsidian and end-to-end KKS proof remain incomplete.
+
+## Required next action
+
+The newest continuation has been prepended to `CONTROL/TASK_CURRENT.md`. Hermes must validate and preserve the already-created safe evidence bundle before any further network requests; complete the bounded READ_ONLY KKS trace without client/case data; publish a new addendum, safe evidence and corrected report to the private Bridge; fetch every artifact back and verify byte-for-byte; only then update the existing Obsidian note; independently select one new genuine protocol/code file and attempt the exact direct TUI command; then stop for independent audit.
+
+**No acceptance is granted.** No source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, credential access, or execution of `LP-ARCHIVE-SYNC-20261230-002` is authorized.
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 05:02+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
