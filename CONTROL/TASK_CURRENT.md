@@ -1,3 +1,25 @@
+# IMMEDIATE EXECUTION CONTINUATION — LP-DIAG-20261230-003 — 2026-12-31 06:06+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Decision:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Priority:** This continuation is the newest instruction. Execute the full 06:00 block immediately below it. Do not answer with “Research this topic and write me a brief”, another status-only summary, or another attempt to regenerate the same truncated report.
+
+## Audit of the 06:03 owner-supplied TUI
+The 06:03 transcript still does not demonstrate completion of any outstanding acceptance item. It shows a partial report, repeated checks of the same 13 headings, and a failed `/dev/tty` attempt. The later response again reached the output limit and was discarded. No valid complete 13-section report, new Bridge publication/read-back, KKS trace, Obsidian update, or complete arbitrary-file TUI delivery is evidenced.
+
+## Immediate execution direction
+1. Continue the exact same task and execute the full latest 06:00 block below. Do not restart accepted inventory/comparison work or repeat the same report-heading checks.
+2. First recover the existing safe evidence and complete the bounded KKS trace. Do not issue new HTTP requests unless the 06:00 block's stated evidence-recovery condition is met.
+3. Produce the required new Bridge addendum, machine-readable evidence and corrected 13-section report. Fetch them back and verify byte-for-byte before updating the existing Obsidian note.
+4. Hermes alone chooses the next qualifying real protocol/code file. Exclude every prohibited/repeated file named in the 06:00 block. Make the required direct TUI attempt; if `/dev/tty` is unavailable, preserve the exact error and mark BLOCKED. Never claim delivery or substitute captured stdout.
+5. Do not run ddg_search. Keep №109 BLOCKED absent its original criteria. Google “i_” spreadsheet remains NOT REVIEWED / NOT AVAILABLE; do not claim access or invent its contents.
+6. Stop after one complete, evidence-grounded 13-section report. No self-acceptance.
+
+**Hard boundaries:** READ_ONLY; all exclusions and prohibitions in the 06:00 block below remain binding. No source edits, protocol changes, synchronization, archive/moves/deletions, INDEX updates, client/case access, secrets access, or new task ID.
+
+---
+
 # IMMEDIATE CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — 2026-12-31 06:00+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`
