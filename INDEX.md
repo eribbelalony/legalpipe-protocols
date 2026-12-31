@@ -1,6 +1,6 @@
 # INDEX.md — реестр модулей LegalPipe
 
-Модулей: 11. Файлов в protocols/: 26 (11 текущих модулей + 1 внешняя зависимость + 14 сохранённых предыдущих ревизий).
+Модулей: 11. Файлов в protocols/: 33 (15 файлов в корне protocols/ + 18 предыдущих ревизий в protocols/ПРЕДЫДУЩИЕ/).
 sha_130 — SHA-256 локальной копии на узле 130; sha_GitHub — SHA-256 эталонного файла из ветки main.
 
 | code | family | revision | sha_130 | sha_GitHub | inputs | outputs | called_by |
@@ -25,3 +25,10 @@ sha_130 — SHA-256 локальной копии на узле 130; sha_GitHub 
 
 
 Примечание по синхронизации: SHA-256 GitHub вычислен по опубликованным UTF-8 байтам для новых ревизий CHG 32, DOVODY2 34, VOPROSY 212 и UMOLCH 128. Значения sha_130, сохранённые до миграции, являются последними известными контрольными суммами и НЕ подтверждают текущее состояние узла 130. Новые ревизии имеют PENDING_130_SYNC. Hermes обязан заново вычислить SHA-256 всех файлов на узле 130; PENDING или старое значение не является PASS.
+
+
+## Корпоративное управление разработкой (не входит в число продуктовых модулей)
+
+| code | family | revision | canonical file |
+|---|---|---|---|
+| LP-DEV-ORCH-001 | protocol_legalpipe_development_orchestrator | 02 | [protocol_legalpipe_development_orchestrator_02.md](protocols/protocol_legalpipe_development_orchestrator_02.md) |
