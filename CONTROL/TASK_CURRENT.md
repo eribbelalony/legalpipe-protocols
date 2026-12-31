@@ -411,3 +411,17 @@ Continue the same task ID `LP-DIAG-20261230-003`. Do not create another task and
 READ_ONLY remains in force. No protocol edits, canonical GitHub content edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not touch client/case documents, personal data, credentials or secrets. Do not move suspected duplicates.
 
 **Acceptance remains withheld.** The next Hermes response must demonstrate execution and verified publication, not another summary or research brief.
+
+
+## OWNER CLARIFICATION — CARD-DRIVEN ORCHESTRATION — 2026-12-31 03:31+03:00
+
+The system owner clarified: **cards are used to launch orchestrator protocols**. Therefore, do not classify `start_kks.template.md` as a passive template or insignificant document. Treat it as a functional control/launch artifact in the LegalPipe orchestration pipeline, while keeping it distinct from the normative protocol and executable code catalogues.
+
+Within the existing READ_ONLY task, perform a bounded architecture trace (no edits):
+1. Identify how the KKS card is generated from consolidated КОНС, which is based on the ИЗД source set (usually four) and recommendations from the previous КОНС.
+2. Identify exactly which orchestrator protocol(s) the card launches and how the launch is triggered.
+3. Trace the input/output contract and the routing rule: city court → city ККС; court above city level → higher-level ККС.
+4. Identify the responsible generator/implementation and protocol references, using source paths and evidence. Do not infer missing links.
+5. Report any ambiguity as NOT VERIFIED and any inaccessible component as BLOCKED. Do not access or reproduce client materials, personal data, case evidence, credentials, or secrets.
+
+Do not modify the card, generator, protocols, code, INDEX, or any other source. The separate requirement to independently select and directly display one genuine protocol/code file in TUI remains in force; ChatGPT does not select or suggest that file. Preserve all existing READ_ONLY prohibitions.
