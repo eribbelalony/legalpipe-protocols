@@ -1,3 +1,29 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 (after 05:38 TUI)
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Task:** LP-DIAG-20261230-003  
+**Mode:** READ_ONLY
+
+## Review of supplied Hermes transcript and current Bridge state
+
+1. **Overall — NOT ACCEPTED.** Hermes reports OPEN / NOT ACCEPTED / PARTIAL EXECUTION. Core evidence publication/read-back, KKS trace, Obsidian update, and direct TUI delivery remain incomplete.
+2. **Saved HTTP evidence — PARTIAL / Hermes-attested.** The displayed script validates four saved response bodies, commit/tree linkage, URLs, membership, and Git blob SHA-1. The files remain local; ChatGPT has not independently checked their bytes. Do not repeat HTTP requests absent a concrete integrity defect.
+3. **Manifest contradiction — FAIL as report/evidence consistency.** The displayed `lp_finish_bounded.py` creates the output directory, copies four response bodies and JSON metadata, and writes `evidence.json`. It contains no operation creating `MANIFEST.sha256`, despite the report saying it is created last and will be checked. The displayed script likewise does not create/copy `ADDENDUM.txt`, although the report lists it. Existence and validation of both files are NOT VERIFIED; require an exact listing and hashes of the actual output directory.
+4. **KKS trace — PARTIAL.** Useful component paths and line ranges are cited for `gen_kks.py`, `publish_kks.py`, `accept_kks.py`, the card template, and two protocol families. The chain from ИЗД/prior КОНС recommendations through consolidated КОНС, card generation, exact launch trigger, orchestrator protocol, I/O contract, and court-level routing remains unproved. No case-specific module may be inspected.
+5. **Private Bridge report — older version only.** ChatGPT fetched `REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md` from private `legalpipe-agent-bridge`. Current blob SHA: `58f42cf577cf040c12a69c70cc62c2804595b0a8`. It is an older inventory report tied to HEAD `c1b47f8946db860873d1a19c3bad5965373c6ddc`, not the 05:38 correction. No new Bridge commit/blob/URL/read-back for the current package is evidenced.
+6. **Obsidian — correctly withheld.** No update is evidenced; do not update until every new Bridge artifact has been fetched back and byte-compared.
+7. **Arbitrary file/TUI — selection PASS, delivery BLOCKED.** Hermes selected `LP-CODE-GUARD-ANCHORS-01.py`, reporting 11,975 bytes and SHA-256 `a18791f815c18c514d18f2196e566b97d8c465b0db977be95c4064127a1cc6a5`. It reports that this path is absent from the pinned tree, so no GitHub URL is justified. The direct `/dev/tty` attempt failed with “Нет такого устройства или адреса”; SSH stdout was correctly not substituted.
+8. **13-section report — PARTIAL.** TUI contains duplicated report fragments and truncation; claims about package contents conflict with the displayed script. It is not one complete independently verifiable report.
+9. **Historical logs — NOT VERIFIED.** Required historical SHAs remain unrecovered. Do not broaden searches.
+10. **ddg_search / №109 — unresolved.** Keep ddg_search NOT VERIFIED and do not rerun it. Keep №109 BLOCKED unless exact original criteria are recovered.
+11. **Google “i_” spreadsheet — NOT REVIEWED.** Plugin discovery confirms Google Drive, the Sheets entrypoint, is DISABLED_BY_ADMIN / NOT_AVAILABLE. Do not claim inspection or substitute another source.
+12. **READ_ONLY — binding.** No source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, credential access, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not move suspected duplicates.
+13. **Decision — NOT ACCEPTED / PARTIAL EXECUTION.** Useful technical observations do not close publication/read-back, manifest verification, complete KKS trace, Obsidian, or direct TUI delivery.
+
+A same-task continuation is at the top of `CONTROL/TASK_CURRENT.md`. Hermes must execute it, not return another research brief or summary. Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 (after the 05:30 TUI transcript)
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
