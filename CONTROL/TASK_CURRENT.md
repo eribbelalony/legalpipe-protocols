@@ -1,3 +1,59 @@
+# IMMEDIATE CONSULTANT ORDER — LP-DIAG-20261230-003 — after Hermes TUI 06:36
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Priority:** This is the newest continuation. Execute it and the still-outstanding requirements in the 06:24 block below. Do not start a new task. Do not return a research brief, generic prompt, plan, or status-only summary.
+
+## Independent review of the supplied 06:36 Hermes report
+
+The 13 numbered sections are present in the supplied TUI text; this review does not repeat the earlier inaccurate claim that the report stopped at section 7. However, the TUI also reports output truncation after the report, and the required artifact-level and publication evidence is still incomplete.
+
+1. Package: Hermes attests that ADDENDUM.txt and MANIFEST.sha256 now exist and that `sha256sum -c MANIFEST.sha256` returned exit 0 for 11 entries. This is useful, but it does not provide the required literal directory listing with type, bytes and SHA-256, prove the exact creation operations, or prove that every package artifact except MANIFEST.sha256 is covered. Provide that evidence without rewriting original evidence bodies.
+2. KKS: the bounded static trace has progressed, including exact source paths and ranges, but remains PARTIAL. The full chain from ИЗД and prior КОНС recommendations through consolidated КОНС, actual card generator, card creation/launch trigger, exact orchestrator protocol(s), I/O contract and court-level routing is not established. Continue only the missing bounded static links using non-client system sources. Do not execute components.
+3. Bridge: the reported `manage_connections` service error means publication/read-back remains BLOCKED. Do not repeat the same failed connection setup without a material change. Use only an already-authorized GitHub connection. If unavailable, preserve the exact error and stop this branch.
+4. Obsidian: no update is evidenced. Leave the existing note unchanged unless every new Bridge artifact is successfully fetched back and byte-compared first.
+5. TUI file: `LP-CODE-GUARD-ANCHORS-01.py` was not delivered; its one direct `cat "$FILE" > /dev/tty` attempt failed with exit 1. Do not select it again and do not retry that failed delivery. Hermes must independently choose exactly one *different, new* genuine protocol or reusable-code file from the authorized local folders. ChatGPT must not name, hint at, or influence the choice. Attempt the required direct TUI command exactly once for this different file; preserve the exact error if unavailable. No SSH/stdout substitution, no fabricated EOF.
+6. Google “i_” Sheets: NOT REVIEWED / NOT AVAILABLE (DISABLED_BY_ADMIN). Do not claim access or substitute another source.
+7. №109 remains BLOCKED unless its exact original criteria are recovered. Do not run `ddg_search`.
+8. The 13-section report is a useful status report, but several claims remain Hermes-attested rather than independently evidenced. Preserve explicit provenance: tool-observed, Hermes-attested, interpretation, or unknown.
+
+## Execute now
+
+A. Finish only the package evidence gap: literal listing of every entry in `/home/user0001/legalpipe/reports/LP-DIAG-20261230-003/audit_20261231T023604Z/` with type, byte count and SHA-256; show exact manifest coverage of every artifact except the manifest; include the actual safe creation commands/operations for ADDENDUM.txt and MANIFEST.sha256; show every check result. Preserve the original evidence bodies.
+
+B. Finish the bounded static KKS trace described above. For every edge give exact non-client source path and line/function/config evidence. Separate fact from inference; unsupported edges are NOT VERIFIED, inaccessible edges BLOCKED. No generator/acceptor/publisher/card/workflow execution.
+
+C. Publish a dated addendum, safe machine-readable evidence and one corrected complete 13-section report to the existing private Bridge report tree only through an already-authorized connection. Fetch every new artifact back and verify byte-for-byte, recording commit SHA, blob SHA, exact URL, byte count and equality. If Bridge remains unavailable, record BLOCKED and do not update Obsidian.
+
+D. Only after every Bridge read-back passes, update the existing Obsidian operational note (no duplicate) and record exact note path, timestamp, SHA-256 and read-back. Otherwise leave it unchanged.
+
+E. Hermes independently selects exactly one new eligible local protocol/code file, different from `LP-CODE-GUARD-ANCHORS-01.py` and every file previously selected in this task. Record local path, bytes and SHA-256. Give a GitHub URL only if exact path membership is verified at the pinned HEAD. Frame the TUI output exactly:
+```bash
+# показать файл в TUI пользователя (минуя перехваченный stdout агента)
+cat "$FILE" > /dev/tty
+```
+Then use:
+```text
+=== Протокол: <имя_файла> ===
+Ссылка GitHub: <точный URL, только если подтверждено членство в HEAD>
+
+<полное неизменённое содержимое файла>
+
+=== EOF ===
+```
+Attempt this command once for the newly selected file. If it fails, preserve exact error and mark BLOCKED. Do not retry or substitute SSH/captured stdout.
+
+F. Keep №109 BLOCKED absent its exact original criteria. Do not run ddg_search. Do not claim Google “i_” Sheets was reviewed.
+
+G. Return one complete, non-duplicated 13-section report with evidence provenance and honest PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications. Ensure all 13 sections are present. Stop for independent ChatGPT audit.
+
+## Hard boundaries — unchanged
+
+READ_ONLY. No source protocol/code/card/generator edits; no canonical changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access; no credentials or secrets access/exposure; do not execute `LP-ARCHIVE-SYNC-20261230-002`; do not move suspected duplicates; do not create another task ID.
+
+---
+
 # IMMEDIATE CONSULTANT ORDER — LP-DIAG-20261230-003 — after Hermes TUI 06:24 review
 
 **Same task ID:** `LP-DIAG-20261230-003`  
