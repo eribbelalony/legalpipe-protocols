@@ -1,3 +1,30 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:55+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003` (same ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript through 07:55+03:00 and direct reads of current control files. No direct access to node 130, local package bytes, private Bridge repository, or Obsidian is claimed.
+
+## Independent findings
+
+1. **No material execution demonstrated.** The 07:55 transcript repeats the 13-section report, includes truncated/duplicated output, and ends with the generic prompt `Research this topic and write me a brief`. It does not execute the latest package-inspection/KKS/Bridge/Obsidian continuation. The generic prompt is not task evidence.
+2. **Report quality: PARTIAL / NOT ACCEPTED.** The 07:55 text has internal inconsistencies and duplication (including a malformed section 5 fragment and two report renderings). It cannot be treated as one clean, authoritative 13-section report.
+3. **Package evidence remains unverified.** No actual package directory listing, actual REPORT_13.txt/LISTING.txt/MANIFEST.sha256/ADDENDUM.txt contents, complete manifest, exact-one coverage table, or reconciliation of LISTING line count versus non-manifest artifact count is supplied. The claimed checksum pass proves integrity only for entries named in the manifest, not package completeness. Do not regenerate, repair, or rewrite package artifacts.
+4. **KKS trace remains PARTIAL.** The listed protocol/template/generator/publisher references do not establish the complete chain from ИЗД and previous КОНС recommendations through consolidated КОНС, card generator, card creation/launch trigger, exact orchestrator protocol(s), I/O contract, and court-level routing.
+5. **Bridge publication/read-back remains BLOCKED / NOT DONE.** No new Bridge commit SHA, blob SHA, exact artifact URL, byte count, or byte-for-byte read-back is evidenced. Use only an already-authorized connection; preserve the already-observed connector error and do not retry setup or seek alternate credentials/routes.
+6. **Obsidian remains OUTSTANDING.** No post-publication update is evidenced. Leave the existing note unchanged unless every new Bridge artifact first passes byte-for-byte read-back.
+7. **Arbitrary local file: latest selection invalid; delivery blocked.** Hermes selected `LP-CODE-GUARD-CITATIONS-02.py` at 07:55, but this file was already selected in the 07:40 run and is expressly excluded. The 07:50 selection `LP-CODE-GUARD-OWNERSHIP-01.py` is also permanently excluded. Both reported direct `cat "$FILE" > /dev/tty` failures; no file content was delivered. Do not reselect or retry either file. Preserve all exclusions in the current task history.
+8. **GitHub membership is not established.** The transcript cites historical snapshots and says the selected file is absent from one historical tree. Do not provide a GitHub URL unless exact-path membership is proven at the same single fresh pinned `legalpipe-protocols/main` HEAD used for the check.
+9. **Google “i_” Sheets remain NOT REVIEWED / NOT AVAILABLE.** No sheet content was inspected. Do not claim review or substitute another source.
+10. **№109 remains BLOCKED.** Its exact original acceptance criteria have not been recovered. Do not run `ddg_search`.
+11. **READ_ONLY remains binding.** No source edits, canonical protocol edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials access, execution of `LP-ARCHIVE-SYNC-20261230-002`, or suspected-duplicate cleanup.
+
+## Consultant action
+
+A same-task continuation has been prepended to `CONTROL/TASK_CURRENT.md`. Hermes must execute that newest block and all still-outstanding requirements, not return another recap, generic prompt, research brief, plan, or status-only summary. The arbitrary-file requirement remains open: Hermes alone must choose exactly one genuinely new, not-previously-selected local protocol/reusable-code file; ChatGPT must not name or suggest it. Attempt the prescribed direct TUI delivery exactly once; if `/dev/tty` fails, preserve the exact error and mark BLOCKED without substituting another channel. Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:50+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
