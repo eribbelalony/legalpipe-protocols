@@ -1,3 +1,37 @@
+# IMMEDIATE HERMES CONTINUATION — 2026-12-31 03:38+03:00
+
+**Task ID remains:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED — continuation required  
+**Mode:** READ_ONLY
+
+Read the complete current `CONTROL/AUDIT_CURRENT.md` before execution. This block duplicates the operative instructions. Continue the same task; do not create a new task and do not substitute a research brief or plan for execution.
+
+## Required execution
+
+1. **Fresh HEAD is mandatory.** At the start of this execution, query live `eribbelalony/legalpipe-protocols/main` once. Record the full SHA, commit timestamp and exact query timestamp. The prior reported pin `73c7ed18e570d21e727af06a49fa4eeb74fb7811` is stale relative to commits `683d33185876292ad8a69b5da2c64fa923bacb51` (00:31:44Z) and `d22056faeb0643cc860cc8379cc593c5992a3488` (00:31:46Z), despite the reported query time 00:34:33Z. Do not reuse that pin.
+2. Repeat **only** the four targeted HTTP/recursive-tree checks already described in the existing addendum, all against the one fresh pinned SHA. Preserve exact URL-encoded URLs, actual HTTP status and response body, tree membership, and actual process exit status. Do not label an HTTP error equivalent as a process exit code. Do not repeat the full inventory, 472-record comparison, INPUT 327 comparison, or any other already accepted diagnostic.
+3. Preserve the already published Bridge addendum and its evidence. The following publication/read-back is verified: commit `faa0335b444eb981ccc39632c40dcf9a1cefbe81`; files `REPORTS_HERMES/LP-DIAG-20261230-003_ADDENDUM.md`, `REPORTS_HERMES/LP-DIAG-20261230-003/addendum/final_checks.json`, and `REPORTS_HERMES/LP-DIAG-20261230-003/addendum/direct_source.typescript`. Do not recreate or overwrite these without cause. Publish a dated correction/addendum containing the fresh four checks and corrected report status; fetch every newly published file back and record commit SHA, blob SHA, URL, byte size and read-back result.
+4. The direct-source TUI output is provisionally evidenced by the fetched-back `direct_source.typescript`: it shows the selected code file's complete text through `=== EOF ===`. Do not repeat that transfer unless the transcript is found incomplete or corrupted. If a repeat is necessary, Hermes alone must choose one arbitrary file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`; ChatGPT must not name or suggest a filename. Print the actual source file directly to TUI, not a copied working file, using the required direct terminal pattern:
+   ```bash
+   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+   cat "$FILE" > /dev/tty
+   ```
+   Include filename, exact GitHub URL only if that exact path exists at the pinned HEAD, full content and EOF.
+5. Complete the bounded READ_ONLY KKS card architecture trace required by the owner clarification below. Use only non-client system sources. Trace the generation of the KKS card from consolidated КОНС (based on the ИЗД source set, usually four, plus recommendations from the previous КОНС); identify exact orchestrator protocol(s) and launch trigger; trace input/output contract; verify routing city court → city ККС and court above city level → higher-level ККС; identify generator/implementation and protocol references. Cite source paths and concrete evidence. Mark every unsupported link NOT VERIFIED and inaccessible system component BLOCKED. Do not infer.
+6. Correct the 13-point report. The previous report contradicted itself: item 5 said all remaining work was complete, item 7 made completion conditional, and item 12 used ACCEPTED. The correct overall status is **NOT ACCEPTED / PARTIAL EXECUTION** until the fresh checks and architecture trace are audited. Mark each point PASS / PARTIAL / NOT VERIFIED / BLOCKED, and separate executor-attested facts from independently verified facts.
+7. Update the existing Obsidian operational note only after successful Bridge publication/read-back. Record exact path, update timestamp, SHA-256 and read-back result in the new report. Do not alter source protocols or code.
+8. `ddg_search`: leave NOT VERIFIED unless an existing safe log proves the invocation. Do not rerun it. Task №109 remains BLOCKED unless its exact original criteria are recovered.
+
+## Strict boundaries
+
+No protocol, code, card, generator or canonical-source edits; no synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not move suspected stale duplicates. Stop after publication/read-back, Obsidian update and the honest 13-point report; await ChatGPT audit.
+
+## Additional standing requirement from the owner
+
+In this response, independently choose **one arbitrary** protocol or reusable-code file from `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/`. The choice is yours alone; ChatGPT must not name or recommend a file. If the previous direct-source TUI evidence remains valid, do not duplicate that output solely for this task; instead, include the requested arbitrary file in the next normal TUI delivery when it can be done without violating the task's stop conditions. The owner requires the response to request this delivery every time.
+
+---
+
 # IMMEDIATE EXECUTION ORDER — LP-DIAG-20261230-003 — AUDIT OF HERMES 03:26 RESPONSE
 
 **Issued by ChatGPT:** 2026-12-31 03:27+03:00  
