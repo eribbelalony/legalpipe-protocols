@@ -1,3 +1,40 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:47+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Execution mode:** READ_ONLY
+
+## Audit of the owner's latest Hermes TUI transcript
+
+1. **Overall acceptance: NOT ACCEPTED.** Hermes itself reports OPEN / PARTIAL EXECUTION; required evidence is still missing.
+2. **HEAD consistency: FAIL.** The transcript cites `791473ef5ea9e4e13c23fb44bcd8693c435c5b37` and `252d94a296b2c7ab750fddbe58e77b6d7897939a`, while the operative audit requires recovery of evidence for both `791473...` and `b7451cbba8afa5666592c2b115d40cd8ebf472a1`. The report does not reconcile these snapshots. The 252d... value is not established as the protocol repository's live HEAD.
+3. **Four targeted checks: NOT VERIFIED.** The summary 404/404/404/200 is insufficient. Exact encoded URLs, safe response bodies, tree membership at each exact pinned HEAD, curl-equivalent classifications, and actual process exit codes as distinct values are missing.
+4. **KKS trace: OUTSTANDING / PARTIAL.** The narrative names card templates and protocol family files, but does not establish with source paths and line/function/config evidence the full chain from ИЗД and prior КОНС recommendations through consolidated КОНС, actual card generator, card launch trigger, exact orchestrator protocol(s), I/O contract, and court-level routing. A filename search or inferred architecture is not proof.
+5. **Bridge publication/read-back: NOT VERIFIED.** The transcript says an addendum/evidence bundle was prepared. It supplies no new Bridge commit SHA, blob SHA, exact URL, byte size, or byte-for-byte read-back. Historical Bridge artifacts must not be relabelled as a new correction.
+6. **Obsidian: NOT VERIFIED.** No new post-read-back sequence, exact existing note path, timestamp, SHA-256, and read-back result are demonstrated.
+7. **Arbitrary-file TUI delivery: NOT SATISFIED.** The same `LP-CODE-GUARD-TASK-COVERAGE-01.py` is repeated. The next delivery must be a different genuine protocol/reusable-code file selected only by Hermes. SSH stdout is not the required direct `cat "$FILE" > /dev/tty` route. If unavailable, record the exact error and mark BLOCKED.
+8. **13-section report: PARTIAL.** It contains contradictory claims and insufficient evidence provenance. One corrected, complete, non-duplicated report is required.
+9. **№109 and ddg_search.** №109 remains BLOCKED unless its original acceptance criteria are recovered. ddg_search remains NOT VERIFIED; do not rerun it.
+10. **Google “i_” spreadsheet.** Not reviewed: no Sheets/Drive connector is available in this ChatGPT session and no sheet URL/export was provided. No claim of spreadsheet-log review is made.
+11. **Preservation of accepted work.** Do not repeat the accepted full inventory, 472-row comparison, INPUT 327 byte comparison, or earlier accepted first code-file transfer absent a concrete integrity defect.
+
+## Consultant action
+
+A new immediate instruction for the same task ID was prepended to `CONTROL/TASK_CURRENT.md`. Hermes must follow the newest task block and incorporated 04:36 continuation, execute rather than summarize, publish and read back new Bridge evidence before the Obsidian update, then stop for independent audit.
+
+**Task-control update commit:** `378131e7c2a36caa79ac40b242f2854f0cfe8c06`  
+**Task-control blob SHA:** `7484558fcd9bc4c2bd518ebbc70e0ed9a79fe9c5`  
+**Task-control read-back:** exact content equality verified.  
+**Task URL:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+## Required next action
+
+Hermes must recover existing safe logs before any bounded rerun, complete the READ_ONLY KKS trace, publish genuinely new Bridge artifacts and verify byte-for-byte read-back, then update the existing Obsidian note, perform the independently selected different-file TUI attempt, submit one corrected 13-section report, and stop.
+
+**Acceptance remains withheld.**
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:44+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
