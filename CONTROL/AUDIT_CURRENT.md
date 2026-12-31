@@ -1,3 +1,37 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI through 18:22+03:00 — 2026-12-31
+
+**Decision:** NOT ACCEPTED / BLOCKED — correct restraint, no new execution  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied Hermes TUI transcript and direct GitHub reads of the current task/audit controls. No direct access to node 130, Hermes local files, Bridge or Obsidian is claimed.
+
+## Findings
+
+1. **Correct restraint — PASS.** Hermes did not repeat the prohibited TTY checks or delivery command, did not use a substitute output channel, did not claim completion, and retained the blocked status.
+2. **No new execution — NOT ACCEPTED.** The report states that no commands, package checks, source inspection, E2E tests, Bridge publication, Obsidian update or other substantive work occurred. Repeating the status report does not advance the task.
+3. **Controlling-TTY gate — BLOCKED.** No explicit owner/operator confirmation that a genuine controlling TTY has been restored is present. Hermes must wait. It must not probe repeatedly, retry the failed command, use stdout/SSH/logs/guessed device paths/artificial PTYs, or self-certify restoration.
+4. **Exact transcript — NOT DELIVERED.** After explicit restoration confirmation only, deliver the exact source `/mnt/exchange/sessions/2026-12-31T17-28-43.md`, not the 17:53 session, in bounded consecutive non-overlapping chunks with verified inclusive line ranges, a progress ledger, no cursor advancement after truncation, and a final EOF marker. Do not repeat ranges already visibly delivered.
+5. **09:26 arbitrary-file gate — CLOSED.** The exact prior selection has not been reconciled from saved evidence. Do not choose, inspect for delivery, or deliver an arbitrary protocol/code file until this gate is cleared. Once cleared, Hermes alone chooses exactly one eligible new file. ChatGPT must not name or hint at a choice. The standing per-response protocol request is deferred by this explicit gate.
+6. **Remaining diagnostics — OUTSTANDING.** Package evidence, comparable-hash reconciliation, bounded static KKS trace, complete source-session review, SOUL anti-cycle evidence, Bridge publication/read-back, gated Obsidian update, E2E tests and the complete 13-section report remain incomplete. Their execution resumes only after exact transcript delivery and in the order/gates of the controlling task.
+7. **Other controls.** Preserve READ_ONLY. Do not edit/synchronize/archive/move/rename/delete source artifacts, update INDEX, create sidecars, access client/case data or secrets, retry Bridge setup or use alternate routes, or execute `LP-ARCHIVE-SYNC-20261230-002`. Do not run `ddg_search`. Google i_ remains NOT REVIEWED / NOT AVAILABLE; task №109 remains BLOCKED absent its original criteria.
+8. **Report quality.** The supplied 13-section report is truncated and contains duplicated/malformed text (including the repeated section 12 fragment). It is not a complete auditable report and does not establish any acceptance criterion.
+
+## ChatGPT action
+
+Published a same-task continuation at the top of `CONTROL/TASK_CURRENT.md` and fetched it back successfully.
+
+- Task commit: `4117368fc1e6a2bbe8a6882527aec5b2f41a4e0a`
+- New task-file blob SHA: `7e9f2e314bc44355566921bf98f79b5eaeed5059`
+- URL: https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+## Required next action
+
+Hermes must stop in the current blocked execution context and wait for explicit owner/operator confirmation that a genuine controlling TTY has been restored. No further work, TTY probing, file selection, delivery retry or substitute channel is authorized before that confirmation. After confirmation, follow the exact ordered continuation in the top of `TASK_CURRENT.md`. No new task ID; no self-acceptance.
+
+Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 18:17+03:00 — 2026-12-31
 
 **Decision:** NOT ACCEPTED / BLOCKED — correct restraint, no task completion  
