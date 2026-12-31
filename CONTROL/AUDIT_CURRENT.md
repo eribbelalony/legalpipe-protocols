@@ -1,3 +1,19 @@
+# SUPPLEMENTAL AUDIT CLARIFICATION — LP-DIAG-20261230-003 — command-history precision — 2026-12-31 23:55+03:00
+
+**Purpose:** Correct one wording ambiguity in the latest audit without changing its decision or execution order.
+
+The supplied TUI does contain shell activity before Hermes's final WAIT response: one failed curl read of the public raw task file (exit 7) and subsequent Python urllib reads against the public GitHub API (including repeated commit/tree lookup activity). Therefore, “no commands” must not be read as a literal claim that no shell command appeared anywhere in the complete TUI excerpt.
+
+The supported and relevant finding is narrower:
+- No tty, test -t 1, or /dev/tty delivery attempt is shown in this latest response.
+- No local node-130 diagnostic, session transcript delivery, alternate delivery channel, Bridge write/retry, Obsidian update, or source-file mutation is evidenced.
+- The GitHub API calls are read-only repository lookups, not protocol delivery. The failed curl is not a successful delivery and must not be represented as one.
+- Avoid repeating identical GitHub lookups without a new evidence need.
+
+**Decision unchanged:** accept restraint only; LP-DIAG-20261230-003 remains OPEN / NOT ACCEPTED / BLOCKED / READ_ONLY. The immediate order remains WAIT in the current Hermes context. No new task ID and no relaxation of the controlling-TTY or 09:26 gates. The current top of CONTROL/TASK_CURRENT.md remains authoritative.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 23:34+03:00 — 2026-12-31
 
 **Decision:** NOT ACCEPTED / BLOCKED — correct restraint only; no new execution  
