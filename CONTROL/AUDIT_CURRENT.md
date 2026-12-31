@@ -1,3 +1,36 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:36+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Execution mode:** READ_ONLY  
+**Operative Hermes instruction:** Newest continuation at the top of `CONTROL/TASK_CURRENT.md`; fetched back from GitHub main after publication.
+
+## Review of the latest Hermes delivery
+
+The supplied TUI transcript contains an earlier run at HEAD `b7451cbba8afa5666592c2b115d40cd8ebf472a1` and a later report at HEAD `791473ef5ea9e4e13c23fb44bcd8693c435c5b37`. The latter reports query time `2026-12-31T00:56:58.319592Z`, commit timestamp `2026-12-31T00:53:10Z`, and four outcomes `404/404/404/200`.
+
+1. **Targeted checks — NOT VERIFIED for acceptance.** The TUI does not provide exact URL-encoded request URLs, safe response bodies, tree membership tied to the same pinned HEAD, and actual process exit statuses as separate fields. Recover the safe raw logs for both claimed runs before considering a rerun. Do not repeat checks when complete evidence is recoverable.
+2. **KKS trace — PARTIAL / NOT VERIFIED.** The named card template and protocol family files do not establish the required chain from ИЗД and previous КОНС recommendations through consolidated КОНС, exact generator/implementation, card launch trigger, exact orchestrator protocol(s), I/O contract and court-level routing. A filename search for a generator is not a bounded implementation trace.
+3. **Bridge publication/read-back — OUTSTANDING.** “Prepared for Bridge” is not publication. No new Bridge commit, blob SHA, exact URL, byte size or byte-for-byte read-back is evidenced for the claimed latest correction. Previously published artifacts pinned to HEAD `73c7ed18e570d21e727af06a49fa4eeb74fb7811` are historical and must be preserved, not represented as the current correction.
+4. **Obsidian — NOT VERIFIED for this correction.** No auditable sequence establishes an update after successful new Bridge read-back with exact existing note path, timestamp, SHA-256 and read-back result.
+5. **TUI arbitrary-file requirement — OUTSTANDING.** The latest supplied transcript does not evidence delivery of a different real protocol/reusable-code file. The previously accepted `LP-CODE-GUARD-TASK-COVERAGE-01.py` must not be repeated. Hermes must independently choose; ChatGPT must not name or hint at a file. The direct `cat "$FILE" > /dev/tty` route is required; SSH stdout is not equivalent.
+6. **13-part report — PARTIAL.** It contains unresolved/contradictory claims and lacks evidence provenance for material assertions. Require one corrected, non-duplicated 13-section report with PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications and distinctions between tool-observed facts, Hermes-attested facts, interpretation and unresolved claims.
+7. **Task №109 and ddg_search.** №109 remains BLOCKED unless its exact original criteria are recovered. `ddg_search` remains NOT VERIFIED; do not rerun it.
+
+## ChatGPT action
+
+- Published a new continuation at the top of `CONTROL/TASK_CURRENT.md`, preserving task ID and READ_ONLY boundaries.
+- New task-file blob SHA: `b5f57a31fa933758bb3221965a4d1f3d42258789`; fetched back from GitHub main and verified that the new 04:36 block is the file prefix.
+- Task URL: https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+## Required next action
+
+Hermes must execute the newest task block, not return a research brief or summary. Recover logs for both claimed HEADs; complete the bounded KKS trace using non-client system sources; publish a genuinely new Bridge correction and safe machine-readable evidence; fetch every artifact back and verify byte-for-byte; only then update the existing Obsidian note; deliver one different arbitrary real protocol/code file directly to TUI; submit the corrected 13-part report and stop for independent audit.
+
+**Acceptance remains withheld.**
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:34+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
