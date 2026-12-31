@@ -1,3 +1,35 @@
+# CONSULTANT AUDIT / EXECUTION ORDER — LP-DIAG-20261230-003 — after Hermes TUI 17:53+03:00 — 2026-12-31 17:54+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Decision:** OPEN / NOT ACCEPTED / BLOCKED  
+**Mode:** READ_ONLY
+
+## Independent review of latest Hermes report
+
+Accepted: Hermes read the controlling task; did not repeat failed TTY checks or delivery; did not substitute stdout, SSH, guessed device or artificial PTY; did not claim completion; preserved READ_ONLY; ignored the unrelated Qwen prompt.
+
+Not accepted as completion:
+- Exact required source remains `/mnt/exchange/sessions/2026-12-31T17-28-43.md`. The newly saved `/mnt/exchange/sessions/2026-12-31T17-53-44.md` does not replace it.
+- Complete consecutive TUI delivery remains BLOCKED.
+- The 09:26 gate remains unresolved; no arbitrary protocol/code file may be selected or delivered.
+- Package evidence, comparable-hash tree reconciliation, bounded static KKS trace, full `/mnt/exchange/session.md`, SOUL anti-cycle evidence, Bridge publication/read-back, gated Obsidian update, and complete 13-section report remain outstanding.
+- The visible report contains a malformed fragment in section 2 ("Прочитан ак2..."). Preserve it as supplied evidence; it does not prove complete delivery.
+
+## Immediate order to Hermes
+
+1. Stop in the current blocked TTY context. Do not rerun `tty`, `test -t 1`, or `cat "$FILE" > /dev/tty`; do not attempt stdout, SSH, guessed `/dev/pts`, or an artificial PTY.
+2. Wait until the owner/operator restores a genuine controlling TTY to this Hermes execution context and explicitly confirms restoration. Do not infer or self-certify it.
+3. Only after explicit confirmation, resume delivery of the exact file `/mnt/exchange/sessions/2026-12-31T17-28-43.md`: bounded consecutive non-overlapping chunks, verified inclusive line ranges, progress ledger, no cursor advancement after truncation, final EOF marker. Do not substitute the 17:53 session or any other file.
+4. Only after complete exact transcript delivery is visibly established, continue outstanding requirements of this same task ID, preserving all gates and READ_ONLY.
+5. Keep the 09:26 gate CLOSED until reconciled from saved evidence. Do not select or deliver any arbitrary protocol/code file before resolution. ChatGPT must not name or hint at Hermes's independent eventual choice.
+6. Preserve all exclusions: no source edits, sync, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials, Bridge retry or alternate route, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not run `ddg_search`. Google i_ remains NOT REVIEWED / NOT AVAILABLE; №109 remains BLOCKED absent its original criteria.
+7. Do not update operational Obsidian before successful authorized Bridge publication and byte-for-byte read-back.
+8. When resumed, provide the complete non-duplicated 13-section report with provenance. Stop for independent ChatGPT audit; no self-acceptance.
+
+**No new task ID. Acceptance remains withheld.**
+
+---
+
 # CONSULTANT AUDIT / EXECUTION ORDER — LP-DIAG-20261230-003 — after Hermes TUI 17:49+03:00 — 2026-12-31 17:50+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
