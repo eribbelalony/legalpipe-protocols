@@ -1,3 +1,35 @@
+# CONSULTANT TASK ADDENDUM — AUDIT OF HERMES TUI 02:21–02:34+03:00 — 2027-01-01
+
+**Task ID:** `LP-DROPBOX-MCP-20270101-001`
+**Status:** OPEN / EXECUTE NOW / NOT ACCEPTED.
+**Canonical task:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_DROPBOX_MCP_20270101.md
+**Current audit:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/AUDIT_CURRENT.md
+**Controlling development protocol:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/protocols/protocol_legalpipe_development_orchestrator_02.md
+
+## Audit decision
+
+Hermes's observation that no old login process and no listener on port 43437 existed is accepted as a narrow diagnostic result. The subsequent refusal to proceed pending another general owner authorization is not accepted: the current owner task already authorizes one controlled fresh OAuth attempt. The old callback code/state must not be reused. No broad account permission may be granted without the separate owner approval described below.
+
+## Immediate execution — no routine confirmation request
+
+1. Keep this task ID. Do not replace, close, or pause `LP-DIAG-20261230-003`.
+2. On node 131, inspect and report the Hermes version, active profile/HERMES_HOME, existing Dropbox MCP entry, installed Dropbox skills/MCPs, and local `hermes mcp` / `hermes mcp login` help and relevant docs. Do not print secrets. Do not duplicate an existing server entry.
+3. Follow the current OAuth recovery addendum already at the top of this file. Start exactly one fresh supported interactive OAuth attempt through the official Dropbox endpoint `https://mcp.dropbox.com/mcp`, using the command/options supported by the installed version. If the entry exists, log in to it; add it once only if absent. Do not reuse the old callback code/state and do not repeat the failed old callback route.
+4. Keep the newly started CLI process open. If Hermes exposes the documented remote-host “paste redirect URL here” prompt, the owner may paste the fresh final redirect URL directly into that active CLI prompt. Never ask for the URL, code, state, token, cookie, or secret in ChatGPT or an ordinary Hermes chat. If no paste-back prompt exists, consult the installed-version documentation and the verified SSH configuration for its documented remote-host alternative; do not guess ports or credentials.
+5. Do not use VNC or the unrelated password `0`. Do not impersonate Claude, Codex, ChatGPT, Cursor, or another trusted DCR client.
+6. If the flow requests Full Dropbox or materially broader permissions than the stated file-exchange needs, stop only at that permission gate. Report the exact app access type and exact scopes, explain that the permission is account-wide rather than sandboxed to `/Exchange`, and wait for the owner's explicit decision. Do not ask for routine confirmation for the already-authorized one-time CLI attempt.
+7. On successful authentication, verify the real CLI exit status, `hermes mcp status`, discovered tools and masked `WhoAmI`. Enable only the list/metadata/content read, upload/create and download/read-back tools needed for ordinary technical files in `/Exchange`. Exclude sharing, file requests, broad account-wide search, deletion, restore and unrelated tools.
+8. Verify the existing `/Exchange` folder and inspect only its metadata/direct children. Perform the one harmless, uniquely named test-file round-trip required by the canonical task. Read the file back and verify SHA-256; provide the file ID, size, hash and timestamp. Confirm ChatGPT can see the same object if the connected integration exposes it.
+9. Only after the round-trip succeeds, Hermes independently selects exactly ONE actual protocol or reusable-code file from `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/` and delivers an unchanged copy through Dropbox `/Exchange`. ChatGPT must not name, hint at, or recommend a filename. Do not use TTY/TUI, GitHub raw-file commits or Google Drive as a substitute for this Dropbox task.
+10. If the controlled OAuth attempt fails, capture the exact sanitized error and stop repeating that route. Continue documentation and reporting work that does not require Dropbox.
+11. Submit the complete 13-item report specified in section 10 of the canonical Dropbox task. Mark every item PASS / FAIL / NOT VERIFIED / BLOCKED and include literal non-secret command outputs and verifiable evidence. Do not turn plans or acknowledgements into results. Do not self-accept.
+12. In parallel, continue `LP-DIAG-20261230-003` only under its separate current owner override and audit. Preserve its own READ_ONLY boundaries and its own authorized exchange channel. Do not conflate reports or let one task's blocker halt independent work.
+13. Stop the repeated identical BLOCKED response loop. Apply DEV-50/DEV-51: one failed route, one evidence-backed decision, then a different documented permitted route or a narrowly scoped blocker plus independent continuation.
+
+**Arbitrary-file delivery is deliberately sequenced after Dropbox authentication and the `/Exchange` round-trip.** Do not invent a filename or choose one on ChatGPT's behalf.
+
+---
+
 # CONSULTANT ADDENDUM — HERMES DROPBOX OAUTH CALLBACK RECOVERY — 2027-01-01
 
 **Task ID:** LP-DROPBOX-MCP-20270101-001
