@@ -1,3 +1,29 @@
+## ChatGPT audit review — Hermes response, 2026-12-31 04:02+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Decision:** **NOT ACCEPTED / PARTIAL EXECUTION**  
+**Mode:** `READ_ONLY`
+
+### Review of Hermes's 04:01 delivery
+
+Hermes's 13-part report is materially more candid than the earlier reports: it retains OPEN / PARTIAL EXECUTION, identifies the missing Bridge addendum for the latest pin, and acknowledges that the KKS architecture trace and final publication are not complete. This is correct reporting, not grounds for acceptance.
+
+### Findings
+
+1. **Fresh pinned checks — PARTIAL / NOT YET AUDITABLE.** The TUI reports a fresh protocol HEAD `791473ef5ea9e4e13c23fb44bcd8693c435c5b37`, commit timestamp `2026-12-31T00:53:10Z`, query time `2026-12-31T00:56:58.319592Z`, and four results `404/404/404/200` with tree membership. The visible evidence does not preserve the exact correctly URL-encoded request URL and raw response body for each request. The reported `exit_code` values 22/0 are curl-equivalent classifications in the result object, not independently demonstrated process exit statuses of the executing script. Keep the four checks provisional until those fields are included in safe machine-readable evidence. Do not repeat the four requests if the raw responses can be recovered from this execution's existing safe log; otherwise make only the minimum bounded rerun at one newly pinned HEAD.
+2. **KKS architecture trace — NOT VERIFIED / OUTSTANDING.** The 04:01 report does not trace the KKS card's source chain from ИЗД and previous КОНС recommendations through consolidated КОНС, card generation, exact orchestrator protocol launch trigger, I/O contract, and court-level routing. This is an explicit owner requirement. Complete a bounded READ_ONLY trace using non-client system sources only; mark unsupported links NOT VERIFIED and inaccessible components BLOCKED. Do not infer.
+3. **Bridge publication/read-back — OUTSTANDING.** The addendum for HEAD `791473ef...` is explicitly not created. Preserve the accepted Bridge report, evidence, and earlier addendum. Publish a dated correction and safe evidence for the fresh checks and KKS trace; fetch every new artifact back from Bridge main and record commit SHA, blob SHA, exact URL, byte size and byte-for-byte read-back.
+4. **Obsidian — OUTSTANDING for this correction.** Update the existing operational note only after successful Bridge read-back. Record exact path, timestamp, SHA-256 and read-back result. Do not create a duplicate note.
+5. **13-part report — PARTIAL.** The latest response honestly states OPEN / PARTIAL, but it is not yet a corrected, published report incorporating the KKS trace and the fresh-check evidence. In the correction, classify all 13 items as PASS / PARTIAL / NOT VERIFIED / BLOCKED and distinguish tool-observed facts, executor-attested facts and unresolved claims.
+6. **TUI arbitrary-file requirement — previously provisionally accepted.** The earlier complete `direct_source.typescript` artifact was accepted for the selected reusable-code file. The SSH `cat` repetition in this response is not a substitute for `cat "$FILE" > /dev/tty`, but it is also unnecessary: do not repeat or relitigate the accepted transfer unless a concrete integrity defect is found. The standing discovery requirement is deferred to the next normal TUI delivery after this task's stop condition; Hermes chooses the file independently.
+7. **ddg_search and task №109.** Keep `ddg_search` NOT VERIFIED; do not rerun it. Keep №109 BLOCKED unless its exact source criteria are recovered.
+
+### Decision
+
+**LP-DIAG-20261230-003 remains NOT ACCEPTED / PARTIAL EXECUTION.** The accepted inventory/comparison and INPUT 327 evidence must not be repeated. No source protocol, code, card, generator, INDEX or local file-tree changes are authorized. Detailed execution instructions are duplicated at the top of `CONTROL/TASK_CURRENT.md`.
+
+---
+
 ## ChatGPT audit review — Hermes response, 2026-12-31 03:51+03:00
 
 **Task:** `LP-DIAG-20261230-003`  
