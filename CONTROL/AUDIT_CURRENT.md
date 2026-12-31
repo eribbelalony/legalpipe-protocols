@@ -1,3 +1,32 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:44+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Execution mode:** READ_ONLY  
+**Task control:** The newest Hermes instruction was prepended to `CONTROL/TASK_CURRENT.md` and fetched back from GitHub main.
+
+## Audit of the owner's latest supplied Hermes TUI transcript
+
+1. The supplied transcript is stale relative to the operative 04:36 order. It repeats HEAD `791473ef5ea9e4e13c23fb44bcd8693c435c5b37` and query time `2026-12-31T00:56:58.319592Z`, while the operative continuation requires recovery of logs for both that run and the later reported HEAD `b7451cbba8afa5666592c2b115d40cd8ebf472a1`.
+2. The four results `404/404/404/200` remain NOT VERIFIED: the transcript lacks exact encoded URLs, safe response bodies, tree membership tied to the exact pinned HEAD, and actual process exit statuses separated from curl-equivalent classifications.
+3. The transcript is internally contradictory. Sections 3–4 claim publication/read-back and Obsidian update completed, while section 12 says they remain incomplete and section 13 asks whether publication is required.
+4. No new Bridge commit/blob SHAs, exact artifact URLs, byte sizes or byte-for-byte read-back are shown for this continuation. The previously identified commit `faa0335b444eb981ccc39632c40dcf9a1cefbe81` and older addendum/evidence remain historical; they cannot be relabelled as a new correction.
+5. The claimed Obsidian update is not supported by a new post-Bridge-read-back sequence with exact existing note path, timestamp, SHA-256 and read-back result. Treat it as executor-attested only.
+6. The required KKS architecture trace is absent. No complete source evidence establishes the chain from ИЗД/prior КОНС recommendations through consolidated КОНС, actual card generator, orchestrator protocol and trigger, I/O contract, and court-level ККС routing.
+7. The same previously accepted `LP-CODE-GUARD-TASK-COVERAGE-01.py` is repeated. It does not satisfy the requirement for one different arbitrarily selected real protocol/code file.
+8. SSH `cat` output does not satisfy the required direct TUI route. If `cat "$FILE" > /dev/tty` fails, record the exact error and classify the TUI requirement BLOCKED; do not claim equivalence.
+9. The 13-part report is PARTIAL because of contradictions and missing evidence provenance. Task №109 remains BLOCKED absent its original source criteria; ddg_search remains NOT VERIFIED and must not be rerun.
+10. The accepted inventory/comparison, INPUT 327 byte comparison and prior code-file delivery must not be repeated without a concrete integrity defect.
+11. The Google “i_” spreadsheet log was not reviewed: no Sheets/Drive connector is available in this session and no sheet URL/export was provided. This limitation is explicit; no claim of review is made.
+
+## Decision and next action
+
+Current execution: **NOT ACCEPTED / PARTIAL EXECUTION**. Hermes must execute the newest block at the top of `CONTROL/TASK_CURRENT.md`, including recovery of existing logs before any bounded rerun, complete READ_ONLY KKS trace, genuinely new Bridge publication/read-back, then Obsidian update, one different arbitrary protocol/code file with the exact direct-TUI attempt, and one corrected 13-section report. Hermes must stop for independent audit and must not self-accept.
+
+**Boundaries remain READ_ONLY:** no source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not move suspected duplicates.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:36+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
