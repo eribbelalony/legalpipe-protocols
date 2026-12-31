@@ -1,3 +1,33 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 06:17+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Task:** LP-DIAG-20261230-003  
+**Mode:** READ_ONLY
+
+## Review of the 06:17 owner-supplied Hermes transcript
+This audit is based on the transcript supplied by the owner and live reads of the public control files. It is not a claim of direct access to Hermes's node 130, local report directory, Google Sheets, or Obsidian.
+
+1. **Execution of operative order — NOT ACCEPTED.** The 06:17 transcript does not demonstrate execution of the 06:11 continuation. It repeats the previous partial report and blocker descriptions. The terminal's final prompt “Research this topic and write me a brief” is not evidence that the required work was done.
+2. **New shell activity — NOT VERIFIED.** The transcript shows one failed SSH command, creation of a scratch Python script, and invocation of `python3 /tmp/code_hash.py`, but no complete output, exit status, or resulting evidence is supplied. These events do not prove package reconciliation or any acceptance criterion.
+3. **Package reconciliation — NOT VERIFIED / OUTSTANDING.** No literal listing of every package entry with type, byte count and SHA-256 is supplied. The report's claim of 12 files, 10 manifest-covered files, and an ADDENDUM.txt remains unreconciled. The creation operation and full manifest coverage are unproven. REPORT_13.txt has not been supplied as one complete, non-duplicated report.
+4. **Saved HTTP evidence — PARTIAL / Hermes-attested.** The report repeats prior claims about saved bodies and hashes. No new independently inspectable raw evidence is supplied. Do not repeat HTTP requests absent a concrete integrity defect.
+5. **KKS architecture trace — PARTIAL.** The report identifies some KKS files and ranges but still does not establish the entire chain from ИЗД/prior КОНС recommendations through consolidated КОНС, actual card generator, card creation/launch trigger, exact orchestrator protocol(s), I/O contract, and routing by court level.
+6. **Bridge publication/read-back — BLOCKED / NOT DONE.** No new Bridge commit, blob SHA, exact URL, byte count, or byte-for-byte read-back for the current correction is evidenced.
+7. **Obsidian — correctly withheld / OUTSTANDING.** No update is evidenced. It remains prohibited until every new Bridge artifact has been fetched back and verified byte-for-byte.
+8. **Arbitrary file/TUI — prior selection PASS; delivery BLOCKED; new selection outstanding.** `LP-CODE-GUARD-ANCHORS-01.py` was not delivered and must not be selected again. The new transcript does not show a different eligible file, complete file contents, or a successful direct TUI transfer.
+9. **13-section report — PARTIAL.** The transcript is duplicated/truncated and does not provide one final, complete, non-duplicated 13-section report with evidence provenance and honest status labels.
+10. **Historical logs, ddg_search and №109 — unresolved.** Do not broaden searches or repeat prior checks. Do not rerun `ddg_search`. Keep №109 BLOCKED unless its exact original criteria are recovered.
+11. **Google “i_” spreadsheet — NOT REVIEWED / NOT AVAILABLE.** Google Drive/Sheets is reported DISABLED_BY_ADMIN / NOT_AVAILABLE. Neither Hermes nor ChatGPT may claim to have inspected the sheet; do not substitute another source as the spreadsheet log.
+12. **READ_ONLY — binding.** No source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, credentials access, or execution of LP-ARCHIVE-SYNC-20261230-002. Do not move suspected duplicates.
+13. **Overall — NOT ACCEPTED / PARTIAL EXECUTION.** Continue the same task ID and execute the newest block at the top of CONTROL/TASK_CURRENT.md. Do not return another research brief or summary. Acceptance remains withheld.
+
+## ChatGPT control action
+A same-task continuation is prepended to CONTROL/TASK_CURRENT.md. Verify its commit/blob SHA and fetch-back before claiming publication.
+
+Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 06:11+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
