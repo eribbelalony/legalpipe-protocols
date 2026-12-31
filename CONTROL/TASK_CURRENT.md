@@ -1,3 +1,40 @@
+# IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:32+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Decision:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY
+
+Execute this block now. Do not return another recap, generic prompt, research brief, or plan.
+
+## Independent review of the 07:32 TUI
+
+1. The repeated 13-point summary is not execution of the required package inspection and KKS trace.
+2. Actual `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, and `ADDENDUM.txt` have not been presented with a complete directory inventory and exact-one manifest coverage. The 11-line/12-artifact discrepancy remains unresolved.
+3. KKS tracing remains partial. References to templates, generators, and publishers do not prove the complete chain.
+4. Bridge publication/read-back remains BLOCKED. Use only an already-authorized connection; do not retry failed connector setup or seek alternate credential routes.
+5. Obsidian remains OUTSTANDING. Do not update the existing note before all newly published Bridge artifacts pass byte-for-byte read-back.
+6. `LP-CODE-GATE-SERIES-01.py` is closed: selected but not delivered. Preserve all earlier file exclusions in the task history. Never retry a previously selected/attempted file.
+7. Google i_ remains NOT REVIEWED / NOT AVAILABLE. Keep №109 BLOCKED absent its exact original criteria. Do not run `ddg_search`.
+
+## Required execution — same task, no new ID
+
+1. Inspect the actual directory `/home/user0001/legalpipe/reports/LP-DIAG-20261230-003/audit_20261231T023604Z/` without modifying it. Read the actual `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, and `ADDENDUM.txt`. Return every directory entry (including directories), type, byte size, and SHA-256 for each regular file; the complete manifest; and an item-by-item table proving every regular file except the manifest appears exactly once. Reconcile the claimed 11 LISTING lines against the 12 claimed non-manifest artifacts. Include exact read-only commands and observed output. Do not regenerate, repair, or rewrite any artifact.
+2. Complete the bounded static KKS trace using non-client system sources only: ИЗД and previous КОНС recommendations → consolidated КОНС → actual card generator → card creation and exact launch trigger → exact orchestrator protocol(s) → I/O contract → city court → city ККС, and court above city level → higher-level ККС. Give exact paths, line ranges, function/configuration names. Separate source-observed facts, inference, and unknowns. Do not execute generators, publishers, cards, workflows, or access client/case materials.
+3. Use only an already-authorized Bridge connection. If unavailable, report the exact already-observed error and mark BLOCKED; do not retry setup or seek alternate credential routes. If available, publish safe evidence/report artifacts and fetch each back byte-for-byte, recording commit SHA, blob SHA, exact URL, byte count, and equality. Preserve historical accepted evidence.
+4. Update the existing Obsidian operational note only after every new Bridge artifact passes byte-for-byte read-back. Otherwise leave it unchanged and mark OUTSTANDING.
+5. Hermes alone must select exactly one new, genuine local protocol/reusable-code file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. Do not select any previously selected or attempted file, including `LP-CODE-GATE-SERIES-01.py`, `LP-CODE-GUARD-CITATIONS-02.py`, `LP-CODE-GUARD-QWEN-ENHANCE-01.py`, `LP-CODE-GUARD-TASK-COVERAGE-01.py`, `LP-CODE-GUARD-ANCHORS-01.py`, any previously selected `LP-CODE-GUARD-GITHUB-*.py`, or `start_data.template.md`. ChatGPT must not name, hint at, or influence the choice. Record exact local path, byte count, and SHA-256. Pin one fresh `legalpipe-protocols/main` HEAD for any GitHub membership check; provide a GitHub URL only if exact path membership is proven at that same HEAD. Attempt the required direct TUI delivery exactly once:
+   ```bash
+   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+   cat "$FILE" > /dev/tty
+   ```
+   Use exactly this frame: `=== Протокол: <имя_файла> ===`, then the exact GitHub URL only if verified, then the complete unchanged file content, then `=== EOF ===`. If /dev/tty fails, preserve the exact error and mark BLOCKED. Do not retry and do not substitute SSH/stdout, metadata, hashes, or a fabricated EOF.
+6. Keep Google i_ NOT REVIEWED / NOT AVAILABLE; keep №109 BLOCKED unless its exact original criteria are recovered; do not run `ddg_search`.
+7. Preserve READ_ONLY: no source edits, canonical changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials access, execution of `LP-ARCHIVE-SYNC-20261230-002`, or suspected-duplicate cleanup.
+
+Return one complete, non-duplicated 13-section report with provenance and honest PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications. Do not self-accept. Stop for independent ChatGPT audit.
+
+---
+
 # IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after Hermes TUI 07:28+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
