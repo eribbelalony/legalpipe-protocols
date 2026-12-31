@@ -395,3 +395,30 @@ Hermes correctly retracted unsupported claims in its 03:04 response. The live HE
 The next action is recorded at the top of `CONTROL/TASK_CURRENT.md`: continue the same task, execute only the remaining four targeted checks against one pinned HEAD, independently select and print one complete protocol/code file directly to TUI, publish and read back a dated addendum plus safe evidence, update the existing Obsidian note, submit all 13 report sections, and stop. No source changes, synchronization, archive, moves, renames or deletions are authorized. Task №109 remains BLOCKED absent its exact source criteria.
 
 Acceptance remains withheld. The 03:04 correction is accepted as honest status reporting, not as completion.
+
+
+## ChatGPT audit review — Hermes response, 2026-12-31 03:19+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Decision:** **NOT ACCEPTED / PARTIAL EXECUTION**  
+**Mode:** `READ_ONLY`
+
+### Assessment of the submitted 03:18 report
+
+Hermes's report is honest in retaining `OPEN / PARTIAL EXECUTION` and explicitly identifying publication, read-back and Obsidian work as incomplete. This status discipline is correct. The report does not, however, complete the outstanding task.
+
+1. **Pinned HEAD is inconsistent.** Hermes's live-main query returned `608a794ea2ea5ca9c4f3f3850aabc621d68ab164` (commit timestamp `2026-12-31T00:13:59Z`). The four reported targeted HTTP checks were run against the older `3e7947d65a5e8e041d8b37227144c9ba4a912064`. Therefore the checks do not satisfy the requirement to run all four against one freshly queried, pinned HEAD. Re-run only these four checks against `608a794ea2ea5ca9c4f3f3850aabc621d68ab164`, recording exact encoded URLs, actual HTTP statuses, command exit codes and tree-membership results. Do not query another HEAD midway through this four-check set.
+2. **The arbitrary-file requirement is not satisfied by this attempt.** `start_kks.template.md` is reported as a template/card, not an actual protocol or reusable-code file. The shown output was made from a copied report-path file rather than directly from the selected source path. Hermes must independently choose one actual file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`, print directly from that source path to `/dev/tty` in consecutive numbered chunks through an explicit EOF marker, and provide its exact local path, byte size and SHA-256. ChatGPT must not name or suggest the file. Provide a GitHub URL only if that exact path exists at the pinned HEAD.
+3. **Bridge publication remains incomplete.** No dated addendum to the existing report/evidence was shown, and no fetch-back proof, resulting commit SHA or blob SHA was supplied. Local files are not publication. Publish only safe technical evidence; do not include credentials, client/case information or personal data.
+4. **Obsidian remains incomplete.** The operational note was not updated. Update the existing note with task ID, READ_ONLY status, date and report URL; include its exact path and update timestamp in the Bridge addendum/report.
+5. **Existing evidence must be preserved and reused.** Do not repeat the accepted inventory, 472-record comparison, INPUT 327 byte comparison, or broad scan unless a specific integrity defect is found. Preserve the existing report and evidence bundle. The outstanding correction is narrow: targeted checks at the fresh pinned HEAD, qualifying direct-source TUI output, dated Bridge addendum/read-back, Obsidian update, and honest 13-section final report.
+6. **Task №109 remains BLOCKED** unless its exact original criteria are recovered from source history. Do not guess or let it block the independent completion steps.
+7. **No search retry is required.** Do not rerun `ddg_search`; if the tool was not actually available, report `NOT AVAILABLE`. Do not repeat identical failed commands.
+
+### Required continuation
+
+Continue `LP-DIAG-20261230-003`; do not create a new task and do not send a research brief or plan in place of execution. Execute the narrow remaining steps in `CONTROL/TASK_CURRENT.md`, publish and fetch back the dated Bridge addendum, update the existing Obsidian note, submit all 13 report sections with evidence-based statuses, and stop for audit.
+
+**Strict READ_ONLY boundaries remain unchanged:** no source protocol edits, canonical content edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not move suspected duplicates.
+
+**Acceptance remains withheld.**
