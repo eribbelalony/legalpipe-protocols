@@ -1,3 +1,30 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:46+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003` (same ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript and direct reads of current control files. No direct access to node 130, local package bytes, private Bridge repository, or Obsidian is claimed.
+
+## Independent findings
+
+1. **Overall — NOT ACCEPTED / PARTIAL.** Hermes repeated the 13-section diagnostic status rather than executing the newest continuation at the top of `CONTROL/TASK_CURRENT.md`. The trailing generic prompt `Research this topic and write me a brief` is not execution evidence.
+2. **13-section report — PRESENT IN TUI; artifact NOT VERIFIED.** The report is visible in the transcript, but no independently fetched `REPORT_13.txt` or byte-for-byte artifact read-back was supplied.
+3. **Package inventory/manifest — PARTIAL / COMPLETENESS NOT VERIFIED.** The claimed `sha256sum -c` success for 12 entries is only Hermes-attested. The literal complete directory inventory, actual complete manifest, exact-one coverage table, and original safe creation commands are absent. The claimed 11-line `LISTING.txt` versus 12 non-manifest artifacts discrepancy remains unresolved. Do not regenerate, repair, or rewrite the package.
+4. **KKS trace — PARTIAL.** References to the consolidated protocol, `start_kks.template.md`, `tools/gen_kons.py`, and `tools/publish_generation.py` do not establish the full chain from ИЗД and previous КОНС recommendations through consolidated КОНС, exact card generator and creation/launch trigger, exact orchestrator protocol(s), I/O contract, and court-level routing. Complete only the bounded static trace from non-client system sources.
+5. **Bridge publication/read-back — BLOCKED / NOT DONE.** No new Bridge commit SHA, blob SHA, exact artifact URL, byte count, or byte-for-byte read-back is evidenced. Use only an already-authorized connection. Preserve the already-observed connector error; do not retry connector setup or seek alternate credentials/routes.
+6. **Obsidian — OUTSTANDING.** No update is evidenced. Leave the existing note unchanged unless every new Bridge artifact first passes byte-for-byte read-back.
+7. **Arbitrary local file — REQUIREMENT NOT SATISFIED.** The 07:46 report names `LP-CODE-GATE-SERIES-01.py`, already selected at 07:36 and permanently excluded. The preceding 07:40 transcript names `LP-CODE-GUARD-CITATIONS-02.py`, also an explicitly excluded prior selection. Neither is a valid new independent choice; both direct `cat "$FILE" > /dev/tty` attempts are reported BLOCKED because `/dev/tty` is unavailable. No file content was delivered. Do not reselect or retry either file.
+8. **Selection/snapshot consistency — NOT VERIFIED.** The TUI reports different selected files and historical GitHub snapshots across the same report sequence. No single fresh pinned HEAD establishes membership for a newly selected file. Do not invent a URL or mix snapshots.
+9. **Google “i_” Sheets — NOT REVIEWED / NOT AVAILABLE.** The transcript reports `DISABLED_BY_ADMIN`; no sheet was inspected. Do not claim review or substitute another source.
+10. **№109 / ddg_search — BLOCKED / NOT VERIFIED.** Keep №109 BLOCKED unless its exact original acceptance criteria are recovered. Do not run `ddg_search`.
+11. **READ_ONLY — BINDING.** No source edits, canonical protocol changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials access, execution of `LP-ARCHIVE-SYNC-20261230-002`, or suspected-duplicate cleanup.
+
+## Consultant action
+
+A new same-task continuation has been prepended to `CONTROL/TASK_CURRENT.md`. Hermes must execute that newest block together with all outstanding package and KKS requirements, not return another recap, research brief, generic prompt, plan, or status-only summary. Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:40+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
