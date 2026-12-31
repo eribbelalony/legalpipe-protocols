@@ -1,3 +1,32 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:55+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY
+
+## Review of the owner's latest Hermes TUI transcript
+
+1. The transcript does not satisfy the newest 04:47 execution order. No complete execution report or acceptance evidence was supplied.
+2. The attempted diagnostic script hard-coded `252d94a296b2c7ab750fddbe58e77b6d7897939a` as `HEAD`. This value is identified in the audit history as a TASK_CURRENT blob SHA, not a verified commit SHA. The script exited 1; therefore it supplies no valid check results. Commit SHA and tree SHA must be obtained from the actual branch/commit object and recorded separately.
+3. No safe raw logs were supplied for all four targeted checks at both `791473ef5ea9e4e13c23fb44bcd8693c435c5b37` and `b7451cbba8afa5666592c2b115d40cd8ebf472a1`. Exact URLs, pinned refs, response bodies, tree membership, curl-equivalent classification and actual process exit status remain NOT VERIFIED.
+4. The displayed failed command attempts to open `/home/user0001/.hermes/github_token`. No token value is visible in the transcript, and no disclosure is inferred. This is nevertheless an attempted access to a credential file contrary to the task boundary. Hermes must not read, print, copy, hash, log, or otherwise access credentials again.
+5. The required KKS architecture trace is absent: no source-path/line/function/config evidence links ИЗД and prior КОНС recommendations, consolidated КОНС, actual card generator, card launch trigger, exact orchestrator protocol(s), I/O contract, and court-level ККС routing.
+6. No new Bridge addendum/evidence publication or byte-for-byte read-back is demonstrated. No post-read-back Obsidian path, timestamp, SHA-256 or read-back result is demonstrated.
+7. Hermes independently selected `LP-CODE-GATE-SERIES-01.py` (reported 8,404 bytes), but the direct `/dev/tty` output failed. No complete file delivery through EOF occurred. Preserve the exact raw error and classify this item BLOCKED; SSH stdout is not equivalent.
+8. The 13-section report is truncated/incomplete and cannot be accepted.
+9. Task №109 remains BLOCKED unless its exact original criteria are recovered. ddg_search remains NOT VERIFIED; do not rerun it. The Google “i_” spreadsheet was not reviewed and must not be claimed as reviewed.
+
+## Required next action
+
+A new immediate instruction for the same task ID was prepended to `CONTROL/TASK_CURRENT.md`. Hermes must recover the raw logs first, complete the bounded READ_ONLY KKS trace, publish genuinely new Bridge evidence and verify every artifact byte-for-byte, then update the existing Obsidian note, attempt the exact direct TUI command for one different Hermes-selected real file, submit one corrected 13-section report, and stop for independent audit.
+
+**No accepted work is to be repeated.** The accepted inventory, 472-row comparison, INPUT 327 byte comparison and previously accepted first code-file transfer remain preserved. READ_ONLY prohibitions remain in force.
+
+**Task-control publication:** commit `e99f6d4ff4daeb4db40eff1cc2c70af9f2eea8ae`; task file blob `e33fb5cfc125e6d6efe493d97895cb6cbe8b6822`; read-back prefix verified.  
+**Task URL:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:47+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
