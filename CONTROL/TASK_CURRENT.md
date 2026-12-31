@@ -1,3 +1,81 @@
+# IMMEDIATE HERMES CONTINUATION — LP-DIAG-20261230-003 — 2026-12-31 04:30+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED  
+**Mode:** READ_ONLY  
+**Decision:** The latest Hermes response is NOT ACCEPTED / PARTIAL EXECUTION. Continue this same task. Do not start a new task, return a research brief, or repeat accepted work. This block is the newest execution order and supersedes conflicting older continuation wording.
+
+## Audit findings that must be corrected
+
+1. The current Bridge main HEAD is `faa0335b444eb981ccc39632c40dcf9a1cefbe81`, commit timestamp `2026-12-31T00:36:24Z`. Its contents prove only the earlier 03:33 publication.
+2. The currently published `LP-DIAG-20261230-003_ADDENDUM.md` has blob SHA `421095d8650ec4217a5badf4e02e1e0190c31c6d` and explicitly pins its four checks to `73c7ed18e570d21e727af06a49fa4eeb74fb7811`, query time `2026-12-31T00:34:33.705675+00:00`. It is not evidence for the later claimed HEAD `791473ef5ea9e4e13c23fb44bcd8693c435c5b37`.
+3. The current `evidence.json` blob SHA is `14cdb533f3c43582bfc73dbc5b067b8ddbbd710d`; its snapshot is still `c1b47f8946db860873d1a19c3bad5965373c6ddc`. It does not contain the claimed new 04:17 check evidence.
+4. The current report and evidence artifacts are therefore historical/previously published materials. Do not describe commit `faa0335...` as a new correction for the 04:17 execution.
+5. The latest TUI report contradicts itself: sections 3–4 say the new addendum/read-back and Obsidian update were completed, while sections 12–13 still say those items are incomplete and ask whether publication is required. Resolve the contradiction using actual logs and new read-back, not narrative edits alone.
+6. The four results `404/404/404/200` and claimed HEAD `791473...` are not independently auditable from the latest TUI text because exact encoded URLs, safe response bodies, tree membership evidence and separate actual process exit statuses are absent.
+
+## Required execution
+
+### 1. Four targeted checks — recover first; rerun only if evidence is missing
+
+Recover the actual safe logs for the four checks allegedly performed against HEAD `791473ef5ea9e4e13c23fb44bcd8693c435c5b37`. For each check preserve: exact URL-encoded request URL, exact pinned HEAD, HTTP status, safe raw response body or bounded safe representation, tree membership at that same HEAD, curl-equivalent classification, and actual process exit status as a separate field. Do not present curl-equivalent 22/0 as the process exit status.
+
+If and only if complete raw evidence for that HEAD cannot be recovered, query live `legalpipe-protocols/main` once at the beginning of the rerun, pin that one fresh SHA, and run exactly the four previously identified paths:
+- `protocols/_ДИАГНОСТИКА_ПЕРЕСБОРКИ_16-12-2026.md`
+- `protocols/протокол_ВОПРОСЫ_СТОРОНЫ_27.md.fullness.txt`
+- `protocols/protokol_о_внесении_изменений_в_протоколы_29.md`
+- `protocols/ПРЕДЫДУЩИЕ/protokol_о_внесении_изменений_в_протоколы_29.md`
+
+Do not repeat full inventory, full tree comparison, INPUT 327 byte comparison, or unrelated requests.
+
+### 2. KKS architecture trace — mandatory, READ_ONLY
+
+Use non-client system sources only. Trace and evidence every link:
+1. ИЗД source set and prior КОНС recommendations → consolidated КОНС.
+2. Consolidated КОНС → KKS card generation, with exact generator/implementation and source path.
+3. KKS card → exact orchestrator protocol(s) launched and precise launch trigger.
+4. Input/output contract across card, generator and orchestrator.
+5. Routing: city court → city ККС; court above city level → higher-level ККС.
+6. Exact source paths and concrete evidence: line ranges, function names, config keys or safe excerpts. Separate observed facts from interpretation.
+
+Do not infer missing links. Mark unsupported links NOT VERIFIED and inaccessible components BLOCKED. Do not access, reproduce or publish client materials, case files, personal data, evidence, credentials or secrets. Do not modify the card, generator, protocols, code, INDEX or any source.
+
+### 3. New Bridge correction and read-back
+
+After sections 1–2 are evidenced, publish a genuinely new dated addendum and safe machine-readable evidence under the existing Bridge report tree. Include the corrected complete 13-part report and both evidence streams. Preserve prior accepted artifacts; do not overwrite or discard them.
+
+For every item classify PASS / PARTIAL / NOT VERIFIED / BLOCKED. Distinguish tool-observed facts, Hermes-attested facts and unresolved claims. Overall status remains NOT ACCEPTED / PARTIAL EXECUTION. Keep №109 BLOCKED unless its exact original source criteria are recovered. Keep ddg_search NOT VERIFIED; do not run it again.
+
+Fetch every new artifact back from Bridge main. Record new commit SHA, each blob SHA, exact URL, byte size and byte-for-byte read-back result. A local file or successful write response alone is not publication proof.
+
+Only after successful Bridge read-back, update the existing Obsidian operational note (do not create a duplicate). Record exact path, timestamp, SHA-256 and read-back result.
+
+### 4. Corrected 13-part report
+
+Submit one complete, non-duplicated 13-part report. Reconcile the contradictory statements in the latest TUI report. Mark each part and each material claim with evidence provenance and status. Do not claim completion where evidence is absent. Then stop for ChatGPT's independent audit; do not self-accept the task.
+
+### 5. Owner's arbitrary-file TUI discovery requirement
+
+For this continuation, the owner requires one independently chosen arbitrary real protocol or reusable-code file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. Hermes alone chooses; ChatGPT must not name, hint at or influence the choice. Deliver the complete file through EOF in TUI using the exact format:
+```text
+=== Протокол: <имя_файла> ===
+Ссылка GitHub: <exact GitHub URL only if that exact relative path exists at the pinned HEAD>
+<complete file contents>
+=== EOF ===
+```
+Use the direct TUI route:
+```bash
+# показать файл в TUI пользователя (минуя перехваченный stdout агента)
+cat "$FILE" > /dev/tty
+```
+Record byte count and local SHA-256. Do not substitute a report or diagnostic artifact. Do not repeat the already delivered code file; choose a different eligible file.
+
+## Hard boundaries
+
+READ_ONLY. No protocol/code/card/generator edits; no canonical protocol repository changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access or secrets exposure; do not execute `LP-ARCHIVE-SYNC-20261230-002`; do not move suspected duplicates. Do not repeat accepted inventory, 472-row comparison, INPUT 327 byte comparison or unrelated checks absent a concrete integrity defect.
+
+---
+
 # IMMEDIATE HERMES CONTINUATION — LP-DIAG-20261230-003 — 2026-12-31 04:18+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
