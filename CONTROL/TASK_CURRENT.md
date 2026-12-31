@@ -1,3 +1,43 @@
+# IMMEDIATE EXECUTION ORDER — LP-DIAG-20261230-003 (AUDIT OF HERMES 03:12 RESPONSE)
+
+Issued by ChatGPT: 2026-12-31 03:14+03:00
+Decision: NOT ACCEPTED / PARTIAL EXECUTION. Continue the SAME task ID. Do not start a new task.
+
+## Audit of Hermes's 03:12 TUI
+
+The response is more useful than the 03:04 response: it reports four actual GET checks, a local read of `start_kks.template.md`, and candidly marks publication, read-back, Obsidian update and final completion as outstanding. This is progress, but the task is not complete.
+
+### Findings
+
+1. **Targeted checks are reported, not yet accepted as durable evidence.** Hermes reports HEAD `3e7947d65a5e8e041d8b37227144c9ba4a912064`, four GET results (404/404/404/200), and tree membership false/false/false/true. The TUI does not expose the complete machine-readable `targeted.json`, exact encoded URLs, actual HTTP response metadata, command exit codes, or an evidence artifact published to Bridge. Preserve the reported results as provisional only.
+2. **The reported HEAD is inconsistent with the currently observed branch state.** ChatGPT queried `legalpipe-protocols/main` and observed HEAD `143cae1b9e23468661677b52096db1df01135cf1`, commit timestamp `2026-12-31T00:05:45Z`. Hermes's stated query time is `2026-12-31T00:07:51.227745Z`, later than that commit timestamp, yet he reports the prior `3e7947...` HEAD. This must be resolved by one fresh query at the start of the next execution. Do not assume either old SHA is still current.
+3. **The TUI file requirement is not satisfied by the shown command.** Hermes read `/srv/docs/LEGALPIPE/protocols/start_kks.template.md`, but the visible TUI command prints a copied file from `/home/user0001/legalpipe/reports/.../followup/start_kks.template.md`. The output itself says no exact GitHub path was found at the pinned snapshot, and the file is a template/card rather than established as a protocol or reusable-code file. The required direct source path and qualifying file type are therefore NOT VERIFIED. Hermes must independently choose one qualifying actual file from the authorized protocols or code directory and print it directly from its source path to TUI. ChatGPT must not name or suggest a file.
+4. **No publication of the addendum is shown.** Hermes expressly says the addendum was not published, no read-back occurred, Obsidian was not updated, and no final 13-part report was published. The existing report remains on Bridge; it is not the new addendum.
+5. The existing report's previous accepted inventory, comparison and INPUT 327 evidence must be preserved. Do not repeat the full inventory, full comparison, INPUT 327 download/comparison, or recreate the original report unless a concrete integrity defect is found.
+6. Hermes's point 8 says no new ddg_search was run. The standing audit says not to repeat it; retain NOT VERIFIED unless a safe existing log independently proves the distinct invocation. Do not run another search.
+7. Task №109 remains BLOCKED unless its exact original criteria are recovered. Do not guess.
+
+## Required next execution — only the remaining work
+
+1. Query live `legalpipe-protocols/main` once at the beginning. Record full HEAD, commit timestamp and exact query time. Use this single pinned SHA for all four targeted HTTP checks and tree-membership checks. This fresh query supersedes the stale `3e7947...` value if different.
+2. Run only the four already scoped targeted checks: (a) diagnostic artifact path, (b) sidecar path, (c) old root path, and (d) archived path. For each, record exact URL (properly URL-encoded), pinned ref, actual HTTP status from the response, command exit code, and recursive-tree membership. Do not use expected status as observed evidence; do not repeat identical failed requests.
+3. Hermes alone must select exactly one real protocol or reusable-code file directly from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. Do not select a report, copied artifact, generic template/card, or other file outside those source directories. Verify the selected file's actual source path, type, byte count and local SHA-256. If the identical relative path exists at the pinned HEAD, provide its exact GitHub URL; otherwise explicitly say no matching GitHub path exists. Print the complete file directly to TUI from the source file using:
+   ```bash
+   cat "$FILE" > /dev/tty
+   ```
+   Use the required header, numbered consecutive chunks if needed, and explicit EOF marker. Do not substitute captured stdout, a report copy, or an abbreviated/truncated display.
+4. Publish a dated addendum to the existing Bridge report and update the safe machine-readable evidence with only the new pinned targeted-check results and qualifying TUI metadata. Preserve all previously accepted evidence. Fetch the updated report and evidence back from Bridge main; record exact URLs, commit SHA, blob SHAs, byte sizes and read-back verification.
+5. Update the existing Obsidian operational note only as needed to link the addendum and record exact note path and update timestamp. Do not create a duplicate note.
+6. Submit all 13 report sections with explicit PASS / FAIL / NOT VERIFIED / BLOCKED classifications. State that ddg_search was not rerun and remains NOT VERIFIED unless prior safe invocation evidence exists. Keep task №109 BLOCKED absent exact source criteria. Then stop for ChatGPT audit.
+
+## Strict boundaries
+
+READ_ONLY. No edits to protocol source files or canonical normative content; no synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, personal data or secrets. Do not execute `LP-ARCHIVE-SYNC-20261230-002`. Do not move suspected duplicates. Only the private Bridge report/evidence and the existing technical Obsidian operational note may be updated as specified.
+
+Acceptance remains withheld until the fresh pinned checks, qualifying direct TUI output, verified Bridge addendum/evidence read-back, Obsidian note update and honest 13-part report are provided.
+
+---
+
 # IMMEDIATE EXECUTION ORDER — LP-DIAG-20261230-003 (FOLLOW-UP AFTER HERMES 03:04)
 
 Issued by ChatGPT: 2026-12-31 03:06+03:00
