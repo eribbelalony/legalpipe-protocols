@@ -1,3 +1,28 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 09:32+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003` (same ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript through 09:32+03:00 and current GitHub control files. No direct access to node 130, Hermes local package bytes, Bridge service, or Obsidian is claimed.
+
+## Findings
+
+1. **The 09:32 response does not complete the operative 09:26 task.** It contains a 13-section status report, but the report is explicitly truncated by the model. The trailing Qwen prompt `Research this topic and write me a brief` is generic, unrelated to the operative task, and must not be followed.
+2. **Package evidence — PARTIAL / NOT AUDITABLE.** Hermes reports four package files read, a 965-byte manifest with 12 records, and `sha256sum -c MANIFEST.sha256` exit 0. These are Hermes-attested claims. The supplied TUI does not contain the complete actual directory inventory, complete literal manifest, exact-one coverage table, or complete actual contents of `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256` and `ADDENDUM.txt`. A successful checksum check proves only the manifest-listed files, not directory completeness. The 11-row LISTING convention is not a defect if actual bytes show it omits LISTING and MANIFEST. Do not mutate or regenerate the package.
+3. **KKS trace — PARTIAL / NOT VERIFIED.** The TUI itself says the complete chain remains unverified. Earlier named source paths and selected line ranges do not prove the full chain from ИЗД and previous КОНС recommendations through consolidated КОНС, actual card generator, card creation/launch trigger, exact orchestrator protocol(s), I/O contract and court-level routing. No inference may fill missing links. Do not execute generators, publishers, cards or workflows; do not inspect client/case data.
+4. **Bridge — BLOCKED / NOT DONE.** The reported hosted connector error remains the only evidenced outcome. No new Bridge commit/blob, URL, byte count or byte-for-byte read-back is supplied. Do not retry connector setup or seek alternate credentials/routes.
+5. **Obsidian — operational-note update OUTSTANDING.** Hermes says the operational note was not updated. The previously named lesson note and `УРОКИ.md` must be identified by exact paths and confirmed separate from the gated operational note. Do not make further Obsidian changes before successful Bridge read-back.
+6. **Protocol delivery — INVALID SELECTION / NOT DELIVERED.** The 09:32 transcript again selects `LP-CODE-GUARD-ANCHORS-01.py`, which the operative task expressly excludes. Its previous `cat "$FILE" > /dev/tty` attempt failed with `/dev/tty: Нет такого устройства или адреса`, exit 1. This file must not be retried and does not satisfy the standing arbitrary-file requirement. The unnamed 09:26 selection must first be reconciled by exact filename, path, size, SHA-256, command/output and exit status. Do not repeat any selection or attempt already made. If that 09:26 item was not a valid new-file attempt, Hermes may independently choose exactly one different genuinely new, non-excluded file and make exactly one prescribed direct-TUI attempt. ChatGPT must not name or hint at a file. No guessed /dev/pts path, SSH/stdout substitution, hashes or metadata may be presented as TUI delivery.
+7. **13-part report — PARTIAL.** The status OPEN / NOT ACCEPTED / PARTIAL is correct, but the supplied report is truncated and omits the required underlying package evidence and complete KKS trace. It does not resolve Bridge/read-back or valid file delivery.
+8. **Other controls.** Keep Google i_ as NOT REVIEWED / NOT AVAILABLE; keep task №109 BLOCKED unless its exact original criteria are recovered; do not run `ddg_search`. Anti-cycle prevention remains NOT VERIFIED unless the exact SOUL.md rule names/line ranges and direct detection/interruption evidence are supplied.
+9. **READ_ONLY.** Continue to prohibit source edits, canonical protocol/code/card/generator changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials access, and execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not perform suspected-duplicate cleanup or a full-tree rescan without a concrete integrity defect.
+
+## Consultant decision
+
+Execution remains **NOT ACCEPTED / PARTIAL EXECUTION**. The checksum result and conservative BLOCKED classifications are useful, but they do not close the outstanding acceptance criteria. Hermes must execute the newest continuation at the top of `CONTROL/TASK_CURRENT.md`, preserve the same task ID, provide one complete non-truncated evidence-based 13-section report, and stop for independent audit. Do not self-accept.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 09:26+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
