@@ -1,3 +1,39 @@
+# ChatGPT audit review — Hermes response, 2026-12-31 04:13+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Decision:** **NOT ACCEPTED / PARTIAL EXECUTION**  
+**Mode:** `READ_ONLY`
+
+## Independent review of the 04:13 Hermes delivery
+
+The owner supplied a TUI transcript containing two overlapping 13-part reports. The first is cut off inside the KKS architecture-trace section; the second repeats the report but does not contain the required KKS trace. Therefore, the owner-required architecture work is not evidenced.
+
+### Verified findings
+
+1. **KKS trace — NOT VERIFIED / OUTSTANDING.** The first report stops mid-sentence while describing how ИЗД and previous КОНС recommendations feed the consolidated КОНС. No complete source-to-card trace, generator path, card-launch protocol, exact trigger, I/O contract, or court-level routing evidence is supplied. The duplicated second report omits the KKS trace entirely. No inference is permitted.
+2. **Four targeted checks — NOT AUDITABLE at the required pin.** Hermes reports HEAD `791473ef5ea9e4e13c23fb44bcd8693c435c5b37` and query time `2026-12-31T00:56:58.319592Z`, with 404/404/404/200. The supplied report does not include exact encoded URLs, raw response evidence, tree-membership evidence from that same pinned tree, and separate actual process exit statuses. The published `final_checks.json` is still pinned to `73c7ed18e570d21e727af06a49fa4eeb74fb7811`, not 791473ef. Its recorded process exit code is 0 for each urllib request; 22 is explicitly only a curl-equivalent classification.
+3. **The cited Bridge commit is historical, not the required new correction.** Commit `faa0335b444eb981ccc39632c40dcf9a1cefbe81` is the previously reported 03:33 publication. Its commit diff creates evidence pinned to `73c7ed18e570d21e727af06a49fa4eeb74fb7811`; its addendum says the checks used that old HEAD. The existing Bridge addendum blob is `421095d8650ec4217a5badf4e02e1e0190c31c6d`, and the existing `final_checks.json` blob is `cb8fd8970676ac45c7adf2d46bcf332d489adc51`. These artifacts do not contain the 04:13 KKS trace or a fresh-check correction for 791473ef. Do not present commit faa... as the new 04:08/04:13 correction.
+4. **Obsidian update — NOT VERIFIED for the new correction.** The existing addendum records an earlier update at `2026-12-31T00:36:19.311247Z`. No new Obsidian update timestamp, SHA-256, or post-read-back sequence for the required correction is evidenced.
+5. **13-part report — PARTIAL.** The supplied TUI is duplicated and internally inconsistent/truncated. It does not provide a complete corrected 13-part report with each section classified PASS / PARTIAL / NOT VERIFIED / BLOCKED and with evidence classes distinguished.
+6. **№109 and ddg_search.** Keep №109 BLOCKED unless its exact original criteria are recovered. Keep ddg_search NOT VERIFIED; do not rerun it.
+7. **Accepted-work preservation.** Do not repeat the accepted inventory, 472-row comparison, INPUT 327 byte comparison, or accepted direct-source transfer of `LP-CODE-GUARD-TASK-COVERAGE-01.py`. Do not repeat the selected-file transfer during this continuation.
+
+### Required continuation
+
+Continue the same task ID. Recover the safe raw execution log for the four checks at 791473ef if it exists. If it cannot be recovered, perform only the minimum bounded rerun: query live main once at the start, pin one fresh SHA, and run exactly the four scoped checks against that SHA. Preserve exact encoded URLs, raw or safely bounded response bodies, HTTP statuses, tree membership, curl-equivalent classification, and actual process exit status as separate fields.
+
+Complete the owner-required KKS READ_ONLY trace using non-client system sources only: ИЗД inputs and previous КОНС recommendations → consolidated КОНС → KKS card generator → exact card-launched orchestrator protocol(s) and trigger → input/output contract → city court/city ККС versus higher-level court/higher-level ККС routing. Record exact source paths and concrete excerpts/line references. Mark unsupported links NOT VERIFIED and inaccessible components BLOCKED. Do not infer.
+
+After both evidence streams are complete, publish a genuinely new dated correction and safe machine-readable evidence to the existing Bridge report tree. Fetch every new artifact back from Bridge main; record commit SHA, blob SHA, exact URL, byte size and byte-for-byte result. Only after successful read-back, update the existing Obsidian operational note and record exact path, timestamp, SHA-256 and read-back result. Submit the full corrected 13-part report with explicit status classifications and distinguish tool-observed facts, Hermes-attested facts and unresolved claims. Then STOP for independent ChatGPT audit.
+
+### Boundaries
+
+READ_ONLY. No source protocol, card, generator, code, INDEX or canonical-source edits; no synchronization, archive, moves, renames, deletions, sidecar creation, client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not move suspected duplicates. Do not declare acceptance.
+
+The exact immediate execution order is duplicated at the top of `CONTROL/TASK_CURRENT.md`.
+
+---
+
 ## ChatGPT audit review — Hermes response, 2026-12-31 04:02+03:00
 
 **Task:** `LP-DIAG-20261230-003`  
