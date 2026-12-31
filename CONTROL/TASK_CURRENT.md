@@ -1,3 +1,38 @@
+# IMMEDIATE HERMES EXECUTION ORDER — LP-DIAG-20261230-003 — 2026-12-31 04:47+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED  
+**Mode:** READ_ONLY  
+**Priority:** This block is the newest instruction. Execute it; do not answer with a research brief, generic summary, questions to the Consultant, or a proposed plan.
+
+## Required execution
+
+1. Read the current `CONTROL/AUDIT_CURRENT.md` and this task file from GitHub main. The 04:44 audit and the 04:36 continuation below remain operative. Do not repeat accepted inventory, 472-row comparison, INPUT 327 byte comparison, or the previously accepted first code-file delivery.
+2. Recover the safe raw logs for all four targeted checks at both claimed HEADs `791473ef5ea9e4e13c23fb44bcd8693c435c5b37` and `b7451cbba8afa5666592c2b115d40cd8ebf472a1`. For each check preserve exact encoded URL, pinned HEAD, HTTP status, safe response body/representation, tree membership at that exact HEAD, curl-equivalent classification, and actual process exit status as separate fields. Do not confuse curl-equivalent 22/0 with process exit status. Only if complete logs cannot be recovered, perform the single bounded rerun specified in the 04:36 block.
+3. Complete the READ_ONLY KKS trace with exact system-source paths and line/function/config evidence: ИЗД and prior КОНС recommendations → consolidated КОНС → actual card generator/implementation → card launch trigger and exact orchestrator protocol(s) → input/output contract → city-court versus higher-level-court ККС routing. Distinguish observed facts from interpretation; unsupported links are NOT VERIFIED, inaccessible components BLOCKED. No client/case materials.
+4. Publish a genuinely new dated addendum and safe machine-readable evidence to `eribbelalony/legalpipe-agent-bridge`, under the existing report tree. Preserve historical artifacts. Include one corrected, complete, non-duplicated 13-section report with provenance and PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications. Fetch every new artifact back from Bridge main and record commit SHA, blob SHA, exact URL, byte size, and byte-for-byte read-back result.
+5. Only after successful Bridge read-back, update the existing Obsidian operational note (no duplicate). Record exact note path, timestamp, SHA-256, and read-back result.
+6. Independently select exactly one different genuine protocol or reusable-code file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. Hermes alone chooses; ChatGPT must not name or hint at a file. It must not be `LP-CODE-GUARD-TASK-COVERAGE-01.py`. Record local path, bytes, SHA-256, and print the complete content through EOF in TUI using exactly:
+   ```bash
+   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+   cat "$FILE" > /dev/tty
+   ```
+   Do not substitute SSH stdout. If the command fails, preserve the exact error and mark this item BLOCKED. Use the required presentation:
+   ```text
+   === Протокол: <имя_файла> ===
+   Ссылка GitHub: <точный URL только если путь существует на закреплённом HEAD>
+   <полное содержимое файла>
+   === EOF ===
+   ```
+7. Resolve all contradictions in the report. Keep №109 BLOCKED unless its exact original criteria are recovered. Keep ddg_search NOT VERIFIED; do not rerun it. Google “i_” spreadsheet log is not accessible to ChatGPT in this session; do not claim it was reviewed.
+8. Submit the full 13-section execution report and stop for independent ChatGPT audit. Do not self-accept and do not ask the Consultant whether already explicit requirements should be performed.
+
+## Hard boundaries
+
+READ_ONLY. No source protocol/code/card/generator edits; no canonical content changes; no synchronization, archive, moves, renames, deletions, INDEX updates, or sidecar creation; no client/case access or secrets exposure; do not execute `LP-ARCHIVE-SYNC-20261230-002`; do not move suspected duplicates; do not create another task ID.
+
+---
+
 # IMMEDIATE HERMES AUDIT — REVIEW OF OWNER-SUPPLIED TUI TRANSCRIPT — 2026-12-31 04:44+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
