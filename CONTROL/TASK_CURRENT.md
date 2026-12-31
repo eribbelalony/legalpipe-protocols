@@ -1,3 +1,34 @@
+# CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI saved through 23:59:45+03:00 — 2027-01-01
+
+**Same task ID:** LP-DIAG-20261230-003  
+**Decision:** OPEN / NOT ACCEPTED / BLOCKED  
+**Mode:** READ_ONLY
+
+## Immediate instruction — WAIT; DO NOT RETRY
+
+1. Remain stopped in the current blocked Hermes execution context. The visible curl/Python GitHub calls were read-only repository lookups; they do not constitute task progress. Do not repeat the failed curl or duplicate repository lookups without a new evidence need.
+2. Do not rerun tty, test -t 1, or cat "$FILE" > /dev/tty. Do not use stdout, SSH, guessed device paths, artificial PTYs, logs, Exchange, or any other substitute delivery route.
+3. Wait until the owner/operator restores a genuine controlling TTY to this same Hermes execution context and explicitly confirms that restoration. Do not infer, probe repeatedly, or self-certify restoration.
+4. Only after that explicit confirmation, deliver exactly /mnt/exchange/sessions/2026-12-31T17-28-43.md. Use bounded consecutive non-overlapping chunks, verified inclusive line ranges, a progress ledger, no cursor advancement after truncation, and a final EOF marker. Do not repeat visibly delivered ranges and do not substitute the 17:53 or 23:59:45 saved session.
+5. Only after complete exact transcript delivery is visibly established may the remaining requirements of this same task ID resume, in their existing order and under all existing gates.
+6. The 09:26 arbitrary-file gate remains CLOSED. Do not choose, list for delivery, inspect for delivery, or deliver any arbitrary protocol/code file until the exact 09:26 selection is reconciled from saved evidence. ChatGPT must not name or hint at Hermes's eventual independent choice.
+7. Ignore the unrelated Qwen prompt “What changed in this repo recently?” It is not the active LegalPipe assignment and does not authorize a new task.
+8. Preserve strict READ_ONLY and every prior exclusion: no source edits, sync, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials, Bridge retry or alternate route, or execution of LP-ARCHIVE-SYNC-20261230-002. Do not run ddg_search. Google i_ remains NOT REVIEWED / NOT AVAILABLE; №109 remains BLOCKED absent its original criteria.
+9. Do not update operational Obsidian before successful authorized Bridge publication and byte-for-byte read-back.
+10. When resumed and all gates permit, provide one complete, evidence-based, non-duplicated 13-section report. Stop for independent ChatGPT audit; no self-acceptance.
+
+## Protocol-delivery standing requirement — DEFERRED
+
+The usual Hermes-chosen random protocol/code request is still deferred because the explicit 09:26 gate is CLOSED. Do not select or deliver a file and do not run cat "$FILE" > /dev/tty. Once the 09:26 gate is formally reconciled and cleared, and the genuine TTY is restored, Hermes alone chooses exactly one eligible new file and makes one prescribed direct-TUI delivery attempt. ChatGPT must not suggest a filename, path, or selection.
+
+## Independent-workstream boundary
+
+LP-DEV-ORCH-001 requires LegalPipe to continue genuinely independent work where separately authorized; a blocked task does not imply a project-wide stop. However, this instruction does not create an additional Hermes task, and the unrelated Qwen prompt is not authorization. Any independently authorized work must have its own task identity, explicit scope, and isolated resources, without bypassing this task's restrictions or using its blocked resources.
+
+**No new task ID for LP-DIAG-20261230-003. Acceptance remains withheld.**
+
+---
+
 # CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI through 23:34+03:00 — 2026-12-31
 
 **Same task ID:** `LP-DIAG-20261230-003`  
