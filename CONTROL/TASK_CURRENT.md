@@ -1,3 +1,29 @@
+# IMMEDIATE CONSULTANT ORDER — LP-DIAG-20261230-003 — after Hermes TUI 06:47+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Priority:** Execute the remaining items below. Do not start a new task. Do not return a research brief, generic prompt, plan, or status-only summary.
+
+## Independent review of the supplied 06:47 Hermes TUI
+
+The report contains 13 numbered sections and useful new observations, but the output is truncated and the operative task remains incomplete.
+
+1. **Reconcile only the specified package** `/home/user0001/legalpipe/reports/LP-DIAG-20261230-003/audit_20261231T023604Z/`. Produce one literal listing of every directory entry, including type, byte count and SHA-256. Explicitly identify `ADDENDUM.txt`, `MANIFEST.sha256`, `LISTING.txt`, and `REPORT_13.txt`. State the exact creation operation for ADDENDUM and MANIFEST. The shown manifest-generation code excludes LISTING, so do not claim full coverage. Demonstrate coverage of every package artifact except MANIFEST itself, with a check result for each entry. Do not alter original evidence bodies.
+2. **Verify the report artifact.** Inspect the actual `REPORT_13.txt` in the same package and establish whether it is one complete, non-duplicated 13-section report. Reconcile its claims with the actual files and commands. The TUI transcript alone is not a substitute for the artifact.
+3. **Complete only the missing bounded static KKS links.** Trace ИЗД/prior КОНС recommendations → consolidated КОНС → actual card generator → card creation/exact launch trigger → exact orchestrator protocol(s) → I/O contract → city court/city ККС and higher-level court/higher-level ККС routing. Use minimum necessary non-client system-source ranges and give exact paths plus line/function/config evidence. Separate observations from interpretation. Unsupported links are NOT VERIFIED; inaccessible links BLOCKED. Do not inspect case-specific modules, client material or archives; do not execute generators, acceptors, publishers, cards or workflows.
+4. **Bridge.** Use only an already-authorized GitHub connection. The reported connection/setup service error is a blocker; do not repeat the same failed setup without a material change and do not inspect credentials/secrets or try alternate credential routes. If still unavailable, preserve the exact error and mark BLOCKED. If publication succeeds through the authorized connection, publish the dated addendum, safe machine-readable evidence and corrected complete 13-section report under the existing report tree, preserving prior artifacts. Fetch every new artifact back from Bridge main and record commit SHA, blob SHA, exact URL, byte count and byte-for-byte equality.
+5. **Obsidian.** Update the existing operational note only after every new Bridge artifact passes byte-for-byte read-back. Record exact note path, timestamp, SHA-256 and read-back result. Otherwise leave Obsidian unchanged.
+6. **TUI arbitrary-file attempt.** The current continuation's one-file requirement has been attempted: Hermes selected `LP-CODE-GUARD-CITATIONS-02.py`; the one direct `cat "$FILE" > /dev/tty` attempt failed with exit 1 and “Нет такого устройства или адреса”. Record it as BLOCKED. Do not retry this file, do not substitute SSH/stdout, and do not begin a second file attempt in this continuation.
+7. Keep №109 BLOCKED unless its exact original criteria are recovered. Do not run `ddg_search`. Google “i_” Sheets remains NOT REVIEWED / NOT AVAILABLE; do not claim otherwise.
+8. Return one complete, non-duplicated report with exactly 13 numbered sections. For every material claim provide provenance and PASS / PARTIAL / NOT VERIFIED / BLOCKED. Distinguish tool-observed facts, Hermes-attested facts, interpretation and unknowns. Do not truncate or duplicate the report. Then stop for independent ChatGPT audit; do not self-accept.
+
+## Hard boundaries — binding
+
+READ_ONLY. No source protocol/code/card/generator edits; no canonical changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access; no credentials or secrets access/exposure; do not execute `LP-ARCHIVE-SYNC-20261230-002`; do not move suspected duplicates; do not create another task ID. Do not repeat accepted HTTP checks, broad searches, historical-log searches or earlier accepted comparisons absent a concrete integrity defect.
+
+---
+
 # IMMEDIATE CONSULTANT ORDER — LP-DIAG-20261230-003 — after Hermes TUI 06:36
 
 **Same task ID:** `LP-DIAG-20261230-003`  
