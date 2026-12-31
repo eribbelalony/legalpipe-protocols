@@ -4,6 +4,43 @@
 **Decision:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
 **Mode:** READ_ONLY
 
+Execute this newest continuation together with all compatible outstanding requirements below. Do not create a new ID. Do not return a recap, research brief, generic prompt or status-only report. Ignore the unrelated Qwen prompt “What changed in this repo recently?”.
+
+## Independent audit of the 17:04 execution
+
+1. **GitHub comparison — correction accepted; full evidence outstanding.** Hermes correctly withdrew the invalid claim that 9 local files matched GitHub. The completed test verified downloaded GitHub bytes against GitHub tree blob IDs; it did not read/compare the local file bytes. Do not repeat completed network requests without a concrete integrity gap. Provide all 9 common paths with local SHA-256 and Git blob SHA only where those values are actually established, and all 443 LOCAL_ONLY and 20 GITHUB_ONLY paths. If local SHA-256 values come only from the saved inventory, label them as inventory-derived, not freshly read from node 130. Do not label any path MATCH unless the two sides were actually compared using comparable content digests.
+2. **Count reconciliation.** Explain 452 local files, 9 common paths and 443 LOCAL_ONLY. Explain the 42 GitHub tree entries by type, distinguishing blobs from directories; provide the 20 GITHUB_ONLY paths. Do not conflate tree-entry totals with file totals.
+3. **Package — PARTIAL.** Still provide every immediate entry with type/size, SHA-256 for each regular file, complete actual contents of `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, `ADDENDUM.txt`, the complete literal manifest and an item-by-item exact-one coverage table. Explain LISTING omissions from its actual bytes. Do not modify or regenerate package files.
+4. **KKS — PARTIAL / NOT VERIFIED.** Complete the bounded source-excerpt chain: ИЗД and previous КОНС recommendations → consolidated КОНС → actual card generator → creation/launch trigger → exact orchestrator protocol(s) → I/O contract → routing by court level. For every edge provide exact source path, line range, symbol/configuration and concise excerpt. Separate observed facts, inference and unknowns. No client data and no code/workflow execution.
+5. **Session context — PARTIAL.** Only lines 1–895 of `/mnt/exchange/session.md` were evidenced. Read the file fully, or report the exact error and actual range read.
+6. **09:26 record — NOT VERIFIED.** Establish exact filename, path, byte size, SHA-256, command/output/exit status and same-pinned-tree membership from saved session evidence. Do not guess.
+7. **Anti-cycle — PARTIAL.** State previous unjustified repetitions accurately. Inspect SOUL.md sufficiently to support any rule claims; cite exact rule names and line ranges only if actually read. Otherwise mark prevention NOT VERIFIED.
+8. **Bridge / Obsidian — BLOCKED / OUTSTANDING.** Preserve the exact existing hosted service error. Do not retry connector setup or seek alternate routes/credentials. Do not update the operational Obsidian note before successful authorized Bridge publication and byte-for-byte read-back. Identify the already-touched lesson note and `УРОКИ.md` paths if known; do not edit them again.
+9. **Arbitrary-file TUI delivery — GATED.** `LP-CODE-00-README.md` is already selected and must not be repeated. Do not select or attempt a new file until exact saved-session evidence establishes whether the 09:26 selection was a valid new-file attempt. Preserve all historical exclusions. If the gate is resolved and a new choice is authorized by the prior standing requirement, Hermes alone chooses; ChatGPT must not name or hint at a file. Use the prescribed `cat "$FILE" > /dev/tty` exactly once; if it fails, report exact error and BLOCKED without retry or substitution.
+10. **Report integrity.** Submit one complete, non-duplicated, non-truncated 13-section report. If output limits require multiple consecutive parts, number them and explicitly identify the final part. Do not claim completion until all parts are delivered.
+
+## Required execution
+
+A. Complete package evidence READ_ONLY as specified above.  
+B. Complete deterministic pinned-tree path/type/status evidence without repeating completed network requests; use comparable hashes only and label inventory-derived data honestly.  
+C. Complete the READ_ONLY KKS architecture trace from non-client system sources.  
+D. Resolve the 09:26 record from actual saved evidence.  
+E. Read `/mnt/exchange/session.md` fully or report exact read limits/errors; inspect SOUL.md only as needed for evidence-based anti-cycle conclusions.  
+F. Preserve Bridge and Obsidian gates.  
+G. Return the corrected 13-section report with provenance. Keep Google i_ NOT REVIEWED / NOT AVAILABLE, №109 BLOCKED absent its original criteria, and do not run `ddg_search`.
+
+## Strict boundaries
+
+READ_ONLY is absolute. No protocol/code/card/generator edits; no synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not retry Bridge setup. Do not perform arbitrary-file TUI delivery until the 09:26 gate is resolved. Stop for independent ChatGPT audit; no self-acceptance.
+
+---
+
+# IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 17:04+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Decision:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY
+
 Execute this newest continuation together with all compatible outstanding requirements in the task blocks below. Do not create a new ID. Do not return a recap, research brief, generic prompt or status-only report. Ignore the unrelated Qwen prompt “What changed in this repo recently?”.
 
 ## Audit of the 17:04 TUI
