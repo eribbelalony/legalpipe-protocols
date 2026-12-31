@@ -1,3 +1,48 @@
+# OWNER OVERRIDE — CONTINUE DEVELOPMENT WITHOUT ROUTINE CONFIRMATIONS — 2027-01-01
+
+**Authority:** explicit owner instruction in the current ChatGPT conversation.  
+**Task identity:** continue `LP-DIAG-20261230-003`; do not create a new task.  
+**Execution status:** RESUME NOW / OPEN / NOT ACCEPTED. Existing diagnostic mode remains READ_ONLY except for the one derived Obsidian family note update expressly authorized below.
+
+**Priority and supersession:** This block supersedes every older instruction in this file that orders Hermes to stop the entire task, wait for an owner/operator confirmation of TTY restoration, defer all work until transcript delivery, or defer the standing arbitrary-file request solely because the TTY gate is closed. Do not delete the historical blocks; do not follow their conflicting WAIT instructions.
+
+## Immediate execution order
+
+1. Resume the remaining work of the SAME task now. Do not ask the owner to confirm that work may resume, to approve a routine low-risk technical choice, or to repeat an already granted authorization. The owner has expressly directed that authorized development must not stop for such confirmations.
+2. Keep the existing READ_ONLY boundaries for `LP-DIAG-20261230-003`: no edits to local source protocols, no local protocol synchronization, no archive/move/rename/delete, no INDEX changes on node 130, no sidecar creation, no execution of `LP-ARCHIVE-SYNC-20261230-002`, and no access to client/case materials, personal data, credentials or secrets. Do not move suspected duplicates. Any such later operation requires its own separately scoped instruction after ChatGPT reviews the inventory.
+3. **TTY is not a task-wide gate.** Check the actual current execution context once using `tty` and `test -t 1`. Do not repeat the same check or delivery command without new evidence. If a genuine controlling TTY is available, deliver exactly `/mnt/exchange/sessions/2026-12-31T17-28-43.md` in consecutive bounded non-overlapping chunks, verified inclusive line ranges, a progress ledger, and final EOF. If a genuine controlling TTY is not available, mark only this direct-TUI delivery step BLOCKED/NOT VERIFIED; do not fake or claim delivery, do not use a fabricated PTY, and continue all independent diagnostics immediately. Any later step that truly depends on unavailable transcript content must be isolated and reported as a specific blocker; it does not stop unrelated work.
+4. Complete the outstanding READ_ONLY inventory and comparison requirements using the existing complete raw inventory if valid; otherwise perform one bounded scan. Use one freshly pinned GitHub HEAD for the comparison. Preserve full path/hash evidence, INPUT 327 byte-level proof, diagnostic artifact metadata, sidecar checks, anti-loop review and truthful tool-availability statements. Do not repeat identical failures or searches.
+5. Bridge reporting: publish the evidence report and fetch it back when the already-authorized Bridge route is available. The previously observed 404 is a known blocker; do not blindly repeat the same failed request. If publication remains unavailable, preserve the complete local report and evidence, record exact failure and continue all other independent requirements. Never claim publication/read-back without proof.
+6. Update the derived Obsidian family note for `LP-DEV-ORCH-001` to revision 02, using the canonical GitHub URL below, date, purpose, key norms DEV-46…DEV-51 and the latest change-log entry. This specific corporate metadata-note update is expressly authorized under LP-PROT-CHG-001 [CHG-64]. Record exact note path and update timestamp. Do not alter any local protocol file as part of this instruction.
+7. **Required arbitrary-file discovery and delivery — active again.** Independently choose exactly ONE actual protocol or reusable-code file from the owner's node-130 tree `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/`. The choice is yours alone. ChatGPT must not nominate, hint at, or recommend a filename or content. When a genuine controlling TTY is available, print the complete file in TUI in consecutive numbered chunks through EOF, using this exact direct-output command:
+   
+   ```bash
+   # show the file in the user's TUI, bypassing intercepted agent stdout
+   cat "$FILE" > /dev/tty
+   ```
+   
+   Present the result as:
+   
+   ```text
+   === Протокол: <имя_файла> ===
+   Ссылка GitHub: <точный URL только если этот же путь существует в GitHub>
+   
+   <полное содержимое файла в Markdown>
+   ```
+   
+   If TTY is unavailable, do not retry in a loop and do not claim delivery; record this one output step as BLOCKED and continue the task.
+8. **Filesystem hygiene inventory — required because a protocol revision was just published.** Produce a READ_ONLY recursive listing of `192.168.1.130/LEGALPIPE/protocols/`, including nested directories, `ПРЕДЫДУЩИЕ/` and `code/`. Include relative paths, types, and file metadata sufficient to identify same-family revisions and sidecars. Mark suspected duplicates/obsolete root copies for ChatGPT review. Do not move, rename, delete, archive, sync or edit anything. ChatGPT will review the list and issue a separate operation task if a move is justified.
+9. Preserve the 13-section execution report format already requested. Every section must be marked PASS / FAIL / NOT VERIFIED / BLOCKED with evidence; include exact commands, outputs, hashes, TTY status, Bridge evidence, Obsidian path/time, inventory and E2E checks. Do not turn summaries, plans or acknowledgements into execution evidence.
+10. Stop only after submitting the complete, non-truncated 13-section report and the available evidence for independent ChatGPT audit. Do not self-accept. Do not wait for another owner confirmation before carrying out steps already authorized here.
+
+## Canonical orchestrator revision
+
+LP-DEV-ORCH-001 revision 02: https://github.com/eribbelalony/legalpipe-protocols/blob/main/protocols/protocol_legalpipe_development_orchestrator_02.md
+
+This owner override removes only the prior task-wide TTY/confirmation stop. It does not waive legal, privacy, security, production or other explicit hard boundaries.
+
+---
+
 # IMMEDIATE CONSULTANT DIRECTIVE — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 00:04+03:00 — 2027-01-01
 
 **Same task ID:** `LP-DIAG-20261230-003`  
