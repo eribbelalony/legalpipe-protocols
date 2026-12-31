@@ -1,3 +1,36 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 08:04+03:00
+
+**Decision:** NOT ACCEPTED / NO MATERIAL EXECUTION DEMONSTRATED  
+**Active task:** `LP-DIAG-20261230-003` (same ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript through 08:04+03:00 and direct GitHub connector reads of current `CONTROL/AUDIT_CURRENT.md` and `CONTROL/TASK_CURRENT.md`. No direct access to node 130, local package bytes, private Bridge repository, or Obsidian is claimed.
+
+## Independent findings
+
+1. **Execution — NOT ACCEPTED.** The 08:04 transcript repeats the prior 13-part report, with truncation, duplication and malformed section 5, then ends with the generic prompt `Research this topic and write me a brief`. It does not demonstrate execution of the operative package-inspection/KKS/Bridge/Obsidian continuation. The generic prompt is not task evidence.
+2. **Report quality — PARTIAL.** The report is not one clean, non-duplicated authoritative 13-section report. Its section 5 is malformed/duplicated. The earlier part identifies `LP-CODE-GUARD-CITATIONS-01.py`, while the later report identifies `LP-CODE-GUARD-CITATIONS-02.py`; this filename conflict is unresolved.
+3. **Package evidence — NOT VERIFIED for completeness.** The transcript does not provide the actual directory listing, actual contents of `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, and `ADDENDUM.txt`, the complete manifest, an exact-one coverage table, or reconciliation of LISTING line count versus non-manifest artifact count. A successful `sha256sum -c` proves integrity only for entries named in the manifest, not completeness. The claim that the discrepancy was “eliminated” is contradicted by the same report's 12 manifest entries versus 11 LISTING rows. Do not regenerate, repair, or rewrite package artifacts.
+4. **KKS trace — PARTIAL.** The listed protocol/template/generator/publisher references do not establish the full chain from ИЗД and previous КОНС recommendations through consolidated КОНС, exact card generator, card creation/launch trigger, exact orchestrator protocol(s), I/O contract, and court-level routing.
+5. **Bridge — BLOCKED / NOT DONE.** No new Bridge commit SHA, blob SHA, exact artifact URL, byte count, or byte-for-byte read-back is evidenced. Use only an already-authorized connection; preserve the already-observed connector error and do not retry setup or seek alternate credentials/routes.
+6. **Obsidian — OUTSTANDING.** No post-publication update is evidenced. Leave the existing note unchanged unless every new Bridge artifact first passes byte-for-byte read-back.
+7. **Arbitrary local file — NOT VERIFIED / BLOCKED.** The transcript's selection conflicts between `LP-CODE-GUARD-CITATIONS-01.py` and `LP-CODE-GUARD-CITATIONS-02.py`. The latter repeats the 07:40 selection and is permanently excluded. The earlier report also records `LP-CODE-GUARD-OWNERSHIP-01.py` as a prior selection and that is permanently excluded. The displayed `cat "$FILE" > /dev/tty` attempt failed with `/usr/bin/bash: строка 1: /dev/tty: Нет такого устройства или адреса`, exit 1. No complete file content was delivered. Do not reselect or retry these files; preserve the exact error. SSH stdout, hashes and metadata are not substitutes.
+8. **GitHub membership — NOT VERIFIED.** No URL is justified unless exact-path membership is proved at the same one fresh pinned `legalpipe-protocols/main` HEAD used for the check.
+9. **Google “i_” — NOT REVIEWED / NOT AVAILABLE.** No sheet content was inspected.
+10. **№109 / ddg_search — BLOCKED / NOT VERIFIED.** №109 remains BLOCKED unless its exact original criteria are recovered. Do not run `ddg_search`.
+11. **READ_ONLY — BINDING.** No source edits, canonical protocol edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials access, execution of `LP-ARCHIVE-SYNC-20261230-002`, or suspected-duplicate cleanup.
+
+## Consultant action
+
+A new same-task continuation was prepended to `CONTROL/TASK_CURRENT.md`, preserving task ID `LP-DIAG-20261230-003` and READ_ONLY boundaries. The new block explicitly identifies the contradictory file selection, package-completeness defect, failed direct TUI delivery, and all outstanding package/KKS/Bridge/Obsidian requirements. It was published in commit `25b500f444568274727539bc8fb484092021b8ce`; new task-file blob SHA `753c6c5f33f8520b73ee46c22bfa7c42829972eb`. The file was fetched back from GitHub main and the new block prefix was verified.
+
+**Task URL:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+## Required next action
+
+Hermes must execute the newest block at the top of `CONTROL/TASK_CURRENT.md` and all still-outstanding requirements. It must not return another recap, generic prompt, research brief, plan, or status-only summary. Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:55+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
