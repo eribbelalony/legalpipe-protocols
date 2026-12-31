@@ -1,3 +1,37 @@
+# OWNER OVERRIDE — DROPBOX EXCHANGE IS THE IMMEDIATE PRIORITY — 2027-01-01
+
+**Authority:** The owner's latest explicit instruction in the current ChatGPT conversation, after reviewing Hermes's TUI through 02:42:57+03:00.
+**Task ID:** `LP-DROPBOX-MCP-20270101-001`
+**Status:** OPEN / EXECUTE NOW / NOT ACCEPTED.
+**Priority:** Complete the Dropbox MCP connection and prove the `/Exchange` round-trip before advancing to further LegalPipe pipeline/development work. Do not silently close, replace, or merge the separate `LP-DIAG-20261230-003` task; preserve its identity and evidence independently.
+
+## Owner's new desktop context
+
+The owner has logged into Dropbox on the desktop of node 131 and enabled access for external applications. Hermes must use the already available desktop/browser session and its supported screen interaction to inspect the current account/session and complete the authorized Dropbox flow. This is new useful context, not proof that Hermes MCP is authenticated and not blanket approval for account-wide permissions.
+
+- Use the existing visible desktop/browser session on node 131. Navigate to the appropriate Dropbox authorization/consent page when the fresh Hermes CLI flow provides its authorization URL.
+- If the page is ready for an owner-only approval click, leave the browser on that exact page and tell the owner what the page requests. The owner can click it directly.
+- Do not repeat the broken VNC connection route or use the unrelated password `0`.
+- Do not treat the desktop's general “external applications” setting as approval for Full Dropbox or any materially broader scope. The existing permission gate remains binding.
+
+## Required execution now
+
+1. Continue the existing task ID. Do not ask the owner for another general authorization to perform the already-authorized one-time controlled attempt.
+2. On node 131, inspect the installed Hermes version, active profile/`HERMES_HOME`, Dropbox MCP entry, relevant Skills/MCP discovery, and the installed-version `hermes mcp` / `hermes mcp login` help. Do not print secrets and do not duplicate an existing server entry.
+3. Start exactly one fresh supported interactive OAuth flow against the official endpoint `https://mcp.dropbox.com/mcp`: login to the existing entry, or add it once only if absent. Do not reuse the previous callback code/state. Keep the new CLI process open.
+4. Use the already logged-in Dropbox browser session for the fresh authorization. Approve only the exact previously displayed scope set already covered by the existing task authorization. If a Full Dropbox, account-wide, materially broader, or different scope is requested, stop at that exact permission page; report the app access type and exact scopes and let the owner decide. Do not click through that gate.
+5. If the CLI shows its documented remote-host “paste redirect URL here” prompt, the owner may paste the fresh final redirect URL directly into that live prompt. Never send a callback URL, code, state, token, cookie, App Secret, or other credential to ChatGPT or an ordinary Hermes chat. If the prompt is absent, use only a documented remote-host alternative supported by the installed version and verified SSH configuration; do not guess ports or credentials.
+6. Verify real CLI exit status, `hermes mcp status`, discovered tool names, and masked `WhoAmI`. Enable only the necessary identity, /Exchange folder listing/metadata/content read, upload/create, and download/read-back tools. Exclude sharing, file requests, broad account-wide search, deletion, restore, and unrelated tools.
+7. Verify only the existing `/Exchange` folder and its direct children. Create exactly one uniquely named harmless test text file, read it back through Hermes MCP, and verify byte size and SHA-256. Provide the file ID and UTC timestamp. ChatGPT will independently check visibility/read-back through its existing Dropbox connection if exposed.
+8. Only after the test round-trip succeeds, Hermes independently selects exactly one real protocol or reusable-code file from the authorized node-130 tree and transfers an unchanged copy through Dropbox `/Exchange`. ChatGPT must not nominate, hint at, or recommend a filename.
+9. Preserve the successful TUI delivery experience as a separate one-file intake, not as the Dropbox exchange channel. For any GitHub link attached to a locally delivered file, first verify that the exact file bytes match that GitHub object; if no exact match exists, state that fact and omit the misleading link. Record local path, size, SHA-256, Git blob result, and whether the file is current or suspected stale. Do not edit, move, archive, rename, delete, or synchronize node-130 files.
+10. Submit the complete 13-item evidence report required by `CONTROL/TASK_DROPBOX_MCP_20270101.md`, with PASS / FAIL / NOT VERIFIED / BLOCKED for each item and literal sanitized outputs. Do not self-accept.
+11. If this one controlled OAuth route fails, record its sanitized error, stop repeating it, and identify only a genuinely different documented route or the exact remaining permission gate. Do not emit repeated status-only summaries.
+
+**Completion gate:** No further LegalPipe pipeline/development work is to be advanced under this owner priority until authenticated Dropbox access and a successful `/Exchange` test-file round-trip are independently verified. The one-file TUI request remains separate and does not satisfy this gate.
+
+---
+
 # OWNER SUPPLEMENT — PER-RESPONSE HERMES ONE-FILE INTAKE — 2027-01-01
 
 **Authority:** latest explicit owner instruction in the current ChatGPT conversation.
