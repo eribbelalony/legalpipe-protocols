@@ -1,3 +1,31 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 06:47+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Task:** `LP-DIAG-20261230-003` (same task; no new ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript plus direct GitHub Connector read-back of the current control files. This audit does not claim direct access to Hermes node 130, the local report directory, Google Sheets, or Obsidian.
+
+## Findings
+
+1. **Execution/report — PARTIAL.** Hermes supplied all 13 numbered sections and useful new observations. The TUI itself reports output truncation after the report. It is not a completion record for the entire operative order.
+2. **Package reconciliation — PARTIAL / NOT VERIFIED.** Hermes attests that `ADDENDUM.txt`, `MANIFEST.sha256`, and `LISTING.txt` exist. The shown LISTING generation explicitly excludes `MANIFEST.sha256` and lists 11 other files. The shown manifest-generation code then explicitly excludes both `MANIFEST.sha256` and `LISTING.txt`, so LISTING is not covered. The reported `sha256sum -c` success therefore verifies only the 11 manifest entries, not every package artifact except the manifest. The TUI does not supply the required literal listing of every directory entry with type, bytes, and SHA-256, nor the exact creation operation for ADDENDUM. The manifest defect remains open.
+3. **KKS trace — PARTIAL.** The new observations about `tools/gen_kons.py` and `tools/publish_generation.py` are bounded and potentially useful, but they do not prove the full chain from ИЗД/prior КОНС recommendations through consolidated КОНС, actual card generator, card creation and exact launch trigger, exact orchestrator protocol(s), I/O contract, and court-level routing. No runtime/E2E execution is evidenced; do not execute components to fill this gap.
+4. **Bridge publication/read-back — BLOCKED / NOT DONE.** Hermes reports the authorized connection/setup failed with a service error. No new Bridge commit, blob SHA, exact artifact URL, byte count, or byte-for-byte read-back is evidenced. Do not repeat the same failed setup without a material change or try alternate credential routes.
+5. **Obsidian — correctly withheld.** No update is evidenced. Keep the existing note unchanged unless every new Bridge artifact first passes byte-for-byte read-back.
+6. **Arbitrary local protocol/code TUI delivery — selection PASS; delivery BLOCKED.** Hermes independently selected `LP-CODE-GUARD-CITATIONS-02.py`, reported its local size/hash, and attempted the required direct `cat "$FILE" > /dev/tty` once. The command failed with `bash: строка 1: /dev/tty: Нет такого устройства или адреса`, exit 1. No file content was delivered. Do not retry this file or substitute SSH/captured stdout, hashes, or fabricated EOF. This fulfills the one-file selection/attempt in the current continuation; do not start a second file attempt before this audit cycle is closed.
+7. **Google “i_” Sheets — NOT REVIEWED / NOT AVAILABLE.** No sheet content is present in the evidence. Existing control records state Google Drive/Sheets is DISABLED_BY_ADMIN / NOT_AVAILABLE. Do not claim inspection or substitute another source.
+8. **№109 / ddg_search — unresolved.** Keep №109 BLOCKED unless its exact original criteria are recovered. Do not run `ddg_search`.
+9. **Unbounded/redundant work — PARTIAL improvement.** Hermes states that it did not repeat the earlier HTTP checks and limited the KKS follow-up to a missing link. The package script nevertheless introduced a new manifest-coverage defect. Do not repeat accepted checks or broaden searches.
+10. **READ_ONLY — binding.** No source protocol/code/card/generator edits; no canonical changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access; no credentials or secrets access/exposure; do not execute `LP-ARCHIVE-SYNC-20261230-002`; do not move suspected duplicates.
+
+## ChatGPT control action
+
+A same-task continuation is prepended to `CONTROL/TASK_CURRENT.md`. It requires only the outstanding bounded evidence and trace work, preserves the existing Bridge/Obsidian gates, records the failed one-time TUI attempt without retry, and requires one complete evidence-grounded 13-section report followed by a stop for independent audit.
+
+Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 06:36
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
