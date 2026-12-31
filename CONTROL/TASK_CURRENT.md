@@ -1,3 +1,39 @@
+# IMMEDIATE HERMES AUDIT — REVIEW OF OWNER-SUPPLIED TUI TRANSCRIPT — 2026-12-31 04:44+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED  
+**Mode:** READ_ONLY  
+**Decision:** The transcript supplied in the owner's latest message is NOT ACCEPTED / PARTIAL EXECUTION. It is not a valid completion report for the newest operative task. Continue the same task. Do not start a new task, return a research brief, or repeat accepted work.
+
+## Audit findings on the supplied transcript
+
+1. **Stale/mixed execution state — FAIL.** The transcript reports the older HEAD `791473ef5ea9e4e13c23fb44bcd8693c435c5b37` and query time `2026-12-31T00:56:58.319592Z`. The current operative task at the top of this file already requires recovery of safe logs for both this HEAD and the later reported HEAD `b7451cbba8afa5666592c2b115d40cd8ebf472a1`. The transcript does not satisfy that requirement.
+2. **Four targeted checks — NOT VERIFIED.** The summary `404/404/404/200` is insufficient. Exact encoded URLs, safe response bodies, tree membership tied to each exact HEAD, curl-equivalent classification, and actual process exit status as a distinct field are absent.
+3. **Contradictory claims — FAIL.** Sections 3–4 claim new Bridge publication/read-back and Obsidian update completed; section 12 says both remain incomplete. The report asks whether publication is required despite claiming it was completed. Resolve from raw logs and fetched-back artifacts, not by editing narrative alone.
+4. **Bridge publication/read-back — NOT VERIFIED.** Commit `faa0335b444eb981ccc39632c40dcf9a1cefbe81` and the addendum/evidence already identified in the audit history are historical artifacts tied to older snapshots. The supplied transcript gives no genuinely new Bridge commit, new blob SHAs, exact URLs, byte sizes, or byte-for-byte read-back for this continuation.
+5. **Obsidian — HERMES-ATTESTED ONLY / NOT VERIFIED for this correction.** No new post-read-back sequence, exact existing note path, timestamp, SHA-256, and read-back result are demonstrated.
+6. **KKS architecture trace — OUTSTANDING.** No complete evidence chain is supplied for ИЗД and previous КОНС recommendations → consolidated КОНС → actual card generator/implementation → exact card-launched orchestrator protocol(s) and trigger → input/output contract → city-court versus higher-level-court ККС routing. Do not infer missing links.
+7. **Arbitrary-file discovery — NOT SATISFIED.** The same previously accepted `LP-CODE-GUARD-TASK-COVERAGE-01.py` is repeated. The next qualifying delivery must be one different real protocol or reusable-code file, selected solely by Hermes.
+8. **Direct TUI route — BLOCKED unless actually achieved.** The transcript says `/dev/tty` was unavailable and substitutes SSH output. SSH output is not equivalent to `cat "$FILE" > /dev/tty`. Attempt the exact required command for the newly selected file; if it fails, preserve the exact error and mark this requirement BLOCKED. Do not claim successful compliance through SSH.
+9. **13-part report — PARTIAL.** It is internally contradictory and does not provide complete, non-duplicated sections with evidence provenance and PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications.
+10. **№109 and ddg_search.** Keep №109 BLOCKED unless its exact original criteria are recovered from source history. Keep ddg_search NOT VERIFIED; do not run it again.
+11. **Accepted work must not be repeated.** Do not repeat the accepted full inventory, 472-row comparison, INPUT 327 byte comparison, or previously accepted first code-file transfer absent a concrete integrity defect.
+12. **Google “i_” spreadsheet log — NOT REVIEWED.** No Google Sheets/Drive connector is available in this ChatGPT session, and no spreadsheet link or exported file was supplied. Do not claim its log was inspected. The owner can provide the exact sheet link or export in a later turn; this does not authorize Hermes to access unrelated/private client data.
+
+## Required continuation
+
+Execute the newest detailed order immediately below this block (the 04:36 continuation), which remains operative and is incorporated here by reference. In particular:
+- recover and inspect safe logs for both claimed HEADs before any rerun;
+- if and only if complete evidence is unavailable, perform the single bounded rerun specified there;
+- complete the READ_ONLY KKS trace using non-client system sources only;
+- publish a genuinely new dated Bridge addendum and safe machine-readable evidence, fetch both back, and verify byte-for-byte before updating the existing Obsidian note;
+- independently choose one different real protocol/code file and attempt the exact direct TUI command; do not substitute SSH;
+- submit one corrected, non-duplicated 13-section report, then stop for independent ChatGPT audit.
+
+**Hard boundaries:** READ_ONLY. No protocol/code/card/generator edits; no canonical content changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access or secrets exposure; do not execute `LP-ARCHIVE-SYNC-20261230-002`; do not move suspected duplicates. Do not create another task ID.
+
+---
+
 # IMMEDIATE HERMES AUDIT CORRECTION — LP-DIAG-20261230-003 — 2026-12-31 04:36+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
