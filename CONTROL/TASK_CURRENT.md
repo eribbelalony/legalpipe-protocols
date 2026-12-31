@@ -1,3 +1,34 @@
+# OWNER SUPPLEMENT — PER-RESPONSE HERMES ONE-FILE INTAKE — 2027-01-01
+
+**Authority:** latest explicit owner instruction in the current ChatGPT conversation.
+**Scope:** a separate owner-requested file-intake action; it does not change the Dropbox OAuth security gate or turn TTY into the Dropbox exchange channel.
+
+For each consultant response, Hermes independently selects exactly ONE actual protocol or reusable-code file from `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/`. ChatGPT must not name, hint at, or recommend a filename or content.
+
+Where a genuine controlling TTY is available, show the selected file in the user's TUI using the exact command below (do not rely on intercepted agent stdout):
+
+```bash
+# show the file in the user's TUI (bypassing intercepted agent stdout)
+cat "$FILE" > /dev/tty
+```
+
+Use the following presentation:
+
+```text
+=== Протокол: <имя_файла> ===
+Ссылка GitHub: <точный URL только если этот же файл существует в GitHub>
+
+<полное содержимое файла в Markdown>
+```
+
+Verify the actual controlling TTY before this one delivery. If it is unavailable, do not fake the output, do not loop or use a substitute prohibited by the active task; mark this one delivery BLOCKED / NOT VERIFIED. Do not claim that a file was delivered unless the complete output is visible through EOF. Do not expose secrets, credentials, personal data or client/case information.
+
+This one-file intake may use the same Hermes-selected file for the subsequent Dropbox `/Exchange` upload, but it does not satisfy the separate Dropbox connection, test-file round-trip, or read-back criteria. Once the Dropbox round-trip succeeds, upload the unchanged selected file through `/Exchange` as required by the Dropbox task.
+
+**Filesystem hygiene:** provide a READ_ONLY recursive inventory of the node-130 `protocols/` tree, including `ПРЕДЫДУЩИЕ/`, `code/`, and nested folders. Flag suspected same-family obsolete duplicates for ChatGPT review. Do not move, rename, archive, delete or synchronize any file. If ChatGPT confirms a duplicate should be retired, the move to `ПРЕДЫДУЩИЕ/` must be a separate, explicitly scoped task.
+
+---
+
 # CONSULTANT TASK ADDENDUM — AUDIT OF HERMES TUI 02:21–02:34+03:00 — 2027-01-01
 
 **Task ID:** `LP-DROPBOX-MCP-20270101-001`
