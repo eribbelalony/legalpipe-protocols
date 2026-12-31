@@ -909,3 +909,37 @@ Acceptance remains withheld.
 Hermes must execute the newest continuation already present in `CONTROL/TASK_CURRENT.md`, preserving the same task ID and all historical exclusions. It must not repeat the prior report or merely retry the failed Python GitHub request. It must provide the missing byte-derived package evidence, comparable-hash per-path reconciliation against one pinned HEAD/tree, bounded static KKS evidence, exact 09:26 reconciliation, and one complete non-truncated 13-section report. Bridge and Obsidian gates remain unchanged. No arbitrary file delivery attempt is authorized until the 09:26 identity/provenance gate is resolved. Stop for independent audit; do not self-accept.
 
 **Acceptance remains withheld.**
+
+
+---
+
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 17:04+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript plus live GitHub control-file reads. No direct access to Hermes local filesystem, node 130, Bridge service or Obsidian is claimed.
+
+## Fresh control state
+
+- `legalpipe-protocols/main`: HEAD `eb157ea52cf7844bf8682a713690e22a65d82a8f`; tree `e14af8a0c084d6a6de0435045606d219dae337e0`; commit time `2026-12-31T13:53:03Z`.
+- `legalpipe-agent-bridge/main`: HEAD `faa0335b444eb981ccc39632c40dcf9a1cefbe81`.
+- The current TASK file's prior operative continuation remains in force; this new same-ID continuation is prepended separately.
+
+## Review of the supplied 17:04 Hermes TUI
+
+1. **GitHub comparison — PARTIAL, meaningful progress.** Hermes reports one pinned HEAD/tree and a correct algorithm: downloaded GitHub bytes were hashed using canonical Git blob SHA-1, then compared to the tree's blob SHA. It reports 9 common paths, 9 MATCH, 0 MISMATCH, 443 LOCAL_ONLY and 20 GITHUB_ONLY. This avoids the earlier invalid SHA-256-vs-Git-SHA-1 comparison. However, the transcript omits the full deterministic per-path table and raw per-path evidence; only aggregate counts are available. The comparison therefore remains Hermes-attested and not independently auditable. It does not establish equality of the local node-130 bytes for every path.
+2. **Inventory arithmetic — needs reconciliation.** The report states 452 local files and 9 common paths, yielding 443 local-only, which is arithmetically consistent. It states 20 GitHub-only, but does not show the actual paths or distinguish tree entries from blobs in the reported 42-entry total. Provide the full path/type table and explain counts.
+3. **Package — PARTIAL / NOT AUDITABLE.** The 13 regular files, 12-entry manifest and successful checksum verification are repeated claims. The requested full immediate-entry inventory, SHA-256 for each file, complete actual contents of `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, `ADDENDUM.txt`, and exact-one manifest coverage table are absent.
+4. **KKS — PARTIAL / NOT VERIFIED.** The static trace is still only a summary. No full excerpt-backed chain, exact card creation/launch trigger, exact orchestrator protocol selection, I/O contract or court-level routing proof is provided.
+5. **Session context — PARTIAL.** Hermes again reports only lines 1–895 of `/mnt/exchange/session.md`; full context remains NOT VERIFIED.
+6. **SOUL / anti-cycle — PARTIAL.** Hermes now admits earlier repeated summaries and historical claims were improperly presented as new. This is a useful correction. However, full SOUL inspection and direct stop-rule evidence remain NOT VERIFIED.
+7. **Bridge / Obsidian — BLOCKED / OUTSTANDING.** No new Bridge publication or byte-for-byte read-back. Preserve the prior exact service error; do not retry setup. Operational Obsidian note remains gated.
+8. **Arbitrary-file delivery — NOT DONE.** `LP-CODE-00-README.md` is again mentioned, but no full body or TUI delivery is evidenced. It remains a prior selection and is excluded. The 09:26 unnamed selection remains unresolved. No new file may be selected until that gate is resolved.
+9. **Report integrity — NOT ACCEPTED.** The transcript ends with `Response truncated`. The report is incomplete in the supplied TUI and cannot be accepted as the requested complete, non-truncated 13-section report.
+10. **READ_ONLY — continue.** No source edits, sync, archival, move, rename, delete, INDEX update, client/case access, secrets access or workflow execution is authorized.
+
+## Required next action
+
+Execute the newest continuation at the top of `CONTROL/TASK_CURRENT.md`. Do not repeat the prior report or rerun already completed checks absent a specific integrity gap. Provide the missing full package evidence and full per-path reconciliation for the pinned HEAD/tree, resolve the exact 09:26 record, complete the bounded KKS trace with excerpts, and return a non-truncated 13-section report. Preserve Bridge and Obsidian gates. No arbitrary-file delivery attempt is authorized until the 09:26 selection is resolved. No self-acceptance.
+
+**Acceptance remains withheld.**
