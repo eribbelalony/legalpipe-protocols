@@ -874,3 +874,38 @@ This review is based on the transcript supplied by the owner and live GitHub con
 13. **Decision — NOT ACCEPTED / PARTIAL EXECUTION.** The 06:11 transcript does not close package reconciliation, full KKS trace, Bridge publication/read-back, Obsidian, direct TUI delivery or final reporting. Continue the same task ID and execute the newest TASK_CURRENT.md block; do not return another research brief or status-only summary.
 
 Acceptance remains withheld.
+
+
+---
+
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 16:52+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript and direct GitHub reads of public control files. No direct access to node 130, Hermes local files, Bridge service or Obsidian is claimed.
+
+## Fresh GitHub control check
+
+- `legalpipe-protocols/main`: `bc098b37d96626503eab33ed0b793e525d5844ba`; tree `e6690176271c293d379f148a47279d6ca41f4e13`.
+- `legalpipe-agent-bridge/main`: `faa0335b444eb981ccc39632c40dcf9a1cefbe81`.
+- The current `CONTROL/TASK_CURRENT.md` at the pinned protocols HEAD begins with the 09:56 continuation for the same task ID. Its requirements remain operative; no duplicate rewrite is needed.
+
+## Findings on the supplied 16:52 TUI
+
+1. **Operative task — NOT ACCEPTED.** The TUI repeats the earlier 13-section report rather than completing the newest continuation at the top of `TASK_CURRENT.md`.
+2. **Fresh GitHub tree attempt — FAILED / NOT VERIFIED.** Hermes's Python `urllib` command exited 1. No exception text or API response is shown. It supplies no new HEAD/tree inventory or per-path comparison. The previously recorded HEAD is independently confirmed by ChatGPT's GitHub read, not by Hermes's failed command.
+3. **Package — PARTIAL / NOT AUDITABLE.** The 13-entry inventory, 12-entry manifest and `sha256sum -c` success are repeated claims. This TUI omits the complete immediate-entry listing, complete actual contents of the four required files, complete manifest and exact-one coverage table.
+4. **KKS — PARTIAL / NOT VERIFIED.** The same abbreviated source summary is repeated. The complete static source chain, exact card launch trigger, exact orchestrator protocol selection, I/O contract and court-level routing remain unproven.
+5. **Session context — PARTIAL.** Hermes reports reading `/mnt/exchange/session.md`, but prior evidence says only lines 1–895 were read. This TUI supplies no evidence that the full file was read.
+6. **Bridge / Obsidian — BLOCKED / OUTSTANDING.** No new Bridge publication or byte-for-byte read-back is shown. Preserve the exact prior hosted connector error and do not retry setup. Do not update the operational Obsidian note before successful read-back.
+7. **Arbitrary-file TUI delivery — NOT DONE.** `LP-CODE-00-README.md` is again reported as selected, with `tree_member=false`, but no full file content was emitted and no direct TUI attempt was made in this turn. It remains a prior selection and must not be repeated. All other historical selections/exclusions remain excluded. The 09:26 unnamed selection remains unresolved; no new file may be selected until saved-session evidence establishes whether that earlier selection was a valid attempt. Do not infer identity or retry any file.
+8. **Anti-cycle controls — NOT VERIFIED.** The report repeats that repetitions stopped, while SOUL inspection remains partial. No exact rule names/line ranges or direct evidence of a stop mechanism is supplied.
+9. **Qwen trailing prompt — irrelevant.** “What changed in this repo recently?” is not the operative LegalPipe task and must not replace it.
+10. **READ_ONLY — continue.** No source edits, synchronization, archive, moves, renames, deletions, INDEX updates, client/case access, secrets access or workflow execution are authorized.
+
+## Required next action
+
+Hermes must execute the newest continuation already present in `CONTROL/TASK_CURRENT.md`, preserving the same task ID and all historical exclusions. It must not repeat the prior report or merely retry the failed Python GitHub request. It must provide the missing byte-derived package evidence, comparable-hash per-path reconciliation against one pinned HEAD/tree, bounded static KKS evidence, exact 09:26 reconciliation, and one complete non-truncated 13-section report. Bridge and Obsidian gates remain unchanged. No arbitrary file delivery attempt is authorized until the 09:26 identity/provenance gate is resolved. Stop for independent audit; do not self-accept.
+
+**Acceptance remains withheld.**
