@@ -1,3 +1,34 @@
+# OWNER OVERRIDE — RETIRE TTY; USE GOOGLE DRIVE EXCHANGE — 2027-01-01
+
+**Same task ID:** `LP-DIAG-20261230-003` — do not create a new task.  
+**Decision:** RESUME EXECUTION NOW / OPEN / NOT ACCEPTED.  
+**Exchange folder supplied by owner:** https://drive.google.com/drive/folders/1nGtAP6FuQv1c7EP_vwU_2SiHHgg8jhUQ?usp=sharing  
+**Mode:** Existing READ_ONLY diagnostic boundaries remain. Only previously authorized derived Obsidian family-note update remains allowed.
+
+## Priority and supersession
+
+This owner override supersedes every earlier instruction in this file that requires TTY/TUI/stdout-terminal delivery, including `tty`, `test -t 1`, and `cat "$FILE" > /dev/tty`. Do not run these commands or attempt any TTY-based output. Do not wait for TTY restoration. GitHub remains the canonical source of truth for corporate protocols and control documents; it is not the transport channel for raw exchange files. Google Drive is now the primary file-exchange channel for this task.
+
+## Immediate execution order
+
+1. **Verify Drive access without assuming it exists.** Use only an already configured, authorized Google Drive account/client available to this Hermes runtime. First perform a READ_ONLY metadata/list operation against the exact owner-supplied folder above. Record whether the folder is visible, the effective account identity in non-sensitive form, and the actual read/write capabilities returned by the service. Do not print tokens, credentials, private keys, or secrets. Do not create a test file merely to probe permissions.
+2. **If authorized folder access exists, use this folder for the required file deliveries.** Upload an unchanged copy of the exact source `/mnt/exchange/sessions/2026-12-31T17-28-43.md` and the one independently selected protocol/reusable-code file from the node-130 tree. Also place the complete execution report and relevant non-sensitive evidence artifacts there. Use collision-safe unique names containing `LP-DIAG-20261230-003`, artifact type, and timestamp; never overwrite existing files.
+3. For each uploaded artifact, record exact Drive filename, file ID, share/open URL returned by Google Drive, byte size, SHA-256 of the uploaded bytes, and upload time. Verify upload by reading the same Drive file back and comparing byte-for-byte or SHA-256 with the source. Never claim successful delivery without read-back evidence.
+4. If Drive cannot be accessed with the already configured authorization, classify the Drive handoff as BLOCKED / NOT VERIFIED, state the exact API/client error and missing capability, and continue all independent READ_ONLY work. Do not request or expose credentials, broaden permissions, enable new scopes, create service accounts, or invent an alternate channel. Do not fall back to TTY or GitHub commits for raw file delivery.
+5. The arbitrary-file requirement remains active. Hermes alone must choose exactly ONE actual protocol or reusable-code file from `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/`. ChatGPT must not nominate, hint at, or recommend a filename or content. Deliver an unchanged copy through the Drive folder if authorized access is available. If unavailable, record the chosen file's path, size and SHA-256 locally in the report without claiming delivery; do not disclose secrets or client/case data.
+6. Perform the READ_ONLY recursive inventory of `192.168.1.130/LEGALPIPE/protocols/`, including `ПРЕДЫДУЩИЕ/`, `code/`, and nested directories. Include relative paths, types, and metadata sufficient to identify same-family revisions and sidecars. Flag suspected obsolete duplicates for ChatGPT review only. Do not move, rename, delete, archive, sync, or edit anything.
+7. Deliver the exact saved session through Drive only if the file exists and the folder grants authorized upload access. Preserve original bytes. If the file itself is missing or unreadable, report that precise blocker and continue independent work.
+8. Preserve all prior READ_ONLY, privacy, security, and destructive-operation exclusions. Do not edit or synchronize local protocol files, update the node-130 INDEX, create sidecars, access client/case materials, personal data, credentials or secrets, or execute `LP-ARCHIVE-SYNC-20261230-002`.
+9. Continue the already authorized diagnostics, pinned GitHub HEAD comparison, INPUT 327 byte-level proof, diagnostic-artifact metadata, sidecar checks, SOUL anti-loop review and E2E checks. Do not repeat identical failed commands or searches without new evidence.
+10. Update only the specifically authorized derived Obsidian family note for `LP-DEV-ORCH-001` revision 02. Record the exact note path and update timestamp. Do not update the separate operational note unless its independent authorization and read-back prerequisites are satisfied.
+11. Do not blindly retry the known Bridge 404. Google Drive is now the authorized primary exchange route for the user-facing artifacts listed above; do not create duplicate raw-artifact deliveries through GitHub. If a distinct Bridge obligation remains, report its exact status without retrying the known failure or using alternate credentials.
+12. Submit one complete, non-truncated, non-duplicated 13-section report. Each section must state PASS / FAIL / NOT VERIFIED / BLOCKED and include actual commands, outputs, hashes, E2E evidence, Drive access/upload/read-back evidence, Obsidian path/time, and recursive inventory.
+13. Ignore the unrelated Qwen prompt “What changed in this repo recently?”. Stop for independent ChatGPT audit only after the complete report and available evidence have been submitted. No self-acceptance and no further owner confirmation for work already authorized.
+
+**No TTY-based delivery is permitted going forward for this task. Google Drive access must be verified, not assumed.**
+
+---
+
 # CONSULTANT EXECUTION ADDENDUM — after Hermes TUI through 00:31+03:00 — 2027-01-01
 
 **Same task ID:** `LP-DIAG-20261230-003` — do not create a new task.  
