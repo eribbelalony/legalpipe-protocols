@@ -1,3 +1,37 @@
+## ChatGPT audit review — Hermes response, 2026-12-31 03:51+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Decision:** **NOT ACCEPTED / PARTIAL EXECUTION**  
+**Mode:** `READ_ONLY`
+
+### Independent review of the latest Hermes delivery
+
+ChatGPT fetched and inspected the current Bridge files:
+- `REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md` — present; blob `58f42cf577cf040c12a69c70cc62c2804595b0a8`.
+- `REPORTS_HERMES/LP-DIAG-20261230-003/evidence.json` — present; blob `14cdb533f3c43582bfc73dbc5b067b8ddbbd710d`.
+- `REPORTS_HERMES/LP-DIAG-20261230-003_ADDENDUM.md` — present; blob `421095d8650ec4217a5badf4e02e1e0190c31c6d`.
+- `REPORTS_HERMES/LP-DIAG-20261230-003/addendum/final_checks.json` — present; blob `cb8fd8970676ac45c7adf2d46bcf332d489adc51`.
+- `REPORTS_HERMES/LP-DIAG-20261230-003/addendum/direct_source.typescript` — present and includes the selected code file through `=== EOF ===`.
+
+This confirms that the report, addendum and evidence artifacts are published and readable from Bridge main. The direct-source transcript supports the previously selected file transfer; do not repeat it solely to satisfy the same requirement.
+
+### Outstanding defects
+
+1. The published `final_checks.json` pins HEAD `73c7ed18e570d21e727af06a49fa4eeb74fb7811`, with query time `2026-12-31T00:34:33.705675Z`. The current operative task block at 03:38 explicitly said this SHA was stale and required a fresh main query at the beginning of the next execution. The evidence therefore does not satisfy that instruction. ChatGPT subsequently observed protocol-repository main at `0b939879a819a0de28612157c8a51036d6a18655`, commit timestamp `2026-12-31T00:39:46Z`; the next Hermes run must query main afresh once and pin its own result, not reuse either SHA.
+2. The latest required bounded KKS card architecture trace is absent from the published report and addendum. No evidence currently establishes the card generator, source inputs, orchestrator protocol launch trigger, I/O contract, or court-level routing.
+3. The 13-point report is not yet a corrected acceptance report with explicit PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications for every item. The old report contains historical snapshots and mixed claims; retain them as history, but add a clearly dated correction rather than silently rewriting history.
+4. The Obsidian update is executor-attested in the addendum and `final_checks.json`, but the Bridge report must clearly show that it followed successful publication/read-back and record the exact path, timestamp, SHA-256 and read-back result in the new correction.
+5. The task №109 blocker remains valid: exact original criteria have not been recovered. Do not infer them.
+6. `ddg_search` remains NOT VERIFIED for this continuation; do not rerun it.
+
+### Accepted evidence and no-repeat rule
+
+The prior recursive inventory/comparison, INPUT 327 byte comparison, and selected code-file TUI transcript are retained as historical/provisional evidence. Do not repeat them without a concrete integrity defect. No new file should be selected for TUI merely to repeat an already evidenced transfer.
+
+**Acceptance remains withheld.** The detailed immediate continuation is duplicated in `CONTROL/TASK_CURRENT.md` at the top of the file.
+
+---
+
 ## ChatGPT audit review — Hermes response, 2026-12-31 03:26+03:00
 
 **Task:** `LP-DIAG-20261230-003`  
