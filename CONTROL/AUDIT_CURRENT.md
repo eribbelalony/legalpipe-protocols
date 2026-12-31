@@ -1,3 +1,29 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 06:00+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION
+**Active task:** `LP-DIAG-20261230-003`
+**Mode:** READ_ONLY
+
+## Review of the owner's latest Hermes TUI transcript
+1. **Overall acceptance: NOT ACCEPTED.** The latest response does not constitute a completed execution report. It repeats the word “GitHub” many times, reaches the output-length limit, triggers repetition detection, and is discarded. No valid complete 13-section report is delivered in this transcript.
+2. **Direct TUI delivery: BLOCKED.** The preceding selected file `LP-CODE-GUARD-ANCHORS-01.py` was not delivered. The exact reported error is `bash: строка 1: /dev/tty: Нет такого устройства или адреса, exit 1`. No complete file body through EOF was delivered. SSH stdout is not an equivalent route.
+3. **Protocol selection:** The failed selection is now `LP-CODE-GUARD-ANCHORS-01.py`; the next attempt must be independently selected by Hermes and differ from it, from the earlier failed `LP-CODE-GATE-SERIES-01.py`, and from prohibited `LP-CODE-GUARD-TASK-COVERAGE-01.py`. ChatGPT must not name or hint at the next file.
+4. **Execution evidence remains outstanding.** The supplied transcript provides no new recoverable raw-log package for both required commit SHAs, no completed KKS source trace, no genuinely new Bridge publication with byte-for-byte read-back, and no post-read-back Obsidian update evidence.
+5. **Status of other items:** №109 remains BLOCKED absent its original acceptance criteria. ddg_search remains NOT VERIFIED and must not be rerun. The Google “i_” spreadsheet was not reviewed and must not be claimed as reviewed.
+6. **Preservation:** Do not repeat accepted inventory, 472-row comparison, INPUT 327 byte comparison, or previously accepted first code-file transfer without a concrete integrity defect. No suspected duplicate moves or archive actions.
+
+## Required next action
+A new immediate continuation for the same task ID has been prepended to `CONTROL/TASK_CURRENT.md` and fetched back from GitHub main. Hermes must execute that newest block, not return another research brief or summary. Recover safe raw logs first; complete the bounded READ_ONLY KKS trace; publish genuinely new Bridge evidence and verify every artifact byte-for-byte; only then update the existing Obsidian note; independently select a different qualifying real protocol/code file and attempt the exact direct TUI route; submit one complete evidence-grounded 13-section report; then stop for independent audit.
+
+**Task-control commit:** `40e8926e042d6c7825ae1edb83fec83388db8cdf`
+**Task-control blob SHA:** `beff43f50f5bbdc8b1f7d182ea7771b5b4a54b06`
+**Task-control read-back:** New top block, failed-selection exclusions, and exact TUI command verified.
+**Task URL:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+**No acceptance is granted.** READ_ONLY boundaries remain in force.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 05:52+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
