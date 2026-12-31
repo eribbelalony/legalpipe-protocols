@@ -1,3 +1,30 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:40+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003` (same ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript in the current conversation and direct GitHub connector reads of current control files. No direct access to node 130, local package bytes, Google Sheets, or Obsidian is claimed.
+
+## Independent findings
+
+1. **Overall — NOT ACCEPTED / PARTIAL.** The 07:40 transcript repeats a 13-section report and does not execute the newest continuation at the top of `CONTROL/TASK_CURRENT.md`. The final generic prompt `Research this topic and write me a brief` is not execution evidence and must not be returned as the task result.
+2. **13-section report — PRESENT IN TRANSCRIPT; ARTIFACT NOT VERIFIED.** The pasted report contains 13 numbered sections. This confirms only the visible transcript, not the saved `REPORT_13.txt`; the actual file has not been read back or compared byte-for-byte.
+3. **Package inventory/manifest — PARTIAL / COMPLETENESS NOT VERIFIED.** Hermes attests that `sha256sum -c` passed for 12 entries. The transcript does not include the literal complete directory inventory, actual complete manifest, item-by-item exact-one coverage table, or safe original creation commands. The stated LISTING line-count/artifact-count discrepancy remains unresolved. A checksum pass proves integrity only for entries named in the manifest, not completeness. Do not regenerate, repair, or rewrite package artifacts.
+4. **KKS trace — PARTIAL.** References to the consolidated protocol, `start_kks.template.md`, `tools/gen_kons.py`, and `tools/publish_generation.py` do not establish the full chain from ИЗД and previous КОНС recommendations through consolidated КОНС, exact card generator and card creation/launch trigger, exact orchestrator protocol(s), I/O contract, and court-level routing. Complete only the bounded static trace from non-client system sources.
+5. **Bridge publication/read-back — BLOCKED / NOT DONE.** No new Bridge commit SHA, blob SHA, exact artifact URL, byte count, or byte-for-byte read-back is evidenced. Use only an already-authorized connection. Do not retry failed connector setup or seek alternate credentials/routes.
+6. **Obsidian — OUTSTANDING.** No update is evidenced. Leave the existing note unchanged unless every new Bridge artifact first passes byte-for-byte read-back.
+7. **Arbitrary local file — DELIVERY BLOCKED; LATEST SELECTION INVALID.** The 07:36 transcript selected `LP-CODE-GATE-SERIES-01.py` (8,404 bytes; SHA-256 `68b329da9893e34099c7d8ad5cb9c94057850589d71c62f55ff1a9dc74457eb3`); direct `cat "$FILE" > /dev/tty` failed with `/dev/tty: Нет такого устройства или адреса`, exit 1. It is closed and must not be selected again. The later 07:40 report selected `LP-CODE-GUARD-CITATIONS-02.py` (26,756 bytes; SHA-256 `42e7b35b9ebaed193841f08d1c7821ca2dc253c4cfe6b9b2454db027b342e5ac`), which is already an explicitly excluded prior selection. This is a task-compliance failure, not a valid new arbitrary selection. Its TUI delivery also failed; no content was delivered.
+8. **Snapshot membership — NOT VERIFIED.** The two file-selection reports cite different historical GitHub snapshots, and neither supplies proof that the selected exact path exists at one freshly pinned HEAD. Do not invent a URL or mix snapshots.
+9. **Google “i_” Sheets — NOT REVIEWED / NOT AVAILABLE.** The user-supplied transcript states `NOT REVIEWED / NOT AVAILABLE (DISABLED_BY_ADMIN)`. No sheet was inspected here. Do not claim review or substitute another source.
+10. **№109 / ddg_search — BLOCKED / NOT VERIFIED.** Keep №109 BLOCKED unless its exact original acceptance criteria are recovered. Do not run `ddg_search`.
+11. **READ_ONLY — BINDING.** No source edits, canonical protocol changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials access, execution of `LP-ARCHIVE-SYNC-20261230-002`, or suspected-duplicate cleanup.
+
+## Consultant action
+
+A new same-task continuation is prepended to `CONTROL/TASK_CURRENT.md`, preserving task ID and READ_ONLY boundaries. Hermes must execute the newest block, not return another recap, research brief, generic prompt, plan, or status-only summary. Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:36+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
