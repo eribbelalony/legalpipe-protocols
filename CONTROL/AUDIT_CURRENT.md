@@ -1,3 +1,26 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 18:09+03:00 — 2026-12-31
+
+**Decision:** NOT ACCEPTED / BLOCKED — correct restraint, no task completion  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript in the current conversation and direct GitHub reads of the current control files. No direct access to node 130, Hermes local files, Bridge or Obsidian is claimed.
+
+## Findings
+
+1. **Blocked-state handling — ACCEPTED.** The 18:06–18:09 TUI shows no new terminal commands, no repeated TTY checks, no retry of `cat "$FILE" > /dev/tty`, no substitute channel, and no claim of successful delivery. Hermes correctly retained BLOCKED and did not substitute the 17:53 session for the required 17:28 source.
+2. **Task completion — NOT ACCEPTED.** The response is a status/stop report. It does not complete the exact transcript delivery or any outstanding substantive requirement.
+3. **Exact transcript — BLOCKED.** Required source remains `/mnt/exchange/sessions/2026-12-31T17-28-43.md`. Resume only after the owner/operator explicitly confirms restoration of a genuine controlling TTY to this Hermes execution context. No repeated checks, retries, or alternate channels before that confirmation.
+4. **09:26 gate — CLOSED / UNRESOLVED.** No arbitrary protocol/code file may be selected or delivered until the exact prior selection is reconciled from saved evidence. Do not treat the standing random-file intake request as permission to bypass this explicit gate.
+5. **Outstanding diagnostics — NOT DONE / NOT VERIFIED.** Package completeness/raw evidence; comparable-hash pinned-tree path reconciliation; bounded static KKS trace; complete `/mnt/exchange/session.md`; exact SOUL anti-cycle evidence; Bridge publication and byte-for-byte read-back; gated operational Obsidian update; and a complete non-truncated 13-section report remain outstanding.
+6. **Boundaries.** Preserve READ_ONLY. No source edits, sync, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials, Bridge retry/alternate route, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not run `ddg_search`. Google i_ remains NOT REVIEWED / NOT AVAILABLE; №109 remains BLOCKED absent its original criteria. Do not update operational Obsidian before successful authorized Bridge publication and byte-for-byte read-back.
+7. **Protocol intake.** Deferred while the explicit 09:26 gate is closed. After formal reconciliation clears it, Hermes alone chooses exactly one eligible new protocol/code file and delivers it directly in TUI using the prescribed format and command. ChatGPT must not name or hint at a choice.
+
+## Consultant decision
+
+Accept the restraint and truthful BLOCKED reporting only. Execution remains NOT ACCEPTED. Keep the same task ID and acceptance withheld. Follow the newest continuation at the top of `CONTROL/TASK_CURRENT.md`; wait for explicit owner/operator confirmation of genuine TTY restoration. No further work in the blocked context.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI 17:58+03:00
 
 **Decision:** NOT ACCEPTED / BLOCKED — correct stop, no task completion  
