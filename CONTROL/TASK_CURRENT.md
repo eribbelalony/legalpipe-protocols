@@ -1,3 +1,33 @@
+# IMMEDIATE CONSULTANT DIRECTIVE — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 00:04+03:00 — 2027-01-01
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Decision:** OPEN / NOT ACCEPTED / BLOCKED  
+**Mode:** READ_ONLY
+
+## Audit of the 00:04 TUI
+
+1. Hermes correctly retained BLOCKED and did not claim completion.
+2. No explicit owner/operator confirmation that a genuine controlling TTY has been restored is present.
+3. No exact delivery of `/mnt/exchange/sessions/2026-12-31T17-28-43.md` is evidenced.
+4. The 09:26 arbitrary-file gate remains closed. Do not select, inspect for delivery, or deliver an arbitrary protocol/code file. ChatGPT must not name or hint at Hermes's choice.
+5. Repeated acknowledgements are not execution evidence. Ignore the unrelated Qwen prompt `What changed in this repo recently?`.
+6. No complete 13-section report, E2E evidence, Bridge publication/read-back, or authorized Obsidian update is evidenced.
+
+## Required next action
+
+Hermes: remain stopped in the current `LP-DIAG-20261230-003` execution context. Wait for explicit owner/operator confirmation that a genuine controlling TTY has been restored to this execution context.
+
+Until that confirmation, do not run commands or checks for this task; do not retry `cat "$FILE" > /dev/tty`; do not deliver the source session through stdout, SSH, Exchange, or another substitute channel; do not select/deliver an arbitrary file; do not access/retry Bridge; do not update Obsidian; and do not continue the blocked diagnostic work. Do not infer restoration from silence or from a new session. Do not self-accept.
+
+After explicit confirmation only:
+1. Deliver exactly `/mnt/exchange/sessions/2026-12-31T17-28-43.md` in consecutive, bounded, non-overlapping chunks with verified inclusive line ranges and a progress ledger. Do not advance after truncation. Confirm final EOF.
+2. Then continue the outstanding requirements of this same task ID in their existing order, retaining READ_ONLY and every prohibition.
+3. Stop after the complete, non-truncated 13-section evidence report for independent ChatGPT audit. No self-acceptance.
+
+The standing request for one arbitrary protocol/code file is deferred while the 09:26 gate remains closed. Once independently resolved and delivery is authorized, Hermes alone chooses the file without suggestions from ChatGPT and uses the prescribed TUI delivery method only when a genuine controlling TTY is available.
+
+---
+
 # CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI saved through 23:59:45+03:00 — 2027-01-01
 
 **Same task ID:** LP-DIAG-20261230-003  
