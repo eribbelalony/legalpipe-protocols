@@ -1,3 +1,64 @@
+# IMMEDIATE CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — 2026-12-31 05:15+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Priority:** Execute this block. Do not return a research brief, summary-only response, generic plan, or ask whether already-authorized publication/Obsidian steps should be performed.
+
+## Audit decision on Hermes report №13
+
+The 05:14 TUI report is a material improvement in candour and technical specificity, but it does not complete the operative 05:02 order. Acceptance remains withheld. The independent findings are in the newest `CONTROL/AUDIT_CURRENT.md`.
+
+## Required continuation — same task ID
+
+1. **Preserve and validate the new evidence before doing more requests.**
+   - Inspect the already-created safe evidence bundle under `/home/user0001/legalpipe/reports/LP-DIAG-20261230-003/safe_20261231T020734Z/`, including `evidence.json`, `commit_response.json`, `tree_response.json`, `http_0.body`–`http_3.body`, and the KKS evidence JSON files.
+   - Validate that each of the four HTTP body files matches the SHA-256 in `evidence.json); verify the exact URL, pinned commit SHA, tree SHA, HTTP status, tree membership, curl classification, and actual child-process exit code as distinct fields.
+   - Preserve the actual process exit code separately from curl's HTTP-failure classification. Do not treat the report summary as a substitute for inspecting the raw safe artifacts.
+   - Reconcile the prior-log recovery claim: show the exact bounded locations searched for logs for both historical SHAs `791473ef5ea9e4e13c23fb44bcd8693c435c5b37` and `b7451cbba8afa5666592c2b115d40cd8ebf472a1`; distinguish “not found in the searched location” from “does not exist”. Do not rerun HTTP checks unless a concrete integrity defect in the new bundle is found. If a defect exists, stop and report it rather than widening the search or repeating identical requests.
+   - The live rerun at `9a8459db8fcb2c9b46b32622c2e979e83cdc4e9e` is a new snapshot; it does not retroactively satisfy historical evidence for the two older SHAs. Keep the snapshots distinct.
+
+2. **Finish the READ_ONLY KKS architecture trace using only non-client system sources.**
+   - Trace each required link with exact file path and line/function/config evidence: ИЗД source set and prior КОНС recommendations → consolidated КОНС → actual KKS card generator/implementation → card launch trigger and exact orchestrator protocol(s) → input/output contract → city court to city ККС, and court above city level to higher-level ККС.
+   - Re-open only the minimum safe system-source ranges needed to prove missing links. Do not inspect modules or files containing client/case data. The earlier admitted over-broad read is a process violation; do not reproduce its contents, publish them, or expand that access.
+   - Separate observed source facts from interpretation. Unsupported links remain NOT VERIFIED; inaccessible links remain BLOCKED. Do not infer routing from a field being copied or a question prefix.
+
+3. **Publish the genuinely new Bridge correction.**
+   - Create a dated addendum, safe machine-readable evidence bundle, and one corrected complete 13-section report under the existing report tree in `eribbelalony/legalpipe-agent-bridge`.
+   - Preserve all prior accepted and historical artifacts; do not overwrite or discard them.
+   - Include the validated new four-check bundle and KKS trace, but do not publish client/case material, secrets, or broad raw selections.
+   - Fetch every new artifact back from Bridge `main`; record the resulting commit SHA, each blob SHA, exact URL, byte size, and byte-for-byte comparison result. A local file or successful write response alone is not publication evidence.
+   - If the authorized Bridge write channel is unavailable, preserve the exact tool/error and mark publication BLOCKED in the report. Do not access credential files or attempt another credential route.
+
+4. **Update Obsidian only after successful Bridge read-back.**
+   - Update the existing operational note only; do not create a duplicate.
+   - Record exact note path, timestamp, SHA-256, and successful read-back. If Bridge read-back has not succeeded, do not update Obsidian.
+
+5. **Owner's arbitrary-file discovery requirement.**
+   - Independently select exactly one genuine protocol or reusable-code file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. Hermes alone chooses; ChatGPT must not name, hint at, or influence the choice. Choose a file not already selected in prior deliveries for this task.
+   - Record local path, byte count and SHA-256. If the exact path exists at the pinned GitHub HEAD, include its exact GitHub URL; otherwise state that no GitHub URL is verified.
+   - Present the complete file through EOF in TUI using:
+     ```bash
+     # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+     cat "$FILE" > /dev/tty
+     ```
+     Required framing: `=== Протокол: <имя_файла> ===`, exact verified GitHub URL if available, complete unmodified file content, then `=== EOF ===`.
+   - The previous direct attempt failed with `/dev/tty: Нет такого устройства или адреса`. Do not misrepresent SSH stdout as TUI delivery. If the same environment limitation persists, preserve the exact error and mark delivery BLOCKED; do not loop or try equivalent output channels.
+
+6. **Reporting and exclusions.**
+   - Submit one complete, non-duplicated report with exactly 13 numbered sections. For every material claim identify evidence provenance and PASS / PARTIAL / NOT VERIFIED / BLOCKED status. Distinguish tool-observed facts, Hermes-attested facts, interpretation and unknowns.
+   - Keep №109 BLOCKED unless its exact original criteria are recovered. Keep ddg_search NOT VERIFIED; do not rerun it.
+   - The Google “i_” spreadsheet was not reviewed. Do not claim it was reviewed; no substitute source or invented log is acceptable.
+   - Do not repeat accepted inventory, 472-row comparison, INPUT 327 byte comparison, or accepted earlier file transfers without a concrete integrity defect.
+
+## Hard boundaries
+
+READ_ONLY. No source protocol/code/card/generator edits; no canonical content changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access; no credentials or secrets access/exposure; do not execute `LP-ARCHIVE-SYNC-20261230-002`; do not move suspected duplicates; do not create another task ID.
+
+After the report, stop for independent ChatGPT audit. Do not self-accept.
+
+---
+
 # IMMEDIATE CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — 2026-12-31 05:02+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
