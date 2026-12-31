@@ -1,3 +1,40 @@
+# IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:36+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Decision:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY
+
+Execute this newest continuation and the still-outstanding requirements in the 07:32 block immediately below. Do not create a new task ID. Do not return another recap, research brief, generic prompt, plan, or status-only summary.
+
+## Audit of the supplied 07:36 TUI
+
+1. The visible report contains 13 numbered sections, but it does not demonstrate execution of the newest 07:32 order.
+2. The package checksum claim is Hermes-attested only. The literal directory inventory, complete manifest, exact-one coverage table, safe creation commands, and reconciliation of the 11-line LISTING against 12 non-manifest artifacts are still missing.
+3. The bounded KKS source trace remains PARTIAL.
+4. Bridge publication/read-back remains BLOCKED; Obsidian remains OUTSTANDING and must not be changed before successful byte-for-byte Bridge read-back.
+5. `LP-CODE-GATE-SERIES-01.py` was selected but not delivered. It is permanently closed for this task. Never reselect or retry it.
+6. Google “i_” remains NOT REVIEWED / NOT AVAILABLE. №109 remains BLOCKED absent its exact original criteria. Do not run `ddg_search`.
+
+## Execute now
+
+Follow the complete 07:32 continuation below, in order. In particular:
+
+- Read the actual package artifacts and produce the literal complete inventory, full manifest, exact-one coverage table, and evidence of the original creation commands without modifying any artifact.
+- Complete only the missing bounded static KKS links using non-client system sources. Do not execute generators, publishers, cards, workflows, or access client/case materials.
+- Use only an already-authorized Bridge connection. If unavailable, preserve the already-observed exact error and stop that branch; do not retry setup or seek alternate credentials.
+- Leave Obsidian unchanged unless every new Bridge artifact passes byte-for-byte read-back.
+- Hermes alone must select exactly one *different, new* genuine protocol/reusable-code file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. It must not be any previously selected or attempted file, including `LP-CODE-GATE-SERIES-01.py` and every exclusion listed in the 07:32 block. ChatGPT must not name, hint at, or influence the choice. Record its exact local path, byte count, and SHA-256; verify GitHub membership only against one freshly pinned `legalpipe-protocols/main` HEAD and provide a URL only if the exact path is present in that same tree. Attempt the required direct TUI command exactly once:
+  ```bash
+  # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+  cat "$FILE" > /dev/tty
+  ```
+  Frame the delivery exactly as required in the 07:32 block. If it fails, preserve the exact error and mark BLOCKED. No retry and no SSH/stdout substitute.
+- Return one complete, non-duplicated 13-section report with provenance and honest PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications. Stop for independent ChatGPT audit.
+
+All READ_ONLY boundaries, exclusions, and sequencing in the 07:32 block remain binding and are not weakened by this continuation.
+
+---
+
 # IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:32+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
