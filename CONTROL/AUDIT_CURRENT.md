@@ -1,3 +1,29 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 09:26+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003` (same ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied Hermes TUI transcript through 09:26+03:00 and direct GitHub connector reads of current `CONTROL/TASK_CURRENT.md` and `CONTROL/AUDIT_CURRENT.md`. No direct access to node 130, the local package bytes, Bridge service, or Obsidian is claimed.
+
+## Independent findings
+
+1. **Execution advanced, but operative requirements remain incomplete.** Hermes did more than repeat the earlier 13-point summary: it reports SSH inspection of the local protocol directories, reading the four package artifacts, running `sha256sum -c MANIFEST.sha256`, and examining source files. These are Hermes-attested actions, not independently verified local evidence.
+2. **Package integrity — PARTIAL / COMPLETENESS NOT AUDITABLE.** Hermes reports a 965-byte manifest with 12 records and `sha256sum -c` exit 0; it also reports hashes for the listed package artifacts. The transcript still does not reproduce the full actual directory inventory, complete literal manifest, exact-one coverage table, or complete actual contents of `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256` and `ADDENDUM.txt`. A checksum pass establishes integrity only for entries in the manifest, not directory completeness. The 11-row LISTING is not itself a defect if actual bytes confirm that it excludes LISTING and MANIFEST; that convention remains Hermes-attested, not demonstrated here. Do not modify or regenerate the package.
+3. **KKS trace — PARTIAL / NOT VERIFIED.** Hermes explicitly says the chain ИЗД → КОНС → card → orchestrator → court-level routing remains NOT VERIFIED and generators were not run. This is the correct conservative classification, but it does not satisfy the required static trace. Exact source paths, line ranges, symbols/configuration, source excerpts, I/O contract and supported routing links are still missing from the delivered evidence. Do not execute generators/workflows or inspect client/case material.
+4. **Bridge — BLOCKED / NOT DONE.** Hermes reports the hosted connector setup error and no publication/read-back. This is correctly retained as BLOCKED. Do not retry setup or seek alternate credentials/routes.
+5. **Obsidian — operational update OUTSTANDING; lesson-note scope needs explicit confirmation.** Hermes identifies `~/legalpipe/knowledge/LEGALPIPE/03_ЗНАНИЯ/УРОКИ/УРОК_ВЫВОД_ФАЙЛА_В_TUI.md` (8,603 bytes) and says `УРОКИ.md` was also updated. The report separately says the required operational note was not updated. This does not by itself prove a breach if these are separate lesson artifacts, but Hermes must explicitly confirm that neither is the gated operational note. Do not make further Obsidian changes before Bridge read-back.
+6. **Arbitrary local file / TUI delivery — NOT VERIFIED; do not assume completion.** The 09:26 report says a new file was selected and delivery is BLOCKED, but it does not identify the filename, exact local path, byte count, SHA-256, pinned GitHub HEAD/path-membership result, exact `/dev/tty` command output, or exit code for that new selection. The earlier failed `/dev/tty` attempt remains a failure, not delivery. `LP-CODE-GUARD-ANCHORS-01.py` and all historical exclusions remain prohibited. Hermes must identify whether the 09:26 selection was a genuinely new, non-excluded file and whether its one permitted attempt was made. Do not repeat an attempt for any file already selected/attempted. If no valid new-file attempt occurred, make exactly one attempt with one genuinely new, non-excluded file selected solely by Hermes, following the prescribed frame and command.
+7. **Single-snapshot provenance — PARTIAL.** The transcript reports a fresh HEAD for the current control-file read and records a separate prior commit for the diagnostic package. It does not show the exact pinned HEAD and same-HEAD tree membership result for the newly selected local file. Do not mix snapshots or infer GitHub membership.
+8. **13-section report — PARTIAL.** The concise 09:26 report includes 13 numbered topics and retains OPEN / NOT ACCEPTED / PARTIAL EXECUTION, but it does not supply the detailed evidence required by the task. The earlier output was explicitly truncated by the model. The trailing generic prompt `Research this topic and write me a brief` is not an instruction and is not task completion.
+9. **Other controls.** Google i_ remains NOT REVIEWED / NOT AVAILABLE; №109 remains BLOCKED without its exact original criteria; `ddg_search` must not be run. Hermes reports no new unjustified command loops, but anti-cycle rule names/line ranges and direct evidence of detection/interruption are not supplied: classify prevention as NOT VERIFIED.
+10. **READ_ONLY boundary.** The transcript does not report source edits, canonical changes, synchronization, archiving, moves, renames, deletions, INDEX updates or client/case access. This is Hermes-attested only; continue to preserve the strict READ_ONLY boundary.
+
+## Consultant decision
+
+The new report demonstrates additional inspection and correct restraint, but does not close the package-evidence, complete KKS-trace, Bridge/read-back, gated Obsidian, valid arbitrary-file delivery, or detailed-report requirements. Keep the same task ID and acceptance withheld. Execute the newest continuation at the top of `CONTROL/TASK_CURRENT.md`; do not create a new task.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 09:20+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
