@@ -1,3 +1,32 @@
+# IMMEDIATE CONSULTANT ORDER — LP-DIAG-20261230-003 — after Hermes TUI 06:24 review
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Priority:** Execute the existing 06:24 block immediately below this continuation. This block does not cancel or weaken any requirement in it. Do not return a research brief, analysis-only response, plan, generic prompt, or status-only summary.
+
+## ChatGPT audit of the owner's 06:24 transcript
+The supplied transcript repeats partial findings, does not demonstrate execution of the previous order, and ends with the generic prompt “Research this topic and write me a brief”. It is not a completed execution. The earlier selected file `LP-CODE-GUARD-ANCHORS-01.py` was not delivered; its one direct `cat "$FILE" > /dev/tty` attempt failed with `/dev/tty: No such device or address`, exit 1. Do not select that file again and do not retry that failed delivery.
+
+## Execute now — no new task ID
+1. Follow every outstanding action in the 06:24 block below, in order. Reconcile the package using a literal listing (entry type, byte count, SHA-256), prove manifest coverage of every artifact except the manifest itself, preserve original evidence, and validate one complete non-duplicated 13-section report.
+2. Complete the bounded static KKS architecture trace using only non-client system sources, with exact paths and line/function/config evidence. Do not execute generators, acceptors, publishers, cards, or workflows. Unsupported links are NOT VERIFIED; inaccessible links are BLOCKED.
+3. Publish the dated addendum, safe machine-readable evidence and corrected report to the existing private Bridge report tree using only the already-authorized GitHub connection. Fetch every new artifact back and verify byte-for-byte, recording commit/blob SHAs, URLs, byte counts and equality. If publication fails, preserve the exact error and do not update Obsidian.
+4. Update the existing Obsidian note only after all Bridge read-backs pass. Otherwise leave it unchanged.
+5. Hermes alone must select exactly one *new* genuine protocol or reusable-code file from the authorized local protocol folders. Do not select any previously selected or expressly excluded file. ChatGPT must not name, hint at, or influence the choice. Record local path, byte count and SHA-256; provide a GitHub URL only if exact path membership is verified. Attempt the required direct TUI command exactly once:
+   ```bash
+   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+   cat "$FILE" > /dev/tty
+   ```
+   Use the required framing, print the complete unmodified file through EOF, and preserve the exact error if blocked. No retry or stdout substitution.
+6. Keep №109 BLOCKED unless its exact original criteria are recovered. Do not run ddg_search. Google “i_” Sheets is NOT REVIEWED / NOT AVAILABLE (DISABLED_BY_ADMIN); do not claim access or substitute another source.
+7. Return one complete, non-duplicated 13-section execution report with evidence provenance and honest PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications. Stop for independent ChatGPT audit.
+
+## Hard boundaries
+READ_ONLY. No source protocol/code/card/generator edits; no canonical changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access; no credentials or secrets access/exposure; do not execute `LP-ARCHIVE-SYNC-20261230-002`; do not move suspected duplicates; do not create another task ID.
+
+---
+
 # IMMEDIATE CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — after Hermes TUI 06:24
 
 **Same task ID:** `LP-DIAG-20261230-003`  
