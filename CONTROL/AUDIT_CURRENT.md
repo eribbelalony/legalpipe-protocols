@@ -1,3 +1,35 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 05:45+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Task:** LP-DIAG-20261230-003  
+**Mode:** READ_ONLY
+
+## Independent review
+
+This review is based on the owner's supplied 05:45 TUI transcript and direct GitHub connector read-back of the current control files. It does not claim direct access to Hermes's local filesystem, node 130, Google Sheets, or Obsidian.
+
+1. **Overall — NOT ACCEPTED.** Hermes's latest response acknowledges defects and blockers but does not execute the outstanding operative task. It contains a status explanation and duplicated/truncated prior report material, not one final 13-section report.
+2. **Package consistency — FAIL / NOT VERIFIED.** The shown lp_finish_bounded.py does not create MANIFEST.sha256 or ADDENDUM.txt. Hermes acknowledges that MANIFEST.sha256 and ADDENDUM.txt are absent from the reported package, but no literal final directory listing with per-entry type/size/SHA-256 was supplied. The actual output package and REPORT_13.txt remain NOT VERIFIED.
+3. **Saved HTTP evidence — PARTIAL / Hermes-attested.** Four saved bodies and local validation are reported. Do not repeat HTTP requests absent a concrete integrity defect. ChatGPT has not received the local bodies for independent byte verification.
+4. **KKS trace — PARTIAL.** Component discovery is not a full implementation trace. The chain from ИЗД and prior КОНС recommendations through consolidated КОНС, card generator, card creation/launch trigger, exact orchestrator protocol, I/O contract and court-level routing remains unproved.
+5. **Bridge publication/read-back — BLOCKED / NOT DONE.** No new Bridge commit/blob/URL/byte count/byte-for-byte read-back for the current correction is evidenced. The older report blob SHA 58f42cf577cf040c12a69c70cc62c2804595b0a8 is not the current correction.
+6. **Obsidian — correctly withheld.** Do not update until every new Bridge artifact is fetched back and verified byte-for-byte.
+7. **Arbitrary file/TUI — selection PASS, delivery BLOCKED.** Hermes selected LP-CODE-GUARD-ANCHORS-01.py (11,975 bytes; reported SHA-256 a18791f815c18c514d18f2196e566b97d8c465b0db977be95c4064127a1cc6a5), but the direct /dev/tty attempt failed. No GitHub URL is justified because the exact path was absent at the pinned tree. This file must not be selected again.
+8. **13-section report — PARTIAL.** The supplied transcript is duplicated and truncated. A single complete report with provenance and status labels is still required.
+9. **Historical logs — NOT VERIFIED.** Do not broaden searches.
+10. **ddg_search / №109 — unresolved.** Do not rerun ddg_search. Keep №109 BLOCKED unless exact original criteria are recovered.
+11. **Google “i_” spreadsheet — NOT REVIEWED.** Google Drive/Sheets is DISABLED_BY_ADMIN / NOT_AVAILABLE. Do not claim inspection.
+12. **READ_ONLY — binding.** No source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, credentials access, or execution of LP-ARCHIVE-SYNC-20261230-002. Do not move suspected duplicates.
+13. **Decision — NOT ACCEPTED / PARTIAL EXECUTION.** The outstanding requirements remain package reconciliation, bounded KKS trace, Bridge publication/read-back, then Obsidian, one new Hermes-selected file/direct TUI attempt, and one complete 13-section report.
+
+## ChatGPT control action
+
+A new same-task continuation was prepended to CONTROL/TASK_CURRENT.md and fetched back from GitHub main. Commit: 24e518af741675c85cbaafa2f63f1a6a46c7755d. New TASK_CURRENT.md blob SHA: 88b2e48df42d979530645374f6455d318eef4210. Prefix read-back verified. Task URL: https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 (after 05:38 TUI)
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
