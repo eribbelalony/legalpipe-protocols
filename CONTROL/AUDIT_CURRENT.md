@@ -1,3 +1,36 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 09:41+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript. GitHub control files were read directly. No direct access to node 130, local package bytes, private Bridge or Obsidian is claimed.
+
+## Independent findings
+
+1. **Execution — PARTIAL / NOT ACCEPTED.** Hermes read the current task and audit files and ran additional local inventory/hash/comparison commands. The displayed command transcript is incomplete/truncated; several scripts have no complete observed output. The generic Qwen prompt “Research this topic and write me a brief” is unrelated and is not task completion.
+2. **Package — PARTIAL / NOT AUDITABLE.** Hermes reports 473 inventory entries (452 files + 21 directories), zero validation errors, and a matching INPUT 327 hash across copies. These are Hermes-attested claims. The transcript still omits the complete immediate directory inventory, actual complete contents of `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, `ADDENDUM.txt`, complete literal manifest and item-by-item exact-one coverage table. Do not modify or regenerate package files.
+3. **Local/GitHub comparison — NOT AUDITABLE.** Hermes reports MATCH 0, MISMATCH 9, LOCAL_ONLY 443, GITHUB_ONLY 20, but supplies no complete per-path comparison table or complete output. It is not established whether hashes are algorithm-compatible. A SHA-256 digest must not be directly equated to a Git blob SHA. Require a reproducible table against one pinned HEAD/tree.
+4. **KKS — PARTIAL / NOT VERIFIED.** Selected source paths and ranges are named, but the complete source-supported chain from ИЗД and previous КОНС recommendations through consolidated КОНС, actual card generator, card creation/launch trigger, exact orchestrator protocol(s), I/O contract and court-level routing is not demonstrated. Do not infer missing links or execute components.
+5. **Bridge — BLOCKED / NOT DONE.** No publication/read-back evidence. Preserve the exact observed error: `Hosted connectors could not be set up. The Nous service had a hiccup. Try again in a moment.` No retry, alternate route or credential search is authorized.
+6. **Obsidian — OUTSTANDING.** The operational-note update remains gated on successful Bridge publication and byte-for-byte read-back. Hermes must identify exact paths of the lesson note and `УРОКИ.md` already touched and confirm whether they are separate. No further Obsidian changes.
+7. **Arbitrary-file TUI delivery — NOT DONE.** Hermes again selected `LP-CODE-GUARD-ANCHORS-01.py`, expressly excluded by prior instructions. `protokol_ZHALOBA_KKS_04.md` is also excluded. The reported `/dev/tty` failure means no content reached TUI. Do not retry either file. Reconcile the 09:26 unnamed selection precisely; do not repeat any prior selection/attempt. Only if it was not a valid new-file attempt may Hermes independently select one different genuinely new file, applying every historical exclusion. ChatGPT must not name or hint at the choice.
+8. **13-part report — PARTIAL.** Required raw package evidence, full KKS trace, comparison table, and other provenance remain missing. Acceptance remains withheld.
+
+## ChatGPT action
+
+Published a same-task continuation to `CONTROL/TASK_CURRENT.md`, preserving READ_ONLY and all standing constraints:
+- Task commit: `f7dc35247887bf6d6295058052de35f01093d018`
+- New task-file blob SHA: `840cd64dcfe91cf7167bf5783544d056cb422549`
+- Task URL: https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+## Required next action
+
+Hermes must execute the newest task block, not return a research brief, recap, plan or status-only report. Complete package evidence, reproducible per-path comparison, bounded static KKS trace, reconcile the 09:26 arbitrary-file selection, and submit one complete non-duplicated 13-section report. Preserve Bridge/Obsidian gates and READ_ONLY. Stop for independent ChatGPT audit.
+
+**Acceptance remains withheld.**
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 09:32+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
