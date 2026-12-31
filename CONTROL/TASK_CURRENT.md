@@ -22,6 +22,8 @@ Execute this newest continuation and every still-outstanding requirement from th
 7. Keep Google “i_” NOT REVIEWED / NOT AVAILABLE; keep №109 BLOCKED unless its exact original criteria are recovered; do not run `ddg_search`.
 8. Preserve READ_ONLY: no source edits, canonical changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials access, execution of `LP-ARCHIVE-SYNC-20261230-002`, or suspected-duplicate cleanup. Do not perform a full-tree rescan absent a concrete evidence-integrity defect. Preserve accepted historical evidence and do not repeat already completed checks without a specific gap.
 
+9. **Anti-cycle / SOUL.md evidence:** in report section 9, state whether unjustified repetition occurred; if prevention is claimed, give exact `/home/user0001/.hermes/SOUL.md` rule names and line ranges plus the observed detection/interruption evidence. If a full SOUL.md audit or test was not performed, state NOT VERIFIED. Do not edit SOUL.md under this READ_ONLY task.
+
 Return one complete, non-duplicated 13-section report with provenance and honest PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications. Distinguish tool-observed facts, Hermes-attested facts, inference and unknowns. Ensure the report is not duplicated or truncated. Do not self-accept. Stop for independent ChatGPT audit.
 
 ---
