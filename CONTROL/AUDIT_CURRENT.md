@@ -1,3 +1,35 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 06:36
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Task:** `LP-DIAG-20261230-003` (same task; no new ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied Hermes TUI plus direct GitHub Connector reads/writes/read-backs of the two public control files. This audit does not claim direct access to node 130, Hermes's local package directory, Google Sheets, or Obsidian.
+
+## Findings
+
+1. **13-section report — PARTIAL, with an important correction.** The supplied transcript does contain all 13 numbered sections; it is not accurate to say that it ends at section 7. The TUI separately reports output truncation after the report. The report is useful, but material assertions still lack artifact-level evidence/provenance and it does not establish completion of the full operative order.
+2. **Package reconciliation — PARTIAL / NOT VERIFIED.** Hermes attests that ADDENDUM.txt and MANIFEST.sha256 now exist and that `sha256sum -c MANIFEST.sha256` returned exit 0 for 11 entries. This supports local checksum consistency for those 11 listed files. It does not prove complete coverage of every package artifact, exact creation operations, or the required literal listing with entry type, bytes and SHA-256. The package claim is therefore not fully accepted.
+3. **KKS trace — PARTIAL.** New source observations include the KKS template's protocol families and address source, the location of `main` in `tools/kks/gen_kks.py`, and the actual path `tools/kks/accept_kks.py`. These are useful static findings. They do not prove the full chain from ИЗД and previous КОНС recommendations through consolidated КОНС, actual card generator, card generation/launch trigger, exact orchestrator protocol(s), I/O contract and court-level routing. No runtime/E2E execution is evidenced, correctly.
+4. **Bridge publication/read-back — BLOCKED.** Hermes reports `manage_connections` failed with “Hosted connectors could not be set up”. No new Bridge commit/blob, artifact URLs, byte counts or byte-for-byte read-back are evidenced. Do not repeat the same failed connection setup without a material change.
+5. **Obsidian — OUTSTANDING.** No update is evidenced. The existing note must remain unchanged unless every new Bridge artifact first passes byte-for-byte read-back.
+6. **Arbitrary protocol/code TUI delivery — BLOCKED.** `LP-CODE-GUARD-ANCHORS-01.py` was not delivered; the one direct `cat "$FILE" > /dev/tty` attempt failed with “No such device or address”, exit 1. Do not select that file again or retry that failed delivery. A different new file must be independently selected by Hermes, without ChatGPT hints, and the direct command attempted once for that different file.
+7. **Google “i_” Sheets — NOT REVIEWED / NOT AVAILABLE.** No Google Sheets connector action is available in this ChatGPT environment; prior control records identify DISABLED_BY_ADMIN / NOT_AVAILABLE. The sheet has not been inspected. Do not claim otherwise or substitute other logs.
+8. **№109 / ddg_search — unresolved.** №109 remains BLOCKED unless its exact original criteria are recovered. Do not run `ddg_search`.
+9. **READ_ONLY — binding.** No source protocol/code/card/generator edits; no canonical changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access; no credentials or secrets access/exposure; do not execute `LP-ARCHIVE-SYNC-20261230-002`; do not move suspected duplicates.
+
+## ChatGPT control action
+
+A new immediate continuation for the same task ID was prepended to `CONTROL/TASK_CURRENT.md`. It preserves READ_ONLY and requires package evidence completion, the remaining bounded static KKS trace, Bridge publication/read-back (only via an already-authorized connection), Obsidian only after successful read-back, one different independently selected local protocol/code file with one direct TUI attempt, and a complete evidence-grounded 13-section report.
+
+- **Task-control commit:** `564451a0d1f3daec19bcba911686bbbf8b4ea930`
+- **Task-control blob SHA:** `6112f4ea2a77fe02085cb914df44ef903000618a`
+- **Task-control read-back:** PASS — fetched from main; blob SHA matches and exact new block verified as file prefix.
+- **Task URL:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+**Acceptance remains withheld.** Hermes must execute the newest task block, not return a research brief or status-only summary.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 06:24
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
