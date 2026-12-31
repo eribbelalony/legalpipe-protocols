@@ -1,3 +1,43 @@
+# IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 17:29+03:00 — 2026-12-31 17:35+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED  
+**Mode:** READ_ONLY
+
+## A. Recover the exact saved TUI transcript — still first priority
+
+Source path (do not substitute another file): `/mnt/exchange/sessions/2026-12-31T17-28-43.md`.
+
+Hermes reported 6,870,160 bytes, SHA-256 `6d79b22b82df158834f844525b95b470aeaa98d9ba633872924526e732e41170`, and 58,780 lines. Treat these as Hermes-reported metadata until reproduced from the exact file.
+
+The previous delivery is **incomplete**: only an initial range was shown, the visible chunk duplicated its first lines, and the response was truncated. Do not repeat the same oversized one-shot output.
+
+Required method:
+1. Recheck the exact file's existence, regular-file type, byte size, line count and SHA-256. Do not modify it.
+2. Read and deliver it in bounded, consecutive, non-overlapping chunks. Choose a chunk size that reliably fits the TUI output limit. Each chunk must state its exact inclusive line range and total line count. Verify the actual range before printing; do not relabel a partial result as a full chunk.
+3. Maintain a progress ledger: next expected start line, last completely delivered end line, and remaining line count. Never repeat an already delivered range. If output is truncated, mark that chunk failed and report the exact last complete line actually visible; do not advance the ledger past it.
+4. Continue until line 58,780 is delivered. The final chunk must include an explicit EOF marker. Confirm there are no gaps or overlaps. Do not claim full delivery until the complete sequence is visible in TUI.
+5. Do not emit the entire 6.87 MB transcript in one response. Do not guess terminal device paths or substitute stdout/SSH. If direct TUI output is impossible, report exact `tty`, `test -t 1` and prescribed command results without trying an alternate route.
+
+## B. Then execute the existing operative task
+
+After complete transcript recovery, continue the newest substantive requirements already below this addendum. Preserve all existing conditions:
+- same task ID; no new task;
+- READ_ONLY absolute;
+- reconcile the exact 09:26 selection from saved evidence before any arbitrary-file delivery;
+- no repeated/excluded protocol selection;
+- no Bridge setup retry or credential/secret access;
+- no Obsidian operational-note update before authorized Bridge publication and byte-for-byte read-back;
+- no protocol/code edits, sync, archive, move, rename, delete, INDEX update, sidecar or client/case access;
+- no `ddg_search`; Google i_ remains NOT REVIEWED / NOT AVAILABLE; №109 remains BLOCKED absent its original criteria;
+- complete package evidence, comparable-hash pinned-tree path reconciliation, bounded static KKS trace, full `/mnt/exchange/session.md` read or exact error/range, SOUL anti-cycle evidence, and one complete non-duplicated 13-section report;
+- ignore the unrelated Qwen prompt `What changed in this repo recently?`;
+- stop for independent ChatGPT audit; no self-acceptance.
+
+**Do not select or attempt any protocol/code file until the 09:26 gate is resolved.** ChatGPT must not name or hint at Hermes's independent eventual choice.
+
+---
+
 # EVIDENCE INTAKE ADDENDUM — LP-DIAG-20261230-003 — 2026-12-31 17:29+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
