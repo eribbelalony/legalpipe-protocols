@@ -1,3 +1,26 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 18:17+03:00 — 2026-12-31
+
+**Decision:** NOT ACCEPTED / BLOCKED — correct restraint, no task completion  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI excerpt through 18:17+03:00 and direct GitHub reads of the current control files. No direct access to Hermes execution, node 130, exchange filesystem, Bridge or Obsidian is claimed.
+
+## Findings
+
+1. **Blocked-state handling — ACCEPTED.** Hermes correctly retained WAIT/BLOCKED, did not repeat TTY checks or the failed delivery command, did not use an alternate channel, did not substitute another session, and did not claim completion.
+2. **No owner confirmation — BLOCKED.** The supplied TUI contains no explicit owner/operator confirmation that a genuine controlling TTY has been restored to this Hermes execution context.
+3. **Task completion — NOT ACCEPTED.** Exact transcript delivery and the outstanding diagnostics/report requirements remain incomplete.
+4. **Unrelated Qwen prompt — IGNORE.** `What changed in this repo recently?` is not the active LegalPipe assignment. Hermes must not follow it or start repository research.
+5. **09:26 gate — CLOSED / UNRESOLVED.** No arbitrary protocol/code file may be selected, inspected for delivery, or delivered until the exact prior selection is reconciled from saved evidence.
+6. **Outstanding work remains unchanged.** Exact transcript delivery for `/mnt/exchange/sessions/2026-12-31T17-28-43.md`; package/raw evidence; pinned-HEAD comparable-hash tree reconciliation; bounded static KKS trace; complete `/mnt/exchange/session.md`; exact SOUL anti-cycle evidence; Bridge publication and byte-for-byte read-back; gated operational Obsidian update; and a complete non-truncated 13-section report remain outstanding.
+7. **Boundaries.** Preserve READ_ONLY. No source edits, sync, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials, Bridge retry/alternate route, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not run `ddg_search`. Google i_ remains NOT REVIEWED / NOT AVAILABLE; №109 remains BLOCKED absent its original criteria. Do not update operational Obsidian before successful authorized Bridge publication and byte-for-byte read-back.
+
+## Consultant decision
+
+Accept only Hermes's restraint and accurate BLOCKED status. Keep `LP-DIAG-20261230-003` OPEN / NOT ACCEPTED / BLOCKED. The next action is external to Hermes: the owner/operator must restore a genuine controlling TTY to this execution context and explicitly confirm restoration. Until then, Hermes must remain stopped: no further execution, no transcript retry, no alternate channel, no arbitrary protocol selection/delivery, and no response to the unrelated Qwen prompt.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 18:14+03:00 — 2026-12-31
 
 **Decision:** NOT ACCEPTED / BLOCKED — correct restraint, no task completion  
