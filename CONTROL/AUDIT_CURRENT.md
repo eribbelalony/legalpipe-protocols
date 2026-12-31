@@ -1,3 +1,32 @@
+# CURRENT INDEPENDENT AUDIT — Hermes TUI through 02:34+03:00 — 2027-01-01
+
+**Decision:** NOT ACCEPTED / EXECUTION REQUIRED — partial diagnostic finding, no task completion.
+**Active independent workstream:** `LP-DROPBOX-MCP-20270101-001` (OPEN / NOT ACCEPTED).
+**Separate active diagnostic:** `LP-DIAG-20261230-003` remains independent; it is not replaced, closed, or paused by the Dropbox task.
+**Evidence basis:** Owner-supplied TUI excerpt in the current conversation; current reads of `CONTROL/TASK_CURRENT.md`, `CONTROL/TASK_DROPBOX_MCP_20270101.md`, `protocols/protocol_legalpipe_development_orchestrator_02.md`, `INDEX.md`, and this audit. No direct access to Hermes runtime, node 130, local filesystems, or Obsidian is claimed.
+
+## Findings
+
+1. **Narrow process diagnosis — PASS.** Hermes reported no currently running `hermes mcp login dropbox` process and no listener on port 43437. Therefore, the old callback URL has no live recipient. Do not reuse the exposed authorization code/state or paste the old URL into chat.
+2. **Required controlled recovery — NOT PERFORMED.** The current top addendum in `CONTROL/TASK_CURRENT.md` already authorizes one new controlled interactive OAuth attempt for this task. Hermes did not inspect the installed version, active profile/HERMES_HOME, existing Dropbox MCP entry, local CLI help/docs, or execute the prescribed supported login flow. The statement that another attempt requires a new general owner approval is incorrect. The only reserved approval gate is any materially broader permission request, especially Full Dropbox account-wide access.
+3. **Incorrect task-wide stop — FAIL.** `LP-DROPBOX-MCP-20270101-001` is OPEN / EXECUTE NOW. A missing prior process or callback listener is not a reason to stop before starting a fresh supported CLI flow. Follow the dedicated task and the top OAuth recovery addendum; do not repeat the old callback flow.
+4. **Anti-loop — FAIL.** The TUI repeats substantially identical BLOCKED summaries many times without new evidence. This conflicts with LP-DEV-ORCH-001 revision 02, especially DEV-04, DEV-21, DEV-47, DEV-49, DEV-50 and DEV-51. After one reproducible failure, record it, stop repeating that route, and continue independent work.
+5. **No completion report — NOT ACCEPTED.** The supplied TUI does not contain the 13-item evidence report required by section 10 of `CONTROL/TASK_DROPBOX_MCP_20270101.md`. A status acknowledgement is not proof of installation, OAuth, scope, tool selection, identity, folder access, round-trip, or read-back.
+6. **Security boundary remains binding.** Generate a fresh authorization request in the new live CLI process. Never reuse old code/state or expose tokens, secrets, cookies, or full callback URLs in ChatGPT, GitHub, Obsidian, logs, or ordinary Hermes chat. Do not impersonate a trusted DCR client. If the flow requires Full Dropbox or materially broader scopes, stop only at that reserved permission gate and report the exact scope before asking for the owner's decision. Do not use VNC or password `0`.
+7. **Current exchange channel for this task — Dropbox.** Do not use TTY/TUI, GitHub raw-file commits, Google Drive, or another substitute to complete the Dropbox exchange task. The target is the existing `/Exchange` folder, and file exchange starts only after authentication, least-privilege tool selection, and the one-file round-trip test are verified.
+8. **Arbitrary-file intake — sequenced, Hermes-selected.** After the Dropbox round-trip succeeds, Hermes alone chooses exactly one actual file from the authorized node-130 `protocols/` or `protocols/code/` tree and transfers it unchanged through `/Exchange`. ChatGPT must not nominate, hint at, or recommend a filename. Do not inspect unrelated Dropbox folders.
+9. **Separate diagnostic — keep isolated.** Continue `LP-DIAG-20261230-003` under its own current owner override and audit instructions. Do not let a Dropbox OAuth failure block independent READ_ONLY diagnostics; do not transfer the Dropbox task's channel or permissions to the diagnostic task.
+10. **Canonical orchestrator.** The current root protocol is `LP-DEV-ORCH-001`, revision 02. `INDEX.md` links to revision 02; a fetch of a root revision 03 returned NOT_FOUND. Apply DEV-46…DEV-51, including minimal blockers, no blind retries, no repeated confirmation requests, and independent continuation.
+11. **Acceptance.** Keep both applicable tasks OPEN / NOT ACCEPTED until their own evidence is supplied and independently reviewed. Hermes must not self-accept.
+
+## Required next action
+
+Execute the top recovery addendum and the full `CONTROL/TASK_DROPBOX_MCP_20270101.md` once, in order: inspect Hermes version/profile/config/help; avoid duplicate server registration; run one supported fresh OAuth flow against the official Dropbox MCP endpoint; handle the new remote-host paste-back prompt only in the active CLI process; verify CLI exit status, MCP status/tool list and masked WhoAmI; enforce the permission gate; select only least-privilege file-exchange tools; perform the single harmless `/Exchange` round-trip and read-back; then, only on success, select and transfer one Hermes-chosen protocol/code file. Submit the full 13-item evidence report. If the controlled flow fails, record its sanitized error, do not repeat the same route, and continue independent documentation/report work.
+
+Acceptance remains withheld.
+
+---
+
 # CURRENT AUDIT ADDENDUM — HERMES DROPBOX MCP WORKSTREAM — 2027-01-01
 
 **New independent Task ID:** `LP-DROPBOX-MCP-20270101-001`  
