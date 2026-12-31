@@ -1,3 +1,30 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner supplied save command only — 2026-12-31 17:29+03:00
+
+**Decision:** NOT ACCEPTED / NEW EXECUTION NOT AUDITABLE  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner message contains only the command `/save md /mnt/exchange/sessions/2026-12-31T17-28-43.md`. The saved file's contents were not attached or otherwise made available to ChatGPT. No claim is made that ChatGPT accessed node 131, the exchange filesystem, or the saved session.
+
+## Findings
+
+1. **Latest Hermes execution — NOT AUDITABLE.** A save command/path is not the TUI transcript and does not establish what Hermes executed, what output it produced, or whether the prior assignment was completed. Do not infer completion from the existence of a path.
+2. **Prior known state — still operative, not newly re-verified.** The previous independently recorded audit remains NOT ACCEPTED / PARTIAL EXECUTION. In particular, package evidence, full KKS trace, session/09:26 reconciliation, anti-cycle evidence, Bridge read-back, gated Obsidian update and complete 13-section report remain outstanding unless the newly supplied transcript proves otherwise.
+3. **GitHub comparison correction remains binding.** The invalid local-SHA256-versus-Git-blob-SHA1 match claim remains withdrawn. Do not reuse the withdrawn counts as verified equality. Current task continuation requires the complete path evidence and accurate provenance.
+4. **No local-tree cleanup or mutation is authorized.** READ_ONLY remains absolute. No protocol/code edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials, Bridge retry or generator/workflow execution.
+5. **Arbitrary-file TUI delivery remains gated.** Do not select or attempt a protocol/code file until the exact 09:26 selection is reconciled from saved evidence. Preserve all prior exclusions. ChatGPT must not name or hint at Hermes's eventual independent choice.
+6. **Required evidence recovery.** The exact path supplied by the owner is `/mnt/exchange/sessions/2026-12-31T17-28-43.md`. Hermes must establish its identity/size/hash, read it fully, and deliver the complete unmodified transcript to the owner in TUI. If unavailable, report the exact error and actual range. Do not substitute another session file.
+
+## ChatGPT action
+
+Published an evidence-intake addendum at the top of `CONTROL/TASK_CURRENT.md`, preserving the same task ID and READ_ONLY boundary. It requires exact recovery of the saved TUI transcript before the latest execution can be audited, then continuation of the newest substantive task requirements.
+
+- Task update commit: `d2813896194a02693de9273849a341be85509207`
+- Task URL: https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+**Acceptance remains withheld.** A new audit will follow only after the actual transcript is supplied.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 17:04+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
