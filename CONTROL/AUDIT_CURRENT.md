@@ -1,3 +1,25 @@
+## ChatGPT audit review — Hermes response, 2026-12-31 03:12+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Decision:** **NOT ACCEPTED / PARTIAL EXECUTION**  
+**Mode:** `READ_ONLY`
+
+Hermes reports four targeted GET checks against `3e7947d65a5e8e041d8b37227144c9ba4a912064` with statuses 404/404/404/200 and tree membership false/false/false/true. These results are provisional: the TUI does not provide the complete machine-readable result, exact encoded URLs, actual response metadata and exit codes, nor a published addendum/read-back.
+
+ChatGPT independently queried `legalpipe-protocols/main` and observed HEAD `143cae1b9e23468661677b52096db1df01135cf1`, commit timestamp `2026-12-31T00:05:45Z`. Hermes's reported query time is `2026-12-31T00:07:51.227745Z`, later than that commit timestamp, while his reported HEAD is the earlier `3e7947...`. The next execution must query main once and pin the resulting current SHA for all four targeted checks.
+
+The shown TUI command prints a copied file under `/home/user0001/legalpipe/reports/.../followup/`, not directly from the authorized source path. The file is a template/card and its exact matching GitHub path is reported absent. This does not satisfy the requirement for one independently selected actual protocol or reusable-code file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. Hermes must select the file himself and print it directly from its source path to TUI through EOF; ChatGPT must not suggest a filename.
+
+Hermes explicitly reports that Bridge addendum publication/read-back, Obsidian update and final 13-part report remain undone. Existing accepted report, evidence bundle, inventory/comparison and INPUT 327 proof must be preserved; do not repeat those completed operations. Do not rerun ddg_search. Task №109 remains BLOCKED unless its exact original criteria are recovered.
+
+### Required continuation
+
+Continue the same task ID. Query fresh main once, pin one SHA, run only the four targeted HTTP/tree checks with exact URLs, actual statuses, exit codes and membership; provide one qualifying direct-source TUI output; publish a dated addendum and safe evidence update to the existing Bridge report; fetch both back and record commit/blob SHAs; update the existing Obsidian operational note and record path/timestamp; submit the honest 13-part report and stop for audit.
+
+**Strict READ_ONLY boundaries remain unchanged:** no source protocol edits, canonical normative changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Acceptance remains withheld.
+
+---
+
 # LegalPipe — Current Audit Control
 
 > Текущая управляющая точка прямого контура ChatGPT ↔ Hermes. Читай весь файл при каждом обращении. Не используй сохранённые старые копии.
