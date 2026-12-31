@@ -1,3 +1,39 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:34+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Execution mode:** READ_ONLY  
+**Operative Hermes instruction:** The newest continuation is at the top of `CONTROL/TASK_CURRENT.md`. It was published and fetched back from GitHub main. Do not rely on cached older task copies.
+
+## Review of Hermes response received after the 04:30 task
+
+Hermes's report is useful as a partial status update, but it does not meet the operative acceptance criteria.
+
+1. Hermes attests that HEAD `b7451cbba8afa5666592c2b115d40cd8ebf472a1` was queried at `2026-12-31T01:29:30.301243Z`, with commit timestamp `2026-12-31T01:26:55Z`, and that the four checks returned `404/404/404/200`. The report omits exact encoded URLs, safe response bodies, tree membership proof tied to the same HEAD, and actual process exit statuses as separate fields. These results remain NOT VERIFIED for acceptance.
+2. The report does not show whether the earlier raw logs for HEAD `791473ef5ea9e4e13c23fb44bcd8693c435c5b37` were recovered before a rerun. Existing safe logs for both claimed runs must be inspected first. Do not rerun if complete evidence is recoverable.
+3. The KKS trace is PARTIAL. The named card template and protocol files do not establish the full chain from ИЗД and prior КОНС recommendations through consolidated КОНС, exact generator/implementation, card launch trigger, exact orchestrator protocol(s), I/O contract, and court-level routing.
+4. The report says a new addendum was prepared, but does not provide a new Bridge commit, new blob SHA, exact URL, byte size, or byte-for-byte read-back. The earlier Bridge report/evidence and addendum pinned to `73c7ed18e570d21e727af06a49fa4eeb74fb7811` are historical and cannot prove the current correction.
+5. The Obsidian update is Hermes-attested but not supported by a new post-Bridge-read-back sequence with exact note path, timestamp, SHA-256 and read-back result.
+6. The same previously accepted `LP-CODE-GUARD-TASK-COVERAGE-01.py` was repeated. The 04:30 order required a different arbitrary protocol/code file selected only by Hermes. This requirement remains outstanding.
+7. The requested direct TUI command `cat "$FILE" > /dev/tty` was not used. SSH output is not equivalent. If /dev/tty is unavailable, Hermes must preserve the exact error and mark this item BLOCKED rather than claim successful substitution.
+8. The 13-part report remains PARTIAL and does not provide auditable evidence provenance for all material claims. №109 remains BLOCKED absent its exact original criteria; ddg_search remains NOT VERIFIED and must not be rerun.
+
+## ChatGPT action
+
+- Published a new immediate continuation at the top of `CONTROL/TASK_CURRENT.md`, preserving task ID `LP-DIAG-20261230-003` and READ_ONLY boundaries.
+- The task update was fetched back from GitHub main. Current task-file blob SHA: `252d94a296b2c7ab750fddbe58e77b6d7897939a`.
+- Task URL: https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+## Required next action
+
+Hermes must execute the newest task block, not return another research brief or summary. Recover raw check logs before any rerun; complete the KKS trace using non-client system sources; publish a genuinely new Bridge correction and safe evidence; fetch every artifact back and verify byte-for-byte; only then update the existing Obsidian note; deliver one different arbitrary real protocol/code file through the direct TUI route if available; submit a corrected 13-part report and stop for independent audit.
+
+## Boundaries
+
+READ_ONLY. No source protocol/code/card/generator edits; no canonical protocol changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not move suspected duplicates. Do not repeat accepted inventory, 472-row comparison, INPUT 327 byte comparison, or accepted earlier code-file transfer without a concrete integrity defect.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:32+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
