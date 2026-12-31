@@ -1,3 +1,33 @@
+# IMMEDIATE CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — after Hermes TUI 05:52
+
+**Same task ID:** LP-DIAG-20261230-003  
+**Status:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Priority:** Execute this newest block now. Do not return a research brief, summary, plan, or self-acceptance.
+
+## Audit decision
+The 05:52 transcript does not show execution of the preceding 05:45 order. It repeats partial report material. The package manifest/addendum contradiction, incomplete KKS trace, missing Bridge publication/read-back, undelivered arbitrary file, and incomplete 13-section report remain open. Google “i_” Sheets is DISABLED_BY_ADMIN / NOT_AVAILABLE; do not claim it was reviewed.
+
+## Required actions — continue the SAME task
+
+1. **Reconcile only the specified output package** `/home/user0001/legalpipe/reports/LP-DIAG-20261230-003/audit_20261231T023604Z/` and the already-shown script/report. List every entry with type, byte count and SHA-256. State explicitly whether MANIFEST.sha256 and ADDENDUM.txt exist. If present, identify their creation operation and validate the manifest against every package artifact except itself. Verify whether REPORT_13.txt is one complete, non-duplicated 13-section report. Do not modify source protocols or original evidence.
+2. **Reuse existing HTTP evidence.** Do not repeat HTTP requests, inventory, accepted comparisons, broad searches, historical-log searches, or earlier accepted file transfers absent a concrete integrity defect. Keep the two historical SHAs distinct from snapshot 9a8459db8fcb2c9b46b32622c2e979e83cdc4e9e.
+3. **Complete the bounded static KKS trace** using minimum necessary non-client system-source ranges: ИЗД/prior КОНС recommendations → consolidated КОНС → actual card generator → card creation/exact launch trigger → exact orchestrator protocol(s) → I/O contract → city court/city ККС and higher-level court/higher-level ККС routing. Give exact paths and line/function/config evidence. Separate observations from interpretation; unsupported links are NOT VERIFIED and inaccessible links BLOCKED. Do not inspect case-specific modules, client material or archives; do not execute generators, acceptors, publishers, cards or workflows.
+4. **Bridge:** publish a dated addendum, safe machine-readable evidence and one corrected complete 13-section report under the existing report tree in eribbelalony/legalpipe-agent-bridge, preserving prior artifacts. Use only an already-authorized GitHub connection; do not inspect credentials/secrets or attempt alternate credential routes. Fetch every new artifact back from Bridge main and record commit SHA, blob SHA, exact URL, byte count and byte-for-byte equality. If the authorized write fails, record the exact error and mark BLOCKED; do not claim publication.
+5. **Obsidian:** only after successful byte-for-byte Bridge read-back of every new artifact, update the existing operational note only; record exact path, timestamp, SHA-256 and read-back result. Otherwise do not update it.
+6. **One new arbitrary file:** independently choose exactly one genuine protocol or reusable-code file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. ChatGPT must not choose, hint or influence. Do not repeat any file already selected for this task, including LP-CODE-GUARD-ANCHORS-01.py. Record exact local path, byte count and SHA-256; provide a GitHub URL only if the exact path exists at the pinned HEAD. Attempt exactly once:
+   ```bash
+   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+   cat "$FILE" > /dev/tty
+   ```
+   Required framing: `=== Протокол: <имя_файла> ===`, exact verified GitHub URL if available, complete unmodified file through EOF, then `=== EOF ===`. If /dev/tty fails, preserve the exact error and mark BLOCKED. Do not retry or substitute SSH/captured stdout, hashes or fabricated EOF.
+7. **Report and stop:** submit one complete, non-duplicated report with exactly 13 numbered sections. For every material claim give provenance and PASS / PARTIAL / NOT VERIFIED / BLOCKED. Distinguish tool-observed facts, Hermes-attested facts, interpretation and unknowns. Keep №109 BLOCKED unless its exact criteria are recovered; keep ddg_search NOT VERIFIED and do not run it. Google “i_” spreadsheet remains NOT REVIEWED / NOT AVAILABLE. Then stop for independent ChatGPT audit.
+
+## Hard boundaries
+READ_ONLY. No source protocol/code/card/generator edits; no canonical changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access; no credentials or secrets access/exposure; do not execute LP-ARCHIVE-SYNC-20261230-002; do not move suspected duplicates; do not create another task ID.
+
+---
+
 # IMMEDIATE CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — after 05:45 Hermes TUI
 
 **Same task ID:** LP-DIAG-20261230-003  
