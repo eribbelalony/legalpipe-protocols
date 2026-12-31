@@ -1,3 +1,30 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:50+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003` (same ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied Hermes TUI transcript through 07:50+03:00 and direct GitHub reads of the current control files. No direct access to node 130, local package bytes, private Bridge repository, or Obsidian is claimed.
+
+## Independent findings
+
+1. **Overall — NOT ACCEPTED / PARTIAL.** Hermes again supplied a 13-section status report, then returned the generic prompt `Research this topic and write me a brief`. This is not execution of the operative continuation at the top of `CONTROL/TASK_CURRENT.md`.
+2. **13-section report — PRESENT IN TUI; ARTIFACT NOT VERIFIED.** The visible transcript contains the report, but the actual `REPORT_13.txt` was not independently supplied or read back. The TUI report is not proof of the saved artifact.
+3. **Package inventory/manifest — PARTIAL / COMPLETENESS NOT VERIFIED.** Hermes claims 12 manifest entries pass `sha256sum -c`, but has not supplied the literal complete directory inventory, actual complete manifest, exact-one coverage table, actual contents of `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, and `ADDENDUM.txt`, or observed commands/output reconciling the claimed 11 LISTING lines against 12 non-manifest artifacts. A checksum pass proves integrity only for listed entries, not completeness. Do not regenerate, repair, or rewrite the package.
+4. **KKS trace — PARTIAL.** References to the consolidated protocol, `start_kks.template.md`, `tools/gen_kons.py`, and `tools/publish_generation.py` remain leads; they do not prove the full chain from ИЗД/prior КОНС recommendations through consolidated КОНС, exact card generator and creation/launch trigger, exact orchestrator protocol(s), I/O contract, and court-level routing.
+5. **Bridge publication/read-back — BLOCKED / NOT DONE.** No new Bridge commit SHA, blob SHA, exact artifact URL, byte count, or byte-for-byte read-back is evidenced. Use only an already-authorized connection; preserve the already-observed connector error and do not retry setup or seek alternate credentials/routes.
+6. **Obsidian — OUTSTANDING.** No post-publication update is evidenced. Leave the existing note unchanged unless every new Bridge artifact first passes byte-for-byte read-back.
+7. **Arbitrary local file — SELECTION PASS; DELIVERY BLOCKED.** Hermes newly selected `LP-CODE-GUARD-OWNERSHIP-01.py` at `/srv/docs/LEGALPIPE/protocols/code/LP-CODE-GUARD-OWNERSHIP-01.py` (6,977 bytes; SHA-256 `5d091b20837ff7ca7cc4a918534571ffcd257adf394e7b0fcc7a4fb0efb4951e`). The direct `cat "$FILE" > /dev/tty` attempt failed with `/usr/bin/bash: строка 1: /dev/tty: Нет такого устройства или адреса`, exit 1. No file content was delivered. Exclude this file from future selections; do not retry it or substitute another output channel.
+8. **GitHub membership/snapshot — NOT VERIFIED.** Hermes states that the selected file is absent from the cited historical commit tree, but the transcript does not establish membership at a single fresh pinned HEAD used for all checks. No GitHub URL is justified for this file.
+9. **Google “i_” Sheets — NOT REVIEWED / NOT AVAILABLE.** The report states `DISABLED_BY_ADMIN`; no sheet content was inspected. Do not claim review or substitute another source.
+10. **№109 / ddg_search — BLOCKED / NOT VERIFIED.** Keep №109 BLOCKED unless its exact original acceptance criteria are recovered. Do not run `ddg_search`.
+11. **READ_ONLY — BINDING.** No source edits, canonical protocol changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials access, execution of `LP-ARCHIVE-SYNC-20261230-002`, or suspected-duplicate cleanup.
+
+## Consultant action
+
+A new same-task continuation has been prepended to `CONTROL/TASK_CURRENT.md`, preserving task ID `LP-DIAG-20261230-003` and READ_ONLY boundaries. Hermes must execute that newest block and all still-outstanding requirements, not return another recap, generic research brief, prompt, plan, or status-only summary. Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:46+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
