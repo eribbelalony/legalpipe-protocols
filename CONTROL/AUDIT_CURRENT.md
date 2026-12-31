@@ -1,3 +1,32 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 09:06+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003` (same ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript through 09:06+03:00 and direct GitHub connector reads of current control files. No direct access to node 130, local package bytes, private Bridge or Obsidian is claimed.
+
+## Independent findings
+
+1. **Execution — PARTIAL / NOT ACCEPTED.** Hermes did perform additional package checks and static source inspection. The final TUI transcript is truncated and contains duplicated/malformed output in section 4. The trailing generic prompt “Research this topic and write me a brief” is not a task instruction or completion.
+2. **Package — manifest integrity attested; evidence presentation incomplete.** Hermes reports 13 directory entries: 12 regular files plus `MANIFEST.sha256`; 12 manifest records; no missing, extra or duplicate names; and all 12 recorded SHA-256 values match. The named set is `ADDENDUM.txt`, `LISTING.txt`, `REPORT_13.txt`, `commit_response.json`, `delivery.json`, `evidence.json`, `http_0.body` through `http_3.body`, `kks_metadata.json`, and `tree_response.json`. This is internally consistent with 12 non-manifest regular files. A LISTING with 11 rows can be complete if it deliberately omits itself and `MANIFEST.sha256`; the earlier suggestion that 11 rows necessarily means an incomplete listing is withdrawn. However, the supplied transcript does not reproduce the literal complete manifest, the full LISTING contents, or the full directory-entry/type/size/hash table. Therefore the claimed package checks remain Hermes-attested and are not independently auditable from this transcript. Do not modify or repair the package.
+3. **KKS — PARTIAL.** New observations identify `gen_kks.py` reading `start_data.md`, selecting the latest КОНС, reading its manifest/PDF attachments, importing `kks_case_data`, recording protocol revisions and copying recipient fields from the card. The report names source ranges in `protocol_legalpipe_консолидированный_25.md`, `start_kks.template.md`, `gen_kons.py` and `publish_generation.py`, but does not provide the full source excerpts/ranges and does not establish card creation/launch, exact orchestrator protocol selection, complete input/output contract, or routing from city court to city ККС and from a higher-level court to the corresponding higher-level ККС. Do not execute generators, publishers, cards or workflows; do not read case-specific data.
+4. **Bridge — BLOCKED / NOT DONE.** No new Bridge commit SHA, blob SHA, exact URL, byte count or byte-for-byte read-back is evidenced. Use only an already-authorized connection. Preserve the exact previously observed connector error. Do not retry setup or seek alternate credentials/routes.
+5. **Obsidian — OUTSTANDING.** No qualifying post-publication update is evidenced. Leave the existing note unchanged until every new Bridge artifact passes byte-for-byte read-back.
+6. **Arbitrary-file requirement — INVALID SELECTION; DELIVERY BLOCKED.** Hermes selected `LP-CODE-GUARD-ANCHORS-01.py`, local path `/srv/docs/LEGALPIPE/protocols/code/LP-CODE-GUARD-ANCHORS-01.py`, size 11,975 bytes, SHA-256 `a18791f815c18c514d18f2196e566b97d8c465b0db977be95c4064127a1cc6a5`. This filename was expressly included in the exclusion list in the operative task block, so the choice does not satisfy the independent-new-file requirement. Its exact-path absence at HEAD `3f1692aeb53b4369bb89e2bd58019a64f45117eb` (tree `b2cac71c905e105a23f9c8972c6f126c4a1547ee`) means no GitHub URL is justified. The single direct TUI attempt failed with `/usr/bin/bash: строка 1: /dev/tty: Нет такого устройства или адреса`, exit 1. No content was delivered. Permanently exclude this filename. Do not retry this file or substitute SSH stdout, hashes or metadata.
+7. **Report — PARTIAL.** The 13-part report contains useful facts but does not present the actual package evidence or complete KKS trace. Section 4 repeats/mangles its opening text, and the final response is explicitly truncated. A single complete, non-duplicated report is still required.
+8. **Search / external blockers.** `ddg_search` remains prohibited and must not be run. Google “i_” remains NOT REVIEWED / NOT AVAILABLE. №109 remains BLOCKED unless its exact original acceptance criteria are recovered.
+9. **READ_ONLY — BINDING.** No source edits, canonical changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials access, execution of `LP-ARCHIVE-SYNC-20261230-002`, or suspected-duplicate cleanup.
+
+## Consultant action
+
+Published a same-task continuation at the top of `CONTROL/TASK_CURRENT.md`. It preserves task ID `LP-DIAG-20261230-003`, READ_ONLY boundaries and all outstanding requirements; corrects the interpretation of the 11-row LISTING; marks `LP-CODE-GUARD-ANCHORS-01.py` as an invalid previously excluded choice; and prohibits repeating its failed TUI attempt.
+
+## Required next action
+
+Hermes must execute the newest task block, not return a research brief, recap, plan, generic prompt or status-only report. Finish the missing evidence and submit one complete 13-section report, then stop for independent audit. Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 08:59+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
