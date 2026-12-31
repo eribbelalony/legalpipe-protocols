@@ -1,4 +1,6 @@
 # CURRENT INDEPENDENT AUDIT — Hermes TUI 00:20+03:00 — 2027-01-01
+ 
+**Terminology clarification:** `DEV-02` is a rule identifier, not the protocol revision. The current document is `LP-DEV-ORCH-001`, revision `02`; the derived Obsidian family note must identify that code and revision accurately.
 
 **Decision:** NOT ACCEPTED / EXECUTION REQUIRED — prior task-wide TTY stop has been superseded by the owner's current directive.
 **Active task:** `LP-DIAG-20261230-003` (same ID; do not create a new task).
