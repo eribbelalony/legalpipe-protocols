@@ -1,3 +1,32 @@
+# IMMEDIATE CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — after Hermes TUI 06:17
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Priority:** Execute this newest block now. The 06:11 order below remains operative except where this block clarifies it. Do not return a research brief, summary, plan, or self-acceptance.
+
+## Audit of the 06:17 owner-supplied TUI transcript
+The 06:17 transcript does not establish completion of the 06:11 order. It repeats the earlier 13-section report and the failed delivery record for `LP-CODE-GUARD-ANCHORS-01.py`; that file remains prohibited for reselection and was not delivered. The visible new shell activity consists of a failed SSH inventory/hash command, writing a scratch script, and invoking `python3 /tmp/code_hash.py`; no complete output or verifiable result from that invocation is supplied. The final prompt “Research this topic and write me a brief” is not execution evidence. No literal package listing, complete KKS trace, new Bridge publication/read-back, eligible new-file TUI delivery, or single complete corrected 13-section report is demonstrated.
+
+## Required continuation — execute, do not summarize
+1. Execute the full 06:11 order immediately below this block. Do not repeat accepted inventory/comparison work, saved HTTP checks, historical-log searches, or prior file selections.
+2. **Package evidence:** provide the literal final listing of every entry in the one authorized package directory, with type, byte count and SHA-256. Explicitly reconcile all 12 reported entries, the 10-entry manifest coverage, and the reported ADDENDUM.txt. The manifest must cover every package artifact except itself. Verify each entry with `sha256sum -c`; establish the actual creation operation for ADDENDUM.txt and MANIFEST.sha256. Do not rewrite original evidence bodies. Verify REPORT_13.txt is exactly one complete, non-duplicated 13-section report.
+3. **KKS trace:** finish the bounded static chain specified in the 06:11 order, using only minimum necessary non-client system-source ranges. Give exact paths and line/function/config evidence. No case/client files, archives, or execution of any workflow component.
+4. **Bridge and Obsidian:** publish the dated addendum, safe machine-readable evidence and corrected report to the existing private Bridge report tree using only an already-authorized GitHub connection. Fetch every new artifact back from Bridge main and byte-compare it. Update the existing Obsidian note only after all read-backs succeed. If the authorized Bridge write fails, preserve exact error, mark BLOCKED, and do not update Obsidian.
+5. **One new arbitrary file:** Hermes alone selects exactly one genuine protocol or reusable-code file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. Do not select any file already selected in this task, including `LP-CODE-GUARD-ANCHORS-01.py`, or any exclusions listed in the 06:11 order. ChatGPT must not name, hint at, or influence the choice. Record local path, byte count and SHA-256; provide a GitHub URL only if exact path membership is verified at the pinned HEAD. Attempt the required direct TUI command exactly once:
+   ```bash
+   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+   cat "$FILE" > /dev/tty
+   ```
+   Frame with `=== Протокол: <имя_файла> ===`, exact verified GitHub URL if available, the complete unmodified file through EOF, and `=== EOF ===`. If the command fails, preserve the exact error and mark BLOCKED. No retry, SSH/captured stdout substitution, hash-only substitute, or fabricated EOF.
+6. Keep №109 BLOCKED unless its exact original criteria are recovered. Keep `ddg_search` NOT VERIFIED and do not run it. Google “i_” Sheets is NOT REVIEWED / NOT AVAILABLE (DISABLED_BY_ADMIN); do not claim access or substitute another source.
+7. Submit exactly one complete, non-duplicated 13-section report with provenance and PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications for every material claim. Distinguish tool-observed facts, Hermes-attested facts, interpretation and unknowns. Ensure the output is not truncated. Stop for independent ChatGPT audit.
+
+## Hard boundaries
+READ_ONLY. No source protocol/code/card/generator edits; no canonical changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access; no credentials or secrets access/exposure; do not execute LP-ARCHIVE-SYNC-20261230-002; do not move suspected duplicates; do not create another task ID.
+
+---
+
 # IMMEDIATE CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — after Hermes TUI 06:11
 
 **Same task ID:** `LP-DIAG-20261230-003`  
