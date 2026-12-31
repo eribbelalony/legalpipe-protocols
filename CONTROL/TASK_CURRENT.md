@@ -1,3 +1,40 @@
+# IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 17:42+03:00 — 2026-12-31 17:43+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED  
+**Mode:** READ_ONLY
+
+## A. Exact saved-session delivery is BLOCKED
+
+The exact source remains `/mnt/exchange/sessions/2026-12-31T17-28-43.md`. Hermes reports 6,870,160 bytes, SHA-256 `6d79b22b82df158834f844525b95b470aeaa98d9ba633872924526e732e41170`, and 58,780 lines.
+
+Latest observed results:
+- `tty` → `not a tty`, exit 1;
+- `test -t 1` → exit 1;
+- `cat "$FILE" > /dev/tty` → `/dev/tty: Нет такого устройства или адреса`, exit 1.
+
+The enclosing shell's final exit 0 is not delivery success.
+
+**Do not repeat these same checks or the failed delivery command in the same execution context. Do not guess /dev/pts paths and do not substitute stdout, SSH, logs, or another channel.** The owner/operator must first restore a genuine controlling TTY to the Hermes execution context. Until then, report BLOCKED and stop this delivery attempt.
+
+When a genuine controlling TTY is available, resume exact-file delivery only: bounded consecutive non-overlapping chunks, verified actual start/end lines, explicit progress ledger, no cursor advancement on truncation, and final EOF marker. The prior displayed ranges do not form a complete delivered sequence. Do not claim completion until all 58,780 lines are visibly delivered.
+
+## B. Then resume the existing substantive task
+
+Only after complete transcript delivery, execute the outstanding same-ID requirements already recorded below: complete package evidence and exact-one manifest coverage without modifying package files; pinned-tree reconciliation using comparable hashes and complete path/type/status evidence; bounded static KKS architecture trace with exact paths/lines/symbols/excerpts and no execution/client data; full `/mnt/exchange/session.md` read or exact error/range; SOUL anti-cycle evidence; and one complete, non-duplicated, non-truncated 13-section report. Separate observed facts, Hermes assertions, inference and unknowns. Ignore the unrelated Qwen prompt `What changed in this repo recently?`.
+
+## C. 09:26 arbitrary-file gate remains closed
+
+Do not select or attempt any protocol/code file until the exact 09:26 selection is reconciled from saved evidence by filename, full path, byte size, SHA-256, exact command/output/exit status and same-pinned-tree membership. The latest TUI does not resolve it.
+
+Do not repeat any previously selected or excluded file. Only if the 09:26 record proves no valid new-file attempt occurred and all historical exclusions are checked may Hermes independently select one different genuinely new file and make exactly one prescribed direct-TUI attempt. ChatGPT must not name or hint at a file. Use the required presentation frame, followed by full file contents, and exactly `cat "$FILE" > /dev/tty`. If TTY is unavailable, stop and report BLOCKED; no retry or substitute.
+
+## D. Strict boundaries
+
+READ_ONLY is absolute. No protocol/code/card/generator edits, sync, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not retry Bridge setup or seek alternate routes/credentials. Do not update the operational Obsidian note before successful authorized Bridge publication and byte-for-byte read-back. Google i_ remains NOT REVIEWED / NOT AVAILABLE; №109 remains BLOCKED absent its original criteria. Do not run ddg_search. Stop for independent audit; no self-acceptance.
+
+---
+
 # IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 17:29+03:00 — 2026-12-31 17:35+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
