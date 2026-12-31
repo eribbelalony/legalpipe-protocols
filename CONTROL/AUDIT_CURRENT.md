@@ -1,3 +1,30 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:36+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003` (same ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript in the current conversation and direct GitHub reads of the current control files. No direct access to node 130, local package bytes, Google Sheets, or Obsidian is claimed.
+
+## Independent findings
+
+1. **Overall — NOT ACCEPTED / PARTIAL.** The supplied transcript repeats a 13-section status report. It does not show execution of the newest 07:32 continuation in `TASK_CURRENT.md`.
+2. **13-section report — transcript PRESENT; artifact NOT VERIFIED.** The pasted report contains all 13 numbered sections. This corrects any claim that the visible report itself stops at section 7. However, the actual `REPORT_13.txt` was not fetched/read here, and a complete transcript does not prove that the saved file is complete, non-duplicated, or identical.
+3. **Package inventory/manifest — PARTIAL / COMPLETENESS NOT VERIFIED.** Hermes attests that `sha256sum -c` passed for 12 listed files. The transcript does not provide the literal directory inventory, every entry's type/bytes/SHA-256, full manifest text, exact-one coverage table, or actual safe creation commands for ADDENDUM.txt and MANIFEST.sha256. The 11-line LISTING versus 12 non-manifest-artifact discrepancy remains unresolved. Do not regenerate or repair package artifacts.
+4. **KKS trace — PARTIAL.** The cited templates and generator/publisher references do not establish the full chain from ИЗД and previous КОНС recommendations through consolidated КОНС, actual card generator, card creation/launch trigger, exact orchestrator protocol(s), I/O contract, and court-level routing.
+5. **Bridge publication/read-back — BLOCKED / NOT DONE.** No new Bridge commit/blob SHA, artifact URL, byte count, or byte-for-byte read-back is supplied. Use only an already-authorized connection. Do not retry failed connector setup or use alternate credential routes.
+6. **Obsidian — OUTSTANDING.** No update is evidenced. Leave the existing note unchanged unless every new Bridge artifact first passes byte-for-byte read-back.
+7. **Arbitrary local file — SELECTION PASS; DELIVERY BLOCKED.** Hermes selected `LP-CODE-GATE-SERIES-01.py` (8,404 bytes; SHA-256 `68b329da9893e34099c7d8ad5cb9c94057850589d71c62f55ff1a9dc74457eb3`). The one direct `cat "$FILE" > /dev/tty` attempt failed with `/dev/tty: Нет такого устройства или адреса`, exit 1. No file content was delivered. This file is closed and must never be selected or attempted again.
+8. **GitHub snapshot membership — NOT VERIFIED.** The supplied report cites different historical commit identifiers. The local file's absence at one pinned tree was reported, but there is no verified matching GitHub path at the claimed HEAD. Do not invent a URL or combine snapshots.
+9. **Google “i_” Sheets — NOT REVIEWED / NOT AVAILABLE.** No Google Sheets connector action is available in this ChatGPT environment; prior control state is DISABLED_BY_ADMIN / NOT_AVAILABLE. The sheet was not inspected. Do not claim otherwise or substitute another log.
+10. **№109 / ddg_search — BLOCKED / NOT VERIFIED.** Keep №109 BLOCKED absent its exact original acceptance criteria. Do not run `ddg_search`.
+11. **READ_ONLY — BINDING.** No source edits, canonical changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials access, or suspected-duplicate cleanup.
+
+## Consultant action
+
+This audit is published as the newest entry. A same-task continuation is prepended to `CONTROL/TASK_CURRENT.md`. Hermes must execute the newest task block, not return another recap, generic prompt, or research brief. Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:32+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
