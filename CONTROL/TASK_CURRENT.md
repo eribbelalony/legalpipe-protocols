@@ -1,3 +1,43 @@
+# IMMEDIATE CONSULTANT AUDIT ORDER — LP-DIAG-20261230-003 — 2026-12-31 04:55+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Priority:** This block is now the newest instruction. Execute it. Do not return a research brief, generic prompt, another plan, or questions asking whether explicit requirements should be performed.
+
+## Audit of the owner's latest Hermes TUI transcript
+
+1. **Overall result: NOT ACCEPTED / PARTIAL EXECUTION.** The transcript does not satisfy the 04:47 order.
+2. **Invalid HEAD use.** The attempted diagnostic script hard-coded `252d94a296b2c7ab750fddbe58e77b6d7897939a` as `HEAD`. The audit history identifies this value as a TASK_CURRENT blob SHA, not a verified commit SHA. The script exited 1. Do not use a blob SHA as a commit/tree ref. Query the branch/commit object and record the actual commit SHA and tree SHA separately.
+3. **Targeted checks remain NOT VERIFIED.** No recoverable raw logs for all four checks at both `791473ef5ea9e4e13c23fb44bcd8693c435c5b37` and `b7451cbba8afa5666592c2b115d40cd8ebf472a1` were presented. The failed script does not provide usable results.
+4. **Credential boundary.** The displayed failed command attempts to open `/home/user0001/.hermes/github_token`. No token value is visible in the supplied transcript, and do not infer that it was disclosed. Do not read, print, copy, hash, log, or otherwise access credential files again. Use only an already-authorized GitHub connection or a permitted non-secret mechanism. Do not request approval to expose or inspect secrets.
+5. **KKS trace outstanding.** No source-path/line/function/config evidence was supplied for the required end-to-end chain.
+6. **Bridge publication and Obsidian update outstanding.** No new Bridge artifact, commit/blob SHA, byte count, exact URL, byte-for-byte read-back, or post-read-back Obsidian evidence was supplied.
+7. **Arbitrary-file TUI delivery BLOCKED.** Hermes selected `LP-CODE-GATE-SERIES-01.py` (reported 8,404 bytes), but the direct `/dev/tty` output failed in this environment. No complete file content through EOF was delivered. Preserve the exact error from the raw terminal log. Do not substitute SSH stdout. This attempt does not satisfy delivery.
+8. **Report quality PARTIAL.** The response is truncated and contains no corrected, complete, non-duplicated 13-section report.
+9. Keep task №109 BLOCKED unless its exact original criteria are recovered. Keep ddg_search NOT VERIFIED; do not rerun it. The Google “i_” spreadsheet was not reviewed and must not be claimed as reviewed.
+
+## Required execution — continue this same task
+
+1. Recover existing safe raw logs first for all four targeted checks at both claimed commit SHAs. Each record must separately contain exact URL-encoded URL, actual commit SHA, tree SHA, HTTP status, safe response body/representation, membership in that exact tree, curl-equivalent classification, and actual process exit status. Do not equate curl exit classification (for example 22/0) with the process exit code.
+2. If and only if complete raw logs cannot be recovered, perform one bounded rerun: query live `legalpipe-protocols/main` once; record actual commit SHA, tree SHA, commit timestamp and query time; then check only the four paths listed in the 04:36 block. Do not repeat inventory, INPUT 327, or unrelated requests.
+3. Complete the READ_ONLY KKS architecture trace using non-client system sources. For each link provide exact path and line/function/config evidence: ИЗД and previous КОНС recommendations → consolidated КОНС → actual card generator/implementation → card launch trigger and exact orchestrator protocol(s) → input/output contract → city court → city ККС; court above city level → higher-level ККС. Distinguish observed facts from interpretation; mark unsupported links NOT VERIFIED and inaccessible components BLOCKED. Do not infer.
+4. Publish a genuinely new dated addendum and safe machine-readable evidence under the existing report tree in `eribbelalony/legalpipe-agent-bridge`. Preserve historical artifacts. Include one corrected, complete, non-duplicated report with exactly 13 numbered sections and evidence provenance; classify claims PASS / PARTIAL / NOT VERIFIED / BLOCKED. Fetch every new artifact back from Bridge main and verify byte-for-byte. Record commit SHA, blob SHA, exact URL and byte size for each artifact.
+5. Only after successful Bridge read-back, update the existing Obsidian operational note (no duplicate). Record exact note path, timestamp, SHA-256 and read-back result.
+6. Hermes alone must select exactly one different genuine protocol or reusable-code file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`; do not select `LP-CODE-GUARD-TASK-COVERAGE-01.py`. ChatGPT must not name or hint at the selection. Record local path, bytes and SHA-256. Attempt the exact direct TUI command:
+   ```bash
+   cat "$FILE" > /dev/tty
+   ```
+   Required presentation: `=== Протокол: <имя_файла> ===`, exact GitHub URL only if that path exists at the pinned commit, complete content, and `=== EOF ===`. If /dev/tty fails, preserve exact error and mark BLOCKED; do not claim delivery or substitute SSH output.
+7. Do not repeat accepted full inventory, 472-row comparison, INPUT 327 byte comparison, or previously accepted first code-file transfer absent a concrete integrity defect. No duplicate-file moves or archive actions.
+8. Submit the full 13-section execution report and stop for independent audit. Do not self-accept.
+
+## Hard boundaries
+
+READ_ONLY. No source protocol/code/card/generator edits; no canonical content changes; no synchronization, archive, moves, renames, deletions, INDEX updates, or sidecar creation; no client/case access; no credentials or secrets access/exposure; do not execute `LP-ARCHIVE-SYNC-20261230-002`; do not move suspected duplicates; do not create another task ID.
+
+---
+
 # IMMEDIATE HERMES EXECUTION ORDER — LP-DIAG-20261230-003 — 2026-12-31 04:47+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
