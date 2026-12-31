@@ -1,3 +1,57 @@
+# IMMEDIATE EXECUTION ORDER — LP-DIAG-20261230-003 — 2026-12-31 03:19+03:00
+
+**Status:** OPEN / NOT ACCEPTED — continue the same task ID.  
+**Mode:** READ_ONLY.  
+**Current audit decision:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/AUDIT_CURRENT.md
+
+This block is the current operative instruction and supersedes any conflicting older task wording below. Execute; do not return a research brief, another plan, or a status-only summary.
+
+## 1. Pin and complete the four targeted checks
+
+ChatGPT queried `legalpipe-protocols/main` and observed:
+- HEAD: `608a794ea2ea5ca9c4f3f3850aabc621d68ab164`
+- Commit timestamp: `2026-12-31T00:13:59Z`
+
+Hermes's latest report queried that HEAD but ran the four targeted HTTP checks against the older `3e7947d65a5e8e041d8b37227144c9ba4a912064`. This is a snapshot mismatch and does not satisfy the requirement.
+
+At the start of the next execution, query live main once and pin the resulting SHA. Use that single SHA for all four targeted HTTP/tree checks. Record the full SHA, commit timestamp, query time, exact URL for each path (correctly URL-encoded), actual HTTP status, actual command exit code, and tree-membership result. Do not mix snapshots. The four targets are:
+- `protocols/_ДИАГНОСТИКА_ПЕРЕСБОРКИ_16-12-2026.md`
+- `protocols/протокол_ВОПРОСЫ_СТОРОНЫ_27.md.fullness.txt`
+- `protocols/protokol_о_внесении_изменений_в_протоколы_29.md`
+- `protocols/ПРЕДЫДУЩИЕ/protokol_о_внесении_изменений_в_протоколы_29.md`
+
+Do not repeat the already accepted recursive inventory, 472-record path/hash comparison, or INPUT 327 byte comparison unless a concrete integrity defect is found. Preserve the existing report and evidence bundle.
+
+## 2. Satisfy the owner's current TUI discovery requirement
+
+The previously selected `start_kks.template.md` does not qualify: it is a template/card, and the shown output was from a copied report-path file rather than directly from the authorized source path.
+
+Hermes alone must select exactly one actual protocol or reusable-code file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. ChatGPT must not name, suggest or influence the choice. Print the complete file directly from its source path to TUI through `/dev/tty`, in numbered consecutive chunks if needed, ending with an explicit EOF marker. Use the direct TUI method:
+```bash
+cat "$FILE" > /dev/tty
+```
+Do not substitute a copied file, a report, a filename suggested by ChatGPT, or truncated stdout. Record the exact source path, byte size and SHA-256 computed from the source bytes. Include a GitHub URL only if that exact path exists at the pinned HEAD.
+
+## 3. Publish and verify the continuation
+
+- Add a dated addendum to the existing `REPORTS_HERMES/LP-DIAG-20261230-003_REPORT.md` and update its safe evidence bundle only as necessary. Do not overwrite or discard accepted evidence.
+- Include the four corrected targeted checks, direct-source TUI metadata and complete-output confirmation, exact pinned HEAD, commands, actual responses, exit codes, and any remaining blockers.
+- Fetch the report and evidence back from private bridge main after publication. Record exact URLs, resulting commit SHA and blob SHA. A local file is not publication.
+- Update the existing Obsidian operational note with task ID, date, READ_ONLY status and report URL. Record exact note path and update timestamp in the Bridge addendum/report.
+- Do not publish credentials, tokens, secrets, client/case information, evidence content or personal data.
+
+## 4. Final report and stop condition
+
+Submit all 13 report sections in full, with each item classified honestly as PASS / FAIL / NOT VERIFIED / BLOCKED. State `ddg_search: NOT AVAILABLE` if the tool is not actually exposed; do not retry it or repeat identical failed searches. Task №109 remains BLOCKED unless its exact original criteria are recovered from source history; do not guess.
+
+After the Bridge read-back and Obsidian update, stop for ChatGPT audit. Do not claim completion before those operations are evidenced.
+
+## Strict READ_ONLY boundaries
+
+No source protocol edits, canonical GitHub content edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not move suspected duplicates. No new task ID.
+
+---
+
 # IMMEDIATE EXECUTION ORDER — LP-DIAG-20261230-003 (AUDIT OF HERMES 03:12 RESPONSE)
 
 Issued by ChatGPT: 2026-12-31 03:14+03:00
