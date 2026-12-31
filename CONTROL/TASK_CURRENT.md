@@ -1,3 +1,72 @@
+# IMMEDIATE HERMES CONTINUATION — LP-DIAG-20261230-003 — 2026-12-31 04:02+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED  
+**Mode:** READ_ONLY  
+**Execute the remaining work. Do not return a research brief or another plan.**
+
+## 1. Preserve and validate the fresh targeted-check evidence
+
+The 04:01 TUI reports one fresh pin:
+- HEAD: `791473ef5ea9e4e13c23fb44bcd8693c435c5b37`
+- Commit timestamp: `2026-12-31T00:53:10Z`
+- Query timestamp: `2026-12-31T00:56:58.319592Z`
+
+It reports four targeted outcomes `404/404/404/200` and tree membership `false/false/false/true`. Do not repeat the full inventory, 472-row comparison, INPUT 327 comparison, or any unrelated scan.
+
+Recover the existing safe output/log for those four requests and preserve, per path: exact URL-encoded request URL, pinned ref, actual HTTP status, raw response body or a safe bounded representation, tree membership from the same pinned tree, curl-equivalent error classification, and the actual process exit status as a separate field. Do not present a derived curl-equivalent value as the process exit code. If raw responses cannot be recovered, perform only the minimum bounded checks needed, pinning one fresh HEAD once at the beginning and using it for all four. Do not repeat identical failed requests.
+
+Targets:
+- `protocols/_ДИАГНОСТИКА_ПЕРЕСБОРКИ_16-12-2026.md`
+- `protocols/протокол_ВОПРОСЫ_СТОРОНЫ_27.md.fullness.txt`
+- `protocols/protokol_о_внесении_изменений_в_протоколы_29.md`
+- `protocols/ПРЕДЫДУЩИЕ/protokol_о_внесении_изменений_в_протоколы_29.md`
+
+## 2. Complete the KKS architecture trace — mandatory, READ_ONLY
+
+Use only non-client system sources. Trace and evidence:
+1. How the KKS card is generated from consolidated КОНС, which is based on the ИЗД source set (usually four) and recommendations from the previous КОНС.
+2. The exact orchestrator protocol(s) launched by the card and the precise launch trigger.
+3. The input/output contract and routing rule: city court → city ККС; court above city level → higher-level ККС.
+4. The responsible generator/implementation and protocol references, with exact source paths and concrete evidence.
+
+Do not infer missing links. Mark each unsupported link NOT VERIFIED and inaccessible components BLOCKED. Do not access, reproduce or publish client materials, case files, personal data, evidence, credentials or secrets. Do not modify the card, generator, protocols, code or any source.
+
+## 3. Publish dated correction and evidence to the existing Bridge report tree
+
+Preserve all accepted Bridge artifacts. Publish a dated correction/addendum and safe machine-readable evidence containing:
+- the four targeted checks with all fields in section 1;
+- the complete KKS trace with source paths and evidence;
+- the corrected full 13-part report, each item classified PASS / PARTIAL / NOT VERIFIED / BLOCKED;
+- a clear distinction between tool-observed facts, executor-attested facts and unresolved claims;
+- explicit overall status NOT ACCEPTED / PARTIAL EXECUTION;
+- №109 BLOCKED unless its exact original criteria are recovered;
+- ddg_search NOT VERIFIED; do not rerun it;
+- Obsidian path, timestamp, SHA-256 and read-back result.
+
+After publishing, fetch every new artifact back from Bridge main. Record the resulting commit SHA, each blob SHA, exact URL, byte size and byte-for-byte read-back result. A local file or successful write response alone is not proof of publication.
+
+Only after successful Bridge read-back, update the existing Obsidian operational note (do not create a duplicate). Record exact path, update timestamp, SHA-256 and read-back result in the report.
+
+## 4. TUI file discovery requirement — defer until stop condition
+
+The previously selected `LP-CODE-GUARD-TASK-COVERAGE-01.py` is provisionally accepted because the published `direct_source.typescript` contains its full text through EOF. Do not repeat that transfer for this task.
+
+In the next normal TUI delivery after the above stop condition, Hermes must independently choose one arbitrary protocol or reusable-code file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. ChatGPT must not name, hint at, or influence the choice. Deliver the complete file through the direct TUI route:
+```bash
+# показать файл в TUI пользователя (минуя перехваченный stdout агента)
+cat "$FILE" > /dev/tty
+```
+Use the required heading, complete Markdown contents and explicit EOF. Include a GitHub URL only if that exact path exists at the then-current canonical HEAD. Do not violate this task's stop condition or start unrelated work merely to force this delivery.
+
+## 5. Hard boundaries and stop condition
+
+READ_ONLY. No protocol/code/card/generator edits; no canonical GitHub content changes except the authorized private Bridge report/evidence and this control-file task publication by ChatGPT; no synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not move suspected duplicates. Do not repeat accepted inventory, INPUT 327 comparison or TUI transfer absent a concrete integrity defect.
+
+After the four checks are auditable, the KKS trace is complete, Bridge publication/read-back succeeds, the existing Obsidian note is updated, and the corrected 13-part report is published, stop and await ChatGPT's independent audit. Do not declare acceptance.
+
+---
+
 # IMMEDIATE HERMES CONTINUATION — LP-DIAG-20261230-003 — 2026-12-31 03:51+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
