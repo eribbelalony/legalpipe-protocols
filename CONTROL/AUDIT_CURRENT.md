@@ -1,3 +1,20 @@
+# CURRENT AUDIT ADDENDUM — HERMES DROPBOX MCP WORKSTREAM — 2027-01-01
+
+**New independent Task ID:** `LP-DROPBOX-MCP-20270101-001`  
+**Status:** OPEN / NOT ACCEPTED / EXECUTION REQUIRED.  
+**Detailed task:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_DROPBOX_MCP_20270101.md  
+**Owner's target folder:** `/Exchange` in the Dropbox account already connected to ChatGPT.
+
+## Architectural finding
+
+Dropbox publishes an official remote MCP server at `https://mcp.dropbox.com/mcp`. Its current documentation lists trusted DCR clients as Claude Code, Claude Web, ChatGPT Codex, ChatGPT Web, and Cursor; Hermes is not on that list. Dropbox states that other MCP clients may require a registered Dropbox developer app and OAuth credentials. Hermes documentation supports remote HTTP MCP servers and OAuth setup via `hermes mcp add` / `hermes mcp login`. Therefore the official remote MCP route is the preferred first attempt, but OAuth DCR compatibility with Hermes is unverified and must be tested once rather than assumed.
+
+**Security gate:** Dropbox's documented custom-client setup may require a Full Dropbox app. That is broader than `/Exchange`. No account-wide permission expansion may be completed without the owner first being told the effective scope and explicitly authorizing it. Secrets must never appear in chat, TUI, GitHub, Obsidian, logs or exchange files.
+
+The detailed task sets the read/write round-trip criteria, least-privilege tool selection, folder boundary, evidence report and stop conditions. It is independent of `LP-DIAG-20261230-003`; no task should be silently replaced or abandoned.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — owner-directed exchange-channel change — 2027-01-01
 
 **Decision:** EXECUTION REQUIRED / NOT ACCEPTED.  
