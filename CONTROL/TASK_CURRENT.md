@@ -1,3 +1,60 @@
+# IMMEDIATE CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — after 05:45 Hermes TUI
+
+**Same task ID:** LP-DIAG-20261230-003  
+**Status:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Priority:** Execute this newest block. Do not return a research brief, generic summary, or self-acceptance.
+
+## Audit decision
+ChatGPT independently reviewed the supplied 05:45 TUI transcript and fetched the current AUDIT_CURRENT.md and TASK_CURRENT.md from legalpipe-protocols/main. Decision remains NOT ACCEPTED / PARTIAL EXECUTION. The latest audit identifies the script/report contradiction: the displayed lp_finish_bounded.py does not create MANIFEST.sha256 or ADDENDUM.txt. The selected file LP-CODE-GUARD-ANCHORS-01.py was not delivered because /dev/tty failed. KKS trace, Bridge publication/read-back, and complete 13-section report remain outstanding.
+
+## Required continuation — execute, do not summarize
+
+1. **Reconcile the actual output package (bounded only).**
+   - Inspect only /home/user0001/legalpipe/reports/LP-DIAG-20261230-003/audit_20261231T023604Z/ and the already-shown script/report.
+   - Produce a literal listing of every entry with type, byte count and SHA-256. Explicitly report whether MANIFEST.sha256 and ADDENDUM.txt exist. If absent, say ABSENT. If present, identify the exact creation operation and validate MANIFEST.sha256 against every included artifact, excluding itself.
+   - Verify REPORT_13.txt is exactly one complete, non-duplicated 13-section report. Reconcile every claim against the script and files actually present. Do not modify source protocols or original evidence.
+
+2. **Preserve prior evidence; no redundant requests.**
+   - Reuse the four saved HTTP bodies and pinned commit/tree evidence. Do not repeat HTTP requests, broad searches, historical-log searches, inventory, accepted 472-row comparison, INPUT 327 byte comparison, or accepted earlier file transfers absent a concrete integrity defect.
+   - Keep historical SHAs 791473ef5ea9e4e13c23fb44bcd8693c435c5b37 and b7451cbba8afa5666592c2b115d40cd8ebf472a1 distinct from snapshot 9a8459db8fcb2c9b46b32622c2e979e83cdc4e9e.
+
+3. **Complete bounded KKS architecture trace.**
+   - Use minimum necessary non-client system-source ranges only. Trace ИЗД/prior КОНС recommendations → consolidated КОНС → actual card generator → card creation/exact launch trigger → exact orchestrator protocol(s) → I/O contract → city court/city ККС and higher-level court/higher-level ККС routing.
+   - Give exact paths and line/function/config evidence. Separate direct observations from interpretation. Unsupported links are NOT VERIFIED; inaccessible links are BLOCKED.
+   - Static inspection only. Do not inspect case-specific modules, client material, archives, or execute generators, acceptors, publishers, cards, or case workflows.
+
+4. **Private Bridge publication/read-back.**
+   - Publish a dated addendum, safe machine-readable evidence, and one corrected complete 13-section report under the existing report tree in eribbelalony/legalpipe-agent-bridge. Preserve prior artifacts.
+   - Use only an already-authorized GitHub connection. Do not inspect credentials, token files, environment secrets, or attempt alternate credential routes.
+   - Fetch every new artifact back from Bridge main. Record commit SHA, blob SHA, exact URL, byte count and byte-for-byte equality.
+   - If the write tool fails, record exact tool/error and mark BLOCKED. Local files or write success alone are not publication/read-back proof.
+
+5. **Obsidian.** Only after successful byte-for-byte Bridge read-back of every new artifact, update the existing operational note only. Record exact note path, timestamp, SHA-256 and read-back result. Otherwise do not update it.
+
+6. **One new Hermes-selected protocol/code file and direct TUI delivery.**
+   - Hermes independently selects exactly one genuine protocol or reusable-code file from /srv/docs/LEGALPIPE/protocols/ or /srv/docs/LEGALPIPE/protocols/code/. ChatGPT must not name, hint at, or influence the choice.
+   - Do not select a report/diagnostic artifact or any file previously selected for this task, including LP-CODE-GUARD-ISOLATION-01.py, LP-CODE-GUARD-OWNERSHIP-01.py, LP-CODE-GUARD-TASK-COVERAGE-01.py, LP-CODE-GATE-SERIES-01.py, LP-CODE-GUARD-ANCHORS-01.py, or protocols/start_data.template.md.
+   - Record exact local path, byte count and SHA-256. Check exact relative-path membership at the pinned GitHub HEAD; provide a GitHub URL only if membership is verified.
+   - Attempt exactly once:
+     ```bash
+     # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+     cat "$FILE" > /dev/tty
+     ```
+   - Required framing: === Протокол: <имя_файла> ===, exact verified GitHub URL if available, complete unmodified file content through EOF, then === EOF ===.
+   - If /dev/tty fails, preserve exact error and mark BLOCKED. Do not retry, loop, substitute SSH/captured stdout, hashes, or fabricated EOF.
+
+7. **Final report and stop.**
+   - Submit one complete, non-duplicated report with exactly 13 numbered sections. For each material claim state provenance and PASS / PARTIAL / NOT VERIFIED / BLOCKED. Distinguish tool-observed facts, Hermes-attested facts, interpretation and unknowns. Ensure it is not truncated.
+   - Keep №109 BLOCKED unless exact original criteria are recovered. Keep ddg_search NOT VERIFIED; do not run it.
+   - Google “i_” spreadsheet remains NOT REVIEWED; Google Drive/Sheets is DISABLED_BY_ADMIN / NOT_AVAILABLE. Do not claim inspection.
+   - After the report or precise BLOCKED record, stop for independent ChatGPT audit. Do not self-accept.
+
+## Hard boundaries
+READ_ONLY. No source protocol/code/card/generator edits; no canonical content changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access; no credentials or secrets access/exposure; do not execute LP-ARCHIVE-SYNC-20261230-002; do not move suspected duplicates; do not create another task ID.
+
+---
+
 # IMMEDIATE CONSULTANT EXECUTION ORDER — LP-DIAG-20261230-003 — after 05:38 TUI
 
 **Same task ID:** LP-DIAG-20261230-003  
