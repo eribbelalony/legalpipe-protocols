@@ -1,3 +1,30 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 17:04+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** `READ_ONLY`  
+**Evidence basis:** Owner-supplied TUI transcript for the 17:04 execution; direct fetch of current GitHub control files.
+
+## Review
+
+1. **Pinned GitHub tree — PARTIAL, useful correction.** Hermes reports commit `19ecde298c2bfed203cc0123e180595ef7c17d94`, tree `ae47551cf176eeb0c1962971e5ac5b9ccaebb9bc`, `truncated=false`, 30 entries below `protocols/`, and 9 common paths. It correctly identifies that the earlier MATCH test compared downloaded GitHub bytes with GitHub tree blob IDs and did not compare local bytes. The earlier claim of 9 local/GitHub matches is withdrawn. The new transcript still lacks a complete per-path comparison table and full LOCAL_ONLY/GITHUB_ONLY path lists. Keep those claims PARTIAL until supplied.
+2. **Count semantics.** The reported 443 LOCAL_ONLY follows from 452 local files minus 9 common paths, but needs full path evidence. The 42 total tree entries are not equivalent to 42 protocol files; distinguish blobs from directories. No action to synchronize, delete or archive is authorized.
+3. **Package evidence — OUTSTANDING.** The latest response does not provide the required complete directory inventory, actual contents of `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, `ADDENDUM.txt`, full manifest and exact-one coverage table. Do not mutate the package.
+4. **KKS trace — PARTIAL / NOT VERIFIED.** The report still does not establish the full source chain, actual card generator/trigger, exact orchestrator protocol selection, I/O contract or court-level routing.
+5. **Session and 09:26 — NOT VERIFIED.** Full `/mnt/exchange/session.md` reading is not evidenced. The identity and history of the 09:26 selected file remain unresolved. Do not guess or repeat a file selection/delivery before resolving this gate from saved evidence.
+6. **Anti-cycle — PARTIAL.** Hermes admits prior unjustified repetitions. Full SOUL.md inspection and verified rule/line evidence are absent.
+7. **Bridge / Obsidian — BLOCKED / OUTSTANDING.** No new Bridge publication/read-back. Preserve the previously observed hosted connector error; do not retry setup or seek alternate routes/credentials. Do not update the operational Obsidian note before successful byte-for-byte read-back.
+8. **TUI arbitrary-file delivery — NOT DONE.** `LP-CODE-00-README.md` was already selected and must not be repeated. The 09:26 selection must first be reconciled. The current task's gate remains in force.
+9. **13-part report — PARTIAL.** The submitted transcript is truncated and is not a complete, non-duplicated 13-section report. No self-acceptance.
+
+## Required next action
+
+Execute the newest block at the top of `CONTROL/TASK_CURRENT.md` and its compatible outstanding requirements. In particular: complete the package evidence without mutation; provide full deterministic pinned-tree path/hash reconciliation without repeating completed network requests; complete the bounded READ_ONLY KKS trace; resolve the 09:26 record from saved evidence; read the session source fully or report exact limits/errors; preserve Bridge/Obsidian gates; and submit a complete 13-section report. Keep `ddg_search` unrun, Google i_ NOT REVIEWED / NOT AVAILABLE, and №109 BLOCKED absent its original criteria. Do not perform arbitrary-file TUI delivery until the 09:26 gate is resolved.
+
+**Acceptance remains withheld.**
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 09:56+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
