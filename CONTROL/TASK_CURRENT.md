@@ -1,3 +1,19 @@
+# OWNER-DIRECTED INDEPENDENT WORKSTREAM — HERMES DROPBOX MCP — 2027-01-01
+
+**New independent Task ID:** `LP-DROPBOX-MCP-20270101-001`  
+**Status:** OPEN / EXECUTE NOW / NOT ACCEPTED.  
+**Detailed task:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_DROPBOX_MCP_20270101.md  
+**Target:** owner's Dropbox account and the existing `/Exchange` folder.  
+**Priority:** This is an independent workstream under LP-DEV-ORCH-001. It does not replace, close, or pause `LP-DIAG-20261230-003`; continue the latter under its own current control block and isolated resources.
+
+## Immediate instruction to Hermes
+
+Read the complete dedicated task file above and execute it. Discover and prefer Dropbox's official remote MCP endpoint `https://mcp.dropbox.com/mcp`; inspect any Dropbox Skills/MCP installed already; verify provenance and current tool capabilities; attempt the supported Hermes OAuth flow once; use a registered OAuth app only if required and only after reporting any account-wide Full Dropbox permission requirement for owner authorization. Do not impersonate another MCP client. Do not expose secrets. Restrict routine access to `/Exchange`, run the one-file round-trip test, and submit the full evidence report for independent ChatGPT audit. Do not wait for routine confirmations, but do not cross the explicitly reserved Full Dropbox permission gate.
+
+The current owner's channel decision for this new workstream is Dropbox, not Google Drive, GitHub raw-file commits, or TTY/TUI delivery. GitHub remains the canonical source for corporate control documents and protocols.
+
+---
+
 # OWNER OVERRIDE — RETIRE TTY; USE GOOGLE DRIVE EXCHANGE — 2027-01-01
 
 **Same task ID:** `LP-DIAG-20261230-003` — do not create a new task.  
