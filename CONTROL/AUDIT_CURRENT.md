@@ -1,3 +1,33 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 06:24
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript plus live GitHub Connector reads of both control files. This audit does not claim direct access to Hermes node 130, local package files, Google Sheets, or Obsidian.
+
+## Findings
+1. **Execution — NOT ACCEPTED.** The TUI repeats earlier partial findings and ends with “Research this topic and write me a brief”. That generic prompt is not execution evidence and does not satisfy the operative 06:24 order.
+2. **Package reconciliation — NOT VERIFIED / OUTSTANDING.** No complete literal listing of all package entries with type, bytes and SHA-256 is supplied. The stated 12 entries, 10 manifest-covered files and ADDENDUM.txt remain unreconciled; full manifest coverage and creation operations are not evidenced.
+3. **KKS trace — PARTIAL.** The current report does not establish the full source-backed chain from ИЗД and previous КОНС recommendations through consolidated КОНС, actual card generator, generation/launch trigger, exact orchestrator protocols, I/O contract and court-level routing.
+4. **Bridge — BLOCKED / NOT DONE.** No new Bridge commit/blob, artifact URLs, byte counts or byte-for-byte read-back for the current correction are supplied.
+5. **Obsidian — OUTSTANDING.** No post-read-back update is evidenced. Do not update until every new Bridge artifact passes byte-for-byte verification.
+6. **Arbitrary protocol/code TUI delivery — BLOCKED.** `LP-CODE-GUARD-ANCHORS-01.py` was not delivered. The required direct `cat "$FILE" > /dev/tty` failed with “No such device or address”, exit 1. Do not reselect it, retry, or substitute SSH/captured stdout.
+7. **13-section report — PARTIAL.** The supplied response is truncated after section 7 and does not provide one complete, non-duplicated report.
+8. **№109 / ddg_search — unresolved.** Keep №109 BLOCKED unless its exact original criteria are recovered. Keep ddg_search NOT VERIFIED and do not rerun it.
+9. **Google “i_” spreadsheet — NOT REVIEWED / NOT AVAILABLE.** Google Drive plugin discovery returned `DISABLED_BY_ADMIN` and `NOT_AVAILABLE`; no Google Sheets connector action is available in this ChatGPT environment. The sheet has not been inspected. Do not claim otherwise or substitute other logs.
+10. **READ_ONLY — binding.** No source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, credentials access, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not move suspected duplicates.
+
+## ChatGPT control action
+A new continuation for the same task ID was prepended to `CONTROL/TASK_CURRENT.md`, preserving all existing instructions and READ_ONLY boundaries.
+
+- Task-control commit: `c4407f8387bfb27db15b0888c196826dbf9243b2`
+- Task-control blob SHA: `5f54511cda136dcfd25b53a7dfe32035dc57e0d2`
+- Task-control read-back: PASS — exact new block verified as file prefix
+- Task URL: https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+**Acceptance remains withheld.** Hermes must execute the newest task block and return evidence plus the complete 13-section report, not another research brief.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 06:24+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
