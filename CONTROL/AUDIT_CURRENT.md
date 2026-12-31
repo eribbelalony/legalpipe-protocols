@@ -1,3 +1,28 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI after 17:29+03:00 — 2026-12-31 17:35+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION — transcript recovery incomplete  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied Hermes TUI text in the current conversation and direct GitHub reads of current control files. No direct access to node 131, the exchange filesystem, or the actual saved session bytes is claimed.
+
+## Findings
+
+1. **File identity metadata — Hermes-reported, not independently verified.** Hermes reports `/mnt/exchange/sessions/2026-12-31T17-28-43.md`, 6,870,160 bytes, SHA-256 `6d79b22b82df158834f844525b95b470aeaa98d9ba633872924526e732e41170`, and 58,780 lines. These are claimed metadata, not direct ChatGPT verification.
+2. **Full transcript delivery — NOT DONE.** Hermes states that its first read showed only lines 1–895 of 58,780. It then displayed a section labelled lines 1–1000, but the visible text repeats the initial six lines and is truncated by the model output limit. The supplied TUI does not contain the complete unmodified transcript or a verified consecutive sequence of complete parts ending at EOF.
+3. **Execution approach — insufficiently bounded.** The next attempt must use deterministic, bounded, consecutive chunks with exact start/end line numbers, no duplicated ranges, and an explicit final EOF marker. Verify each chunk's actual range before printing it. Do not claim a chunk was delivered if the TUI truncates it.
+4. **Context switch — unrelated prompt.** The TUI ends at Qwen's generic `What changed in this repo recently?`. This is not the active task and must not be followed. Resume `LP-DIAG-20261230-003`.
+5. **No arbitrary protocol delivery.** The unresolved 09:26 selection gate remains in force. Do not select or attempt another protocol/code file until the exact prior selection is established from saved evidence. Do not repeat `LP-CODE-00-README.md` or any other excluded/previously attempted file.
+6. **Prior task requirements remain open.** Package evidence, full pinned-tree path reconciliation, bounded static KKS trace, 09:26 identity, full `/mnt/exchange/session.md` reading, SOUL anti-cycle evidence, Bridge read-back, gated Obsidian update and complete 13-section report remain outstanding unless directly established by new evidence. Preserve all prior exclusions and READ_ONLY.
+7. **No new acceptance.** Hash/line metadata does not prove complete reading or delivery. No Bridge retry, credential access, source-tree mutation, cleanup, synchronization or self-acceptance is authorized.
+
+## ChatGPT action
+
+Published a same-ID continuation at the top of `CONTROL/TASK_CURRENT.md`. It specifies bounded, exact, consecutive transcript chunks and preserves the existing gates.
+
+**Acceptance remains withheld.**
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner supplied save command only — 2026-12-31 17:29+03:00
 
 **Decision:** NOT ACCEPTED / NEW EXECUTION NOT AUDITABLE  
