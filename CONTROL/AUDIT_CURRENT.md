@@ -1,3 +1,26 @@
+# INDEPENDENT AUDIT — HERMES TUI THROUGH 02:42:57+03:00 — 2027-01-01
+
+**Decision:** NOT ACCEPTED / EXECUTION REQUIRED.
+**Active priority:** `LP-DROPBOX-MCP-20270101-001` — OPEN / EXECUTE NOW / NOT ACCEPTED.
+**Evidence basis:** Owner-supplied Hermes TUI excerpt and independent GitHub read-back of the exact protocol path/ref cited by Hermes. No direct access to Hermes runtime, node 131 desktop, node 130 filesystem, or the user's Dropbox session is claimed.
+
+## Findings
+
+1. **Arbitrary-file TUI presentation — PASS (presentation only).** The supplied TUI visibly contains a named protocol heading and the complete short text that Hermes says it displayed. The owner confirms that this output reached the TUI. Preserve this delivery method as a working presentation technique. It is separate from Dropbox file exchange.
+2. **GitHub link/content integrity — FAIL.** Hermes labelled the displayed short template `start_data.template.md` and linked it to commit `840f591fcc980b499bd244c0df783500b8c9bc48`. Independent fetch of `protocols/start_data.template.md` at that exact commit returns blob `bd016a7ddf3cd02d3cace10e067dd959bec67cb4`, 5,783 bytes, revision 16. The same blob is present on current `main`. Its content is not the short template shown in Hermes's TUI. Therefore, the supplied GitHub link does not identify the exact content Hermes displayed. Do not call the local file obsolete or move it yet: node 130 was not inspected by ChatGPT. Require Hermes to report local size/SHA-256 and exact Git object comparison in the read-only inventory; no mutation is authorized.
+3. **Dropbox connection — NOT PERFORMED.** The TUI repeats that no previous login process or listener on port 43437 exists, but it does not show inspection of the current Hermes version/profile/config/help or a fresh CLI login. A closed old listener does not prevent starting a fresh supported OAuth process.
+4. **Owner authorization — sufficient for one controlled attempt.** The owner confirms that Dropbox is logged in on node 131 desktop and external applications are enabled. This supplements the already-issued task authorization; no routine re-confirmation is required. It does not authorize Full Dropbox or materially broader/different scopes.
+5. **Desktop interaction — permitted within boundaries.** Use the already available node-131 desktop/browser session to reach the new authorization page. If a page requires an owner-only approval click, leave it visibly on that page and report the exact requested access. Do not use the broken VNC/password-`0` route. Do not expose callback URLs or secrets in chat.
+6. **Anti-loop — FAIL in the supplied history.** The TUI includes many substantially identical BLOCKED summaries without new diagnostic evidence. The next execution must contain a new action and fresh evidence, not another acknowledgement. After one reproducible failure, stop that route.
+7. **No task completion evidence.** No successful Hermes OAuth, MCP status/tool discovery, masked identity, /Exchange visibility, test-file upload/read-back, SHA-256, or full 13-item evidence report is shown.
+8. **Acceptance.** Keep `LP-DROPBOX-MCP-20270101-001` OPEN / NOT ACCEPTED. The one-file TUI presentation does not meet the Dropbox completion criteria.
+
+## Required next action
+
+Follow the new owner override at the top of `CONTROL/TASK_CURRENT.md` and the canonical `CONTROL/TASK_DROPBOX_MCP_20270101.md`: inspect installed Hermes/profile/config/help; start one fresh supported official Dropbox OAuth flow; use the existing logged-in node-131 browser session; stop only at a materially broader permission gate; verify the MCP tools and masked account identity; execute the one harmless `/Exchange` round-trip and independent read-back; then transfer one Hermes-chosen protocol/code file unchanged through Dropbox. Submit the complete 13-item report. No self-acceptance.
+
+---
+
 # AUDIT SUPPLEMENT — OWNER'S PER-RESPONSE ONE-FILE INTAKE — 2027-01-01
 
 The owner has separately reaffirmed a standing requirement for Hermes to choose exactly one arbitrary protocol/reusable-code file from the node-130 `protocols/` or `protocols/code/` tree on each consultant turn. This does not authorize ChatGPT to nominate a file. Where a genuine controlling TTY exists, the file is to be shown in the TUI using `cat "$FILE" > /dev/tty` and the complete named-file format specified in the owner supplement now at the top of `CONTROL/TASK_CURRENT.md`. This is a separate owner-requested intake, not a substitute for the Dropbox MCP connection and `/Exchange` round-trip. The same selected file may be uploaded unchanged to `/Exchange` only after that Dropbox round-trip succeeds. If the TTY is unavailable, mark only the TUI delivery BLOCKED / NOT VERIFIED; do not fake output or repeat a failed attempt. Include a READ_ONLY recursive inventory, flag possible stale duplicates, and wait for ChatGPT's separate cleanup instruction before moving anything.
