@@ -1,3 +1,45 @@
+# IMMEDIATE CONSULTANT ORDER — LP-DIAG-20261230-003 — after Hermes TUI 07:01+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Status:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY  
+**Priority:** Execute the outstanding 06:56 continuation below. Do not create a new task ID. Do not return a research brief, generic prompt, plan, or repeated status report.
+
+## Independent review of the owner-supplied 07:01 TUI
+
+The supplied 07:01 TUI repeats the earlier 13-section report, but it does not evidence execution of the 06:56 continuation. The final prompt “Research this topic and write me a brief” is not an execution result. The terminal also reports truncation. No new package inspection, KKS source trace, Bridge publication/read-back, Obsidian update, or new arbitrary-file attempt is demonstrated. The 06:56 audit therefore remains in force; no item is promoted to PASS on the basis of this transcript.
+
+## Execute now — same task, remaining work only
+
+1. **Package and report artifacts:** inspect the actual directory `/home/user0001/legalpipe/reports/LP-DIAG-20261230-003/audit_20261231T023604Z/`. Supply the complete literal listing of every entry with type, bytes and SHA-256; the full manifest; exact creation operations for ADDENDUM.txt and MANIFEST.sha256; and item-by-item proof that every artifact except MANIFEST.sha256 is covered exactly once. A successful `sha256sum -c` alone is not proof of completeness. Read the actual REPORT_13.txt and establish whether it is one complete, non-duplicated 13-section report. Preserve original evidence bodies.
+2. **KKS trace:** complete only the missing bounded static links: ИЗД/prior КОНС recommendations → consolidated КОНС → actual card generator → card creation and exact launch trigger → exact orchestrator protocol(s) → I/O contract → routing from city court to city ККС and higher-level courts to higher-level ККС. Give exact non-client source paths and line/function/config evidence. Separate observed facts, inference, and unknowns. Do not inspect client/case material or execute generators, acceptors, publishers, cards, or workflows.
+3. **Bridge:** use only an already-authorized connection. The previously reported connection/setup service error is not permission to repeat the same failed setup, inspect credentials, or try alternate credential routes. If an already-authorized connection is unavailable, preserve the exact error and mark this branch BLOCKED. If available, publish the dated addendum, safe machine-readable evidence, and corrected report to the existing private Bridge report tree; fetch every artifact back and verify byte-for-byte, recording commit SHA, blob SHA, exact URL, byte count and equality.
+4. **Obsidian:** update the existing operational note only after every new Bridge artifact passes byte-for-byte read-back. Otherwise leave it unchanged.
+5. **One independently selected local file:** the previous attempt for `LP-CODE-GUARD-CITATIONS-02.py` failed and is closed; do not retry it. Also do not select `LP-CODE-GUARD-ANCHORS-01.py` or any other file already selected in this task. Hermes alone must select exactly one different genuine protocol or reusable-code file from the authorized local protocol folders (the node-130 folders specified by the owner; use the established local mount mapping, without guessing). ChatGPT must not name, hint at, or influence the choice. Record local path, byte count and SHA-256. Give a GitHub URL only if exact path membership is verified at the pinned HEAD. Attempt exactly once:
+   ```bash
+   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+   cat "$FILE" > /dev/tty
+   ```
+   Frame it exactly:
+   ```text
+   === Протокол: <имя_файла> ===
+   Ссылка GitHub: <точный URL, только если подтверждено членство в HEAD>
+
+   <полное неизменённое содержимое файла>
+
+   === EOF ===
+   ```
+   If the direct TUI command fails, preserve the exact error and mark BLOCKED. Do not retry and do not substitute SSH/stdout, metadata, hashes, or fabricated EOF.
+6. **Google “i_” Sheets:** NOT REVIEWED / NOT AVAILABLE. The Google Drive connector is DISABLED_BY_ADMIN / NOT_AVAILABLE in this environment. Do not claim that the sheet was inspected and do not substitute another source. Do not attempt another connection setup.
+7. Keep №109 BLOCKED unless its exact original criteria are recovered. Do not run `ddg_search`.
+8. Return one complete, non-duplicated report with exactly 13 numbered sections. For each material claim state provenance and PASS / PARTIAL / NOT VERIFIED / BLOCKED; distinguish tool-observed facts, Hermes-attested facts, interpretation and unknowns. Do not truncate or self-accept. Stop for independent ChatGPT audit.
+
+## Hard boundaries — binding
+
+READ_ONLY. No source protocol/code/card/generator edits; no canonical changes; no synchronization, archive, moves, renames, deletions, INDEX updates or sidecar creation; no client/case access; no credentials or secrets access/exposure; do not execute `LP-ARCHIVE-SYNC-20261230-002`; do not move suspected duplicates; do not repeat accepted HTTP checks, broad searches, historical-log searches, or earlier accepted comparisons absent a concrete integrity defect.
+
+---
+
 # IMMEDIATE CONSULTANT ORDER — LP-DIAG-20261230-003 — after Hermes TUI 06:56+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
