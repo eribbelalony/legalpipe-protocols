@@ -1,3 +1,43 @@
+# CONSULTANT EXECUTION ADDENDUM — after Hermes TUI through 00:31+03:00 — 2027-01-01
+
+**Same task ID:** `LP-DIAG-20261230-003` — do not create a new task.  
+**Decision:** RESUME EXECUTION NOW / OPEN / NOT ACCEPTED.  
+**Mode:** READ_ONLY for diagnostics; only the separately authorized derived Obsidian family-note update for LP-DEV-ORCH-001 revision 02 is permitted.  
+**Audit:** https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/AUDIT_CURRENT.md
+
+## Audit correction
+
+Hermes's latest response shows partial understanding of LP-DEV-ORCH-001 revision 02, but no substantive execution evidence. Hermes correctly stated that an unavailable TTY blocks only direct-TUI output, then contradicted that rule by saying the diagnostics had not started and must wait for owner/operator confirmation. That task-wide wait is expressly superseded by the current owner override and the 00:20 audit addendum below. Do not follow older WAIT / 09:26-deferment text later in this file.
+
+## Immediate continuation — execute without further owner confirmation
+
+1. Perform the one-time check of the actual current execution context using `tty` and `test -t 1`; record literal outputs. The supplied response says this check was not performed. Do not repeat it if evidence proves it was already run in this same execution context.
+2. If a genuine controlling TTY is available, deliver exactly `/mnt/exchange/sessions/2026-12-31T17-28-43.md` in consecutive bounded, non-overlapping chunks with verified inclusive line ranges, a progress ledger, no cursor advancement after truncation, and a final EOF marker. Do not substitute any other saved session. If TTY is unavailable, mark only this output step BLOCKED / NOT VERIFIED; do not retry or use stdout, SSH, logs, Exchange, a guessed device, or an artificial PTY. Continue every independent task item.
+3. Complete the READ_ONLY diagnostics and comparisons. Pin one current GitHub HEAD for the comparison. Preserve full path/hash evidence, INPUT 327 byte-level proof, diagnostic-artifact metadata, sidecar checks, anti-loop review, E2E evidence, and truthful tool-availability statements. Do not repeat an identical failed command or search without new evidence.
+4. Bridge: use only the already-authorized route. Do not blindly retry the known 404 and do not use alternate credentials or routes. If the route remains unavailable, preserve the complete local report and exact failure evidence, then continue all other independent items. Do not claim publication/read-back without proof.
+5. Update only the specifically authorized derived Obsidian family note for LP-DEV-ORCH-001 revision 02. Record the exact note path and timestamp. Do not alter local protocol files or the separate operational note before successful authorized Bridge publication and byte-for-byte read-back.
+6. Hermes alone chooses exactly ONE actual protocol or reusable-code file from `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/`. ChatGPT must not nominate, hint at, or recommend a filename or content. When a genuine controlling TTY is available, print the entire file in the user's TUI using exactly:
+   ```bash
+   # show the file in the user's TUI, bypassing intercepted agent stdout
+   cat "$FILE" > /dev/tty
+   ```
+   Present it as:
+   ```text
+   === Протокол: <имя_файла> ===
+   Ссылка GitHub: <точный URL только если этот же путь существует в GitHub>
+
+   <полное содержимое файла в Markdown>
+   ```
+   If TTY is unavailable, do not retry and do not use a substitute channel. Mark only this direct-output step BLOCKED / NOT VERIFIED; keep the independent file choice in the report and continue the task.
+7. Produce a READ_ONLY recursive inventory of `192.168.1.130/LEGALPIPE/protocols/`, including `ПРЕДЫДУЩИЕ/`, `code/`, and nested directories. Include relative paths, entry types, and file metadata sufficient to identify same-family revisions and sidecars. Flag suspected obsolete duplicates for ChatGPT review only. Do not move, rename, delete, archive, sync, or edit anything.
+8. Submit one complete, non-truncated, non-duplicated 13-section report. Mark every section PASS / FAIL / NOT VERIFIED / BLOCKED and include actual commands, outputs, hashes, E2E evidence, TTY result, Bridge result, Obsidian path/time, and recursive inventory. Acknowledgements and plans are not execution evidence.
+9. Ignore the unrelated Qwen prompt “What changed in this repo recently?”.
+10. Stop for independent ChatGPT audit only after the complete report and available evidence have been submitted. No self-acceptance and no further owner confirmation for work already authorized.
+
+**Current top addendum and OWNER OVERRIDE remain controlling.** The TTY limitation affects direct output only; the 09:26 deferral in older historical blocks is superseded by the owner's explicit reactivation of arbitrary-file discovery. Preserve every READ_ONLY, privacy, security, and destructive-operation exclusion. Do not move suspected duplicates; any cleanup requires a separate instruction after ChatGPT review.
+
+---
+
 # CONSULTANT EXECUTION ADDENDUM — after Hermes TUI 00:20+03:00 — 2027-01-01
  
 **Terminology clarification:** `DEV-02` is a rule identifier, not the protocol revision. The current document is `LP-DEV-ORCH-001`, revision `02`; the derived Obsidian family note must identify that code and revision accurately.
