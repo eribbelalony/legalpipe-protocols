@@ -1,3 +1,32 @@
+# CURRENT INDEPENDENT AUDIT — owner-directed exchange-channel change — 2027-01-01
+
+**Decision:** EXECUTION REQUIRED / NOT ACCEPTED.  
+**Active task:** `LP-DIAG-20261230-003` (same ID).  
+**Exchange decision:** TTY/TUI delivery is retired by the owner. Google Drive is the newly authorized primary file-exchange channel for this task. GitHub remains canonical for corporate protocols and control documents, not raw handoff artifacts.
+
+## Owner-supplied Drive folder
+
+https://drive.google.com/drive/folders/1nGtAP6FuQv1c7EP_vwU_2SiHHgg8jhUQ?usp=sharing
+
+ChatGPT can see the URL supplied by the owner but cannot currently inspect the folder contents: the Google Drive integration is disabled by the administrator and is not available for connection in this environment. This is a limitation of ChatGPT's current connector availability, not evidence that the folder is absent or that its sharing settings are wrong. Hermes must independently verify access using only an already configured and authorized local Drive integration/client. Do not assume Hermes has access.
+
+## Required changes to execution
+
+1. No further `tty`, `test -t 1`, `cat "$FILE" > /dev/tty`, terminal/TUI delivery, or waiting for TTY restoration.
+2. Hermes must first make a READ_ONLY metadata/list check of the exact Drive folder with existing authorization; no test upload and no new credentials/scopes.
+3. If authorized access exists, upload the unchanged saved session `/mnt/exchange/sessions/2026-12-31T17-28-43.md`, exactly one Hermes-selected protocol/code file, the complete execution report and relevant non-sensitive evidence artifacts. Use unique, collision-safe names; never overwrite.
+4. Verify each upload by reading it back and comparing bytes or SHA-256; report Drive file ID, exact name, returned URL, byte size, digest and upload time.
+5. If Drive access is unavailable, report the exact error and block only Drive-dependent delivery. Continue all independent READ_ONLY diagnostics and report preparation. Do not fall back to TTY, GitHub raw-artifact commits, Exchange, or an unapproved route.
+6. The arbitrary-file selection remains active and is exclusively Hermes's decision. ChatGPT must not suggest or hint at a filename.
+7. Continue the recursive READ_ONLY node-130 protocol inventory and flag suspicious duplicates without moving or modifying files.
+8. Preserve the existing privacy/security exclusions and same-task identity. Complete the authorized derived Obsidian family-note update; do not prematurely change the operational note.
+9. Do not blindly retry the known Bridge 404. Report any distinct remaining Bridge obligation without bypassing the failure.
+10. Provide one complete, evidence-based, non-truncated 13-section report. No self-acceptance.
+
+**Acceptance remains withheld. The latest owner instruction supersedes all previous TTY-based delivery instructions.**
+
+---
+
 # CURRENT INDEPENDENT AUDIT — Hermes TUI through 00:31+03:00 — 2027-01-01
 
 **Decision:** NOT ACCEPTED / EXECUTION REQUIRED — partial understanding; no substantive execution evidence.  
