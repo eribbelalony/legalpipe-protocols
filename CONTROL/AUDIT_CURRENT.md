@@ -1,3 +1,30 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 07:18+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Evidence:** Owner-supplied TUI transcript and direct GitHub reads of current control files. No direct access to node 130, local package files, Google Sheets, or Obsidian is claimed.
+
+## Findings
+
+1. **Execution — NOT DONE / NOT VERIFIED.** The transcript ends with the generic prompt “Research this topic and write me a brief”. It does not demonstrate the required actual package inspection, complete KKS trace, Bridge publication/read-back, or Obsidian update.
+2. **Package/manifest — PARTIAL / NOT VERIFIED.** Hermes attests that 12 manifest entries pass `sha256sum -c`, but does not supply the actual complete directory listing, manifest, file bytes, creation provenance, or item-by-item one-to-one coverage. A checksum pass validates only entries present; it does not prove completeness. Actual `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, and `ADDENDUM.txt` have not been independently inspected.
+3. **REPORT_13.txt — NOT VERIFIED.** The TUI report is not a verified read-back of the file. Earlier visible material contains duplicate/malformed sections and reports truncation.
+4. **KKS trace — PARTIAL.** References to the consolidated protocol, `start_kks.template.md`, `tools/gen_kons.py`, and `tools/publish_generation.py` are useful but do not establish the full chain from ИЗД/prior КОНС recommendations through consolidated КОНС, card generator, card creation/launch trigger, exact orchestrator protocol(s), I/O contract, and court-level routing.
+5. **Bridge — BLOCKED / NOT DONE.** No new Bridge commit/blob SHA, artifact URL, byte count, or byte-for-byte read-back is evidenced. Use only an already-authorized connection; do not repeat failed setup or try alternate credential routes.
+6. **Obsidian — OUTSTANDING.** No post-publication update is evidenced. Leave the existing note unchanged unless every new Bridge artifact first passes byte-for-byte read-back.
+7. **Arbitrary file — NOT SATISFIED.** The supplied 07:18 transcript selects `LP-CODE-GUARD-CITATIONS-02.py` again, although the operative task closed and prohibited retrying it. The `/dev/tty` error (exit 1) is BLOCKED, not delivery. The earlier live audit also records `LP-CODE-GUARD-QWEN-ENHANCE-01.py`; exclude both. Do not substitute SSH/stdout/metadata/hash/EOF.
+8. **Conflicting selection evidence — UNRESOLVED.** The live audit records the 07:14 QWEN file selection; the newly supplied transcript shows CITATIONS. Preserve both as distinct reported attempts and exclude both.
+9. **Google i_ Sheets — NOT REVIEWED / NOT AVAILABLE.** No sheet content was inspected; the control record says Google Drive is DISABLED_BY_ADMIN / NOT_AVAILABLE.
+10. **№109 / ddg_search — BLOCKED / NOT VERIFIED.** Keep №109 BLOCKED absent its original criteria. Do not run `ddg_search`.
+11. **READ_ONLY — BINDING.** No source edits, canonical changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets access, or suspected-duplicate cleanup.
+
+## Control action
+
+A same-task continuation is prepended to `CONTROL/TASK_CURRENT.md`. Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 07:14+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
