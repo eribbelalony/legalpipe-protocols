@@ -1,3 +1,31 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 06:11+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY
+
+## Review of the owner's supplied 06:03–06:11 Hermes TUI
+
+This review is based on the transcript supplied by the owner and live GitHub control-file reads. It is not a claim of direct access to Hermes's local filesystem, node 130, Google Sheets, or Obsidian.
+
+1. **Overall execution — NOT ACCEPTED.** The final visible Qwen prompt is “Research this topic and write me a brief”; the transcript does not show completion of the operative task. The report is duplicated, internally repeated, and ends with an output truncation. It is not one complete, non-duplicated 13-section report.
+2. **Local package — PARTIAL / Hermes-attested.** The transcript shows an ADDENDUM.txt write, creation of MANIFEST.sha256, and a reported `sha256sum -c` success for 10 listed payload files. It also says the directory contains 12 files total. The manifest therefore appears to omit ADDENDUM.txt (as well as itself); this does not meet the operative requirement to cover every package artifact except the manifest. No final literal listing of every entry with type, byte count and SHA-256 is supplied. The package and report remain NOT VERIFIED as a complete reconciled set.
+3. **Report integrity — PARTIAL.** The visible report repeats section 3 and contains duplicated fragments; the transcript is truncated. The claim that REPORT_13.txt contains exactly 13 unique headings is not proof that its body is complete, non-duplicated, internally consistent or evidence-grounded.
+4. **Saved HTTP evidence — PARTIAL / Hermes-attested.** Four saved bodies and hash checks are reported. Do not repeat HTTP requests absent a concrete integrity defect. The local bodies and complete package have not been supplied for independent byte verification.
+5. **KKS trace — PARTIAL.** The listed templates, protocol families and generator/publisher/acceptor code locations do not prove the full chain from ИЗД and prior КОНС recommendations through consolidated КОНС, card creation/launch trigger, exact orchestrator protocol(s), I/O contract and court-level routing.
+6. **Bridge publication/read-back — BLOCKED / NOT DONE.** The transcript reports a connector service error and no new Bridge commit, blob SHA, exact URL, byte count or byte-for-byte read-back.
+7. **Obsidian — correctly withheld.** No update is evidenced. Do not update until every new Bridge artifact has been fetched back and verified byte-for-byte.
+8. **Arbitrary file/TUI — selection PASS; delivery BLOCKED.** Hermes selected `LP-CODE-GUARD-ANCHORS-01.py` and supplied local size/hash metadata, but the file body was not delivered. The exact direct `/dev/tty` attempt failed with “Нет такого устройства или адреса”, exit 1. Do not select this file again; SSH stdout is not a substitute.
+9. **Historical logs — NOT VERIFIED.** The transcript does not show recovery of the two historical raw-log sets. Do not broaden searches or repeat checks without the concrete condition in the operative task.
+10. **ddg_search and №109 — unresolved.** Do not run ddg_search. Keep №109 BLOCKED unless its exact original criteria are recovered.
+11. **Google “i_” spreadsheet — NOT REVIEWED / NOT AVAILABLE.** The current audit record states Google Drive/Sheets is DISABLED_BY_ADMIN / NOT_AVAILABLE, and no Sheets connector action is available in this ChatGPT tool environment. The sheet log has not been inspected. Do not claim otherwise or substitute Hermes's report for the spreadsheet.
+12. **READ_ONLY — binding.** No source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, credentials access, or execution of LP-ARCHIVE-SYNC-20261230-002. Do not move suspected duplicates.
+13. **Decision — NOT ACCEPTED / PARTIAL EXECUTION.** The 06:11 transcript does not close package reconciliation, full KKS trace, Bridge publication/read-back, Obsidian, direct TUI delivery or final reporting. Continue the same task ID and execute the newest TASK_CURRENT.md block; do not return another research brief or status-only summary.
+
+Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 06:06+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
