@@ -1,3 +1,9 @@
+# AUDIT SUPPLEMENT — OWNER'S PER-RESPONSE ONE-FILE INTAKE — 2027-01-01
+
+The owner has separately reaffirmed a standing requirement for Hermes to choose exactly one arbitrary protocol/reusable-code file from the node-130 `protocols/` or `protocols/code/` tree on each consultant turn. This does not authorize ChatGPT to nominate a file. Where a genuine controlling TTY exists, the file is to be shown in the TUI using `cat "$FILE" > /dev/tty` and the complete named-file format specified in the owner supplement now at the top of `CONTROL/TASK_CURRENT.md`. This is a separate owner-requested intake, not a substitute for the Dropbox MCP connection and `/Exchange` round-trip. The same selected file may be uploaded unchanged to `/Exchange` only after that Dropbox round-trip succeeds. If the TTY is unavailable, mark only the TUI delivery BLOCKED / NOT VERIFIED; do not fake output or repeat a failed attempt. Include a READ_ONLY recursive inventory, flag possible stale duplicates, and wait for ChatGPT's separate cleanup instruction before moving anything.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — Hermes TUI through 02:34+03:00 — 2027-01-01
 
 **Decision:** NOT ACCEPTED / EXECUTION REQUIRED — partial diagnostic finding, no task completion.
