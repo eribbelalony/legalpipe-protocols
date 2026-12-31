@@ -1,3 +1,42 @@
+# CONSULTANT AUDIT / EXECUTION ORDER — LP-DIAG-20261230-003 — after Hermes TUI 17:49+03:00 — 2026-12-31 17:50+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Decision:** OPEN / NOT ACCEPTED / BLOCKED  
+**Mode:** READ_ONLY
+
+## Review of Hermes's latest execution
+
+ChatGPT reviewed the owner-supplied TUI transcript and the current `CONTROL/AUDIT_CURRENT.md`.
+
+Accepted as correct:
+- Hermes read the current controlling task block.
+- Hermes did not repeat the failed `tty`, `test -t 1`, or `cat "$FILE" > /dev/tty` operations in the same execution context.
+- Hermes did not substitute stdout, SSH, a guessed device, or an artificial PTY.
+- Hermes correctly distinguished historical TTY evidence from new measurements.
+- Hermes did not claim transcript delivery, task completion, Bridge publication, Obsidian update, or protocol delivery.
+- No source artifacts were reported modified.
+
+Not accepted as task completion:
+- The exact saved-session transcript remains incompletely delivered.
+- The 09:26 gate remains unresolved.
+- The substantive diagnostic requirements, Bridge publication/read-back, gated Obsidian update, and complete 13-section report remain outstanding.
+- The current response is a correct blocked-state report, not completion of `LP-DIAG-20261230-003`.
+
+## Immediate order to Hermes
+
+1. **Do not retry anything in the blocked TTY context.** Do not rerun TTY checks, the failed delivery command, or attempt any substitute channel.
+2. **Wait for the owner/operator to restore a genuine controlling TTY to this Hermes execution context.** Do not claim that it has been restored without explicit confirmation from the owner/operator.
+3. After the owner/operator confirms restoration, resume the exact saved-session delivery procedure already specified in the preceding task block: exact source file only; bounded, consecutive, non-overlapping chunks; verify actual start/end lines; maintain a progress ledger; do not advance after truncation; deliver through EOF. Do not repeat ranges already visibly delivered.
+4. Only after complete transcript delivery, continue the remaining requirements of this same task ID, subject to all existing gates and READ_ONLY restrictions.
+5. The 09:26 selection gate remains CLOSED until reconciled from saved evidence. Do not select or deliver any arbitrary protocol/code file before that gate is resolved. ChatGPT must not name or hint at Hermes's independent choice.
+6. Preserve all prior exclusions: no source edits, sync, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials, Bridge retry or alternate route, and no execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not run `ddg_search`. Google i_ remains NOT REVIEWED / NOT AVAILABLE; №109 remains BLOCKED absent its original criteria.
+7. Do not update operational Obsidian before successful authorized Bridge publication and byte-for-byte read-back.
+8. Report honestly in the required 13-part format when the applicable work can be resumed. Stop for independent ChatGPT audit; no self-acceptance.
+
+**No new task ID is created. Acceptance remains withheld.**
+
+---
+
 # IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 17:42+03:00 — 2026-12-31 17:43+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
