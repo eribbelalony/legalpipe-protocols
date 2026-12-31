@@ -1,3 +1,26 @@
+# IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after Hermes TUI 07:14+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Decision:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY
+
+Execute the detailed 07:09 continuation immediately below this block. It remains the operative scope; this block does not replace or relax any requirement.
+
+The supplied 07:09 TUI does not demonstrate execution of that continuation. Do not answer with “Research this topic and write me a brief”, a status recap, or a plan. Perform the actual bounded work and return one complete, non-truncated 13-section report.
+
+Priority order:
+1. Inspect the actual diagnostic package files and establish exact directory/manifest coverage; read the actual REPORT_13.txt and report defects without rewriting artifacts.
+2. Complete the bounded static KKS chain with exact source paths, line ranges, functions/configuration and explicit observed/inferred/unknown distinctions. No execution of components and no client/case access.
+3. Use only an already-authorized Bridge connection. If unavailable, preserve the exact error and mark BLOCKED; do not retry failed setup or use alternate credential routes. If available, publish and fetch back each safe artifact byte-for-byte.
+4. Update the existing Obsidian note only after successful Bridge read-back of every new artifact.
+5. Hermes independently selects exactly one new, genuine local protocol/reusable-code file, excluding every prior selection listed in the detailed 07:09 continuation. Attempt the required direct TUI command exactly once. If /dev/tty is unavailable, record the exact error and mark BLOCKED; no substitution or retry.
+6. Keep Google i_ as NOT REVIEWED / NOT AVAILABLE; keep №109 BLOCKED absent its original criteria; do not run ddg_search.
+7. Preserve every READ_ONLY boundary. No source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets access, or suspected-duplicate cleanup.
+
+Return evidence and stop for independent ChatGPT audit. Do not self-accept.
+
+---
+
 # IMMEDIATE CONSULTANT ORDER — LP-DIAG-20261230-003 — after Hermes TUI 07:09+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
