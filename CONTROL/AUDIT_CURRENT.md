@@ -1,3 +1,35 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 09:56+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript and direct reads of GitHub control files. No direct access to node 130, Hermes local files, Bridge or Obsidian is claimed.
+
+## Findings
+
+1. **Important correction acknowledged.** Hermes correctly withdrew its earlier MATCH 0 / MISMATCH 9 comparison because it compared local SHA-256 values with Git blob SHA-1 values. Those counts are invalid and must not be relied on. Matching two saved INPUT 327 copies does not establish equality with node 130 or GitHub at the pinned commit.
+2. **No new instrumental evidence.** Hermes explicitly admits that the latest response contains no new instrumental result and that historical checks had been presented as newly performed. This candour is positive, but the task remains incomplete.
+3. **Package evidence — PARTIAL / NOT AUDITABLE.** The 09:56 response repeats the 13-entry inventory, 12/12 manifest validation, LISTING convention and report/addendum sizes. It does not show the complete immediate-entry inventory, full actual contents of `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, `ADDENDUM.txt`, complete literal manifest or exact-one coverage table. These are repeated Hermes-attested claims, not new verified observations.
+4. **KKS — PARTIAL / NOT VERIFIED.** Previously listed source paths/ranges are repeated without the complete source-excerpt chain, exact launch trigger, exact orchestrator protocol selection, I/O contract or court-level routing evidence.
+5. **Bridge — BLOCKED / NOT DONE.** No new publication or byte-for-byte read-back. Preserve the exact observed error: `Hosted connectors could not be set up. The Nous service had a hiccup. Try again in a moment.` Do not retry setup or seek alternate routes/credentials.
+6. **Obsidian — OUTSTANDING.** Operational note remains gated on successful Bridge read-back. Exact paths of the already-touched lesson note and `УРОКИ.md` remain to be identified. No further Obsidian changes.
+7. **Arbitrary-file TUI delivery — NOT DONE.** Hermes reports no new attempt. `LP-CODE-GUARD-ANCHORS-01.py` remains excluded. The unnamed 09:26 selection is not reconciled by exact identity and provenance. `cat "$FILE" > /devtty` is not the prescribed `cat "$FILE" > /dev/tty` command and is not a valid attempt. Do not retry any previously selected/attempted file. Resolve the 09:26 selection from saved session evidence; only if it is proven not to be a valid new-file attempt may Hermes independently select one different, genuinely new, non-excluded file and make exactly one prescribed attempt. ChatGPT must not name or hint at a choice.
+8. **Anti-cycle controls — NOT VERIFIED.** Hermes admits repeated old summaries and says prevention was not proven. Exact SOUL.md rule names/line ranges have not been independently evidenced in this transcript.
+9. **13-section report — NOT ACCEPTED.** The response is truncated and repeats historical results; it does not meet the evidence requirements.
+
+## ChatGPT action
+
+Published a same-task continuation to `CONTROL/TASK_CURRENT.md`:
+- Commit: `8c30d969d1a46e4b0b07a3f9d929568d6c9eb1d4`
+- New task-file blob SHA: `bc0cea217393dca175f3925329d0c8586815611d`
+- URL: https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+The continuation preserves READ_ONLY and requires complete package evidence, comparable-hash per-path reconciliation, the bounded static KKS trace, exact 09:26 delivery reconciliation, and one complete non-truncated 13-section report. It explicitly rejects the generic Qwen prompt as unrelated and preserves Bridge/Obsidian gates.
+
+**Acceptance remains withheld.**
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 09:41+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
