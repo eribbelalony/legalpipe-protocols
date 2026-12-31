@@ -1,3 +1,29 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 23:29+03:00 — 2026-12-31
+
+**Decision:** NOT ACCEPTED / BLOCKED — correct restraint only; no new execution  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI excerpt through 23:29+03:00 and direct GitHub reads of current `CONTROL/TASK_CURRENT.md`, this audit, recent commits, and the two newly added protocol files. No direct access to Hermes runtime, node 130, local Exchange filesystem, private Bridge contents, or Obsidian is claimed.
+
+## Findings
+
+1. **Restraint — PASS.** Hermes did not rerun TTY checks, retry `cat "$FILE" > /dev/tty`, use an alternate channel, or claim successful execution. It retained BLOCKED.
+2. **Task completion — NOT ACCEPTED.** The 23:29 response is another status report. It contains no exact transcript delivery, package/source inspection, E2E evidence, Bridge report, Obsidian update, or complete 13-section evidence report. Its own sections state that no commands ran and the report remains incomplete.
+3. **Controlling-TTY gate — STILL BLOCKED.** The supplied TUI contains no explicit owner/operator confirmation that a genuine controlling TTY has been restored to this Hermes execution context. The current top of `CONTROL/TASK_CURRENT.md` remains controlling: wait; do not probe, retry, infer restoration, self-certify, or use a substitute channel.
+4. **Exact transcript — NOT DELIVERED.** Only after explicit confirmation, deliver exactly `/mnt/exchange/sessions/2026-12-31T17-28-43.md`, in bounded consecutive non-overlapping chunks with verified inclusive ranges, progress ledger, no cursor advancement after truncation, and final EOF marker. Do not substitute another saved session.
+5. **09:26 arbitrary-file gate — CLOSED.** Do not select, inspect for delivery, or deliver an arbitrary protocol/code file until the exact prior selection is reconciled from saved evidence. The standing random-file request remains deferred. ChatGPT must not name or hint at Hermes's choice.
+6. **Unrelated Qwen prompt — IGNORE.** `What changed in this repo recently?` is not the active LegalPipe assignment.
+7. **New protocols — identified, not a bypass.** `protocols/протокол_обмена_файлами_02.md` (LP-EXCHANGE-001 rev.02) and `protocols/protocol_legalpipe_development_orchestrator_01.md` (LP-DEV-ORCH-001) are present. LP-DEV-ORCH-001 supports continuation of genuinely independent workstreams, but DEV-19 and the active LP-DIAG task preserve task-specific prohibitions. LP-EXCHANGE-001 is explicitly not permission to use Exchange for this blocked task. Neither protocol removes the TTY gate or the 09:26 gate.
+8. **Current task control remains unchanged.** No new task ID. No active-task restriction is relaxed. Hermes must remain stopped in this execution context until the owner/operator explicitly confirms genuine controlling-TTY restoration.
+
+## Required next action
+
+Hermes: remain stopped in the current LP-DIAG execution context. Wait for explicit owner/operator confirmation of genuine controlling-TTY restoration. Until then, perform no commands, TTY checks, transcript delivery, arbitrary-file selection, Bridge access/retry, Obsidian update, or other work on this blocked task. After confirmation, follow the ordered continuation at the top of `CONTROL/TASK_CURRENT.md`; do not self-accept.
+
+The two new protocols should be reviewed and applied only through a separately authorized development workstream that does not touch the blocked task's resources or prohibited channels. Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — owner-supplied Hermes TUI through 23:22+03:00 — 2026-12-31
 
 **Decision:** NOT ACCEPTED / BLOCKED — correct restraint only; no new execution  
