@@ -1,3 +1,36 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 07:14+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003` (same ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied Hermes TUI transcript through 07:14+03:00; direct GitHub Connector reads of current `CONTROL/AUDIT_CURRENT.md` and `CONTROL/TASK_CURRENT.md`; direct GitHub write and read-back of the new task continuation. No direct access to node 130, local package files, Google Sheets, or Obsidian is claimed.
+
+## Independent findings
+
+1. **Operative task execution — NOT DONE / NOT VERIFIED.** The 07:09 TUI repeats earlier material, runs a manifest-generation script, reads REPORT_13.txt, then returns another report. It does not show the actual package inspection, complete KKS trace, Bridge publication/read-back, or Obsidian update required by the 07:09 continuation. The terminal then displays the generic prompt “Research this topic and write me a brief” and reports truncation. That prompt is not a task result.
+2. **Manifest/package — PARTIAL / COMPLETENESS NOT VERIFIED.** The visible script appears to enumerate all regular files except MANIFEST.sha256 and rebuild the manifest. Hermes claims 12 entries and 13 directory entries. However, the supplied transcript does not show the complete resulting directory listing, complete manifest, item-by-item one-to-one coverage, or the actual files' contents. The earlier mismatch between LISTING.txt and manifest coverage is therefore not independently resolved. A successful `sha256sum -c` proves integrity only for entries that are present in the manifest.
+3. **REPORT_13.txt — NOT VERIFIED.** Hermes says it read the file, but does not supply its actual content or a verified file read-back. The TUI report shown to the owner contains duplicated section material and malformed text; do not treat it as the canonical report.
+4. **KKS trace — PARTIAL.** Existing references to templates, protocol families, generator and publisher files do not establish the full chain: ИЗД and prior КОНС recommendations → consolidated КОНС → actual card generator → card creation and exact launch trigger → exact orchestrator protocol(s) → I/O contract → routing from city court to city ККС and higher-level courts to higher-level ККС. Exact paths, line ranges, functions/configuration and observed-versus-inferred distinctions are still missing.
+5. **Bridge publication/read-back — BLOCKED / NOT DONE.** No new Bridge commit, blob SHA, exact artifact URL, byte count or byte-for-byte read-back is evidenced. Use only an already-authorized working connection; do not repeat the failed connection setup or try alternate credential routes.
+6. **Obsidian — OUTSTANDING.** No post-Bridge-read-back update is evidenced. Leave the existing note unchanged unless every new Bridge artifact first passes byte-for-byte read-back.
+7. **Arbitrary local file — SELECTION PASS; DIRECT DELIVERY BLOCKED.** Hermes independently selected `LP-CODE-GUARD-QWEN-ENHANCE-01.py`, recorded 13,488 bytes and SHA-256 `367552a8237b37fd80e7f48ed1a3c33dbe1d9252082d263572bb1aa877eb75e2`. This satisfies independent selection of a different file, but not delivery: `cat "$FILE" > /dev/tty` failed with `/usr/bin/bash: строка 1: /dev/tty: Нет такого устройства или адреса`, exit 1. No file content was delivered. Do not retry this file or substitute stdout/SSH/metadata/hash/EOF.
+8. **Google i_ Sheets — NOT REVIEWED / NOT AVAILABLE.** The current audit records Google Drive as DISABLED_BY_ADMIN / NOT_AVAILABLE. No sheet content was inspected; do not claim otherwise or substitute another source.
+9. **№109 and ddg_search — BLOCKED / NOT VERIFIED.** Keep №109 BLOCKED unless its exact original criteria are recovered. Do not run ddg_search.
+10. **READ_ONLY — BINDING.** No source protocol/code/card/generator edits; no canonical changes; no synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets access, or execution of LP-ARCHIVE-SYNC-20261230-002. Do not move suspected duplicates.
+
+## ChatGPT control action
+
+Prepended a same-task continuation to `CONTROL/TASK_CURRENT.md`, preserving READ_ONLY and requiring execution of the detailed 07:09 order rather than another summary.
+
+- Task-control commit: `7e8a20103f480d348150cbf505735534b365fd2d`
+- Task-control blob SHA: `12eb4ca0a213170127a7c4fd6f018eb895efc0fe`
+- Read-back: PASS — fetched from GitHub main; blob SHA matches and new continuation verified as the file prefix.
+- Task URL: https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md
+
+**Acceptance remains withheld.** Hermes must execute the newest task block and stop for independent audit.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after Hermes TUI 07:09+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
