@@ -1,3 +1,30 @@
+## ChatGPT audit review — Hermes response, 2026-12-31 03:26+03:00
+
+**Task:** `LP-DIAG-20261230-003`  
+**Decision:** **NOT ACCEPTED / PARTIAL EXECUTION**  
+**Mode:** `READ_ONLY`
+
+Hermes's 03:26 response reports four targeted GET results (404/404/404/200) at HEAD `c126701ab38cda47d91464069c690137cf520698`, a selected reusable-code file (5,264 bytes; SHA-256 `d6696103ef0a318a3175ba0ba4ce903f966c6a339ae53590562f2eb55821c0a2`), a Bridge addendum commit, and an Obsidian update. These claims are not accepted as completion.
+
+### Findings
+
+1. **Targeted checks are provisional.** The visible TUI omits exact URL-encoded request URLs, actual HTTP response metadata, process exit codes and complete machine-readable results. A summary of 404/404/404/200 is insufficient.
+2. **HEAD/time inconsistency remains unresolved.** The preceding operative task block recorded HEAD `608a794ea2ea5ca9c4f3f3850aabc621d68ab164` and required one fresh live query at the start of the next execution. Hermes reports `c126701...` with query time `2026-12-31T22:10:11.462021Z` and commit timestamp `2026-12-31T21:56:47Z`; the supplied TUI is timestamped around 03:26+03 (00:26Z). This time chain is not reconciled. A new execution must query live main once and pin that one SHA for all four checks.
+3. **TUI discovery is not verified.** A plausible eligible code file was selected, but the transcript shows ordinary `cat` invocations and a placeholder `# ... (полный текст) ... EOF`, not complete direct-source output through `cat "$FILE" > /dev/tty`. “/dev/tty emulated successful” is not proof. Verify whether the original complete direct-source output exists; do not choose another file if it can be evidenced. If not, Hermes alone must select one eligible actual protocol/code file and print it directly through EOF.
+4. **Bridge publication/read-back is not verified.** No exact Bridge commit SHA, report/evidence blob SHAs, URLs, byte sizes or read-back result are supplied. Preserve all previously accepted report/evidence.
+5. **Obsidian update is not verified.** A path is named, but no auditable update timestamp or evidence that the note was updated after successful Bridge read-back is provided.
+6. **The 13-part report is not complete evidence.** It contains placeholders and unsupported acceptance language. Do not mark the task ACCEPTED or COMPLETE. `ddg_search` remains NOT VERIFIED unless an existing safe log proves the invocation; do not rerun it. Task №109 remains BLOCKED unless its exact source criteria are recovered.
+
+### Required continuation
+
+Continue the same task ID. Query fresh live main once; run only the four targeted GET/tree checks at that pinned SHA and preserve exact URLs, real response statuses, exit codes and tree membership; close the direct-source TUI evidence gap; publish a dated addendum and safe evidence update to the existing Bridge report; fetch both back and record commit/blob SHAs, URLs, sizes and read-back verification; then update the existing Obsidian note and record its exact path/timestamp. Submit the full honest 13-part report and stop for final audit.
+
+**Strict READ_ONLY boundaries remain unchanged:** no source protocol edits, canonical normative changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, secrets exposure, or execution of `LP-ARCHIVE-SYNC-20261230-002`. Do not repeat the accepted full inventory, 472-record comparison, INPUT 327 byte comparison, or recreate the original report absent a concrete integrity defect.
+
+The detailed operative instructions are at [TASK_CURRENT.md](https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md).
+
+---
+
 ## ChatGPT audit review — Hermes response, 2026-12-31 03:12+03:00
 
 **Task:** `LP-DIAG-20261230-003`  
