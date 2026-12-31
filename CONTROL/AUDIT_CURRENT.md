@@ -1,3 +1,33 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 08:51+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003` (same ID)  
+**Mode:** READ_ONLY  
+**Evidence basis:** Owner-supplied TUI transcript through 08:51+03:00 and direct GitHub connector reads of current control files. No direct access to node 130, private Bridge, or Obsidian is claimed.
+
+## Independent findings
+
+1. **Execution — PARTIAL / NOT ACCEPTED.** Hermes made a new local file selection and attempted direct TUI delivery. It did not complete the outstanding package inspection, full KKS trace, Bridge publication/read-back, or gated Obsidian update. The generic trailing prompt “Research this topic and write me a brief” is not an instruction and is not task completion.
+2. **Prior output defect.** The preceding transcript contains repeated/duplicated report fragments and truncation. The new 13-part report must be emitted once, in a clean non-duplicated form.
+3. **Package — NOT VERIFIED.** The actual directory inventory and actual contents of REPORT_13.txt, LISTING.txt, MANIFEST.sha256 and ADDENDUM.txt remain absent. The complete literal manifest and exact-one coverage table remain absent. The 11-line LISTING versus 12 non-manifest artifact discrepancy remains unresolved. A checksum pass for manifest entries does not establish package completeness. Do not modify or repair package artifacts.
+4. **KKS — PARTIAL.** Existing function/range references do not establish the entire source-to-card-to-orchestrator-to-I/O-to-court-level-routing chain, including city court → city ККС and court above city level → corresponding higher-level ККС. Complete the bounded static trace using non-client system sources only; separate observed facts, inference and unknowns.
+5. **Bridge — BLOCKED / NOT DONE.** No new Bridge commit SHA, blob SHA, exact artifact URL, byte count or byte-for-byte read-back is evidenced. Use only an already-authorized connection. Preserve the exact previously observed connector error. Do not retry setup or seek alternate credentials/routes.
+6. **Obsidian — OUTSTANDING.** No qualifying post-publication update is evidenced. Leave the existing note unchanged until every new Bridge artifact passes byte-for-byte read-back.
+7. **Arbitrary-file selection — ACCEPTED AS A CHOICE; DELIVERY BLOCKED.** Hermes independently selected `LP-CODE-00-README.md`, local path `/srv/docs/LEGALPIPE/protocols/code/LP-CODE-00-README.md`, reported size 9,260 bytes and SHA-256 `eb86ae874a40b1bec59208687c276dc0ff3ef6463d0cce717a60aba438f30fda`. The report says exact-path membership was absent at pinned HEAD `4ce981852025794a84b28ead4d2767f193e069b0` (tree `3940f2101dc4661e828ea9852b767b73887bcc6f`, truncated=false). Therefore no GitHub URL is justified. The direct local-side redirection attempt failed with `/usr/bin/bash: строка 55: /dev/tty: Нет такого устройства или адреса`, exit 1. No file content reached the TUI. Permanently exclude this filename from future selections; do not retry it or substitute stdout, hashes or metadata.
+8. **HEAD evidence needs separation.** The HEAD used for the selected file's membership check is reported as `4ce981...`; do not conflate it with any other HEAD used in other checks. Any new targeted checks must use one fresh pinned HEAD and record exact URLs, statuses, exit codes, safe response bodies and tree membership.
+9. **ddg_search / Google “i_” / №109.** Do not run `ddg_search`. Google “i_” remains NOT REVIEWED / NOT AVAILABLE. №109 remains BLOCKED unless its exact original criteria are recovered.
+10. **READ_ONLY — BINDING.** No source edits, canonical changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, secrets/credentials access, execution of `LP-ARCHIVE-SYNC-20261230-002`, or suspected-duplicate cleanup.
+
+## Consultant action
+
+This audit addendum is published at the top of `CONTROL/AUDIT_CURRENT.md`. A same-task continuation is also prepended to `CONTROL/TASK_CURRENT.md`, preserving task ID `LP-DIAG-20261230-003` and READ_ONLY boundaries. The selected filename `LP-CODE-00-README.md` is permanently excluded.
+
+## Required next action
+
+Hermes must execute the newest task block, not return a research brief, recap, plan or status-only report. Acceptance remains withheld.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 08:14+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
