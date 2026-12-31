@@ -1,3 +1,30 @@
+# CURRENT INDEPENDENT AUDIT — Hermes TUI through 00:31+03:00 — 2027-01-01
+
+**Decision:** NOT ACCEPTED / EXECUTION REQUIRED — partial understanding; no substantive execution evidence.  
+**Active task:** `LP-DIAG-20261230-003` (same ID; do not create a new task).  
+**Mode:** READ_ONLY for diagnostics, with only the specifically authorized derived Obsidian family-note update for LP-DEV-ORCH-001 revision 02.  
+**Evidence basis:** Owner-supplied Hermes TUI excerpt in the current conversation and current GitHub reads of `CONTROL/TASK_CURRENT.md`, `CONTROL/AUDIT_CURRENT.md`, `INDEX.md`, and `protocols/protocol_legalpipe_development_orchestrator_02.md`. No direct access to Hermes runtime, node 130, local Exchange, private Bridge contents, or Obsidian is claimed.
+
+## Findings
+
+1. **Understanding — PARTIAL.** Hermes correctly states that LP-DEV-ORCH-001 revision 02 limits a TTY block to the direct-output step and that independent work should continue. However, the same response later says the remaining diagnostics have not started and must wait for owner/operator confirmation. That conclusion contradicts the current owner override at the top of `CONTROL/TASK_CURRENT.md` and the current audit instructions.
+2. **One-time TTY check — NOT VERIFIED / NOT PERFORMED.** Hermes explicitly says the check was not performed and provides no literal output for `tty` or `test -t 1`. The current task requires one check of the actual execution context. Perform it once now; do not repeat it if evidence from this same execution context already exists. If no genuine controlling TTY is available, block only the direct-TUI output steps.
+3. **Task-wide stop — FAIL.** The current top task block expressly supersedes older WAIT instructions and the owner has reactivated arbitrary-file discovery. The task is `RESUME EXECUTION NOW`; no further owner confirmation is required for work already authorized. Hermes must not use historical WAIT text below the current addendum as a reason to stop the task.
+4. **Substantive work — NOT VERIFIED.** The supplied TUI shows no completed READ_ONLY diagnostics, pinned GitHub HEAD and comparable-hash reconciliation, INPUT 327 byte-level proof, diagnostic-artifact metadata, sidecar check, anti-loop review, E2E results, Bridge report/read-back, authorized derived Obsidian family-note update, recursive node-130 inventory, or complete 13-section report. A plan or status summary is not execution evidence.
+5. **Exact saved-session delivery — NOT VERIFIED.** No complete delivery of `/mnt/exchange/sessions/2026-12-31T17-28-43.md` is visible. Deliver it only if the one-time check confirms a genuine controlling TTY; otherwise mark this output step BLOCKED / NOT VERIFIED and continue independent work. Do not substitute another saved session or use an alternate channel.
+6. **Arbitrary protocol/code intake — ACTIVE.** The owner override at the top of `TASK_CURRENT.md` reactivates Hermes's independent choice of exactly one actual file from the node-130 `protocols/` or `protocols/code/` tree. The 09:26 deferral in older historical instructions is superseded. Hermes alone chooses; ChatGPT must not name, hint at, or recommend a file. If TTY is unavailable, only direct-TUI delivery is blocked; do not retry or use a substitute.
+7. **Filesystem hygiene — NOT VERIFIED.** No READ_ONLY recursive inventory of the node-130 protocol tree, including `ПРЕДЫДУЩИЕ/`, `code/`, and nested directories, is supplied. Suspected obsolete duplicates must be flagged for review only; no moves, renames, deletions, archives, syncs, or edits are authorized.
+8. **Correctly ignored prompt — PASS.** The unrelated Qwen prompt “What changed in this repo recently?” is not the active LegalPipe assignment and must remain ignored.
+9. **Boundaries remain binding.** Preserve READ_ONLY for diagnostics; no local protocol edits or sync, no node-130 INDEX changes, no archive/move/rename/delete, no sidecars, no client/case materials, personal data, credentials or secrets, no execution of `LP-ARCHIVE-SYNC-20261230-002`, and no `ddg_search`. Use only the already-authorized Bridge route; the known 404 must not be blindly retried or bypassed with another route/credential. Update only the specifically authorized derived Obsidian family note for LP-DEV-ORCH-001 revision 02. Do not update the separate operational note before successful authorized Bridge publication and byte-for-byte read-back.
+
+## Consultant decision and required next action
+
+Accept only Hermes's partial conceptual understanding and correct ignoring of the unrelated Qwen prompt. Do not accept task completion. Keep the same task ID OPEN / NOT ACCEPTED. Hermes must execute the active top block of `CONTROL/TASK_CURRENT.md` now, without asking for confirmation: perform the one-time terminal check; attempt the exact transcript output only if a genuine TTY exists; continue all independent READ_ONLY diagnostics; complete the authorized family-note update; choose one arbitrary node-130 protocol/code file without any hint from ChatGPT; provide the recursive inventory; and submit one complete, non-truncated, evidence-based 13-section report. Publish/read back through Bridge only via the already-authorized route. No self-acceptance.
+
+**The current top task block is controlling; older WAIT and 09:26-deferment text is historical and superseded. Acceptance remains withheld.**
+
+---
+
 # CURRENT INDEPENDENT AUDIT — Hermes TUI 00:20+03:00 — 2027-01-01
  
 **Terminology clarification:** `DEV-02` is a rule identifier, not the protocol revision. The current document is `LP-DEV-ORCH-001`, revision `02`; the derived Obsidian family note must identify that code and revision accurately.
