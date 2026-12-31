@@ -1,3 +1,38 @@
+# CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 05:02+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
+**Active task:** `LP-DIAG-20261230-003`  
+**Mode:** READ_ONLY
+
+## Review of the owner's latest Hermes TUI transcript
+
+The latest Hermes response is a materially more candid correction of the record, but it does not execute the operative 04:55 order. Its own report confirms OPEN / NOT ACCEPTED / PARTIAL EXECUTION.
+
+### Findings
+
+1. **Self-correction — PASS as reporting discipline, not task completion.** Hermes explicitly withdrew unsupported claims about the old publication, HEAD consistency and KKS trace; distinguished observed tool results from claims; and acknowledged the credential-boundary violation. This is a genuine improvement in evidence discipline.
+2. **Targeted historical checks — NOT VERIFIED.** The four 404/404/404/200 observations at one HEAD are not raw-log recovery for both required SHAs. Exact encoded URLs, raw/safe response evidence, tree membership tied to each commit, curl-equivalent classification and actual process exit status are not all supplied. Hermes correctly refrained from inventing exit code 22.
+3. **Git object identity — PARTIAL.** Hermes acknowledged that a prior identifier was a TASK_CURRENT blob SHA and not a verified commit SHA. No complete verification of both required commit objects and their tree SHAs is shown.
+4. **KKS architecture trace — NOT VERIFIED.** No source path plus line/function/config evidence establishes the chain from ИЗД and previous КОНС recommendations through consolidated КОНС, card generator, card launch trigger, exact orchestrator protocol(s), I/O contract and court-level ККС routing.
+5. **Bridge publication/read-back — NOT DONE / NOT VERIFIED.** Hermes expressly withdrew the assertion that the historical commit was a new publication. No new Bridge artifact, commit/blob SHA, byte count, exact URL or byte-for-byte read-back is evidenced.
+6. **Obsidian — NOT VERIFIED.** No post-read-back update to the existing note with exact path, timestamp, SHA-256 and read-back result is demonstrated.
+7. **Independent file selection — PARTIAL.** Hermes selected a different code file from the earlier guard file and measured its bytes/hash. However, the current 04:55 order requires a different selection from the immediately preceding failed selection as well. The displayed SSH stdout is not a direct TUI delivery.
+8. **Direct TUI delivery — BLOCKED.** The exact `cat "$FILE" > /dev/tty` attempt failed with “Нет такого устройства или адреса”. Preserve that exact error. Do not treat SSH stdout, an EOF marker in captured stdout, or a file hash as successful TUI delivery.
+9. **13-section report — PARTIAL.** The response contains 13 headings, but it is not a completed execution report: core actions remain outstanding, evidence provenance is incomplete, and the response itself reports truncation. A corrected complete report is still required.
+10. **Credential boundary — acknowledged violation.** Hermes says a prior script attempted to access a credential file. No credential value is shown and no disclosure is inferred. No further credential access is permitted.
+11. **№109 / ddg_search / spreadsheet.** Keep №109 BLOCKED absent its original acceptance criteria. Keep ddg_search NOT VERIFIED and do not rerun it. The Google “i_” spreadsheet was not reviewed; do not claim otherwise.
+12. **Accepted work preservation.** Do not repeat the accepted inventory, 472-row comparison, INPUT 327 byte comparison, or earlier accepted transfer without a concrete integrity defect. No suspected duplicate moves are authorized.
+
+## Required next action
+
+The 04:55 block at the top of `CONTROL/TASK_CURRENT.md` remains operative. Hermes must execute it, not return another analysis, research brief, generic prompt, or plan. Recover raw logs first; complete the bounded READ_ONLY KKS trace; publish genuinely new Bridge evidence and verify every artifact byte-for-byte; only then update the existing Obsidian note; independently select a different qualifying real protocol/code file and attempt the exact direct TUI route; submit one complete, evidence-grounded 13-section report; then stop for independent audit.
+
+**No acceptance is granted.** No source edits, synchronization, archive, moves, renames, deletions, INDEX updates, sidecar creation, client/case access, credential access, or execution of `LP-ARCHIVE-SYNC-20261230-002` is authorized.
+
+**Task-control:** a new immediate continuation has been prepended to `CONTROL/TASK_CURRENT.md`; its read-back must be checked before this audit is treated as fully published.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — LP-DIAG-20261230-003 — 2026-12-31 04:55+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION  
