@@ -1,3 +1,38 @@
+# IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after owner-supplied Hermes TUI 07:18+03:00
+
+**Same task ID:** `LP-DIAG-20261230-003`  
+**Decision:** OPEN / NOT ACCEPTED — PARTIAL EXECUTION  
+**Mode:** READ_ONLY
+
+Execute the detailed 07:14 continuation immediately below. Do not return a research brief, generic prompt, status recap, or plan. Perform the actual work and return one complete, non-truncated 13-section evidence report.
+
+## New audit observations
+
+- The supplied TUI does not show the actual package files, complete listing, complete manifest, or item-by-item coverage.
+- It does not establish the full static KKS chain.
+- Bridge publication/read-back and the gated Obsidian update remain absent.
+- It again selects `LP-CODE-GUARD-CITATIONS-02.py`, which is closed and must not be retried. The 07:14 audit also records `LP-CODE-GUARD-QWEN-ENHANCE-01.py`; do not retry either. The reported /dev/tty failure is BLOCKED, not delivery.
+- Keep Google i_ NOT REVIEWED / NOT AVAILABLE; keep №109 BLOCKED; do not run ddg_search.
+
+## Execute
+
+1. Inspect the actual package directory and actual `REPORT_13.txt`, `LISTING.txt`, `MANIFEST.sha256`, and `ADDENDUM.txt`. Supply the complete literal inventory (each entry's type, bytes and SHA-256), complete manifest, exact creation provenance, and item-by-item proof that every artifact except the manifest is included exactly once. Explain whether the prior manifest operation fixed the earlier omission. Do not rewrite package files.
+2. Complete the bounded static KKS trace: ИЗД/prior КОНС recommendations → consolidated КОНС → actual card generator → card creation/exact launch trigger → exact orchestrator protocol(s) → I/O contract → city court → city ККС; higher-level court → higher-level ККС. Give exact non-client paths, line ranges, functions/configuration. Separate observed facts, inference and unknowns. Do not execute components or access client/case materials.
+3. Use only an already-authorized Bridge connection. If unavailable, record the exact error and mark BLOCKED; do not repeat failed setup or try alternate credential routes. If available, publish safe evidence/report artifacts and fetch each back byte-for-byte, recording commit SHA, blob SHA, URL, byte count and equality.
+4. Update the existing Obsidian operational note only after every new Bridge artifact passes byte-for-byte read-back. Otherwise leave it unchanged.
+5. Hermes alone selects exactly one new genuine local protocol/reusable-code file from the owner's authorized node-130 folders. Exclude all prior selections, including `LP-CODE-GUARD-TASK-COVERAGE-01.py`, `LP-CODE-GUARD-ANCHORS-01.py`, `LP-CODE-GUARD-CITATIONS-02.py`, `LP-CODE-GUARD-QWEN-ENHANCE-01.py`, and `start_data.template.md`. ChatGPT must not name, hint at, or influence the choice. Record local path, bytes and SHA-256; provide a GitHub URL only if exact path membership is verified at the same pinned HEAD. Attempt exactly once:
+   ```bash
+   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+   cat "$FILE" > /dev/tty
+   ```
+   Use the required frame: `=== Протокол: <имя_файла> ===`, exact GitHub URL only if verified, complete unchanged file content, then `=== EOF ===`. If /dev/tty fails, preserve the exact error and mark BLOCKED. No retry and no substitute output channel.
+6. Keep Google i_ NOT REVIEWED / NOT AVAILABLE. Keep №109 BLOCKED unless its exact original criteria are recovered. Do not run ddg_search.
+7. Preserve READ_ONLY: no source edits, canonical changes, synchronization, archive, moves, renames, deletions, INDEX updates, sidecars, client/case access, credentials/secrets access, execution of `LP-ARCHIVE-SYNC-20261230-002`, or suspected-duplicate cleanup.
+
+Return exactly one complete, non-duplicated 13-section report with provenance and honest PASS / PARTIAL / NOT VERIFIED / BLOCKED classifications. Stop for independent audit; do not self-accept.
+
+---
+
 # IMMEDIATE CONSULTANT CONTINUATION — LP-DIAG-20261230-003 — after Hermes TUI 07:14+03:00
 
 **Same task ID:** `LP-DIAG-20261230-003`  
