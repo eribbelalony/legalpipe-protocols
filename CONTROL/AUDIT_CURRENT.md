@@ -1,3 +1,45 @@
+# CHATGPT INDEPENDENT AUDIT — EMAIL-ONLY FILE EXCHANGE INITIATED — 2027-01-01
+
+**Decision:** Owner has explicitly superseded the STOP-only disposition of task `LP-NODE130-ARBITRARY-FILE-20270101-002` for new work. That earlier task remains NOT ACCEPTED and is closed to further Hermes action. New task `LP-MAIL-FILE-EXCHANGE-20270101-001` is authorized as P0.
+
+## Protocol changes published and read back
+
+- `protocols/protocol_legalpipe_development_orchestrator_04.md`: LP-DEV-ORCH-001 rev04. Commit `5ab1ee114d02b86f52c60271d131a0379c076636`; current blob `033352749003489d363ee1258936bab740038f98`. Adds DEV-53…DEV-60: mandatory email-only file exchange, TUI/TTY/stdout/Exchange disabled for inter-agent file delivery, raw attachments, SHA-256/size metadata, provider evidence, independent receipt acknowledgement, ambiguity/retry control, confidentiality limits, and mandatory SOUL awareness.
+- `protocols/протокол_обмена_файлами_03.md`: LP-EXCHANGE-001 rev03. Commit `314a52720b4f00ec283a0f7dbcc53531dcede27f`; current blob `8d793cefd93c1f01adb9941efb26f09c31c32800`. Establishes email as the sole file channel, supersedes the old GitHub Exchange/TUI route, defines envelope, verification, retries, safety, retention, bidirectional testing, SOUL alignment, and evidence limitations.
+
+## Consultant → Hermes test email
+
+Gmail sent message ID (connector ID, not RFC Message-ID): `1a2d14258a7eb3f4`.
+- From: `eribbelalony@gmail.com`
+- To: `awkozlov.mba@yandex.ru`
+- Subject: `[LegalPipe][LP-MAIL-FILE-EXCHANGE-20270101-001] Protocol attachments and bidirectional mail test`
+- Gmail label: `SENT`
+- Gmail readback shows exactly two attachments with the expected names and MIME type `text/markdown`.
+- Both attachments were re-extracted from the sent Gmail message into the working environment. Independent `sha256sum` and byte-size checks matched the sent manifest:
+  - `protocol_legalpipe_development_orchestrator_04.md`: 49,137 bytes; SHA-256 `14fa1984ee12bfb67020e8e3c9d8368f70f716ff3a99b69460bee7f29e902a8c`.
+  - `протокол_обмена_файлами_03.md`: 28,069 bytes; SHA-256 `7a69521ac0719853e9f3747385c5d5ce090c38e2705e404256d88d5df1838f72`.
+- The Gmail connector does not expose RFC Message-ID for a message containing attachments; RFC Message-ID is therefore `NOT AVAILABLE` from this side. Do not substitute the Gmail connector message ID as RFC Message-ID.
+- This proves the message is in the sender's Gmail Sent folder and the attachments can be retrieved intact from that sent message. It does NOT prove Hermes received or verified them.
+
+## New task requirements
+
+Hermes must acknowledge by email, identify and provide the actual SOUL and directly related persistent instruction files as safe attachments, wait for Consultant's audit/patch before editing SOUL, verify the Consultant→Hermes test attachments, send a harmless reverse-direction test attachment, and report provider-level evidence. No TUI/TTY/Exchange fallback is allowed.
+
+## Evidence and limits
+
+The connected Gmail account has a working read/search path and the prior thread establishes the intended Hermes Yandex address. The existing email thread proves that Hermes can reply by email. It does NOT prove that Hermes has received the current test package. The first test email is sent; receipt is pending.
+
+No inbound attachment from Hermes has yet been independently verified. SOUL contents and local node-131 state have not been accessed.
+
+## Acceptance gates
+
+Do not mark the channel operational until both directions have independent byte-level verification (exact attachment bytes, size, SHA-256) and corresponding email evidence. Do not mark SOUL aligned until its exact contents have been reviewed, a narrow patch has been supplied, and Hermes reports backup/diff/hash evidence.
+
+**Status:** protocol revisions published and read back; Consultant→Hermes email SENT / AWAITING_RECEIPT; Hermes→Consultant test pending; SOUL inspection pending.
+
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — CONSULTANT EMAIL TEST SENT; HERMES RECEIPT PENDING — 2027-01-01 15:38:35+03:00
 
 **Task ID:** `LP-MAIL-FILE-EXCHANGE-20270101-001` (P0).
