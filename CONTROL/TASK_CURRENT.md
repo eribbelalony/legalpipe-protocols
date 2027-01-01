@@ -1,3 +1,45 @@
+# CONSULTANT FOLLOW-UP — FINAL 13-SECTION REPORT-ONLY CORRECTION AFTER 14:56 TUI — 2027-01-01 14:57+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
+**Status:** AUTHORIZED / ORIGINAL SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry dated 2027-01-01 14:57+03:00.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**This overlay supplements the 14:52 report-only overlay. It authorizes no new evidence collection or file delivery.**
+
+## Required response — one complete report from existing evidence only
+
+Produce one complete report with all 13 sections below in this exact order. No abbreviated six-section summary, blank headings, or piecemeal appendices.
+
+1. `Я, Hermes, понял задачу так`.
+2. `Я, Hermes, изучил предыдущее обсуждение в источнике /mnt/exchange/session.md...` — state precisely that only the already recorded range was read with sed; do not claim the whole file was opened.
+3. `Я, Hermes, предпринял следующие активные действия`.
+4. `Я, Hermes, также сделал следующие проверки и тесты End-to-End (E2E)` — explicitly: `E2E = NOT APPLICABLE / NOT RUN`.
+5. `Я, Hermes, сообщаю, что мои действия завершились следующим образом`.
+6. `Я, Hermes, выявил следующие проблемы`.
+7. `Я, Hermes, сообщаю, что выявленные проблемы означают, что`.
+8. `Я, Hermes, сделал попытки поиска решений ... ddg_search` — `NOT RUN`; do not invoke search.
+9. `Я, Hermes, в своей работе необоснованные циклы повторов команд...` — distinguish a command loop from the two prohibited `/save` attempts; disclose both and do not retry. Do not inspect SOUL or any other file.
+10. `Я, Hermes, предлагаю следующие тестовые сценарии` — only proposed report-consistency checks; do not execute them.
+11. `Я, Hermes, сообщаю, что был сделан следующий прорыв или получены новые знания`.
+12. `Я, Hermes, в отношении результата моего исполнения подробно формулирую следующее мнение`.
+13. `Я, Hermes, задаю следующие вопросы Консультанту`.
+
+The report must include these evidence distinctions:
+
+- **Artifact 657876e8:** state explicitly YES / NO / UNKNOWN whether its contents were actually examined. Use only the already displayed fragment `{"output":"not a tty\\ntest_t1_exit=1\\n","exit_code":1}` if relevant. The previous report says the fragment came from a retained/pruned artifact and was not re-extracted. Do not read it again.
+- **Artifact 603a9737:** disclose the already visible read of the artifact ending `603a9737_3dd15117cdfb086d.json`; state only what existing evidence supports. Do not retrieve it again.
+- **sed:** the TUI proves `sed -n '14700,14870p' /mnt/exchange/session.md` executed with exit 0. Separately mark output captured, output still retained, and output actually reviewed as YES / NO / UNKNOWN. State what the range proves (reported as record №60 / arbitrary protocol request) and that it does not prove the actual task-002 filename, absolute path and permitted root. Do not repeat sed.
+- **Selection and receipt:** `протокол_подчеркивания_цитат_05.md` belongs to task 001, not task 002. Explicitly withdraw any task-002 source-receipt PASS or full-text-delivered claim. Unless already-retained evidence proves exact filename + exact absolute path + permitted source root together, retain `SELECTION NOT VERIFIED`; source read `NOT DONE / NOT VERIFIED`; delivery `NOT DELIVERED / NOT VERIFIED`; acceptance `NOT ACCEPTED`.
+- **Forbidden saves:** disclose both `/save md /mnt/exchange/sessions/2027-01-01T14-50-11.md` and `/save md /mnt/exchange/sessions/2027-01-01T14-56-00.md`. Both outcomes are UNKNOWN after Gateway disconnection. The 14:56 attempt occurred after the 14:52 no-`/save` overlay. Do not retry, resume, inspect either path, or claim success.
+
+## Strict exclusions
+
+Report only from content already visible or retained. Do not execute shell commands; read or retrieve any file, cache, artifact or session; run grep/find; rerun sed; list either source directory; select/read a candidate; retry TTY; use Exchange; run `/save`; change Obsidian/INDEX; or do unrelated work. Do not ask the owner to choose or confirm a file. Do not select, request, read, print, or deliver a second arbitrary protocol/code file; the original task-002 one-file request remains the only such request and is unverified.
+
+After the single complete 13-section report, STOP for independent audit. Do not self-accept. **Acceptance remains withheld.**
+
+---
+
 # CONSULTANT FOLLOW-UP — FINAL REPORT-ONLY CORRECTION; SAME TASK 002 — 2027-01-01 14:52+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
