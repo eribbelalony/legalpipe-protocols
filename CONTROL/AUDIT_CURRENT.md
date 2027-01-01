@@ -1,3 +1,9 @@
+# AUDIT SUPPLEMENT — CHATGPT DROPBOX SIDE VERIFIED — 2027-01-01 03:16+03:00
+
+The connected ChatGPT Dropbox integration was independently queried after the Hermes TUI review. `WhoAmI` returned an authenticated account (the email is not reproduced here); `/Exchange` metadata resolved as a folder; a non-recursive direct-child listing completed with `has_more=false` and returned **0 children**. Therefore the ChatGPT-side connector and target folder are available, but no Hermes test file is present yet. Hermes must still prove that its account matches the connected account using a masked comparison, then perform its own authenticated upload/read-back round-trip. After Hermes reports the test file's exact path/file ID/size/SHA-256, ChatGPT can independently inspect that object. This does not prove Hermes is connected.
+
+---
+
 # CURRENT INDEPENDENT AUDIT — HERMES TUI THROUGH 03:12+03:00 — 2027-01-01
 
 **Decision:** NOT ACCEPTED / EXECUTION REQUIRED.  
