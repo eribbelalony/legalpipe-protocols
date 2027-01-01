@@ -1,3 +1,41 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES TASK 002 DELIVERY ATTEMPT — 2027-01-01 14:13+03:00
+
+**Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / INCOMPLETE / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. No self-acceptance.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Controlling fallback transfer protocol:** `LP-EXCHANGE-001`, revision 02.
+**Evidence reviewed:** owner-supplied TUI transcript through Hermes's 14:10 report and the subsequent `/save` result; current `CONTROL/TASK_CURRENT.md`; this audit file; orchestrator revision 03; file-exchange revision 02.
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes local logs, the physical TTY/TUI, or the selected local source. Local SSH and TTY claims below are Hermes-reported unless explicitly present in the supplied transcript.
+
+## Findings
+
+1. **Task identity and scope — PASS.** Task 002 is a distinct, expressly authorized task. It does not reopen task 001, which remains OPEN / NOT ACCEPTED / NOT DELIVERED / NOT VERIFIED / READ_ONLY / HOLD. Task 002 requires exactly one file chosen solely by Hermes from the node-130 `LEGALPIPE/protocols/` or `LEGALPIPE/protocols/code/` directory, read-only, with full-content delivery through the visible TUI or the expressly permitted private file-exchange fallback. No public-repository publication, source modification, directory cleanup, or second-file delivery is authorized.
+
+2. **Hermes's limited scope understanding — PARTIAL PASS.** Hermes states that it selected one file by its own discretion, performed a directory listing, and did not modify the source. It correctly did not use `ddg_search`. However, it did not report the selected file's name or exact source path, so the claimed selection cannot be independently identified or checked against the permitted directories. No listing evidence is present in the supplied transcript.
+
+3. **Source read and delivery — FAIL / NOT DELIVERED.** Hermes expressly says it did not read the selected file, did not provide its contents, and did not complete delivery. No byte count, SHA-256, file envelope, source body, chunk sequence, or file-content EOF is present. The report's `=== EOF ===` terminates the report only; it is not the selected file's EOF. This is an admitted incomplete task, not a successful delivery.
+
+4. **TTY diagnosis — NOT VERIFIED; direct route correctly not claimed.** Hermes reports stdout is not a TTY (`test -t 1` exit 1), that `/dev/tty` exists/is writable, and that no controlling terminal is available. The transcript does not expose the exact raw preflight output. `test -t 1` alone describes stdout; existence or writability of `/dev/tty` alone does not establish a controlling terminal. Hermes correctly did not claim that `cat "$FILE" > /dev/tty` had run or delivered anything. The direct route remains NOT USED / NOT VERIFIED.
+
+5. **Permitted fallback was not attempted — FAIL.** The active task overlay explicitly says to use the file-exchange route when direct TTY output is unavailable. The controlling `LP-EXCHANGE-001`, revision 02, defines the private `eribbelalony/legalpipe-agent-bridge/Exchange/` route, and development rules DEV-05, DEV-18, DEV-46 and DEV-49 require checking and using a permitted fallback rather than propagating a TTY-specific block to the whole task. Hermes admits that file-exchange was not used. Therefore the report has not established that the task is blocked; it has established only that the direct TTY route was not used and the fallback was skipped.
+
+6. **Prior discussion review — FAIL / NOT DONE.** In report section 2 Hermes expressly states that `/mnt/exchange/session.md` was not opened. The task's required context review and report heading were therefore not completed. It is not acceptable to describe the previous discussion as studied.
+
+7. **Safety and exchange restrictions — NOT REVIEWED / NOT VERIFIED.** No safety classification of the chosen source is reported. Before a private Exchange upload, the sender must screen the file under EX-03…EX-05. Client/case materials, personal data, credentials, tokens, private keys, cookies, session data and other prohibited confidential material must not be uploaded. If such material is present, use no Exchange upload and report the specific blocking category without reproducing the sensitive contents.
+
+8. **Report quality — PARTIAL.** Hermes supplied 13 numbered sections and openly disclosed the non-completion, which is preferable to a false success claim. However, the selected path/name, exact preflight evidence, required session review, source identity, safety review, transfer metadata, and fallback attempt are missing. Section 10 gives no proposed scenarios, although they were requested. The report is not a valid closeout because the task itself remains incomplete.
+
+9. **E2E and repeat discipline — PARTIAL PASS.** For a plain file-transfer task, application E2E tests are reasonably `NOT APPLICABLE / NOT RUN`; this must be stated explicitly. No unjustified command loop is reported. These are Hermes's statements and are not independently confirmed. The file-exchange integrity checks in EX-12 and EX-14…EX-16 are still required if that route is used.
+
+10. **Post-report save event — UNKNOWN.** The supplied TUI shows `/save md /mnt/exchange/sessions/2027-01-01T14-10-55.md` ending with “Gateway disconnected; turn outcome is unknown.” Its successful completion is not established. Do not retry it or describe it as saved. The available transcript does not establish who initiated that command.
+
+## Disposition
+
+Task 002 remains **AUTHORIZED / INCOMPLETE / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. The report does not satisfy the delivery requirement. The TTY-specific failure does not justify stopping before trying the already authorized private Exchange fallback. Task 001's HOLD applies only to task 001 and must not be treated as a hold on the separately authorized task 002.
+
+The next instruction is recorded at the top of `CONTROL/TASK_CURRENT.md`: continue task 002 only, first recover the already selected file identity from retained evidence, review the required session context, then use the permitted safe transfer route. Do not select or deliver a second file. No stale-duplicate inventory or cleanup is authorized because no source protocol was edited and the task explicitly excludes directory-wide work.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 13:59 / 14:03 POST-HOLD EVENTS — 2027-01-01 14:04+03:00
 
 **Decision for prior task:** `LP-NODE130-ARBITRARY-FILE-20270101-001` remains **OPEN / NOT ACCEPTED / NOT DELIVERED / NOT VERIFIED / READ_ONLY / HOLD**. No acceptance or successful delivery is inferred.
