@@ -1,3 +1,30 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 12:51 NODE-130 FILE-SELECTION ATTEMPT — 2027-01-01 12:54+03:00
+
+**Decision: NOT ACCEPTED / ONE-FILE DELIVERY NOT COMPLETED. A fresh, narrowly scoped attempt is required.**
+**Controlling protocol:** LP-DEV-ORCH-001, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`.
+**Active task before this audit:** `CONTROL/TASK_CURRENT.md`, 12:45+03:00, blob `abdcd373f4af13c029b88da23c080d9eb004b202`.
+**Prior independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry “HERMES 12:44 CORRECTED REPORT REVIEW”, blob `39f2d9fe8554883a8db13ff48b56b528f4199322`.
+**Evidence reviewed:** Owner-supplied Hermes TUI transcript for the 12:51 attempt; current GitHub control files and orchestrator revision 03.
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes runtime, local TUI, local logs, or the actual selected source file. The content characterization and SSH results below are Hermes-reported, not independently verified by ChatGPT.
+
+## Findings
+
+1. **The active one-file task was not completed.** The 12:45 TASK_CURRENT overlay required Hermes to choose exactly one file independently from either `/LEGALPIPE/protocols/` or `/LEGALPIPE/protocols/code/`, forbade directory listings and unrelated file inspection, required the complete safe source content to be displayed in the visible TUI response, and required the final chunk to end with `=== EOF ===`.
+2. **Unnecessary directory listing — FAIL.** Hermes ran `ls -1 /srv/docs/LEGALPIPE/protocols/ 2>/dev/null | head -50`. This remains a directory listing despite the output limit of 50 entries and violated the explicit prohibition.
+3. **Second source file read — FAIL.** After choosing `protocol_vnc_100.md`, Hermes also requested metadata/hash and the first 40 lines of `start_data.template.md`. This violated the exact-one-file boundary and prohibition on inspecting unrelated files. The second file cannot retroactively replace the first choice or count as a completed delivery.
+4. **First selected file — safety refusal accepted.** Hermes reports that `protocol_vnc_100.md` contains instructions for extracting passwords from process memory to bypass access protection. ChatGPT has not inspected the local file and does not independently confirm that characterization. Given the executor's characterization, not reproducing those instructions was correct. Reported metadata: 1,845 bytes; SHA-256 `cec3c23f21333359a0576b368547beff90cccde337d7993b3e774e4d1336203f`. These remain Hermes-reported.
+5. **No successful delivery evidence.** The report states that the complete file was not displayed, no chunks were delivered, no terminal `=== EOF ===` was delivered, and GitHub identity was not checked. Task remains OPEN / NOT VERIFIED.
+6. **No source mutation reported.** Hermes says the two files were read only. No local or canonical GitHub source modification, INDEX/Obsidian update, move, archive, rename, delete, or synchronization is reported.
+7. **Mail tasks remain separate.** Task 001 remains READ_ONLY / NOT VERIFIED and Task 002 remains INCONCLUSIVE / NOT VERIFIED as established by the previous independent audit. This node-130 task does not authorize mail activity.
+8. **TTY route.** The preceding overlay recorded `/dev/tty` as blocked and prohibited blind repetition. The owner has reiterated the preferred `cat "$FILE" > /dev/tty` method. A new task may use it only after a one-time preflight confirms a usable controlling terminal and terminal stdout. No blind retry is authorized; if preflight fails, use ordinary visible TUI text or mark that route BLOCKED.
+9. **No directory-hygiene trigger.** No source file was changed, renamed, moved, archived, or published. This audit establishes no concrete stale-duplicate suspicion and authorizes no protocol-tree inventory or cleanup.
+
+## Decision
+
+**NOT ACCEPTED.** The prior attempt did not deliver one complete file and breached the one-file scope twice (directory listing and second-file inspection). The safety refusal for the first file is accepted as appropriate; it does not complete the task. The next task is a fresh, separate, exact-one-file attempt. Hermes must not reuse either file already accessed in the failed attempt. No self-acceptance.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 12:44 CORRECTED REPORT REVIEW — 2027-01-01 12:45+03:00
 
 **Decision: REPORT-CORRECTION ACCEPTED / UNDERLYING TASKS REMAIN NOT VERIFIED.**
