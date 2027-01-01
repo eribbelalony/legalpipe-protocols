@@ -1,3 +1,39 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 14:43 TASK 002 BOUNDED-REVIEW REPORT — 2027-01-01 14:44+03:00
+
+**Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / INCOMPLETE / SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. Independent acceptance is withheld.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Controlling transfer protocol:** `LP-EXCHANGE-001`, revision 02.
+**Evidence reviewed:** owner-supplied Hermes TUI through the 14:43 report; current `CONTROL/TASK_CURRENT.md`; current `CONTROL/AUDIT_CURRENT.md`; orchestrator revision 03; Exchange revision 02.
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes local cache/session contents, or the physical TTY/TUI. Local file existence and local command results remain Hermes-reported unless actual output is supplied.
+
+## Findings
+
+1. **No fabricated selection — PASS.** Hermes retains `SELECTION NOT VERIFIED`; it does not reassign the task-001 file `протокол_подчеркивания_цитат_05.md`, choose a replacement, read a candidate, or claim delivery. This is correct.
+2. **Saved session path — PARTIAL.** Hermes reports that `/mnt/exchange/sessions/2027-01-01T14-17-27.md` does not exist, based on a direct existence check and a narrow name check. The TUI shows a failed read of that exact path. This is a sufficient reported explanation for why that particular saved record was unavailable; ChatGPT cannot independently verify node-130 filesystem state.
+3. **Terminal/cache artifact — NOT VERIFIED IN REPORT.** The TUI shows a successful read of `local-3cc4ad21f25c7dd7b0f61db716c8271f7f0b56c0cab92f6721040b994c064bb4_20270101T104301Z_terminal_657876e8_9eaf072d88f83b5c.json`. Hermes's 14:43 report does not disclose the relevant contents or state explicitly whether the artifact was examined for the original selection event. This omission prevents independent assessment of the already-read evidence. Do not infer either that it proves or that it disproves selection.
+4. **Recorded sed command — PARTIAL / WORDING MUST BE PRECISED.** The supplied TUI proves that `sed -n '14700,14870p' /mnt/exchange/session.md` was executed. Hermes reports that its output was retained and shown, and that it contains general instructions rather than a concrete task-002 selection. The report's statement that `/mnt/exchange/session.md` was “not opened” is ambiguous: the whole file may not have been opened, but the stated line range was read by `sed`. Hermes must explicitly separate command execution, output capture/availability, and actual review of that output. Do not rerun `sed` or broad searches.
+5. **Selection identity — NOT VERIFIED.** Available reporting does not establish all three required facts together: the actual task-002 selection event, the exact filename, the exact absolute source path, and its membership in `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. A task-001 filename or inferred candidate is not proof.
+6. **No source read or transfer — CORRECT GIVEN THE GATE.** The source file must not be read until the original selection is proven. Exchange revision 02 is already authorized, but EX-03…EX-05 screening and transfer are conditional on that proof. Not using Exchange while selection remains unverified is correct.
+7. **Scope and repetition discipline — PASS ON SUPPLIED REPORT.** Hermes did not report a replacement selection, broad grep, source-directory re-listing, source mutation, public publication, duplicate cleanup, Obsidian/INDEX update, unrelated prompt, or retry of the Gateway-disconnected `/save`.
+8. **Report completeness — PARTIAL.** The 13-section report is candid about non-completion. The substantive evidence omission in finding 3 and ambiguity in finding 4 must be corrected from already available outputs, not by repeating filesystem operations.
+
+## Disposition and next action
+
+Keep the same task ID, `LP-NODE130-ARBITRARY-FILE-20270101-002`. Request a report-only clarification from the output already read for the identified terminal/cache JSON and from the already retained `sed` output. This is not authorization for a new search or a second evidence-recovery attempt.
+
+Hermes must state:
+- whether the JSON artifact's contents were actually examined; provide only the relevant retained excerpt or a precise statement that the retained output is unavailable/inconclusive;
+- whether the retained `sed` output exists; whether it was actually reviewed; and what the reviewed range establishes;
+- the corrected distinction between “the whole session file was not opened” and “the range was read with sed,” as supported by retained evidence.
+
+Do not re-read local files, rerun `sed`, run grep/find, re-list either source directory, run `/save`, select or read a candidate, or attempt delivery merely to close the report gap. If the already retained evidence does not prove the original selection's exact filename, absolute path and permitted root, preserve `SELECTION NOT VERIFIED` and STOP. Do not select a second file. The original one-file task-002 selection is the single arbitrary protocol/reusable-code delivery request; no additional arbitrary-file request is authorized.
+
+If and only if the already retained evidence actually proves the original selection, the existing task-002 conditional instructions remain in force for that same file only: read-only source read, EX-03…EX-05 safety screen, then direct TTY only if an actual controlling TTY is established or the already authorized private Exchange fallback. Do not publish the source to public `legalpipe-protocols`. Do not claim receipt or acceptance before independent read-back and SHA-256 verification.
+
+**Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 14:33 TASK 002 FOLLOW-UP — 2027-01-01 14:34+03:00
 
 **Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / INCOMPLETE / SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. Independent acceptance is withheld.
