@@ -1,3 +1,30 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 12:44 CORRECTED REPORT REVIEW — 2027-01-01 12:45+03:00
+
+**Decision: REPORT-CORRECTION ACCEPTED / UNDERLYING TASKS REMAIN NOT VERIFIED.**
+**Controlling protocol:** LP-DEV-ORCH-001, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`.
+**Active overlay reviewed:** `CONTROL/TASK_CURRENT.md`, 12:39+03:00, commit `7ada1a885e4309ab8fc0d56ce366d0330471a850`, current file blob `abb0cee38c67d4ead5ad56ba8e46d32e037af6f7`.
+**Prior independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry “HERMES 12:38 REPORT REVIEW”, commit `ef95c3693a190a377230c0ae45ca85ff7e3b7ed2`.
+**Evidence reviewed:** Owner-supplied Hermes TUI transcript through the corrected report at 12:44+03:00; current GitHub control files and orchestrator revision 03. ChatGPT has no direct access to Hermes runtime, node 130/131 local files, SOUL.md, saved local sessions, Obsidian or the physical TUI. Local facts remain Hermes-reported unless visible retained evidence or GitHub independently establishes them.
+
+## Findings
+
+1. **Report correction — PASS.** The supplied report contains all thirteen required headings in the exact order and with the required wording, followed by `=== EOF ===`. It is one corrected report and the visible content reaches the required terminal marker. The TUI's separate “Response truncated” notice does not establish any additional content after that marker.
+2. **Task 001 — READ_ONLY / NOT VERIFIED remains correct.** Hermes reports no new mail operations. Both `EMAIL_ALLOWED_USERS` and the earlier allow-list incident are expressly classified NOT VERIFIED. No provider acceptance, Sent-folder archival or recipient delivery is inferred. No mail or configuration operation is authorized.
+3. **Task 002 — INCONCLUSIVE / NOT VERIFIED remains correct.** Hermes names only the two designated session records and says the retained output contains line numbers but no surrounding excerpts or exit statuses. The report explicitly preserves the evidence gap and does not claim that the original one-shot delivery reached the exact final `=== EOF ===`. No reread or substitute-log search was performed.
+4. **SOUL.md section 35 — NOT VERIFIED.** The report states that no new local SOUL operation occurred; final read-back, placement and heading count remain NOT VERIFIED. The grep/awk contradiction remains unresolved. The 61,142 / 61,451 discrepancy remains unresolved and no unit is assigned to 61,142. Previously reported values are attributed to Hermes, not independently verified.
+5. **Anti-loop — correctly admitted.** Hermes acknowledges the second identical `mail.py folders` invocation without changed conditions or new diagnostic information as an unjustified repeat under DEV-21/DEV-50. Missing timestamps, excerpts, exit statuses and pre-incident rule state remain NOT VERIFIED. No retry or patch is reported.
+6. **E2E, search and save — correctly classified.** Proposed scenarios are not presented as executed E2E tests. `ddg_search` remains NOT RUN / NOT AVAILABLE. The Gateway-disconnected `/save` result remains UNKNOWN and was not retried.
+7. **INPUT 327 — no prohibited repeat.** Hermes does not dump, transfer, republish or select another copy of the previously audited `protokol_INPUT_327.md`. Its status remains prior identity confirmation only.
+8. **Scope discipline — PASS.** The report states that no new local operation was performed. It does not attempt the deferred arbitrary-file collection, protocol-tree inventory, duplicate cleanup, TTY/TUI/Exchange file delivery or Obsidian/INDEX changes while the report-only continuation was active.
+9. **Acceptance boundary.** The 12:39 report-correction continuation is complete and is accepted as a reporting correction only. This does **not** accept Task 001, Task 002, the mail outcome, the saved session, the current SOUL.md state, or any other unverified local result. Hermes must not self-accept those tasks.
+10. **Deferred standing owner request.** The report-only continuation has now been independently audited. The deferral in the 12:39 overlay is discharged. The owner's standing request to obtain one arbitrary node-130 protocol/code artifact may resume as the next distinct action, subject to the new TASK_CURRENT overlay. No broad inventory or cleanup is implied.
+
+## Decision
+
+**PASS — narrow report correction.** Stop work on the report-only continuation. Keep Task 001 READ_ONLY / NOT VERIFIED and Task 002 INCONCLUSIVE / NOT VERIFIED. The next permitted action is defined in the new top entry of `CONTROL/TASK_CURRENT.md`.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 12:38 REPORT REVIEW — 2027-01-01 12:39+03:00
 
 **Decision: NOT ACCEPTED / ONE NARROW REPORT CORRECTION REQUIRED.** The 12:38 report materially improves evidence classification and correctly avoids prohibited local operations, but it does not satisfy the exact thirteen-heading format required by the active TASK_CURRENT overlay and omits at least one explicitly required NOT VERIFIED classification. This is a report-only correction. No new local operations are authorized.
