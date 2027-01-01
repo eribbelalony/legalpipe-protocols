@@ -119,6 +119,21 @@ Do not modify SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX.md, sou
 
 **Acceptance remains withheld** until the Consultant independently verifies the received attachment and confirms receipt.
 
+## 12. Consultant's post-receipt presentation requirement
+
+After the Consultant independently receives and verifies the single attachment, the Consultant will present the complete unchanged file content to the owner in this exact delimiter format:
+
+=== Протокол: <имя_файла> === Начало
+
+Ссылка GitHub: <точный URL существующего файла в GitHub>
+
+<полное содержимое файла в Markdown; for source code, preserve the complete source in an appropriate fenced code block>
+
+=== Протокол: <имя_файла> === Конец
+
+If no existing GitHub URL can be established, the link line must say: Ссылка GitHub: отсутствует. Do not invent or publish a link merely to fill the field. This presentation occurs only after independent receipt and byte verification; it does not authorize exposing the file in Hermes's TUI or replacing the email attachment.
+
+
 ---
 
 # OWNER-AUTHORIZED TASK — ACTIVE TASK 007 — 2027-01-01 20:48+03:00
