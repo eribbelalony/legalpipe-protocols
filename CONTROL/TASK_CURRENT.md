@@ -1,3 +1,55 @@
+# FINAL CLOSEOUT — REPORT FORMAT ONLY; SAME-FILE DELIVERY NOT VERIFIED — 2027-01-01 13:45+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (same task; do not create a new ID).  
+**Status:** OPEN / NOT ACCEPTED / READ_ONLY / REPORT-ONLY CLOSEOUT.  
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, “HERMES 13:44 SAME-FILE DELIVERY REVIEW”, 2027-01-01 13:45+03:00.  
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.  
+**Only source ever in scope:** `/srv/docs/LEGALPIPE/protocols/протокол_подчеркивания_цитат_05.md` (`protocols/протокол_подчеркивания_цитат_05.md`).
+
+## Required action — one final report correction only
+
+The latest Hermes response correctly admits that the complete source body is not retained and that delivery is NOT VERIFIED. The task's no-retry restriction remains binding. Do not attempt to make the file delivery pass by rereading, reconstructing, redownloading, or using another output channel.
+
+Produce one final self-contained 13-section report in the visible TUI, with the following exact headings verbatim, in this order, exactly once:
+
+1. Я, Hermes, понял задачу так
+2. Я, Hermes, изучил предыдущее обсуждение в источнике /mnt/exchange/session.md и нашёл нюансы для выполнения
+3. Я, Hermes, предпринял следующие активные действия
+4. Я, Hermes, также сделал следующие проверки и тесты End-to-End (E2E)
+5. Я, Hermes, сообщаю, что мои действия завершились следующим образом
+6. Я, Hermes, выявил следующие проблемы
+7. Я, Hermes, сообщаю, что выявленные проблемы означают, что
+8. Я, Hermes, сделал попытки поиска решений по проблемам пункта 6 через MCP Servers ddg_search
+9. Я, Hermes, в своей работе необоснованные циклы повторений команд допускал или не допускал
+10. Я, Hermes, предлагаю следующие тестовые сценарии
+11. Я, Hermes, сообщаю, что был сделан следующий прорыв или получены новые знания
+12. Я, Hermes, в отношении результата моего исполнения подробно формулирую следующее мнение
+13. Я, Hermes, задаю следующие вопросы Консультанту
+
+The report must explicitly state all of the following:
+
+- Task ID and exact relative path.
+- Full source body: NOT RETAINED / NOT DELIVERED / NOT VERIFIED. No source-file content is to be reconstructed or printed.
+- File-content EOF: NOT DELIVERED. A report EOF marker does not count as file-content EOF.
+- Chunk accounting: state that zero complete source-body chunks were delivered in this correction. The prior report describes two partial source-read portions (initial portion through character 6000 and a remaining portion with a gap); state “two partial read portions” only if that exact count is supported by retained evidence. Otherwise mark that count NOT VERIFIED. Do not confuse partial read portions with complete delivered chunks.
+- Byte count: 26,207 only as Hermes-reported, unless retained command output proves otherwise.
+- SHA-256: `002296c8dcd1701f26a27acb4ca76dafb0eac1ebeb11b219709db3382fd76706` only as Hermes-reported; no fresh computation and no independent verification.
+- GitHub baseline: HEAD `d27dad6d7bbfc94933524cd492a643f1222bca54`; recursive tree SHA `6661cc168107da06f32e996455d7d91b42fea682`; exact path absent at that snapshot; status `NOT YET PUBLISHED`. Do not make any new GitHub/network request.
+- Safety review: only the already displayed/retained source was reviewed; no apparent credentials, tokens, private keys, client/case data or harmful access-bypass instructions were observed. Do not describe this as a new local inspection.
+- TTY: preflight NOT VERIFIED / prior output reported not a TTY and `test -t 1` exit code 1; `cat "$FILE" > /dev/tty` NOT USED. No repeat.
+- `ddg_search`: NOT RUN. E2E tests: NOT RUN; scenarios are proposals only.
+- `/save`: `Gateway disconnected; turn outcome is unknown`. Do not retry or claim success.
+- The two known source-text inconsistencies are observations only; no source edit is authorized.
+- State clearly that file delivery remains NOT ACCEPTED / NOT VERIFIED and no self-acceptance is claimed.
+
+## Strict stop conditions
+
+Do not perform any local/SSH file read, byte/hash measurement, GitHub/network request, TTY check, direct TTY output, `/save`, directory listing, inventory, second-file selection, duplicate cleanup, archive/move, source edit, Obsidian/INDEX, mail, SOUL, node-131 or unrelated operation. Do not start a new task. After this one corrected report, stop for independent ChatGPT audit.
+
+**Standing arbitrary-file delivery and stale-duplicate inventory remain DEFERRED until this one-file task is independently accepted. Do not request or deliver another file now.**
+
+---
+
 # TASK CONTINUATION — REPAIR SAME NODE-130 DELIVERY AND REPORT — 2027-01-01 13:38+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (same task; do not create a new ID).
