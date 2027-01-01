@@ -1,3 +1,67 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES TUI 08:10+03:00 — 2027-01-01
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION / OAUTH NOT AUTHENTICATED / EVIDENCE INCOMPLETE.
+**Primary task:** `LP-DROPBOX-MCP-20270101-001` — OPEN / NOT ACCEPTED.
+**Separate task:** `LP-DIAG-20261230-003` — KEEP OPEN; separate READ_ONLY workstream and Google Drive channel.
+**Current `legalpipe-protocols/main` HEAD observed during this audit:** `152a36be9dc5640c45627e289983d37ee190adea`.
+**Tree SHA:** `26f87815019fcea198af89a2ecbadcae47a0efab`.
+**Commit timestamp:** `2027-01-01T04:56:34Z`; queried during the 2027-01-01 08:11+03:00 audit.
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 02. Apply DEV-46…DEV-51.
+**Evidence basis:** Owner-supplied Hermes TUI excerpt and live GitHub reads. No direct access to Hermes runtime, node 131, node 130 or local Obsidian is claimed.
+
+## Findings
+
+1. **Dropbox — NOT AUTHENTICATED / NOT CONNECTED.** The current TUI says `OAuth skipped`; the earlier `hermes mcp list` showed only `ddg_search` and `context7`. No successful OAuth exchange, token storage, authenticated `WhoAmI`, account match, `/Exchange` visibility or round-trip is evidenced.
+2. **Callback handling — SECURITY HYGIENE FAIL.** The owner pasted an OAuth callback containing one-time authorization parameters into ChatGPT, not into a verified active Hermes prompt. Treat those parameters as exposed and unusable. Never reproduce, replay, paste, log or publish them. Do not retry OAuth.
+3. **Existing CLI/process state — NOT VERIFIED.** The TUI footer reports a process history line with `OAuth skipped`, but that line does not prove an active prompt or process. Reconcile the existing process exactly once with bounded inspection. Do not send input unless the exact active prompt is independently established. Do not start a new process or poll in a loop.
+4. **OAuth scopes — LEAST-PRIVILEGE CONFLICT.** The preceding audit and current task record the requested scopes as `account_info.read`, `file_requests.read/write`, `files.content.read/write`, `files.metadata.read/write`, and `sharing.read/write`. The `file_requests.*` and `sharing.*` scopes are outside the allowed tool set. No scopes are evidenced as granted. Full Dropbox/account-wide access is not authorized. Keep this permission gate closed.
+5. **Node-130 inventory — PARTIAL / NOT AUDITABLE.** Hermes claims 452 files and 21 directories (473 entries) and refers to `/tmp/inv130/`. The TUI does not provide the complete machine-readable inventory, exact artifact paths, errors, or proof that all nested paths including `ПРЕДЫДУЩИЕ/` and `code/` were covered. Counts alone are insufficient.
+6. **GitHub comparison — NOT VERIFIED.** Hermes reports only 11 common paths, 9 hash matches and 2 mismatches. It does not provide complete `MATCH`, `MISMATCH`, `LOCAL_ONLY`, and `GITHUB_ONLY` path lists or comparable per-file byte counts and SHA-256 values. Several diagnostic scripts failed while trying to fetch/compare the same targets; the final result does not establish a complete tree comparison. The TUI's earlier pinned baseline `41cc118cb39f2eb4d70632ca569dbb1c3751210a` is no longer the current observed main HEAD. Re-query and pin one fresh HEAD at the start of the next actual comparison.
+7. **INPUT 327 — NOT VERIFIED.** The TUI claims a local 79,684-byte file and a local SHA-256, and the GitHub directory listing shows a same-named file of 79,684 bytes. That is not proof of byte equality. Independently download the exact GitHub file at the pinned HEAD and compare both SHA-256 values and byte counts without exposing contents.
+8. **Obsidian commit `5a7e16f` — NOT VERIFIED.** The TUI repeats that the note was updated and pushed to `hub140`, but does not show the exact note path, pre/post hashes and byte counts, complete diff, changed paths, `git status --short`, full commit SHA, push output, remote identity/branch, or remote read-back.
+9. **One-file intake — NOT DELIVERED.** No separately selected node-130 file is identified with exact local relative path, byte size, SHA-256 and exact GitHub downloaded-byte comparison. A prior INPUT 327 claim does not satisfy this requirement. Hermes alone must choose one file. The same execution context already reported unavailable `/dev/tty`: do not repeat `tty`, `test -t 1` or `cat "$FILE" > /dev/tty` here. Capture metadata regardless; mark direct TUI delivery BLOCKED / NOT VERIFIED.
+10. **13-field Dropbox report and 13-part consultant report — NOT ACCEPTED.** The supplied output is truncated and does not provide the canonical 13 evidence fields from section 10 of `CONTROL/TASK_DROPBOX_MCP_20270101.md`. The narrative report is also incomplete. Fields depending on authentication, account identity, tools, `/Exchange` and round-trip must remain NOT VERIFIED / BLOCKED.
+11. **Anti-loop — PARTIAL.** Hermes did not repeat OAuth or TTY, which is correct. However, several near-identical GitHub-fetch scripts failed because of missing imports/implementation errors before a later attempt. Record these once; correct the script once and produce the complete result. Do not retry the same broken command or issue status-only summaries.
+12. **Separate diagnostic — NOT VERIFIED IN THIS EXCERPT.** Continue `LP-DIAG-20261230-003` under its own latest READ_ONLY directive and Google Drive channel. Do not substitute Dropbox, merge evidence, or let OAuth/TTY block independent diagnostic work.
+13. **Acceptance.** Evidence is insufficient. Hermes must complete the independent work below and stop for ChatGPT's audit. No self-acceptance.
+
+## Required next action
+
+Continue the same `LP-DROPBOX-MCP-20270101-001` and `LP-DIAG-20261230-003` task IDs. Do not create replacement IDs.
+
+1. Reconcile the existing CLI/process state exactly once using bounded, non-secret inspection. Do not paste or reuse the callback. Do not start `hermes mcp add`, `hermes mcp login`, OAuth, an alternative app/client registration or client impersonation. Confirm the current non-secret MCP list/config and final process status; retain NOT AUTHENTICATED / NOT CONNECTED.
+2. Preserve the scope boundary. Record the listed requested-but-not-granted scopes. Do not approve `sharing.*`, `file_requests.*`, Full Dropbox or account-wide access.
+3. Complete the READ_ONLY Obsidian audit of commit `5a7e16f`: exact path, pre/post SHA-256 and byte counts, full diff, changed paths, status, full commit SHA, push output, remote identity/branch and remote read-back. Do not create a commit merely to restate a claim and do not repeat `git add -A`.
+4. Validate the existing `/tmp/inv130/` artifacts or perform one bounded READ_ONLY recursive scan of `192.168.1.130/LEGALPIPE/protocols/`, including `ПРЕДЫДУЩИЕ/`, `code/` and every nested directory. Supply every path/type/size/mtime/SHA-256, directory N/A fields, errors, exact artifact paths and reconciliation of 452 files + 21 directories. Do not modify the source tree or inspect client/case materials.
+5. Provide a separate duplicate-candidate review list with family/revision, paths, sizes, hashes and reasons. This is review only: do not move, rename, archive, delete or synchronize anything. Any cleanup requires a later separate task after ChatGPT review.
+6. At the start of the actual comparison, query one fresh `legalpipe-protocols/main` HEAD, record commit SHA, tree SHA, commit timestamp and query time, and pin it throughout. Compare exact downloaded/local bytes using SHA-256, not Git blob SHA-1. Provide complete `MATCH`, `MISMATCH`, `LOCAL_ONLY` and `GITHUB_ONLY` lists and per-file evidence. Record tree truncation and API errors.
+7. Independently compare local INPUT 327 bytes to the exact GitHub file at that same pinned HEAD: exact paths/ref, byte counts, both SHA-256 values and equality result. Do not disclose contents.
+8. Hermes alone selects exactly ONE actual protocol or reusable-code file from `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/`. ChatGPT must not nominate, hint at or recommend a filename. Give exact local relative path, size, SHA-256, pinned-GitHub path existence and downloaded-byte identity/hash result; state LOCAL_ONLY if appropriate. Do not repeat same-context TTY checks. Direct delivery remains BLOCKED / NOT VERIFIED here. Required format when a genuinely available TTY exists in a distinct execution context:
+   
+   ```bash
+   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+   cat "$FILE" > /dev/tty
+   ```
+   
+   ```text
+   === Протокол: <имя_файла> ===
+   Ссылка GitHub: <точный URL только если файл существует и совпадение подтверждено>
+   
+   <полное содержимое файла в Markdown>
+   === EOF ===
+   ```
+   
+   Transfer this same unchanged file to Dropbox `/Exchange` only after a separately authorized successful authentication and test round-trip.
+9. Continue `LP-DIAG-20261230-003` separately under its own latest READ_ONLY task and Google Drive channel. Report the exact authorized checks completed and remaining, without merging the Dropbox evidence.
+10. Submit the exact 13 fields from section 10 of `CONTROL/TASK_DROPBOX_MCP_20270101.md`, each marked PASS / FAIL / NOT VERIFIED / BLOCKED with literal sanitized evidence. Also answer the owner's 13-part consultant report template, cross-referencing evidence without duplicating large tables. Explicitly answer the anti-loop question. Mark authentication-dependent fields NOT VERIFIED / BLOCKED.
+11. Produce one complete, non-truncated, non-duplicated report with exact command results, exit statuses, hashes, artifact paths, tests and unresolved issues. Then stop for independent ChatGPT audit.
+
+**Hard boundaries:** no OAuth retry or callback reuse; no scope approval or Full Dropbox/account-wide access; no source-protocol or INDEX edits; no canonical synchronization; no archive, moves, renames, deletions or sidecars; no broad Git staging; no access outside Dropbox `/Exchange`; no client/case data, personal data, credentials or secrets; no self-acceptance.
+
+**Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES TUI 07:55+03:00 — 2027-01-01
 
 **Decision:** NOT ACCEPTED / OAUTH SKIPPED / CALLBACK EXPOSED IN CHAT / LEAST-PRIVILEGE SCOPE CONFLICT.
