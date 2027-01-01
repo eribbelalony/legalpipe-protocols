@@ -1,3 +1,32 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES TUI / YANDEX MAIL PROTOCOL INTAKE — 2027-01-01
+
+**Decision:** NOT ACCEPTED for the requested one-file mail intake; prior Dropbox and diagnostic workstreams remain OPEN / NOT ACCEPTED.
+**New separate task:** `LP-PROTOCOL-MAIL-INTAKE-20270101-001` — OPEN / EXECUTE NOW.
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 03 (`protocols/protocol_legalpipe_development_orchestrator_03.md`, blob SHA `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`).
+**Evidence basis:** Owner-provided Hermes TUI excerpt ending around 09:17+03:00; live reads of GitHub `AUDIT_CURRENT.md`, `TASK_CURRENT.md`, orchestrator revision 03 and repository tree; searches of the connected Gmail mailbox. No direct access to Hermes runtime, node 131, node 130 or the Yandex account is claimed.
+
+## Findings
+
+1. **Requested execution — NOT ACCEPTED.** The supplied TUI does not show Hermes selecting and sending one arbitrary protocol/code artifact by email. It reports TTY BLOCKED and waits for another owner action. Those facts do not prove mail delivery.
+2. **Yandex sender identity — NOT VERIFIED.** The available connected mail channel in this ChatGPT session is Gmail; ChatGPT has no separate Yandex mailbox. The TUI excerpt does not reveal the Yandex address configured for Hermes. Do not invent it.
+3. **Inbox verification — NO MATCH FOUND.** Searches of the connected Gmail mailbox returned no matching recent message from `yandex.ru` or `yandex.com`. This is evidence only about this accessible Gmail mailbox and search window; it does not prove that Hermes has no Yandex account or that no message exists elsewhere.
+4. **Recipient — SPECIFIED FOR THIS TASK.** The connected Gmail context exposes `eribbelalony@gmail.com` as the available destination address. The owner explicitly asked for the mail transfer; the task overlay instructs Hermes to send exactly one selected source file there from his already configured Yandex account.
+5. **Arbitrary file selection — NOT VERIFIED.** Hermes must choose exactly one file himself from `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/`. ChatGPT must not nominate, hint at or recommend a filename. The public GitHub directory listing is not a substitute for inspecting node 130.
+6. **Delivery and file identity — NOT VERIFIED.** No email, sender header, Message-ID, attachment metadata, local relative path, byte size or SHA-256 has been supplied. Acceptance requires independently reading the Gmail message and attachment and verifying the file.
+7. **TTY — KEEP BLOCKED IN THIS EXECUTION CONTEXT.** The latest controlling audit/task explicitly prohibits repeating `tty`, `test -t 1` or `cat "$FILE" > /dev/tty` in this same execution context. Do not retry. The newly owner-authorized email route is an independent delivery path; do not claim TUI delivery or EOF.
+8. **Current GitHub task directive — VERIFIED.** `CONTROL/TASK_CURRENT.md` was updated on `main` by commit `28157eac1ae4bef8a88668bc9576c1eee3c39fd4`. Its new top-level overlay is task `LP-PROTOCOL-MAIL-INTAKE-20270101-001`, content blob SHA `a86dc4a4aa6067834ffafaed5695b9a54f97ed95`. The overlay keeps `LP-DROPBOX-MCP-20270101-001` and `LP-DIAG-20261230-003` separate and open.
+9. **Prior workstreams — STILL OPEN.** This mail task is additional and does not authenticate Dropbox, authorize OAuth, satisfy a Dropbox round-trip, or close the separate READ_ONLY diagnostic.
+10. **Anti-loop and evidence discipline.** Do not retry a failed TTY or email send blindly. A failed send is reported once with sanitized error details and classified BLOCKED / NOT VERIFIED. Do not expose credentials, app passwords, OAuth codes/tokens, personal data or client/case materials.
+11. **Acceptance gate.** Status remains NOT ACCEPTED until ChatGPT independently sees the incoming Gmail message, verifies the Yandex From address, and reads the attached unchanged file. A Hermes sent-status claim alone is insufficient.
+
+## Required next action
+
+Execute `LP-PROTOCOL-MAIL-INTAKE-20270101-001` exactly as written at the top of `CONTROL/TASK_CURRENT.md`: Hermes chooses exactly one allowed file, sends it unchanged as an attachment from his existing Yandex mailbox to `eribbelalony@gmail.com`, includes path/size/SHA-256 and GitHub comparison metadata, verifies the sent record and Message-ID, and reports. Do not repeat TTY checks. Do not change any original Dropbox or diagnostic restrictions. Stop for independent ChatGPT read-back and audit.
+
+**Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES TUI PROVIDED AFTER 08:10 AUDIT — 2027-01-01 09:09+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION / EVIDENCE INCOMPLETE.
