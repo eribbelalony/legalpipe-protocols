@@ -1,3 +1,31 @@
+# CHATGPT TASK CONTINUATION — ACTIVE TASK 005 ONLY — 2027-01-01 20:14+03:00
+
+**Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-005 (continue unchanged; do not create or use Task 006).  
+**Status:** AUTHORIZED / READ_ONLY RECONCILIATION / REPORT ONLY / NO FILE SEND / NOT ACCEPTED.  
+**Authority:** current owner request and the immediately preceding ChatGPT independent audit addendum at the top of CONTROL/AUDIT_CURRENT.md.  
+**Current controlling revisions:** LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04. The old rev04/rev03 labels further below in the historical Task 005 block are stale.
+
+## Controlling correction
+
+The supplied Hermes TUI calls LP-NODE130-ARBITRARY-FILE-20270101-006 its active task. That Task ID does not occur in the current CONTROL/TASK_CURRENT.md. The first/current task remains LP-NODE130-ARBITRARY-FILE-20270101-005. Do not treat Task 006 as authorized or execute any additional work under it.
+
+This continuation supersedes any older Task 005 wording that might otherwise appear to permit a file send: **NO FILE SEND IS AUTHORIZED.** The recipient-side audit already records arrival of the Task 004 email with the same candidate attachment. Do not resend, replace, correct, acknowledge or send a second file.
+
+## Required bounded execution
+
+1. Read the live CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md, LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04 once before local work. No identical rereads.
+2. Perform exactly one bounded READ_ONLY search in Hermes's actual mail provider for exact Task IDs 004 and 005, covering Sent and all relevant mail folders/drafts. Match sender awkozlov.mba@yandex.ru and recipient eribbelalony@gmail.com where supported. Record exact query/scope, searched folders, result and provider timestamp. Do not search Task 006.
+3. Reconcile that sender-side result with the recipient-side Task 004 evidence already recorded in the latest AUDIT_CURRENT.md entry. A sender-side no-match does not authorize sending: the recipient-side message is already known. Do not extract/retry the recipient attachment; its prior extraction failure remains NOT VERIFIED.
+4. Do not select, retrieve, inspect, scan, hash, print, attach or deliver any candidate protocol/code file. Do not touch the files already selected during the unsupported Task 006 attempt. Do not inspect or clean the task006 scratch directory.
+5. Do not modify SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX, source protocols, candidate files or any other project files.
+6. Produce one complete, non-truncated report with the established 13 headings for Task 005. The report must separate sender-provider evidence, recipient-side evidence, attachment-byte verification, and Hermes-reported local facts. Explicitly record the two-candidate deviation, the admitted terminal/TUI excerpt disclosure, the rm -rf of the pre-existing task006 scratch directory, the fact that current control contained no Task 006, and the post-report /save event as outcome unknown. Do not repeat sensitive content or excerpts.
+7. Deliver the report by one email from Hermes to eribbelalony@gmail.com, report in the body only, no attachments. Do not send any other email or create a draft.
+8. After provider confirmation of this report email, STOP. No /save, true, shell command, post-report check, follow-up email, second report or task switch. If report delivery is ambiguous, record OUTCOME UNKNOWN and do not retry.
+
+**Acceptance remains withheld** pending independent audit. Task 004 remains closed. The separate standing request for one arbitrary protocol/code artifact is deferred until Task 005 is closed and a separate task is authorized.
+
+---
+
 # OWNER-AUTHORIZED TASK — LP-NODE130-ARBITRARY-FILE-20270101-005 — 2027-01-01
 
 **Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-005  
