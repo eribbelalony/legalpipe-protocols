@@ -1,3 +1,59 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES TASK 004 INITIAL EXECUTION — 2027-01-01 17:20+03:00
+
+**Task:** `LP-NODE130-ARBITRARY-FILE-20270101-004`  
+**Decision:** **PARTIAL / NOT ACCEPTED — NO EMAIL TRANSFER; CONTINUE THE SAME TASK 004.**  
+**Controlling protocols verified on current `main`:** LP-DEV-ORCH-001 rev04 (blob `033352749003489d363ee1258936bab740038f98`) and LP-EXCHANGE-001 rev03 (blob `8d793cefd93c1f01adb9941efb26f09c31c32800`). The current protocols directory lists orchestrator rev03/rev04 and exchange rev01/rev02/rev03; a direct lookup for orchestrator rev05 returned 404.  
+**Evidence basis:** owner-supplied TUI transcript; current `CONTROL/TASK_CURRENT.md` and `CONTROL/AUDIT_CURRENT.md`; controlling protocol files fetched from GitHub `main`; read-only Gmail search in the connected recipient mailbox for the exact Task ID. No direct SSH access to node 130 or access to Hermes's local disk/provider Sent folder is claimed.
+
+## 1. Task separation and authority
+
+The top of current `TASK_CURRENT.md` authorizes a NEW Task ID, 004, and expressly preserves the immediate STOP for task 003 only. Task 003 remains `PARTIAL / NOT ACCEPTED` and must not be resumed. The older task-003 STOP overlays do not cancel task 004. Hermes's generic STOP response does not itself revoke the owner's separate authorization for task 004.
+
+## 2. Candidate selection — partial, not independently verified
+
+Hermes reports choosing exactly one candidate from an eligible node-130 directory. The choice remains Hermes's alone; the Consultant does not nominate, name, rank or recommend a candidate. Hermes reports a size of 54,268 bytes but labels the SHA-256 as historical metadata rather than a newly computed digest. The first report says GitHub/SSH/source checks occurred; the later STOP says GitHub, SSH, mail and files were not opened/read in that turn. These statements conflict. The supplied evidence therefore does not establish the candidate's current node-side existence, exact path, current original-byte size/hash or actual contents.
+
+## 3. Safety screening — NOT VERIFIED
+
+No substantive result of a content/sensitive-data screening is supplied. Purpose, secrets/credentials, client/case material, personal or special-category data, and third-party confidential information have not been ruled out. No attachment may be sent until the selected candidate is screened within the task's constraints.
+
+## 4. Email transfer and provider evidence — NOT DONE
+
+Hermes explicitly reports: email not sent; no transfer marker created; delivery NOT VERIFIED. The connected recipient Gmail search for `in:anywhere "LP-NODE130-ARBITRARY-FILE-20270101-004"` returned no matching thread. This supports that no matching message is visible in the recipient mailbox queried, but does not prove what is in Hermes's sender-side Sent folder. No provider acceptance result, actual Sent record, RFC Message-ID, attachment metadata or recipient receipt is available.
+
+## 5. Required envelope and idempotency — NOT TESTED
+
+There is no email to compare against the mandatory subject prefix `[LegalPipe][LP-NODE130-ARBITRARY-FILE-20270101-004]`, body fields, original-byte attachment, IANA MIME type, exact byte size, SHA-256, UTC timestamp or attachment count. The pre-send marker search and sender-side Sent reconciliation are not evidenced. No resend is authorized merely because evidence is missing; first perform the one bounded READ_ONLY sender-side check required by the active task.
+
+## 6. E2E — NOT RUN
+
+No email send, provider Sent check, recipient receipt, attachment reconstruction or independent SHA-256 comparison is demonstrated. Do not label the transfer E2E or PASS.
+
+## 7. Thirteen-section report — FAIL / INCOMPLETE
+
+The transcript ends the purported report with an explicit note that it is not a full 13-section report. Sections 9–13 are absent/blank; other sections lack required evidence. The report therefore cannot be accepted as completion. A single `true` shell command appears after this incomplete report and STOP sequence; it was unnecessary and is not task evidence.
+
+## 8. STOP and post-report TUI events
+
+The task-003 STOP applies only to task 003 and is preserved. Task 004 remains authorized for its own bounded continuation. The TUI also shows `/save md /mnt/exchange/sessions/2027-01-01T17-19-41.md` followed by `Gateway disconnected; turn outcome is unknown`. This is recorded as `OUTCOME UNKNOWN`; the transcript does not establish who initiated the standalone slash command. Do not retry, resume, inspect or investigate it. The unrelated prompt `What changed in this repo recently?` is visible but there is no evidence it was executed; it remains unauthorized.
+
+## 9. DEV-50 repeat assessment
+
+No blind retry loop of a failed command is demonstrated within the task-004 work shown. Repeated STOP text is not a command-retry loop. The single `true` command is unnecessary but does not establish a loop. The save entry is a single event with unknown actor and unknown outcome; do not infer repeated Hermes attempts from it. Future execution must stop after one reproducible failure and either use one distinct permitted diagnostic method or report the exact blocked step, in line with DEV-50.
+
+## 10. Overall disposition
+
+Task 004 is **PARTIAL / NOT ACCEPTED / NOT SENT / NOT VERIFIED**. Candidate selection is reported but not independently established; screening, pre-send idempotency check, email transmission, provider Sent evidence, recipient receipt and the complete 13-section report remain outstanding. Continue only task 004 under the dated continuation at the top of `TASK_CURRENT.md`. Task 003 remains stopped.
+
+## 11. Required next action
+
+Hermes must continue with the same single candidate he selected; the Consultant must not reveal or recommend a file. Hermes must verify current node-side original bytes and safety, perform one bounded READ_ONLY pre-send search in his own mail provider, send exactly one correctly enveloped email with one unmodified attachment only if all gates pass, inspect only the actual Sent record, and submit one complete populated 13-section report. If the candidate cannot be verified or is unsafe, mark `BLOCKED / NOT VERIFIED`, explain without exposing sensitive content, complete the report and STOP. No retry, substitute candidate, second attachment, acknowledgement, test email, `/save` or post-report command.
+
+**Acceptance remains WITHHELD.**
+
+
+---
+
 # CHATGPT INDEPENDENT AUDIT ADDENDUM — REVIEW OF OWNER-PROVIDED 17:13 TUI — 2027-01-01 17:15+03:00
 
 **Task under review:** `LP-NODE130-ARBITRARY-FILE-20270101-003`  
