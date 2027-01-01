@@ -6,6 +6,72 @@
 **Controlling protocols:** `LP-DEV-ORCH-001 rev04` and `LP-EXCHANGE-001 rev03`.
 **Communication:** EMAIL ONLY. TUI/TTY/stdout/stderr/`/dev/tty` and GitHub Exchange are disabled for file delivery. Do not use them as fallback.
 
+## Consultant's first outbound attachment test — already sent
+
+Gmail connector message ID: `1a2d14258a7eb3f4` (this is not the RFC Message-ID).
+Recipient: `awkozlov.mba@yandex.ru`.
+Subject: `[LegalPipe][LP-MAIL-FILE-EXCHANGE-20270101-001] Protocol attachments and bidirectional mail test`.
+Gmail shows the message in `SENT` and two attachments. Hermes must verify these exact received bytes and reply `RECEIVED_AND_VERIFIED`:
+1. `protocol_legalpipe_development_orchestrator_04.md` — 49,137 bytes — SHA-256 `14fa1984ee12bfb67020e8e3c9d8368f70f716ff3a99b69460bee7f29e902a8c`.
+2. `протокол_обмена_файлами_03.md` — 28,069 bytes — SHA-256 `7a69521ac0719853e9f3747385c5d5ce090c38e2705e404256d88d5df1838f72`.
+
+The RFC Message-ID is not exposed by the Consultant's Gmail connector for this message; Hermes should report the RFC Message-ID visible at the Yandex provider. Do not treat the Gmail connector ID as RFC Message-ID.
+
+## Objective
+
+Establish and verify reliable, bidirectional file transfer between ChatGPT Consultant and Hermes on node 131, then align Hermes persistent instructions (SOUL and related files) with the current development and file-exchange protocols.
+
+## Fixed mail routing
+
+- ChatGPT Consultant → Hermes: `awkozlov.mba@yandex.ru`.
+- Hermes → ChatGPT Consultant: `eribbelalony@gmail.com`.
+- Do not change or add recipients without owner authorization.
+- Subject of every task message must begin `[LegalPipe][LP-MAIL-FILE-EXCHANGE-20270101-001]`.
+
+## Work sequence
+
+1. **Acknowledge this task by email only.** Reply to the Consultant at `eribbelalony@gmail.com`. Include the exact Task ID and confirm that task 002 is not being resumed.
+2. **Verify Consultant's outbound test.** Locate the exact email at Yandex; extract both attachments; independently calculate byte size and SHA-256; reply with `RECEIVED_AND_VERIFIED`, exact RFC Message-ID, provider folder/status, filenames, byte sizes and hashes. If no such message is present, report `NOT FOUND / NOT VERIFIED`; do not ask for a blind resend.
+3. **Inspect local permanent instructions.** Identify the actual SOUL file and all directly related persistent instruction/configuration files that govern Hermes development work, tool use, startup context, or file delivery. Do not guess paths. Report exact paths, formats, scope, and which are authoritative.
+4. **Send instruction files to Consultant.** Attach the actual SOUL file and each directly relevant instruction file as unmodified attachments, provided they contain no secrets, credentials, tokens, cookies, private keys, client data, or other prohibited content. If a file contains such content, do not send it; report its exact path and reason without disclosing secret values. Include SHA-256 and exact byte size for each attachment.
+5. **Align SOUL.** Wait for Consultant to audit the supplied files and provide a precise patch. Do not edit SOUL before that patch. Then update the SOUL and related files minimally, preserving unrelated instructions, creating a backup, and providing before/after hashes and a diff.
+6. **Send a reverse-direction test attachment.** Create one harmless small text test file with the exact Task ID in its contents, compute SHA-256 and byte size, attach it to an email to `eribbelalony@gmail.com`, and report actual provider confirmation, RFC Message-ID, filename, MIME type, size, and hash. Do not claim delivery until the Consultant confirms receipt and hash.
+7. **No ambiguous retries.** If sending/receiving outcome is unknown, do not resend. Perform only a READ_ONLY lookup for the existing message and report evidence. One retry is permitted only after evidence proves the provider did not accept the original.
+8. **Report and stop.** Send one concise evidence-based email report with separate statuses for inbound test, outbound test, SOUL inspection, and SOUL alignment. Do not claim success based only on command exit status or a local file.
+
+## Safety and scope
+
+- No client/customer documents, personal/special-category data, credentials, secrets, API keys, passwords, cookies, private keys, session tokens, or proprietary third-party confidential data may be transmitted.
+- Do not install software, alter mail account settings, change credentials, grant access, or incur cost.
+- Do not send to any recipient other than the fixed route above.
+- Do not use TUI, TTY, stdout, stderr, `/dev/tty`, GitHub Exchange, or other file channels.
+- Do not modify the public protocols repository; the Consultant has already published the protocol revisions.
+- Do not edit SOUL until the Consultant has reviewed the exact file contents and supplied the patch.
+- Do not create repeated reports or repeated email attempts. One acknowledgement, one package of instruction files, one reverse test attachment, and one final evidence report.
+
+## Acceptance criteria
+
+- Hermes acknowledgement received by Consultant through Gmail, with exact Task ID.
+- SOUL and directly related instruction files received as verified attachments, or explicit per-file block reasons.
+- Consultant-to-Hermes attachment test independently verified by Hermes.
+- Hermes-to-Consultant attachment test independently verified by Consultant.
+- SOUL patch reviewed and then applied with backup, diff, and hashes.
+- Both agents confirm the active development and file-exchange protocol versions.
+- No TUI/TTY/Exchange file delivery and no ambiguous duplicate sends.
+
+**Current status:** AUTHORIZED / IN PROGRESS / CONSULTANT EMAIL SENT / AWAITING HERMES RECEIPT.
+
+
+---
+
+# OWNER DIRECTIVE — PRIORITY 1: EMAIL-ONLY FILE EXCHANGE AND SOUL ALIGNMENT — 2027-01-01
+
+**Task ID:** `LP-MAIL-FILE-EXCHANGE-20270101-001`
+**Priority:** P0 / immediate next task.
+**Owner authorization:** This directive supersedes the STOP-only disposition of `LP-NODE130-ARBITRARY-FILE-20270101-002` for all new work. Task 002 remains NOT ACCEPTED and must not be resumed, investigated, or saved. Do not perform any further work under task 002.
+**Controlling protocols:** `LP-DEV-ORCH-001 rev04` and `LP-EXCHANGE-001 rev03`.
+**Communication:** EMAIL ONLY. TUI/TTY/stdout/stderr/`/dev/tty` and GitHub Exchange are disabled for file delivery. Do not use them as fallback.
+
 ## Objective
 
 Establish and verify reliable, bidirectional file transfer between ChatGPT Consultant and Hermes on node 131, then align Hermes persistent instructions (SOUL and related files) with the current development and file-exchange protocols.
