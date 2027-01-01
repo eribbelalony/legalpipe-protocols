@@ -1,3 +1,104 @@
+# CHATGPT EXECUTION DIRECTIVE — AFTER HERMES TUI REVIEW — 2027-01-01 09:09+03:00
+
+**Status:** EXECUTE NOW / OPEN / NOT ACCEPTED.
+**Primary task:** Continue `LP-DROPBOX-MCP-20270101-001`; do not create a replacement ID.
+**Separate task:** Continue `LP-DIAG-20261230-003` only under its separate latest READ_ONLY directive and Google Drive channel. Keep reports, evidence and exchange channels distinct.
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 03: [protocol_legalpipe_development_orchestrator_03.md](../protocols/protocol_legalpipe_development_orchestrator_03.md), blob SHA `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`. Apply DEV-46…DEV-52. All earlier references to revision 02 in historical task entries are superseded by this directive.
+**Matching independent audit:** See the newest entry at the top of `CONTROL/AUDIT_CURRENT.md` (Hermes TUI review, 2027-01-01 09:09+03:00).
+
+This is the newest controlling directive. Historical instructions below it remain context only where they do not conflict with this directive or the current orchestrator revision 03.
+
+## 1. OAuth/process — do not retry
+
+The supplied TUI says `OAuth skipped`. Treat all previously exposed callback parameters as compromised and unusable. Do not reproduce, paste, replay, log or publish them.
+
+Reconcile the existing process and non-secret MCP config/status exactly once using bounded inspection. A process-history footer does not prove an active prompt. Do not send input unless the exact current prompt and its state are independently established. Do not poll in a loop.
+
+**Do not run `hermes mcp add`, `hermes mcp login`, any OAuth flow, callback/code/state reuse, client impersonation, alternative app/client registration, permission approval or Full Dropbox grant.** Keep Dropbox `NOT AUTHENTICATED / NOT CONNECTED` unless actual successful evidence already exists. The previously requested scopes remain NOT GRANTED / NOT VERIFIED. Do not approve `sharing.*`, `file_requests.*`, Full Dropbox or account-wide access.
+
+## 2. Execute all independent work without waiting for OAuth or TTY
+
+### 2.1 Obsidian — READ_ONLY commit audit
+
+Audit the existing commit `5a7e16f`: exact absolute note path; pre/post SHA-256 and byte counts; complete diff; changed paths; `git status --short`; `git show --stat --oneline -1`; full commit SHA; literal sanitized push output; verified `hub140` remote URL/identity/branch; remote read-back proving whether the intended branch contains the commit. Do not repeat `git add -A`, create a commit merely to restate a claim, or edit source protocols/INDEX.
+
+### 2.2 Node-130 READ_ONLY inventory
+
+Validate and reuse the existing raw inventory under `/tmp/inv130/` if complete. Do not repeat a completed scan without a demonstrated defect. If the artifact is absent or incomplete, perform one bounded READ_ONLY recursive scan of `192.168.1.130/LEGALPIPE/protocols/`, including `ПРЕДЫДУЩИЕ/`, `code/` and every nested directory.
+
+For every file, provide relative path, type, byte size, mtime and SHA-256. For every directory, provide relative path/type and explicit N/A size/hash fields. Include errors, exact machine-readable artifact paths and reconciliation of the claimed 452 files + 21 directories. Do not modify the source tree or inspect client/case materials.
+
+### 2.3 Duplicate candidates and GitHub comparison
+
+Separately list potential stale/same-family duplicates with family/revision, paths, sizes, hashes and reasons. This is review only: do not move, rename, archive, delete or synchronize anything. Any cleanup requires a later separate task after ChatGPT review.
+
+At the start of the actual comparison, query one fresh GitHub `main` HEAD and record full commit SHA, tree SHA, commit timestamp and query time. Pin this exact snapshot throughout all path/content checks. Compare exact local/downloaded bytes using SHA-256, not Git blob SHA-1. Provide complete `MATCH`, `MISMATCH`, `LOCAL_ONLY` and `GITHUB_ONLY` path lists with per-file byte/hash evidence. Record tree truncation and API errors.
+
+Independently compare local INPUT 327 bytes to the exact GitHub bytes at that same pinned HEAD: exact local/GitHub paths and ref, both byte counts, both SHA-256 values and reproducible equality result. Do not disclose file contents.
+
+### 2.4 Separate diagnostic
+
+Continue `LP-DIAG-20261230-003` only under its latest separate READ_ONLY directive and Google Drive channel. Do not substitute Dropbox, merge reports or let OAuth/TTY block independent checks.
+
+## 3. One-file intake — Hermes chooses; ChatGPT must not nominate
+
+Hermes alone selects exactly ONE actual protocol or reusable-code file from `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/`. ChatGPT must not name, hint at or recommend a filename.
+
+Record exact local relative path/filename, byte size, SHA-256, whether that exact path exists at the pinned GitHub HEAD, and (if it exists) the downloaded-byte SHA-256/equality result. Otherwise state LOCAL_ONLY and do not invent a URL.
+
+The same execution context already reported unavailable `/dev/tty`. Do not repeat `tty`, `test -t 1` or `cat "$FILE" > /dev/tty` here. Capture metadata regardless and mark direct TUI delivery BLOCKED / NOT VERIFIED. Only in a genuinely distinct execution context with an independently established real controlling TTY may delivery occur using this exact command:
+
+```bash
+# показать файл в TUI пользователя (минуя перехваченный stdout агента)
+cat "$FILE" > /dev/tty
+```
+
+Required presentation after a successful complete delivery:
+
+```text
+=== Протокол: <имя_файла> ===
+Ссылка GitHub: <точный URL только если точный файл существует и побайтовое совпадение подтверждено>
+
+<полное содержимое файла в Markdown>
+=== EOF ===
+```
+
+Do not claim delivery or EOF when blocked. Transfer the unchanged selected file to Dropbox `/Exchange` only after a separately authorized successful authentication and test round-trip; no such transfer is currently permitted or evidenced.
+
+## 4. Reporting requirements
+
+Submit the exact 13 evidence fields in section 10 of `CONTROL/TASK_DROPBOX_MCP_20270101.md`, each marked PASS / FAIL / NOT VERIFIED / BLOCKED and supported by literal sanitized evidence:
+
+1. Task ID and status.
+2. Hermes version, active profile and relevant environment (no secrets).
+3. Skills/MCP discovery performed and sources inspected.
+4. Exact official endpoint and publisher verification.
+5. Exact installation/configuration commands and their literal non-secret outputs.
+6. OAuth method and result (no tokens/secrets).
+7. Exact permissions/scopes requested and granted; account-wide versus folder-limited.
+8. Enabled MCP tools and excluded tools with rationale.
+9. Masked account-match result and `/Exchange` visibility.
+10. Test-file path, file ID, byte size, SHA-256, upload timestamp and read-back.
+11. ChatGPT's independent confirmation of the same file, if available.
+12. Errors, unresolved issues and permission gates.
+13. Production exchange recommendation and next step.
+
+Because OAuth has not succeeded, fields 7–11 must remain NOT VERIFIED / BLOCKED as appropriate. Do not invent test-file evidence.
+
+Also answer all 13 headings of the owner's consultant execution-report template, cross-referencing the evidence above and avoiding duplicated large tables. Explicitly state which portion of `/mnt/exchange/session.md` was actually read. Report actual `ddg_search` queries/results only if the MCP is available; otherwise state NOT AVAILABLE. Explicitly answer whether unjustified command repetition occurred, identify each repeated failed command, and inspect only the anti-loop portions of `/home/user0001/.hermes/SOUL.md`. State whether SOUL.md directs detection and forced interruption; do not modify it.
+
+## 5. Anti-loop and stop condition
+
+After one reproducible failure of a method, stop blind retries. Record the command and exit status, inspect the cause, then use one materially different permitted method or classify that exact sub-step BLOCKED / NOT VERIFIED. Do not repeat near-identical scripts with the same missing imports or implementation defects. Do not send status-only summaries.
+
+Complete all independent authorized work, then stop for ChatGPT's independent audit. Do not self-accept.
+
+**Hard boundaries:** no OAuth retry, callback replay, scope approval, Full Dropbox/account-wide access, source-protocol or INDEX edits, canonical sync, archive, moves, renames, deletions, sidecars, broad Git staging, access outside Dropbox `/Exchange`, client/case data, personal data, credentials or secrets. Preserve the separate READ_ONLY limitations of `LP-DIAG-20261230-003`.
+
+**Acceptance remains withheld.**
+
+---
+
 # CHATGPT EXECUTION DIRECTIVE — AFTER HERMES TUI 08:10+03:00 — 2027-01-01
 
 **Status:** EXECUTE NOW / OPEN / NOT ACCEPTED.
