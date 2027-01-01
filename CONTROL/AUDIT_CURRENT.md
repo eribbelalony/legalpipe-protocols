@@ -49,11 +49,12 @@ No candidate protocol/code file was attached or transferred in the reviewed exec
 
 ## 6. Other admissions retained from the TUI
 
-The following remain Hermes-reported admissions, not direct filesystem findings by the Consultant:
+The following remain Hermes-reported admissions or explicit TUI notices, not direct filesystem findings by the Consultant:
 - earlier selection of two candidates, contrary to the one-candidate constraint;
 - diagnostic excerpts from candidate files displayed in terminal/TUI output;
 - reported `rm -rf` against a pre-existing `task006` scratch directory;
 - Task 006 was absent from the then-current control plane and was not authorized;
+- the TUI explicitly displayed a self-improvement notice that skill `mail-one-shot-delivery` was patched, including `references/attachment-verification.md`. Task 005 prohibited skill modifications. No before/after diff, file hash, exact changed content or verification evidence was supplied; therefore the scope and persistence of that change remain NOT VERIFIED. Do not inspect, amend or revert it under the closed Task 005 or active Task 007; defer any forensic review or correction to a separately authorized task;
 - the later `/save` event returned “Gateway disconnected; turn outcome is unknown.”
 
 Preserve the `/save` result as **OUTCOME UNKNOWN**. Do not retry, resume, inspect or investigate it. Do not inspect, recreate or clean the `task006` scratch directory.
