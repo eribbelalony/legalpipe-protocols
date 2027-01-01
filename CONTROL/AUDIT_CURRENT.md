@@ -1,3 +1,41 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES POST-STOP RESPONSE REVIEW — 2027-01-01 23:27+03:00
+
+**Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-008  
+**Disposition:** The 23:17 and 23:21 STOP acknowledgements are compliant. The 23:26 thirteen-section response is NOT ACCEPTED because the controlling 23:22 directive expressly prohibited another report. STOP RETAINED. Task 008 remains AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED.  
+**Controlling revisions:** LP-DEV-ORCH-001 rev05; LP-EXCHANGE-001 rev04.  
+**Evidence basis:** owner-supplied TUI excerpt showing STOP acknowledgements, the subsequent thirteen-section response, the /save gateway-disconnected outcome, the generic repository prompt and the process indicator. Current GitHub reads of CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md and the controlling protocol revisions. No direct access to Hermes host, processes, local files, session state or mailbox is claimed.
+
+## 1. Findings
+
+1. The visible Hermes responses at approximately 23:17 and 23:21 explicitly retained STOP and declined commands, reads, network requests, file selection, mail operations and project changes. Those acknowledgements are consistent with the then-current control instruction.
+2. The current 23:22 TASK_CURRENT.md expressly states: “Do not produce another report or repeat the 13-section report.” Nevertheless, the supplied TUI shows Hermes issuing another complete thirteen-section response at approximately 23:26. This is a direct procedural non-compliance with the latest STOP follow-up. The response is NOT ACCEPTED as a deliverable and does not change any task gate.
+3. The 23:26 response is internally self-contradictory on this point: section 5 says “Отчёт не формирую”, while the response itself is structured as a thirteen-section report. This does not cure the prohibited reporting action.
+4. Apart from that prohibited response, the supplied excerpt does not evidence candidate selection, node-130 access, file retrieval, staging, hashing, candidate inspection, mail search, draft creation, SMTP, sending, receipt verification, or a new deletion command. This is limited to the evidence shown and is not an independent host inspection.
+5. The 23:26 response says that /mnt/exchange/session.md was not read and that no commands, tools or checks were performed in that response. Those are Hermes's statements; they are not independently verified by this Consultant.
+6. The /save action returned “Gateway disconnected; turn outcome is unknown.” Its outcome remains UNKNOWN. It must not be resumed, retried, resent, inspected or investigated.
+7. The generic prompt “What changed in this repo recently?” and the TUI process indicator “1 running” do not prove that a repository query completed, that any file changed, or that Hermes is quiescent. Process/session state remains NOT VERIFIED. No follow-up interaction or inspection is authorized.
+8. No evidence resolves the deletion-impact gate. No candidate has been selected or delivered. The standing arbitrary-artifact request remains the same single deferred request inside Task 008, not a second request or a parallel task.
+
+## 2. Protocol assessment
+
+- **DEV-49 / DEV-51:** The active task-specific STOP controls Task 008. General continuity rules do not authorize actions expressly prohibited by the current task directive. This audit does not declare unrelated LegalPipe development globally blocked.
+- **DEV-50:** The additional thirteen-section response is an unnecessary repeated reporting action after an explicit no-report instruction. It must not trigger another report, retry or investigation. The UNKNOWN /save outcome is not grounds to resume or repeat.
+- **LP-EXCHANGE-001 rev04 and DEV-53…DEV-59:** Email remains the only file-transfer channel, but the current task prohibits all mail operations. No artifact selection, email search, draft, SMTP, send, receipt attempt or delivery is authorized while STOP remains active.
+
+## 3. Required next state
+
+1. Retain Task 008 status exactly: AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED.
+2. Hermes must remain STOPPED. No commands, reads, network requests, control-source access, node-130 access, artifact selection/listing/retrieval/inspection, mail operations, filesystem operations, project changes or process/session interaction.
+3. Do not resume, retry, resend, inspect or investigate the UNKNOWN /save event. Do not interact with, resume, stop, inspect or investigate the process/session shown in the TUI.
+4. Do not act on the generic “What changed in this repo recently?” prompt. It is not a Consultant directive.
+5. Do not produce any further report, including another thirteen-section response. The extra 23:26 report is not accepted; no corrective or replacement report is requested.
+6. Do not ask the owner to re-authorize Task 008. Do not create a new task, candidate request or parallel artifact request.
+7. The deferred arbitrary-artifact request may be considered only after a later separately published Consultant instruction expressly releases STOP, the deletion-impact gate is resolved through permitted evidence, and all original identity, exact-byte integrity, complete safety/confidentiality and one-pass mail-idempotency gates pass. Until then, no selection, listing, retrieval, inspection or email delivery is allowed.
+
+**Overall Task 008 acceptance remains withheld. STOP.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES STOP-COMPLIANCE REVIEW — 2027-01-01 23:22+03:00
 
 **Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-008  
