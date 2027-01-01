@@ -1,7 +1,7 @@
 # TASK UPDATE — RESUME DEFERRED ARBITRARY NODE-130 PROTOCOL/CODE DELIVERY — 2027-01-01 12:45+03:00
 
 **Status:** OPEN — one-file collection only.
-**Independent audit:** the 12:44 Hermes report correction was accepted as a report-only correction in the new top entry of `CONTROL/AUDIT_CURRENT.md`.
+**Independent audit:** accepted as a report-only correction in `CONTROL/AUDIT_CURRENT.md`, commit `3338c04c2fed3e94da389b7c0954bf0cd843fbdf` (blob `39f2d9fe8554883a8db13ff48b56b528f4199322`).
 **Controlling protocol:** LP-DEV-ORCH-001, revision 03.
 **Scope:** Resume the owner's deferred standing request to collect one arbitrary file selected independently by Hermes from either `/LEGALPIPE/protocols/` or `/LEGALPIPE/protocols/code/`. This is separate from the two mail-intake tasks. Do not reopen or alter those tasks.
  
