@@ -1,3 +1,9 @@
+# AUDIT CORRECTION — TASK-ID MISSING FROM REPORTED SUBJECT — 2027-01-01
+
+The TUI's reported `mail_tunnel.py --subject` argument is `LP-PROTOCOL-INTAKE-20270101-001: protocol_legalpipe_67.md`. The exact task ID is `LP-PROTOCOL-MAIL-INTAKE-20270101-001`. The reported subject therefore omits the `MAIL` segment and does not contain the exact Task ID required by the active overlay. This is **FAIL** for subject compliance, even apart from the unverified mail receipt. The actual RFC Subject header remains NOT VERIFIED until a Sent/provider record is shown. Do not resend or edit the already claimed message; report the actual header during reconciliation. Task 002 must use its exact full Task ID in the subject.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES YANDEX MAIL INTAKE RESULT — 2027-01-01
 
 **Decision:** NOT ACCEPTED for mail delivery. GitHub-side protocol identity: PASS. Destination receipt and attachment read-back: NOT VERIFIED.
