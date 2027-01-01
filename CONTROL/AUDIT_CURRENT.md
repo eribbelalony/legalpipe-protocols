@@ -1,3 +1,9 @@
+# OWNER OVERRIDE — NEXT ONE-FILE TUI ATTEMPT — 2027-01-01
+
+The owner's latest direct instruction explicitly requests a TUI delivery for the next arbitrary file. This is a one-attempt override for new task `LP-PROTOCOL-MAIL-INTAKE-20270101-002` only. It does not change task 001's READ_ONLY mail reconciliation, does not authorize resending task 001, and does not permit repeated TTY checks or blind retries. If the single `cat "$FILE" > /dev/tty` attempt fails, use the single email fallback in the current task overlay; if TUI succeeds, do not send a duplicate email.
+
+---
+
 # AUDIT CORRECTION — TASK-ID MISSING FROM REPORTED SUBJECT — 2027-01-01
 
 The TUI's reported `mail_tunnel.py --subject` argument is `LP-PROTOCOL-INTAKE-20270101-001: protocol_legalpipe_67.md`. The exact task ID is `LP-PROTOCOL-MAIL-INTAKE-20270101-001`. The reported subject therefore omits the `MAIL` segment and does not contain the exact Task ID required by the active overlay. This is **FAIL** for subject compliance, even apart from the unverified mail receipt. The actual RFC Subject header remains NOT VERIFIED until a Sent/provider record is shown. Do not resend or edit the already claimed message; report the actual header during reconciliation. Task 002 must use its exact full Task ID in the subject.
