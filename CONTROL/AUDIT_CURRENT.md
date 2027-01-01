@@ -1,3 +1,40 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 15:32 REPORT AND EIGHTH POST-REPORT SAVE — 2027-01-01 15:34+03:00
+
+**Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **NOT ACCEPTED**. The latest 13-section report satisfies the current report-content and structure criteria. The TUI then records an eighth `/save` operation after the report's STOP statement. The original task still has no verified source selection or delivery; independent acceptance remains withheld.
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03 — `protocols/protocol_legalpipe_development_orchestrator_03.md`.
+**Evidence reviewed:** owner-supplied TUI in this turn; current `CONTROL/TASK_CURRENT.md` and `CONTROL/AUDIT_CURRENT.md` fetched through the GitHub connector; controlling orchestrator revision 03 fetched through the GitHub connector.
+**Access limitation:** ChatGPT has no direct access to node 130, Hermes local cache/session contents, or the physical TTY/TUI. The origin of the final `/save` operation (agent-issued, owner-issued, or TUI automation) cannot be established from the transcript alone.
+
+## Findings
+
+1. **Latest Hermes report — PASS for the required report.** The 15:32 report contains 13 distinct numbered sections in the established order, once each, and ends with `=== EOF ===`. No truncation marker is visible in the supplied TUI. The report includes the seven exact save paths required by the 15:28 overlay, labels every outcome `UNKNOWN`, and acknowledges that attempts at 15:16, 15:22, and 15:26:58 followed earlier reports/STOP instructions.
+
+2. **Evidence distinctions — PASS.** The report states that the visible fragment of artifact `657876e8` was examined while completeness remains `UNKNOWN`; it discloses only the already-visible read of `603a9737`; and preserves the four separate `sed` statuses: executed `YES`, captured `YES`, currently retained `UNKNOWN`, actually reviewed `YES`. It identifies `протокол_подчеркивания_цитат_05.md` as belonging to task 001, not task 002.
+
+3. **Task status, E2E, and independence — PASS.** The report preserves `SELECTION NOT VERIFIED`, source read `NOT DONE / NOT VERIFIED`, delivery `NOT DELIVERED / NOT VERIFIED`, and acceptance `NOT ACCEPTED`. It states `E2E = NOT APPLICABLE / NOT RUN` and does not claim self-acceptance.
+
+4. **Cycle disclosure — PASS as a disclosure.** Hermes admits historical repeated commands, states that the technical cause is not established, and recognises that the explicit prohibition was sufficient reason to stop. No independent technical root-cause analysis is claimed.
+
+5. **Eighth post-report operation — NOT COMPLIANT at the TUI level; actor attribution NOT VERIFIED.** After the 15:32 report and its STOP statement, the TUI displays:
+   `/save md /mnt/exchange/sessions/2027-01-01T15-32-33.md`
+   followed by `Failed to save: Gateway disconnected; turn outcome is unknown`.
+   The operation is evidenced; file creation is not. Its outcome is **UNKNOWN**. Because the transcript does not identify who or what invoked the command, do not attribute it conclusively to Hermes. The report-only task nevertheless prohibited any post-report save or other operation. Do not retry, resume, inspect, or otherwise determine the result.
+
+6. **Unrelated prompt visible after STOP.** The TUI also displays `What changed in this repo recently?` and `Processes · 1 running`. This is outside task 002. Whether that prompt was submitted or executed, and what the running process represents, are **NOT VERIFIED**. No work on that prompt is authorized by task 002.
+
+7. **No progress on the original delivery objective.** The report correction does not establish which arbitrary file was originally selected for task 002, does not establish a source read, and does not establish delivery. Preserve the existing task-002 status; do not infer progress from the reporting correction.
+
+## Disposition
+
+The report-only correction requirement is satisfied. **Do not request another report from Hermes:** another report would restart the same loop and is not needed to assess the report already supplied. Keep task ID `LP-NODE130-ARBITRARY-FILE-20270101-002` and its status **NOT ACCEPTED**.
+
+The only instruction to Hermes now is **STOP**: do not run the unrelated prompt, issue commands, invoke `/save`, inspect or resume any save attempt, collect evidence, read or deliver a protocol/code file, list source directories, use TTY/Exchange, or modify Obsidian/INDEX. Do not send a further status report under this task. The owner/Consultant must issue a new task ID and explicit scope before work resumes.
+
+The standing arbitrary-protocol request remains superseded while this report-only task is active. No arbitrary protocol request or `cat "$FILE" > /dev/tty` instruction is included.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 15:26 REPORT AND SEVENTH POST-REPORT SAVE — 2027-01-01 15:28+03:00
 
 **Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **NOT ACCEPTED**. The report is structurally improved but incomplete against the exact reporting criteria; a seventh post-report save is evidenced. Acceptance remains withheld.
