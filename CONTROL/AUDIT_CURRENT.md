@@ -27,6 +27,7 @@
 8. **Reverse test — PREVIOUSLY INDEPENDENTLY VERIFIED.** The preceding audit records actual Gmail receipt of exactly one `mail-test.txt` attachment, 91 bytes, SHA-256 `fdf5fbeac368248aa96d57d956e41d0a482f7beffed063b46b7a7878b568822a`. Do not repeat this test or send another test attachment.
 9. **Previous discussion source — NOT READ.** Hermes explicitly reports that `/mnt/exchange/session.md` was not read. The 13-part report must not imply that prior context was inspected.
 10. **Anti-loop — MIXED.** The one-time send marker and no-resend behaviour are appropriate. The shown history also records earlier tool/command misuse and an unsuccessful module launch; those are execution mistakes, not proof of provider failure. Do not repeat the same failed calls. The Gmail HTTP 429 observed by the Consultant is not a reason to hammer the connector; no repeat search is requested without a new diagnostic condition.
+11. **Unreviewed local skill changes — NOT VERIFIED / OUT OF SCOPE EVIDENCE.** The TUI footer explicitly reports `Skill 'himalaya' patched` and `Skill 'evidence-classification-reporting' patched`. The report provides no exact paths, before/after hashes, diffs, reason, or proof that these edits were authorized by the active task. Do not assume they are harmless or aligned. Preserve current state and perform one READ_ONLY inventory/diff/hash audit only; do not patch, revert, or broaden these skills.
 
 ## Current acceptance matrix
 
