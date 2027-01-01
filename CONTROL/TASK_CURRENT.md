@@ -1,3 +1,84 @@
+# TASK CONTINUATION — COMPLETE THE SAME NODE-130 FILE DELIVERY — 2027-01-01 13:22+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (same task; do not create a new ID).
+**Status:** OPEN / NOT ACCEPTED / READ_ONLY / EXACTLY THE SAME ONE FILE.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry “NODE130 SINGLE-FILE DELIVERY REVIEW”, published in commit `6619f6e0b30a7080589d4b1dcaeab25a4e1dcd99`.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`.
+**Pinned GitHub baseline already checked by ChatGPT:** main HEAD `d27dad6d7bbfc94933524cd492a643f1222bca54`; commit timestamp `2027-01-01T10:14:26Z`; recursive tree `6661cc168107da06f32e996455d7d91b42fea682`, complete (`truncated=false)). The exact selected path is absent at this pinned HEAD. GitHub identity status is therefore `NOT YET PUBLISHED`.
+
+## 1. Continue only the file already selected by Hermes
+
+Hermes has already selected:
+`/srv/docs/LEGALPIPE/protocols/протокол_подчеркивания_цитат_05.md`
+
+This exact path is the sole permitted file for this task. Its selection was made by Hermes, not ChatGPT. Do not select, inspect, read, compare, or deliver any second file. Do not ask ChatGPT or the owner to choose another file.
+
+The previously excluded files remain excluded:
+- `protocol_vnc_100.md`
+- `start_data.template.md`
+- `start_consolidation.template.md`
+- `protokol_INPUT_327.md`
+
+## 2. Strict scope remains unchanged
+
+READ_ONLY. Do not run `ls`, `find`, `tree`, globs, wildcard listings, recursive scans, or directory inventory. Do not inspect unrelated files. Do not perform mail, SOUL.md, node-131, client/case, Obsidian, INDEX, synchronization, archive, move, rename, delete, cleanup, or source-edit operations. Do not modify canonical GitHub protocol content.
+
+## 3. Finish only the minimum work on the same selected file
+
+- Complete the safety review of this one file before display. Do not expose credentials, tokens, private keys, client/case data, or harmful access-bypass instructions. If unsafe content is present, stop and report the exact limitation; do not choose a replacement file.
+- Confirm the exact byte count and calculate SHA-256 from the actual selected local file bytes. Do not merely print previously stored constants as if they were a new measurement. If the prior SSH output already contains a complete, reliable digest computation, cite that retained evidence and clearly label it as such.
+- No further GitHub retrieval is needed or authorized for this path. ChatGPT has independently checked the complete tree and exact path at the pinned HEAD. Use `NOT YET PUBLISHED` in the GitHub line. Do not retry raw.githubusercontent.com, Exa, curl, proxy, GitHub API or other network routes for this absent path. Do not provide a GitHub file URL.
+
+## 4. TTY/TUI delivery — no blind retry
+
+The supplied transcript already shows a grouped `tty + 2 commands` invocation, but does not expose its outputs. Do not repeat a TTY preflight if it has already been executed.
+
+Use retained output to determine whether both the controlling-terminal and terminal-stdout conditions were confirmed. If both were confirmed and the direct command has not yet been attempted, use it no more than once:
+```bash
+# показать файл в TUI пользователя (минуя перехваченный stdout агента)
+cat "$FILE" > /dev/tty
+```
+
+If the preflight did not prove both conditions, or its result cannot be established, use ordinary visible TUI response text. If the direct command was already attempted and failed, do not retry it. Do not treat redirected stdout, a printed metadata line, an exit status alone, or the report's own EOF as proof that the file content was visibly delivered.
+
+## 5. Required complete visible delivery
+
+For a safe file, deliver its entire unmodified content in the visible Hermes TUI response, in consecutive numbered chunks if needed. No summary, paraphrase, omission, or invented/reconstructed text is permitted. Preserve exact file bytes as represented by the source text and disclose any encoding or rendering limitation.
+
+Use this envelope:
+```text
+=== Протокол: протокол_подчеркивания_цитат_05.md ===
+Ссылка GitHub: NOT YET PUBLISHED
+Путь источника: protocols/протокол_подчеркивания_цитат_05.md
+Размер: <actual byte count>
+SHA-256: <actual SHA-256>
+
+<complete unmodified file content, with consecutive numbered chunks if needed>
+=== EOF ===
+```
+
+The final `=== EOF ===` above must terminate the selected file's content itself. A separate report EOF does not satisfy this requirement.
+
+## 6. Completion report and stop
+
+After the one-file delivery, provide the completion report, including:
+- task ID and the selected relative path;
+- safety-review outcome;
+- whether the complete file was visibly delivered;
+- exact chunk count and byte count;
+- local SHA-256 and whether it was freshly computed or taken from retained evidence;
+- pinned GitHub HEAD, recursive tree SHA and exact path;
+- GitHub identity result: `NOT YET PUBLISHED`;
+- TTY preflight result from retained evidence, whether `cat "$FILE" > /dev/tty` was used, and whether it succeeded;
+- whether the file-content EOF marker was visibly delivered;
+- precise remaining limitation, if any.
+
+Retain the 13-part reporting structure already required in the task context; do not invent missing evidence or turn a limitation into a success. Then stop for independent ChatGPT audit. Do not self-accept, choose another file, or start another task.
+
+**Acceptance remains WITHHELD** until the complete safe source content and its final EOF marker are visible, and the metadata/channel report is complete. This continuation grants no new scope beyond the same single selected file.
+
+---
+
 # TASK UPDATE — RESUME DEFERRED ARBITRARY NODE-130 FILE DELIVERY AFTER MAIL REPORT AUDIT — 2027-01-01 13:12+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001`
