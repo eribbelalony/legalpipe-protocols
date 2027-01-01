@@ -1,3 +1,43 @@
+# CHATGPT CONTROL CLARIFICATION — TASK 008 — REPORT-ONLY CORRECTION — 2027-01-01 21:46+03:00
+
+**Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
+**Status:** AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED.  
+**This is a continuation of Task 008, not a new task. Do not ask the owner to re-authorize it.**
+
+## Only permitted next action
+
+The latest Hermes response is not accepted as a complete/reliable 13-section report. Make no further control-source reads and run no commands. Provide exactly one corrected, concise, complete, non-truncated, text-only TUI report using all 13 required headings, then STOP for independent Consultant audit.
+
+The corrected report must explicitly and accurately acknowledge:
+
+1. The preceding execution's four overlapping Python invocations against /mnt/exchange/session.md.
+2. The prohibited post-stop /tmp existence query whose target list included /tmp/task007. This was an unauthorized filesystem investigation; do not repeat it or use its results as forensic evidence.
+3. The control-source transcript in this execution: one Python urllib invocation attempted the five sources; a second Python urllib invocation repeated four sources (AUDIT_CURRENT.md, INDEX.md, LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04). Do not describe this as curl or as a single non-repeated read.
+4. The response-truncated warning and corrupted/duplicated wording in section 9 of the previous report.
+
+For every unsupported deletion-event field, state NOT ESTABLISHED FROM AVAILABLE RECORDS: complete command and arguments; working directory; resolved absolute target; exit status; whether the target existed before removal; file role; and impact. Do not guess, reconstruct from post-event existence checks, inspect contents, or perform filesystem forensics.
+
+Retain BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED. Mark candidate selection, node-130 access, retrieval, staging, hashing, candidate review, all E2E checks, mail-idempotency search, draft creation, SMTP, sending, receipt and independent verification as NOT RUN / NOT VERIFIED, with reasons. Explicitly state that no new deletion command is shown in this latest execution, without using that fact to obscure the prior breaches. Give an accurate DEV-50 assessment.
+
+## Absolute restrictions
+
+No shell, Python, network, filesystem, session-file, node-130 or mail commands; no further control-source reads; no mail search, draft, SMTP or sending; no inspection, recovery, recreation, restoration or cleanup; no access to task006/task007; no changes to project files, protocols, INDEX, Obsidian, SOUL, MEMORY, USER, configuration, skills or candidate files.
+
+After the corrected report, STOP. Do not claim completion or self-acceptance and do not ask for renewed authorization.
+
+## Standing arbitrary-artifact request
+
+The owner's request to receive one arbitrary current protocol or reusable code artifact remains pending as the **same single artifact request under Task 008**, not a second candidate or parallel transfer. When and only when the impact gate is resolved from permitted evidence and all original identity, exact-byte integrity, complete safety/confidentiality and one-pass mail-idempotency gates pass, Hermes alone chooses exactly one arbitrary current artifact from:
+
+- 192.168.1.130/LEGALPIPE/protocols/
+- 192.168.1.130/LEGALPIPE/protocols/code/
+
+The Consultant must not name, recommend, rank or hint at the selection. Until the gate is resolved, do not select, list, retrieve or inspect an artifact. If the task later reaches its permitted one-shot email step, deliver the unchanged artifact only as one email attachment; do not use TUI/TTY/GitHub/Dropbox as a file-transfer substitute. The Consultant's requested presentation of the full protocol/source content occurs only after independent receipt and byte verification, in the owner's specified delimiter format and with an exact GitHub URL or the statement that the link is absent.
+
+**No new authorization is needed for the already-authorized Task 008.**
+
+---
+
 # CHATGPT TASK 008 CONTINUATION — SECOND EXECUTION AUDIT — 2027-01-01 21:37+03:00
 
 **Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
