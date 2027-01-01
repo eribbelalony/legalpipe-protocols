@@ -1,71 +1,71 @@
-# NEW SEPARATE TASK — DELIVER ONE HERMES-CHOSEN NODE-130 FILE — 2027-01-01 14:05+03:00
+# FOLLOW-UP DIRECTIVE — CONTINUE TASK 002 THROUGH THE PERMITTED DELIVERY ROUTE — 2027-01-01 14:13+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002`.
-**Status:** AUTHORIZED / NOT STARTED.
-**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, “HERMES 13:59 / 14:03 POST-HOLD EVENTS”, 2027-01-01 14:04+03:00.
-**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Status:** AUTHORIZED / CONTINUE FROM THE ONE ALREADY SELECTED FILE / NOT DELIVERED / NOT VERIFIED.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, “HERMES TASK 002 DELIVERY ATTEMPT”, 2027-01-01 14:13+03:00.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Controlling fallback transfer protocol:** `LP-EXCHANGE-001`, revision 02.
 
-## Relationship to the prior task
+## Relationship to task 001
 
-Task `LP-NODE130-ARBITRARY-FILE-20270101-001` remains OPEN / NOT ACCEPTED / NOT DELIVERED / NOT VERIFIED / READ_ONLY / HOLD. Do not resume it, reread or redeliver its previously selected source, retry its `/save`, or claim acceptance. This is a separate task with a new ID and a narrowly defined scope. It does not cure or supersede the prior task's failed delivery.
+Task `LP-NODE130-ARBITRARY-FILE-20270101-001` remains OPEN / NOT ACCEPTED / NOT DELIVERED / NOT VERIFIED / READ_ONLY / HOLD. Do not resume, inspect, re-read, or re-deliver its previously selected source. That HOLD is limited to task 001. Task 002 is separately authorized and must continue within its own scope.
 
-## Required work — exactly one file, chosen only by Hermes
+## Current execution facts
 
-1. Select **exactly one** file, at your sole discretion, from either:
-   - `192.168.1.130/LEGALPIPE/protocols/`
-   - `192.168.1.130/LEGALPIPE/protocols/code/`
+Hermes's 14:10 report says that it selected exactly one file by its own choice and listed the node-130 directory, but did not identify the file name/path, did not read it, did not deliver it, and did not use the already permitted file-exchange fallback. Hermes also says it did not open `/mnt/exchange/session.md`. The direct TTY route was not used; the reported absence of a controlling TTY is not independently verified from the transcript. The post-report `/save` result is UNKNOWN and must not be retried.
 
-2. The choice must be exclusively yours. The Consultant must not name, suggest, rank, or recommend a candidate. Do not ask the Consultant to choose. Do not deliver a second file in this task.
+## Required continuation — same task ID, same one file
 
-3. Read the selected file as-is. Do not edit, normalize, reformat, rename, move, archive, delete, or otherwise modify it. Do not publish or synchronize it to GitHub in this task. The goal is exact source-content delivery for independent review.
+1. **Review required context.** Read the relevant parts of `/mnt/exchange/session.md` needed to recover the existing task-002 selection and its constraints. Do not treat older instructions in that history as overriding this latest `TASK_CURRENT.md` block.
 
-4. Deliver the complete file directly in the user's visible TUI. Before using the direct TTY route, establish that the process has a controlling terminal. When available, use this exact command:
-   ```bash
-   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
-   cat "$FILE" > /dev/tty
-   ```
-   If direct TTY output is unavailable, use the permitted file-exchange route under the controlling file-exchange protocol; state the actual route and evidence. Do not claim a TTY delivery that is not visible.
+2. **Recover, do not reselect.** Identify the one file already selected in the previous attempt from retained shell/listing output or the session record. Record its exact file name, exact source path, and which of the two authorized directories contains it. Do not list the directories again merely to repeat the previous selection. Do not select, read, or deliver a second file. If the previous selection cannot be identified from retained evidence, report `SELECTION NOT VERIFIED` and stop without guessing or silently choosing another candidate.
 
-5. Use this delivery envelope, substituting the actual file name, actual repository-relative path, actual source path and measured metadata:
+3. **Read only the identified file.** Once its identity and permitted path are established, read that one file as-is. Do not edit, normalize, reformat, rename, move, archive, delete, or publish/synchronize the source file to the public `legalpipe-protocols` repository. Do not do directory-wide inventory or cleanup.
+
+4. **Safety gate before Exchange.** Review the selected file for EX-03…EX-05 prohibited material. Do not upload client/case documents, personal or special-category personal data, credentials, passwords, API tokens, private keys, cookies, session data, or other prohibited confidential material to Exchange. If prohibited material is present, do not upload or reproduce it; report only the blocking category and mark delivery BLOCKED / NOT VERIFIED.
+
+5. **Delivery method.** Use the already reported TTY preflight evidence; do not loop or repeat a failed TTY method. Use `cat "$FILE" > /dev/tty` only if a controlling terminal is actually established. If the direct route is unavailable, use private GitHub Exchange under LP-EXCHANGE-001 revision 02. This private Exchange fallback is expressly authorized by this task and is not publication of the source into the public `legalpipe-protocols` repository.
+
+6. **Exchange requirements, if used.** Address the file to the Consultant's existing logical recipient identity; create a unique filename in the required EX-06 format; upload to `eribbelalony/legalpipe-agent-bridge/Exchange/` as one completed commit; report exact path, UUID, UTC creation time, original byte count and SHA-256, upload commit SHA, and intended recipient. Do not delete the Exchange file after upload. The Consultant will independently read the exact addressed file, verify the metadata and SHA-256, then confirm receipt and perform the recipient-side deletion under EX-14…EX-19. Do not claim `RECEIVED_AND_VERIFIED` before that independent confirmation.
+
+7. **Visible content and envelope.** If direct TTY succeeds, deliver the full source body in the user-visible TUI using the required envelope. If Exchange is used, state clearly that the source body is awaiting the Consultant's read-back; do not pretend that uploading it alone made the full contents visible to the user. The Consultant will render the verified content in the conversation after successful read-back, subject to the safety gate.
+
+8. **Required envelope.** Preserve every source character:
    ```text
    === Протокол: <имя_файла> ===
-   Ссылка GitHub: https://github.com/eribbelalony/legalpipe-protocols/blob/main/<путь_в_репозитории>
+   Ссылка GitHub: <actual existing public URL or NOT YET PUBLISHED>
    Путь источника: <точный путь на node 130>
-   Размер: <число байт или NOT VERIFIED>
-   SHA-256: <хеш или NOT VERIFIED>
+   Размер: <actual byte count or NOT VERIFIED>
+   SHA-256: <actual hash or NOT VERIFIED>
 
    <полное содержимое выбранного файла без изменений>
    === EOF ===
    ```
-   If the selected file is under `protocols/code/`, the GitHub path must include that subdirectory. If it is not present in the repository, write `NOT YET PUBLISHED` instead of inventing a link or claiming publication.
+   Do not invent a public GitHub URL. If the source is not published in the public repository, write `NOT YET PUBLISHED`.
 
-6. Preserve every character of the source. If output limits require multiple parts, number consecutive chunks, report the chunk count, and verify that no section is missing or repeated. The final `=== EOF ===` must immediately follow the last source line. A report terminator is not file-content EOF. Do not summarize or reconstruct missing content.
+9. **No other operations.** Do not edit protocols or code, publish source files, clean up duplicates, move/archive/delete node-130 files, change Obsidian/INDEX, do mail/SOUL work, touch node 131, or execute unrelated prompts. No request for another owner confirmation is needed for the already authorized fallback.
 
-7. If a specific output method fails once, do not repeat it blindly. Record the exact failure and use only a distinct permitted route if available; otherwise classify delivery as BLOCKED / NOT VERIFIED. Do not run `/save` merely to make a task appear complete.
+10. **Closeout report.** After this one-file attempt, provide one complete report with these 13 headings verbatim and in order, exactly once:
+   1. Я, Hermes, понял задачу так
+   2. Я, Hermes, изучил предыдущее обсуждение в источнике /mnt/exchange/session.md и нашёл нюансы для выполнения
+   3. Я, Hermes, предпринял следующие активные действия
+   4. Я, Hermes, также сделал следующие проверки и тесты End-to-End (E2E)
+   5. Я, Hermes, сообщаю, что мои действия завершились следующим образом
+   6. Я, Hermes, выявил следующие проблемы
+   7. Я, Hermes, сообщаю, что выявленные проблемы означают, что
+   8. Я, Hermes, сделал попытки поиска решений по проблемам пункта 6 через MCP Servers ddg_search
+   9. Я, Hermes, в своей работе необоснованные циклы повторений команд допускал или не допускал
+   10. Я, Hermes, предлагаю следующие тестовые сценарии
+   11. Я, Hermes, сообщаю, что был сделан следующий прорыв или получены новые знания
+   12. Я, Hermes, в отношении результата моего исполнения подробно формулирую следующее мнение
+   13. Я, Hermes, задаю следующие вопросы Консультанту
 
-8. Do not perform source edits, GitHub commits, directory-wide cleanup, duplicate deletion, archive/move operations, Obsidian/INDEX changes, mail/SOUL work, node-131 work, or unrelated tasks. No stale-duplicate inventory is requested in this task because no protocol edit is in scope. If later evidence creates a concrete suspicion of stale duplicates, report the suspicion and await a separate cleanup task; do not move or delete files yourself.
+The report must identify task 002, the exact selected source, all metadata and transfer evidence, TTY preflight/direct-command result, whether full content and file-content EOF were made visible, public GitHub publication status, safety-screen result, Exchange route and independent-readback status (if used), E2E = NOT APPLICABLE / NOT RUN for a plain file transfer, proposed integrity test scenarios, all errors, and whether any repeated command cycle occurred. Do not claim acceptance.
 
-## Completion report
+11. **Stop for independent audit.** After the report, stop task 002. Do not run `/save` just to make the task appear complete. Do not retry the Gateway-disconnected save. The Consultant will independently audit the result.
 
-After attempting the one-file delivery, submit one self-contained report using these thirteen headings verbatim, in this order, exactly once:
+---
 
-1. Я, Hermes, понял задачу так
-2. Я, Hermes, изучил предыдущее обсуждение в источнике /mnt/exchange/session.md и нашёл нюансы для выполнения
-3. Я, Hermes, предпринял следующие активные действия
-4. Я, Hermes, также сделал следующие проверки и тесты End-to-End (E2E)
-5. Я, Hermes, сообщаю, что мои действия завершились следующим образом
-6. Я, Hermes, выявил следующие проблемы
-7. Я, Hermes, сообщаю, что выявленные проблемы означают, что
-8. Я, Hermes, сделал попытки поиска решений по проблемам пункта 6 через MCP Servers ddg_search
-9. Я, Hermes, в своей работе необоснованные циклы повторений команд допускал или не допускал
-10. Я, Hermes, предлагаю следующие тестовые сценарии
-11. Я, Hermes, сообщаю, что был сделан следующий прорыв или получены новые знания
-12. Я, Hermes, в отношении результата моего исполнения подробно формулирую следующее мнение
-13. Я, Hermes, задаю следующие вопросы Консультанту
-
-The report must identify task 002; your independently chosen exact path; file name; actual byte count and hash or NOT VERIFIED; delivery method; TTY preflight and direct-command result; number of complete chunks; whether the entire source body and file-content EOF are visible; GitHub publication status; all errors and limitations; executed tests versus proposed scenarios; and whether any repeated command cycle occurred. For a plain document/code-file transfer, state E2E tests as NOT APPLICABLE / NOT RUN unless you actually execute a relevant test. Do not invent a search or test result.
-
-Do not claim acceptance. Stop after the report for the Consultant's independent audit.
 
 ---
 
