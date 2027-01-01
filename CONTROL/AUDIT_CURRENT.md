@@ -1,3 +1,31 @@
+# CHATGPT INDEPENDENT AUDIT — EMAIL-ONLY FILE EXCHANGE INITIATED — 2027-01-01
+
+**Decision:** Owner has explicitly superseded the STOP-only disposition of task `LP-NODE130-ARBITRARY-FILE-20270101-002` for new work. That earlier task remains NOT ACCEPTED and is closed to further Hermes action. New task `LP-MAIL-FILE-EXCHANGE-20270101-001` is authorized as P0.
+
+## Protocol changes published
+
+- `protocols/protocol_legalpipe_development_orchestrator_04.md`: LP-DEV-ORCH-001 rev04. Adds DEV-53…DEV-60: mandatory email-only file exchange, TUI/TTY/stdout/Exchange disabled for inter-agent file delivery, raw attachments, SHA-256/size metadata, provider evidence, independent receipt acknowledgement, ambiguity/retry control, confidentiality limits, and mandatory SOUL awareness.
+- `protocols/протокол_обмена_файлами_03.md`: LP-EXCHANGE-001 rev03. Establishes email as the sole file channel, supersedes the old GitHub Exchange/TUI route, defines envelope, verification, retries, safety, retention, bidirectional testing, SOUL alignment, and evidence limitations.
+
+## New task requirements
+
+Hermes must acknowledge by email, identify and provide the actual SOUL and directly related persistent instruction files as safe attachments, wait for Consultant's audit/patch before editing SOUL, verify a Consultant→Hermes test attachment, send a harmless reverse-direction test attachment, and report provider-level evidence. No TUI/TTY/Exchange fallback is allowed.
+
+## Evidence and limits
+
+The connected Gmail account has a working read/search path and the prior thread establishes the intended Hermes Yandex address. The existing email thread proves that Hermes can reply by email. It does NOT prove that an actual file attachment was successfully sent or received. Gmail search for `LP-PROTOCOL-MAIL-INTAKE-20270101-002` found no matching Hermes message; this is not evidence that the earlier unrelated mail task completed.
+
+No test attachment has yet been sent by Consultant in this audit entry. No inbound attachment has yet been independently verified. SOUL contents and local node-131 state have not been accessed.
+
+## Acceptance gates
+
+Do not mark the channel operational until both directions have independent byte-level verification (exact attachment bytes, size, SHA-256) and the corresponding email evidence. Do not mark SOUL aligned until its exact contents have been reviewed, a narrow patch has been supplied, and Hermes reports backup/diff/hash evidence.
+
+**Status:** protocol revisions published; Hermes task authorized; bidirectional tests pending; SOUL inspection pending.
+
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 15:32 REPORT AND EIGHTH POST-REPORT SAVE — 2027-01-01 15:34+03:00
 
 **Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **NOT ACCEPTED**. The latest 13-section report satisfies the current report-content and structure criteria. The TUI then records an eighth `/save` operation after the report's STOP statement. The original task still has no verified source selection or delivery; independent acceptance remains withheld.
