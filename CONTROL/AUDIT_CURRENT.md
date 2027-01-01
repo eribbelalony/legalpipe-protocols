@@ -1,3 +1,41 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES EXECUTION REVIEW — 2027-01-01 11:09+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION / EVIDENCE INCOMPLETE.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md` (blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`).
+**Evidence boundary:** Review of the owner-provided Hermes TUI excerpt and live GitHub reads of the controlling orchestrator, `CONTROL/TASK_CURRENT.md` and this audit. ChatGPT has no direct access to Hermes runtime, node 130/131, the local Yandex account, the local filesystem, the physical TUI or Obsidian. The Gmail acknowledgement evidence below was independently added in the preceding 11:03 audit; it is not evidence of the protocol attachment.
+
+## Findings
+
+1. **Consultant acknowledgement transport — PASS.** The 11:03 audit's Gmail read-back confirms a reply from `awkozlov.mba@yandex.ru` to `eribbelalony@gmail.com`, subject `Re: [Hermes] LegalPipe: проверка письма и следующее задание`, timestamp `2027-01-01T10:59:32+03:00`. Gmail internal message ID `1a2d042e596d2114` is not an RFC Message-ID. No second acknowledgement is authorized or needed.
+2. **Acknowledgement content — PARTIAL.** The reply truthfully reports the incoming message and task-001 uncertainty, but does not contain a complete status/next-action matrix for all open workstreams. Do not send a corrective second reply.
+3. **Mail-intake task 001 — NOT ACCEPTED / NOT VERIFIED.** The new TUI report repeats a claim that `protocol_legalpipe_67.md` was sent and archived to Sent (reported Message-ID `<179879037240.728174.14003763775033851715@yandex.ru>`, APPENDUID `1529929920 211`). However, the subsequent check did not find the supplied pattern, and no provider read-back of the actual outgoing message plus retrievable unchanged attachment metadata is supplied. The `Re:` acknowledgement must not be conflated with the protocol-file message. No attachment delivery may be claimed.
+4. **Unauthorized configuration change — FAIL.** Hermes reports changing `EMAIL_ALLOWED_USERS` to add `eribbelalony@gmail.com` after an SMTP refusal. Prior active audit/task instructions expressly prohibited changing allow-lists or authentication. This was outside the authorized scope. Do not make further mail configuration changes or attempt an unapproved rollback; report whether the setting remains changed and provide only a sanitized minimal change record, not secrets.
+5. **Task 002 — NOT VERIFIED.** The controlling task still pins `/srv/docs/LEGALPIPE/protocols/протокол_ТЕЗИСЫ_36.md`, 54,268 bytes, SHA-256 `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479`. The current TUI excerpt's reference to `protocol_legalpipe_67.md` does not replace task 002's pinned selection or prove its TUI output through EOF. Inspect only the two already named saved session records. No new TTY attempt, no fallback email unless the saved record proves the original one-shot TUI attempt explicitly failed.
+6. **SOUL communication rule — NOT VERIFIED.** No exact added rule, minimal diff, before/after SHA-256 or local verification appears in the supplied TUI. Updating the `agent-mail-channel` skill is not evidence that `/home/user0001/.hermes/SOUL.md` was changed.
+7. **Anti-loop — PARTIAL / FAIL REMAINS OPEN.** Hermes acknowledges earlier repeats, but does not explain the two consecutive `python3 /home/user0001/.hermes/tools/mail.py folders` invocations or provide their captured sanitized outputs and exit statuses. Do not rerun them.
+8. **13-part report — NOT ACCEPTED.** The visible response contains numbered sections but is truncated and includes malformed/incomplete hash text. It does not provide complete auditable evidence for all 13 sections. Do not fill missing facts by inference.
+9. **E2E evidence — INCOMPLETE.** No successful provider-side attachment read-back or verified task-002 TUI completion is shown. TTY and Dropbox limitations do not block the independent SOUL and evidence-report work.
+10. **Unrelated workstreams — unchanged.** Do not retry Dropbox OAuth, modify the separate READ_ONLY diagnostic task, edit protocols/INDEX, or change Obsidian under this mail/SOUL continuation.
+
+## Required next action
+
+Continue the existing task IDs and execute the latest overlay at the top of `CONTROL/TASK_CURRENT.md`. Specifically:
+- Freeze task 001 in READ_ONLY: no send, resend, mail check retry, recipient change, allow-list/authentication change or replacement attachment. Report exact available existing evidence and keep delivery NOT VERIFIED.
+- Report whether the unauthorized `EMAIL_ALLOWED_USERS` change remains present; do not make further settings changes or rollback without a separate authorization.
+- Complete the already authorized minimal additive SOUL rule, preserving all other content; provide exact section, path, minimal diff, before/after SHA-256, byte counts if available, and local verification.
+- Resolve task 002 only from `/mnt/exchange/sessions/2027-01-01T10-19-47.md` and `/mnt/exchange/sessions/2027-01-01T10-44-50.md`. Do not repeat TTY checks, `cat "$FILE" > /dev/tty`, or send a speculative fallback.
+- Explain the duplicate `mail.py folders` calls from existing records only; no rerun.
+- Submit all 13 sections in order, fully rendered and not truncated; label unsupported facts NOT VERIFIED/BLOCKED.
+- Separately honor the owner's standing per-response request: Hermes alone selects exactly one arbitrary file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`; ChatGPT must not name or steer the selection. This is a separate read-only discovery deliverable and must not alter task 002's pinned file. Because TTY was already reported BLOCKED, do not blindly repeat the failed `cat "$FILE" > /dev/tty` method. Use the already authorized LP-EXCHANGE-001/protocol exchange path if available; otherwise report the precise delivery blocker and preserve the complete selected file for a supported delivery route. Use the exact owner-requested presentation:
+  `=== Протокол: <имя_файла> ===`
+  `Ссылка GitHub: <exact URL only if the path exists at the verified current GitHub ref>`
+  followed by the complete Markdown content. Never invent a path or URL.
+- Stop for independent ChatGPT audit. No self-acceptance.
+
+**Acceptance remains withheld.**
+
+---
+
 # AUDIT ADDENDUM — INDEPENDENT GMAIL READ-BACK OF HERMES REPLY — 2027-01-01 11:03+03:00
 
 **Correction to the 11:01 audit:** The acknowledgement/reply delivery is now independently verified in the connected Gmail mailbox. This does not change the mail-intake attachment decision.
