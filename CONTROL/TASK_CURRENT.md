@@ -17,6 +17,10 @@ Gmail shows the message in `SENT` and two attachments. Hermes must verify these 
 
 The RFC Message-ID is not exposed by the Consultant's Gmail connector for this message; Hermes should report the RFC Message-ID visible at the Yandex provider. Do not treat the Gmail connector ID as RFC Message-ID.
 
+
+
+**Versioning note:** The two attachments in the first outbound test are the exact sent snapshot identified by the hashes above. After sending them, the Consultant made small structural/documentation corrections to the GitHub protocol files (section placement, legacy-channel wording, and revision-history placement). The repository readback now represents the canonical current files; its blob SHAs are recorded in the protocol section above. Hermes must verify the original test attachments against the sent-snapshot hashes, but must not assume those snapshots are byte-identical to the latest repository files. After receipt is verified, the Consultant will send the final canonical snapshots as a separately identified protocol-update transfer; this is a new file version, not a retry of the original email.
+
 ## Objective
 
 Establish and verify reliable, bidirectional file transfer between ChatGPT Consultant and Hermes on node 131, then align Hermes persistent instructions (SOUL and related files) with the current development and file-exchange protocols.
