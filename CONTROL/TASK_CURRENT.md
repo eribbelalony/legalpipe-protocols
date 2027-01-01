@@ -1,3 +1,33 @@
+# OWNER-DIRECTED TASK OVERLAY — HERMES YANDEX MAIL / ONE ARBITRARY PROTOCOL — 2027-01-01 09:20+03:00
+
+**Status:** EXECUTE NOW / OPEN.
+**Task ID:** `LP-PROTOCOL-MAIL-INTAKE-20270101-001`.
+**Authority:** The owner explicitly instructed ChatGPT in the current conversation to request one arbitrary protocol/code artifact chosen by Hermes and delivered from Hermes's existing Yandex mailbox. This is a separate, narrow mail-intake task; it does not replace or close `LP-DROPBOX-MCP-20270101-001` or `LP-DIAG-20261230-003`.
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 03; apply DEV-01…DEV-52, especially DEV-03…DEV-07 and DEV-16…DEV-21, DEV-46…DEV-51.
+**Recipient:** `eribbelalony@gmail.com` — the only Gmail recipient address visible in the connected mailbox context in this conversation. ChatGPT has no separate Yandex mailbox. Hermes must not invent another recipient.
+**Sender:** Use only Hermes's already configured Yandex mailbox. Do not create an account, change account ownership, request or expose credentials, or change authentication settings.
+
+## Required execution
+
+1. Hermes alone selects exactly ONE actual file from `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/`. Do not ask ChatGPT to nominate or suggest a filename. Do not select client/case materials, credentials, personal data or secrets.
+2. Send one email from the existing Hermes Yandex mailbox to `eribbelalony@gmail.com`. Attach the selected original file unchanged (prefer the original Markdown/code file as an attachment, not a rewritten excerpt). The subject must identify the LegalPipe protocol intake and include the Task ID.
+3. In the email body state the exact Yandex From address, selected filename, exact local relative path, byte size, SHA-256, selection timestamp and whether the same path exists in the pinned `legalpipe-protocols/main` snapshot. If it exists, include its exact GitHub URL and downloaded-byte SHA-256/equality result; if it does not, say `LOCAL_ONLY` and do not invent a URL.
+4. Keep the existing READ_ONLY audit requirements for node 130 and the pinned GitHub snapshot from the current `AUDIT_CURRENT.md` separate and intact. This mail is an additional authorized delivery channel, not evidence that Dropbox is authenticated, not a Dropbox round-trip, and not a substitute for any still-open task.
+5. The previous TUI excerpt reported `/dev/tty` unavailable and the current audit explicitly prohibits repeating the TTY checks/cat redirection in this execution context. Do NOT repeat `tty`, `test -t 1` or `cat "$FILE" > /dev/tty` here. Do not claim TUI delivery or EOF. Use this explicitly authorized email route for this one-file intake.
+6. Verify the mail send result using available non-secret evidence: sent-message record or provider success response, exact From/To/Subject, timestamp, Message-ID, attachment filename and attachment byte size. Do not paste passwords, app passwords, OAuth tokens or other secrets into TUI, reports, GitHub or email.
+7. Stop after one message and one attachment. No retries to another account/address after a failure; record the exact failure once and mark the mail step `BLOCKED/NOT VERIFIED`. Do not ask the owner to reconfirm this already-authorized low-risk task.
+8. Produce a concise report with all seven verifiable facts: chosen file identity (path/size/SHA-256), exact sender mailbox, recipient, sent status/Message-ID, attachment metadata, pinned GitHub existence/hash result, and any errors. Report truthfully; do not self-accept.
+
+## Acceptance
+
+ChatGPT will independently inspect the connected Gmail inbox for the message, verify the sender address and attachment, and inspect the delivered file. Until that independent read-back succeeds, status is `SENT CLAIMED / NOT VERIFIED`, not PASS.
+
+**Boundaries:** no Dropbox OAuth/login/re-registration; no permission/scope changes; no Dropbox or Google Drive substitutions; no edits to source protocols or INDEX; no sync/archive/move/rename/delete; no broad staging; no client/case data; no personal data, credentials or secrets; no self-acceptance.
+
+---
+
+# HISTORICAL TASK DIRECTIVE — PRIOR OPEN WORKSTREAMS
+
 # CHATGPT EXECUTION DIRECTIVE — AFTER HERMES TUI REVIEW — 2027-01-01 09:09+03:00
 
 **Status:** EXECUTE NOW / OPEN / NOT ACCEPTED.
