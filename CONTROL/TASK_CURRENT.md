@@ -90,7 +90,21 @@ Submit the exact 13 fields in section 10 of `CONTROL/TASK_DROPBOX_MCP_20270101.m
 
 Because OAuth has not succeeded, fields 7–11 must remain NOT VERIFIED / BLOCKED as appropriate. Do not invent test-file evidence.
 
-Also answer the owner's 13-part consultant execution-report template by cross-reference to the evidence above, including the anti-loop question. Do not duplicate large tables or substitute the narrative template for the canonical Dropbox 13 fields. Provide one complete, non-truncated, non-duplicated report.
+Also answer the owner's 13-part consultant execution-report template, cross-referencing the evidence above and avoiding duplicated large tables. Include all 13 headings:
+1. "I, Hermes, understood the task as follows ..."
+2. "I, Hermes, studied the previous discussion in /mnt/exchange/session.md and found these execution nuances ..." State exact line/range or coverage actually read; do not claim full reading if only a portion was inspected.
+3. "I, Hermes, took these active actions ..."
+4. "I, Hermes, performed these checks and End-to-End (E2E) tests ..."
+5. "I, Hermes, report that my actions ended as follows ..."
+6. "I, Hermes, identified these problems ..."
+7. "I, Hermes, conclude that the identified problems mean ..."
+8. "I, Hermes, searched the Internet for solutions to the problems in item 6 using MCP Server ddg_search. The search produced these proposed corrections ..." Report the actual queries and results; do not invent search results.
+9. "I, Hermes, did/did not allow unjustified command repetition cycles ..." Explain concrete retries, why they occurred, whether they were stopped, and inspect the relevant anti-loop instructions in `/home/user0001/.hermes/SOUL.md`. State whether those instructions address cycle detection and forced interruption; do not modify SOUL.md.
+10. "I, Hermes, propose these test scenarios ..."
+11. "I, Hermes, report the following breakthrough or new knowledge ..."
+12. "I, Hermes, give the following detailed opinion on the result ..."
+13. "I, Hermes, ask the Consultant the following questions ..."
+Use the actual prior context and evidence. Do not use the report template as a substitute for the canonical Dropbox 13 evidence fields. Provide one complete, non-truncated, non-duplicated report.
 
 ## 6. Output and stop condition
 
