@@ -1,3 +1,74 @@
+# NEW SEPARATE TASK — DELIVER ONE HERMES-CHOSEN NODE-130 FILE — 2027-01-01 14:05+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002`.
+**Status:** AUTHORIZED / NOT STARTED.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, “HERMES 13:59 / 14:03 POST-HOLD EVENTS”, 2027-01-01 14:04+03:00.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
+
+## Relationship to the prior task
+
+Task `LP-NODE130-ARBITRARY-FILE-20270101-001` remains OPEN / NOT ACCEPTED / NOT DELIVERED / NOT VERIFIED / READ_ONLY / HOLD. Do not resume it, reread or redeliver its previously selected source, retry its `/save`, or claim acceptance. This is a separate task with a new ID and a narrowly defined scope. It does not cure or supersede the prior task's failed delivery.
+
+## Required work — exactly one file, chosen only by Hermes
+
+1. Select **exactly one** file, at your sole discretion, from either:
+   - `192.168.1.130/LEGALPIPE/protocols/`
+   - `192.168.1.130/LEGALPIPE/protocols/code/`
+
+2. The choice must be exclusively yours. The Consultant must not name, suggest, rank, or recommend a candidate. Do not ask the Consultant to choose. Do not deliver a second file in this task.
+
+3. Read the selected file as-is. Do not edit, normalize, reformat, rename, move, archive, delete, or otherwise modify it. Do not publish or synchronize it to GitHub in this task. The goal is exact source-content delivery for independent review.
+
+4. Deliver the complete file directly in the user's visible TUI. Before using the direct TTY route, establish that the process has a controlling terminal. When available, use this exact command:
+   ```bash
+   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+   cat "$FILE" > /dev/tty
+   ```
+   If direct TTY output is unavailable, use the permitted file-exchange route under the controlling file-exchange protocol; state the actual route and evidence. Do not claim a TTY delivery that is not visible.
+
+5. Use this delivery envelope, substituting the actual file name, actual repository-relative path, actual source path and measured metadata:
+   ```text
+   === Протокол: <имя_файла> ===
+   Ссылка GitHub: https://github.com/eribbelalony/legalpipe-protocols/blob/main/<путь_в_репозитории>
+   Путь источника: <точный путь на node 130>
+   Размер: <число байт или NOT VERIFIED>
+   SHA-256: <хеш или NOT VERIFIED>
+
+   <полное содержимое выбранного файла без изменений>
+   === EOF ===
+   ```
+   If the selected file is under `protocols/code/`, the GitHub path must include that subdirectory. If it is not present in the repository, write `NOT YET PUBLISHED` instead of inventing a link or claiming publication.
+
+6. Preserve every character of the source. If output limits require multiple parts, number consecutive chunks, report the chunk count, and verify that no section is missing or repeated. The final `=== EOF ===` must immediately follow the last source line. A report terminator is not file-content EOF. Do not summarize or reconstruct missing content.
+
+7. If a specific output method fails once, do not repeat it blindly. Record the exact failure and use only a distinct permitted route if available; otherwise classify delivery as BLOCKED / NOT VERIFIED. Do not run `/save` merely to make a task appear complete.
+
+8. Do not perform source edits, GitHub commits, directory-wide cleanup, duplicate deletion, archive/move operations, Obsidian/INDEX changes, mail/SOUL work, node-131 work, or unrelated tasks. No stale-duplicate inventory is requested in this task because no protocol edit is in scope. If later evidence creates a concrete suspicion of stale duplicates, report the suspicion and await a separate cleanup task; do not move or delete files yourself.
+
+## Completion report
+
+After attempting the one-file delivery, submit one self-contained report using these thirteen headings verbatim, in this order, exactly once:
+
+1. Я, Hermes, понял задачу так
+2. Я, Hermes, изучил предыдущее обсуждение в источнике /mnt/exchange/session.md и нашёл нюансы для выполнения
+3. Я, Hermes, предпринял следующие активные действия
+4. Я, Hermes, также сделал следующие проверки и тесты End-to-End (E2E)
+5. Я, Hermes, сообщаю, что мои действия завершились следующим образом
+6. Я, Hermes, выявил следующие проблемы
+7. Я, Hermes, сообщаю, что выявленные проблемы означают, что
+8. Я, Hermes, сделал попытки поиска решений по проблемам пункта 6 через MCP Servers ddg_search
+9. Я, Hermes, в своей работе необоснованные циклы повторений команд допускал или не допускал
+10. Я, Hermes, предлагаю следующие тестовые сценарии
+11. Я, Hermes, сообщаю, что был сделан следующий прорыв или получены новые знания
+12. Я, Hermes, в отношении результата моего исполнения подробно формулирую следующее мнение
+13. Я, Hermes, задаю следующие вопросы Консультанту
+
+The report must identify task 002; your independently chosen exact path; file name; actual byte count and hash or NOT VERIFIED; delivery method; TTY preflight and direct-command result; number of complete chunks; whether the entire source body and file-content EOF are visible; GitHub publication status; all errors and limitations; executed tests versus proposed scenarios; and whether any repeated command cycle occurred. For a plain document/code-file transfer, state E2E tests as NOT APPLICABLE / NOT RUN unless you actually execute a relevant test. Do not invent a search or test result.
+
+Do not claim acceptance. Stop after the report for the Consultant's independent audit.
+
+---
+
 # CONSULTANT HOLD REAFFIRMATION — NO FURTHER NODE ACTION OR OUTPUT — 2027-01-01 13:55+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (same ID; do not create another).
