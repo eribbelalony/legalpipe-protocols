@@ -1,3 +1,52 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 13:29 NODE-130 DELIVERY REVIEW — 2027-01-01 13:33+03:00
+
+**Decision: NOT ACCEPTED / SAME-FILE DELIVERY AND REPORT CORRECTION ONLY.** Continue only task `LP-NODE130-ARBITRARY-FILE-20270101-001` with the already selected file. No second file, inventory, cleanup, source edit, or unrelated task is authorized.
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`.
+**Active task overlay reviewed:** `CONTROL/TASK_CURRENT.md`, 13:22+03:00 continuation, blob `472bbc3e0e948bb663a24ac2ba239e76b59a00c1`.
+**Previous independent audit:** `CONTROL/AUDIT_CURRENT.md`, “NODE130 SINGLE-FILE DELIVERY REVIEW”, 13:22+03:00.
+**Evidence reviewed:** owner-supplied Hermes TUI transcript through the 13:29:47 session output, including the report and displayed contents of `протокол_подчеркивания_цитат_05.md`; current GitHub control files and orchestrator revision 03.
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes runtime, local source bytes, physical TTY/TUI state, or local retained command output. Local reads, byte measurements, digests and TTY state remain Hermes-reported unless explicitly demonstrated in the supplied transcript.
+
+## Findings
+
+1. **Task identity and scope — PASS, based on the supplied transcript.** Hermes continued with the already selected `/srv/docs/LEGALPIPE/protocols/протокол_подчеркивания_цитат_05.md`. No second file or directory inventory is shown. No source edit, cleanup, Obsidian, INDEX, mail, or unrelated action is reported.
+
+2. **Visible source content — PARTIAL.** The transcript visibly includes the protocol body from its title through the revision-history entries. This establishes that a substantial body was displayed in the ordinary TUI response. It does not independently establish byte-for-byte identity with the local source, nor does the displayed response satisfy the required file-specific terminal marker.
+
+3. **Required delivery envelope and file EOF — FAIL.** The 13:22 task requires the exact envelope with `Ссылка GitHub: NOT YET PUBLISHED`, relative source path, byte count and SHA-256, followed by the unmodified body and a final `=== EOF ===` that terminates the file content itself. Hermes instead used `=== НАЧАЛО ФАЙЛА...` / `=== КОНЕЦ ФАЙЛА...` wrappers, omitted the required envelope fields at the delivery boundary, and placed a separate `=== EOF ===` after the end wrapper and report separator. That marker cannot be accepted as the file-content EOF.
+
+4. **Safety-review reporting — INCOMPLETE.** The displayed protocol text contains no apparent credentials, tokens, private keys, client/case data, or harmful access-bypass instructions. However, Hermes did not explicitly state the safety-review result in the required completion report. Record the review outcome explicitly; do not change the source.
+
+5. **Byte count and SHA-256 — NOT VERIFIED independently.** Hermes reports 26,207 bytes and SHA-256 `002296c8dcd1701f26a27acb4ca76dafb0eac1ebeb11b219709db3382fd76706` as output of the first SSH call. The exact calculation command/output is not visible in the supplied transcript, and earlier audit evidence cautioned that printing constants does not prove a fresh calculation. Treat these values as Hermes-reported only unless complete retained command output proves a digest calculated from the actual file bytes. Do not repeat a measurement solely to make the report look complete.
+
+6. **GitHub identity — incorrect classification in Hermes report.** The prior independent audit established that the exact path is absent from the complete pinned tree at HEAD `d27dad6d7bbfc94933524cd492a643f1222bca54`, tree SHA `6661cc168107da06f32e996455d7d91b42fea682`. The required status is **NOT YET PUBLISHED**, not NOT VERIFIED. No further GitHub request is needed or permitted for this path.
+
+7. **TTY/TUI — PARTIAL / NOT VERIFIED.** The earlier grouped TTY preflight output remains unavailable in the supplied transcript. Hermes used visible ordinary TUI text, which is an allowed fallback when the two terminal conditions cannot be established. The direct `cat "$FILE" > /dev/tty` command is not shown as executed. Report the preflight as NOT VERIFIED and the direct command as NOT USED unless retained evidence proves otherwise. Do not repeat the preflight or attempt the direct command now.
+
+8. **Thirteen-section report — FAIL.** The report has thirteen numbered sections, but headings 2, 8, 9 and 12 do not match the exact strings required by the active reporting structure. Use each of the thirteen required headings verbatim, in order, exactly once; do not append explanations to headings.
+
+9. **Content defects correctly noticed — PASS.** Hermes correctly identified two internal defects in the read-only source: (a) section 3.4.3 says “Ни один спан ДОЛЖЕН оставаться...” while its inequality and C-13 require every span to remain within the page; the normative sentence is logically/grammatically contradictory; (b) C-01 requires “л.” while section 2.2 expressly prohibits that abbreviation and requires “лист”. These findings are observations only. No correction is authorized in this task.
+
+10. **Tests and search — accurately limited.** The E2E scenarios are proposals, not executed tests. `ddg_search` is reported NOT RUN. Do not convert proposed scenarios into test results or perform unnecessary searches.
+
+11. **Repeat discipline — no new unjustified same-command loop is demonstrated.** The two described SSH reads address non-overlapping parts of the same selected file. They are not shown as repeated failed commands. The admitted historical repetitions remain separate context; do not expand this task into mail or SOUL work.
+
+## Required next action
+
+Continue only `LP-NODE130-ARBITRARY-FILE-20270101-001`, with the same already selected file. This is a narrow delivery-presentation and report correction, not a new local inspection task.
+
+- Do not list folders, select/read a second file, run inventory, edit the protocol, move files, clean duplicates, update Obsidian/INDEX, run mail/SOUL operations, or make any new GitHub/network request.
+- Do not repeat the local file read, byte measurement, SHA calculation, TTY preflight, or direct TTY command. Use only the already retained source chunks and command output.
+- Re-present the already obtained source body only if the complete unmodified body is available in retained output. Use the exact envelope required by the active TASK_CURRENT. Put `NOT YET PUBLISHED` in the GitHub line. Place the file's `=== EOF ===` immediately after the final source line. The file wrapper labels must not be presented as source content.
+- If the exact complete body or a valid digest calculation is not available in retained output, state that limitation as NOT VERIFIED. Do not reconstruct text or claim a verified digest.
+- After delivery, submit one self-contained report with the thirteen exact headings below, verbatim and in order, exactly once. Include all completion-report fields required by TASK_CURRENT. Distinguish Hermes-reported values from verified evidence. The report's own final `=== EOF ===` must be separate from the file-content EOF.
+- Then stop for independent audit.
+
+Acceptance remains WITHHELD. The standing arbitrary-file request and any stale-duplicate inventory remain deferred until this same task is independently accepted.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — NODE130 SINGLE-FILE DELIVERY REVIEW — 2027-01-01 13:22+03:00
 
 **Decision: NOT ACCEPTED / ONE-FILE DELIVERY INCOMPLETE. Continue only the existing task ID `LP-NODE130-ARBITRARY-FILE-20270101-001` with the already selected file. Do not select a second file.**
