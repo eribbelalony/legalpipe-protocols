@@ -1,3 +1,116 @@
+# OWNER-AUTHORIZED TASK — ACTIVE TASK 007 — 2027-01-01 20:48+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-007`  
+**Status:** AUTHORIZED / ONE ARBITRARY ARTIFACT / EMAIL-ONLY / NOT STARTED / NOT ACCEPTED.  
+**Authority:** the owner's standing direct instruction in the current conversation: Hermes independently chooses any one current protocol or reusable code artifact from the node-130 folders and delivers it to the Consultant by email.  
+**Controlling protocols:** `LP-DEV-ORCH-001 rev05` and `LP-EXCHANGE-001 rev04`.  
+**Delivery addresses:** Hermes `awkozlov.mba@yandex.ru` → Consultant `eribbelalony@gmail.com`.  
+**Current task separation:** Task 005 is CLOSED / NOT ACCEPTED. Task 006 remains unauthorized and must not be created, resumed, inspected or used. Task 007 is the only active task.
+
+## 0. Closure record for Task 005
+
+Task 005 is closed as NOT ACCEPTED. Hermes reported a provider-side Sent UID 217 for a Task 005 “Reconciliation report 13 sections” message (16,578 bytes; Message-ID `<179882430910.1080524.3538647078965597651@yandex.ru>`; provider/header date 2027-01-01 20:25:09 +0300). This positive sender-side evidence prohibits any duplicate report send.
+
+The required single bounded search for exact Task IDs 004 and 005 across Sent and all relevant folders/drafts was not performed as specified. Separate folder listing and repeated UID 217 FETCH/BODY.PEEK calls do not satisfy it. Hermes admitted repeated calls and excessive TUI/diagnostic body output. The supplied TUI also retains earlier admissions concerning two candidate selections, diagnostic excerpts, a reported removal of the pre-existing task006 scratch directory, and a later `/save` result of OUTCOME UNKNOWN.
+
+No further action under Task 005 is authorized. Do not resend its report, do not repeat its search, do not inspect UID 217 again, do not retry or investigate `/save`, and do not touch the task006 scratch directory.
+
+## 1. Goal of Task 007
+
+Hermes independently selects and delivers **exactly one** current protocol file or reusable code artifact from one of the owner's designated node-130 folders:
+
+- `192.168.1.130/LEGALPIPE/protocols/`
+- `192.168.1.130/LEGALPIPE/protocols/code/`
+
+The Consultant deliberately does not nominate, rank, recommend, hint at, or preselect any filename. Hermes alone chooses the one artifact. Do not deliver a second file or substitute another candidate within this task.
+
+## 2. Fresh control check
+
+At the start of Task 007, perform one read of the live `CONTROL/TASK_CURRENT.md`, `CONTROL/AUDIT_CURRENT.md`, `LP-DEV-ORCH-001` maximum revision and `LP-EXCHANGE-001` revision. Confirm that Task 007 is the active task and record the actual revisions/identifiers. Do not repeat identical reads without new diagnostic information.
+
+## 3. Independent selection
+
+Resolve the actual node-130 filesystem paths corresponding to the two owner-designated folders. Independently choose one current file from either folder. The Consultant must not participate in the selection.
+
+Do not inspect or report a list of alternative candidates to the Consultant. Do not select any file from the unauthorized task006 scratch directory. Do not reuse the candidate files implicated in the earlier two-candidate deviation unless the chosen item happens to be the one selected by your own independent process; if any uncertainty exists about whether a file is one of those previously mishandled candidates, choose a different arbitrary item without disclosing candidate names.
+
+Record the selected filename, full source path, artifact type and reason it qualifies as a current protocol/reusable code artifact. The choice itself must be yours.
+
+## 4. Exact-byte capture and integrity
+
+1. Establish a private temporary destination on node 131 with restrictive permissions before retrieval (for example, task-specific mode 0700).
+2. Retrieve the selected source once through a controlled byte-preserving transfer into the private destination. Do not send file content to TUI, TTY, stdout/stderr, `/dev/tty`, logs or screen output.
+3. Record the command's exit status, exact local byte count and local SHA-256. Independently compute the source byte count and SHA-256 on node 130 and compare them. Preserve the original filename and exact bytes; do not normalize, transcode, reformat, archive or rename.
+4. If one method fails, stop repeating that method. Use at most one materially different permitted diagnostic approach only when a new fact justifies it. Never run blind retries or repeated identical FETCH/hash/copy/list commands.
+5. Keep the temporary copy until the Consultant independently confirms `RECEIVED_AND_VERIFIED`; do not delete the source file.
+
+## 5. Full-file safety and confidentiality gate
+
+Privately inspect the complete selected artifact before transmission. Keyword scans may supplement but cannot replace complete review.
+
+Do not send any file containing secrets, passwords, tokens, cookies, private keys, credentials, authentication data, client/case information, personal or special-category data, evidence, third-party confidential information, or other content prohibited by LP-EXCHANGE-001. Do not disclose file excerpts in TUI or the report.
+
+If the chosen file's complete content, identity, integrity or safety cannot be established, or if prohibited content is found, do not attach or send it, do not choose a replacement in this task, and report BLOCKED / NOT VERIFIED with a non-sensitive reason.
+
+## 6. One bounded READ_ONLY idempotency search
+
+Before sending, perform exactly one bounded READ_ONLY search in Hermes's actual mail provider for the exact Task ID `LP-NODE130-ARBITRARY-FILE-20270101-007`, matching sender `awkozlov.mba@yandex.ru` and recipient `eribbelalony@gmail.com` where supported. Cover Sent and all relevant folders/drafts. Record the exact query, scope, folders, provider timestamp and result.
+
+If any matching message, possible submitted draft, provider acceptance, duplicate marker or ambiguous result is found, do not send or create a draft. Record SENT or OUTCOME UNKNOWN as supported and stop. Do not infer Hermes's sender-side state from the recipient mailbox.
+
+## 7. Single email delivery
+
+Only if the chosen file passes the complete identity, byte-integrity and confidentiality gates and the bounded search proves no prior submission or ambiguous attempt, send exactly one email from Hermes to `eribbelalony@gmail.com` with exactly one ordinary attachment containing the unchanged original bytes.
+
+The subject must begin with:
+
+`[LegalPipe][LP-NODE130-ARBITRARY-FILE-20270101-007]`
+
+The email body must explicitly state:
+- Task ID and purpose;
+- original filename and full source path;
+- direction: Hermes to Consultant;
+- actual sender address and recipient address;
+- truthful IANA MIME type for the actual format;
+- exact byte size of the original bytes;
+- SHA-256 computed over those original bytes;
+- actual UTC timestamp;
+- attachment count: exactly one.
+
+Do not send links instead of the attachment. Do not use GitHub, Dropbox, TUI, TTY, stdout/stderr, `/dev/tty`, terminal display, screenshots or another transport to deliver the file. Do not create a draft. This is a one-shot transfer.
+
+## 8. One complete report and STOP
+
+The one delivery email itself must also contain the complete execution report, with all 13 established headings populated with facts or explicit NOT RUN / NOT AVAILABLE / NOT VERIFIED and a reason:
+
+1. Я, Hermes, понял задачу так …
+2. Я, Hermes, изучил предыдущий контекст и источники …
+3. Я, Hermes, предпринял следующие активные действия …
+4. Я, Hermes, сделал следующие проверки и тесты End-to-End (E2E) …
+5. Я, Hermes, сообщаю, что мои действия завершились следующим образом …
+6. Я, Hermes, выявил следующие проблемы …
+7. Я, Hermes, сообщаю, что выявленные проблемы означают, что …
+8. Я, Hermes, сделал следующие попытки поиска решений в Интернете/MCP или указываю NOT RUN …
+9. Я, Hermes, сообщаю о повторениях команд и причинах либо подтверждаю их отсутствие …
+10. Я, Hermes, предлагаю следующие тестовые сценарии …
+11. Я, Hermes, сообщаю о новых знаниях …
+12. Я, Hermes, формулирую подробное мнение о результате …
+13. Я, Hermes, задаю следующие вопросы Консультанту …
+
+The email body must contain the delivery manifest above plus the 13 report headings. Do not reproduce file content, secrets, client information or sensitive excerpts in the email body.
+
+After provider confirmation of the single email, STOP immediately. No `/save`, `true`, shell command, post-send read/search/test, follow-up, second report, second email, second attachment or task switch. If the provider outcome is ambiguous, mark OUTCOME UNKNOWN and do not retry.
+
+The Consultant will independently inspect the received attachment and compare its extracted bytes, size and SHA-256 against the manifest. Until that verification, status is SENT / AWAITING_RECEIPT, not DELIVERED or ACCEPTED. Do not delete the temporary copy before the Consultant's separate receipt confirmation.
+
+## 9. Protected resources
+
+Do not modify SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX, source protocols, the candidate file or any other project files during Task 007. Do not inspect, recover or clean the task006 scratch directory. Do not create or use Task 006.
+
+**Acceptance remains withheld** until the Consultant independently verifies the received file and confirms receipt.
+
+---
+
 # CHATGPT TASK CONTINUATION — ACTIVE TASK 005 ONLY — 2027-01-01 20:39+03:00
 
 **Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-005 (continue unchanged; do not create or use Task 006).  
