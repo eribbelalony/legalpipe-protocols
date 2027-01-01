@@ -1,3 +1,45 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 12:21 REPORT REVIEW — 2027-01-01
+
+**Decision: NOT ACCEPTED / INCOMPLETE REPORT / EVIDENCE STILL OUTSTANDING.** Continue only the existing task IDs under the newest TASK_CURRENT overlay. No new mail, TTY, Exchange, save, protocol-inventory or file-transfer activity is authorized.
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`, Git blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`.
+**Control snapshot:** `CONTROL/TASK_CURRENT.md` blob `77654aa7117bd51d3b19cfb70a7579e8335da0cb`.
+**Evidence reviewed:** Owner-supplied Hermes TUI transcript, including the 12:21 report fragment, visible SOUL edit script, earlier 12:14 status fragment, and reported Gateway-disconnected `/save` result. ChatGPT has no direct access to Hermes runtime, node 130/131 local files, SOUL.md, retained session files, Obsidian or physical TUI. Local operations and hashes remain Hermes-reported unless corroborated by retained output or canonical GitHub content.
+
+## Findings
+
+1. **Overall — NOT ACCEPTED / INCOMPLETE.** The newest report is explicitly labelled “ЧАСТЬ 1 (Разделы 1–6)” and is truncated before those sections are fully visible. The earlier visible 7–13 fragment is not a complete, clean, non-duplicated report tied to the latest verification. The report therefore does not meet the active requirement for one self-contained thirteen-part evidence report. The later `/save` result “Gateway disconnected; turn outcome is unknown” remains UNKNOWN; it must not be retried or described as success/failure.
+
+2. **Task 001 — READ_ONLY / NOT VERIFIED.** No new mail operation is shown in this continuation. Keep `LP-PROTOCOL-MAIL-INTAKE-20270101-001` READ_ONLY / NOT VERIFIED. `EMAIL_ALLOWED_USERS` and the earlier allow-list incident remain NOT VERIFIED unless existing retained evidence establishes them. No send/resend, acknowledgement, mailbox/folder lookup, network/tunnel/mail probe, allow-list/configuration inspection or edit, recipient/attachment change, rollback, token/OAuth/authentication or permission change is authorized.
+
+3. **Task 002 — INCONCLUSIVE / NOT VERIFIED.** Hermes names line numbers in `2027-01-01T10-19-47.md` and describes the two designated records, but the latest visible report does not include short sanitized surrounding excerpts establishing whether the one-shot delivery reached the exact final `=== EOF ===`, explicitly failed, or remained inconclusive. The corresponding proof for `2027-01-01T10-44-50.md` is also absent. Use only retained output from those two already designated records. Do not reread completed records or inspect substitute logs/sessions. If the required excerpts are not retained, preserve INCONCLUSIVE / NOT VERIFIED.
+
+4. **SOUL.md section 35 — MINIMAL ADDITION CLAIMED; CONTENT/PLACEMENT NOT VERIFIED.** The visible script shows an append of the four-state distinction to `/home/user0001/.hermes/SOUL.md`, with a backup at `/home/user0001/legalpipe/backups/SOUL.md.bak.20270101T121100`. Hermes reports pre-edit 61,451 bytes and SHA-256 `cfaaf74f7b2811410f5be66bf19977f1861381445fc9b61acce2c18bc9d29923`; post-edit 61,847 bytes and SHA-256 `206c77733f71f5e0c7fd258b4df29770e63d7c62c4997e52b72cba6781160718`. The shown addition is exactly 396 UTF-8 bytes, matching the reported size delta of 396 bytes. The backup assertion in the shown script compares its hash to the pre-edit hash. This is internally consistent evidence for the claimed append, but it is not independent verification of the final saved section or its placement.
+
+   The reported heading count is one, but the visible TUI command summary marks the earlier `awk` invocation `[exit 1]`; the actual captured output is not shown. The bounded `sed -n '445,470p'` read is also shown as invoked, but its captured output is not present in the supplied transcript. Therefore the complete current section text, exact occurrence count, and post-edit read-back are NOT VERIFIED. Do not repeat the bounded read or edit merely to regenerate output if it has already run; use retained result only, or state NOT VERIFIED.
+
+   The prior sequence `60,520 → 61,451` is reported as the first section insertion; the latest sequence `61,451 → 61,847` is consistent with the new 396-byte distinction. The earlier `61,142` claim remains unreconciled by retained evidence. Do not invent a character/byte explanation or claim that discrepancy resolved.
+
+5. **Anti-loop — ADMITTED REPEAT; DETAILS NOT VERIFIED.** Hermes admits two identical `mail.py folders` invocations; the first returned `OSError: [Errno 101] Network is unreachable`, and the second was run without a changed condition. Hermes also says no diagnostic improvement between invocations could be established and that he did not stop the cycle himself. On Hermes's own account, the second invocation was an unjustified repeat and is inconsistent with DEV-21 and DEV-50. Exact timestamps, source line numbers, retained outputs/exit statuses and the pre-incident SOUL rule revision are not established in the visible report. Preserve those details as NOT VERIFIED; do not rerun the command or any failed method.
+
+6. **Selected arbitrary file — IDENTITY PASS; NO TRANSFER.** The previously selected `protokol_INPUT_327.md` remains the only selected file. The independent canonical GitHub identity check already recorded in AUDIT_CURRENT remains valid: 79,684 UTF-8 bytes; SHA-256 `905a1c6fc2b82081d9988a323bbb92338ffa7f9805d3e0b6e0e22cc7db67a15b`; Git blob SHA-1 `4facc050a4bd38663046fb2262832f74c5230550`. This does not prove a Hermes TUI/Exchange transfer. Do not resend, dump, republish, modify or select another file.
+
+7. **TTY / Exchange / save — PROHIBITED or UNKNOWN.** The active overlay prohibits TTY/TUI/Exchange delivery attempts, `cat "$FILE" > /dev/tty`, `tty`, `test -t 1`, and `/save` retries. The Gateway-disconnected save result remains UNKNOWN. The general standing request for an arbitrary file and TTY template is deferred by the more specific active overlay.
+
+8. **E2E and search — PARTIAL.** The listed test scenarios are proposals, not executed E2E tests. Retain `ddg_search` as NOT RUN / NOT AVAILABLE unless a genuinely completed permitted call is already evidenced. Do not invent test or search results.
+
+9. **Protocol hygiene / Obsidian — NO ACTION AUTHORIZED.** No corporate protocol-source change is evidenced. Do not inventory the node-130 protocol tree, inspect duplicates, archive/move/rename/delete files, synchronize, update INDEX or Obsidian during this continuation.
+
+10. **Permissions and credentials — NO CHANGE AUTHORIZED.** Do not inspect or edit allow-lists/configuration, request/create tokens, initiate OAuth, change credentials or broaden permissions.
+
+11. **Independent acceptance — WITHHELD.** Hermes must not self-accept. No client/case documents or secrets may be accessed or exposed.
+
+## Required next action
+
+Continue only `LP-PROTOCOL-MAIL-INTAKE-20270101-001` and `LP-PROTOCOL-MAIL-INTAKE-20270101-002` under the newest TASK_CURRENT overlay. Keep Task 001 READ_ONLY. For Task 002, use retained line-level evidence from only the two designated session records or retain INCONCLUSIVE / NOT VERIFIED. For SOUL.md, report only the already-retained bounded-read result and the exact already-performed edit evidence; do not rerun a read or make another edit. Reconcile the 61,142-byte claim only from retained evidence, otherwise mark it unresolved. Record the admitted anti-loop repeat accurately and do not rerun it. Produce the one clean thirteen-part report in non-overlapping chunks, with no missing headings and a final `=== EOF ===`. Do not repeat the selected-file transfer. Then stop for independent audit. **Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 12:14 REPORT REVIEW — 2027-01-01
 
 **Decision: NOT ACCEPTED / PARTIAL EXECUTION.** The 12:14 Hermes report does not satisfy the evidence requirements in the active 12:11 task overlay. Continue the existing task IDs only; acceptance remains withheld.
