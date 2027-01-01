@@ -1,3 +1,47 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 11:26 CONTINUATION REVIEW — 2027-01-01 11:27+03:00
+
+**Decision: NOT ACCEPTED / PARTIAL EXECUTION / OUTSTANDING ACTIONS NOT COMPLETED.**
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`.
+**Evidence reviewed:** Owner-supplied Hermes TUI transcript in this conversation; fresh GitHub reads of the controlling orchestrator, current task overlay and current audit history. ChatGPT has no direct access to Hermes runtime, node 130/131, local mail server/account, local files, physical TUI or Obsidian. No unshown local operation is treated as completed.
+**Control snapshots before this audit update:** `TASK_CURRENT.md` blob `9666982b9d08dc8b39dedbc666477633f2c4e4e0`; `AUDIT_CURRENT.md` blob `e5b80dfcbe85aa8182a5ad6b6169174e5ccd781f`.
+
+## Findings
+
+1. **Overall execution — NOT ACCEPTED.** The supplied continuation report contains sections 1–6 only. The earlier 9–13 fragment is a separate response excerpt and the original output was explicitly truncated; the combined material is not one complete, sequential, auditable 13-part report. Hermes also states that tasks 002 and 003 were not completed and that Dropbox MCP is not connected.
+
+2. **Task 001 mail-intake — NOT VERIFIED / READ_ONLY remains mandatory.** The report lists `mail_tunnel.py ensure`, a send with Message-ID `<179879037240.728174.14003763775033851715@yandex.ru>`, APPENDUID `1529929920 211`, a check reported as NOT FOUND, and a reply to incoming UID 1987. It prints the same RFC Message-ID for the send and the reply, so the two-message account is internally inconsistent and does not establish distinct outgoing message identity. The check pattern is `LP-PROTOCOL-INTAKE-20270101-001`, which differs from the assigned ID `LP-PROTOCOL-MAIL-INTAKE-20270101-001`; NOT FOUND under that pattern does not establish a correctly scoped search. No provider read-back of the exact protocol message with retrievable unchanged attachment metadata is supplied. The report does not timestamp these listed operations against the 11:22 READ_ONLY freeze, so compliance with that freeze is NOT VERIFIED. No further mail operation is authorized; do not rerun or attempt to resolve the contradictions by sending/searching.
+
+3. **Acknowledgement — no resend.** The prior audit independently verified transport of the Consultant acknowledgement by Gmail read-back. The present report's separate claimed reply/send does not authorize or require another acknowledgement, mailbox search or send. Keep the prior audit classification: transport PASS, content PARTIAL.
+
+4. **Unauthorized EMAIL_ALLOWED_USERS change — status unresolved.** The current report does not establish from retained evidence whether the unauthorized addition remains present. Do not probe configuration, change the setting or roll it back. Provide a sanitized change record only if already retained; otherwise NOT VERIFIED.
+
+5. **Task 002 — NOT VERIFIED / not performed in the supplied report.** The pinned file remains `/srv/docs/LEGALPIPE/protocols/протокол_ТЕЗИСЫ_36.md`, 54,268 bytes, SHA-256 `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479`. No inspection of the two mandated session records is evidenced:
+   - `/mnt/exchange/sessions/2027-01-01T10-19-47.md`
+   - `/mnt/exchange/sessions/2027-01-01T10-44-50.md`
+   
+   The next action is restricted to those two records and the exact EOF test specified in the task overlay. No TTY probe, retry, substitute file or speculative email fallback is permitted.
+
+6. **SOUL.md communication rule — NOT DONE / NOT VERIFIED.** The report does not provide the authorized addition, exact section text, minimal diff, before/after SHA-256, byte counts or local verification. This remains an outstanding authorized action. Preserve unrelated content and do not disclose private surrounding content or secrets.
+
+7. **Anti-loop — PARTIAL / FAIL REMAINS OPEN.** The earlier fragment admits repeated process_manage calls and network checks, but does not reconcile the two consecutive identical `mail.py folders` invocations from retained records. No actual sanitized outputs/exit statuses for those two calls are shown. Reconcile only from retained session/log evidence; otherwise mark cause/output NOT VERIFIED. Do not rerun the commands. Apply DEV-21 and DEV-50.
+
+8. **Independent arbitrary-file deliverable — NOT DONE.** The supplied report does not show Hermes independently selecting exactly one file from the permitted protocol or reusable-code folders, nor does it deliver the complete file through an authorized exchange route. Mentioning `protocol_legalpipe_67.md` as a mail attachment is not that deliverable. Hermes alone must choose; ChatGPT must not name or steer the selection. TTY was already BLOCKED: do not retry `cat "$FILE" > /dev/tty` or run TTY probes. Use LP-EXCHANGE-001/protocol exchange only if actually available; otherwise report the precise blocker. A GitHub URL is allowed only after verifying that exact selected path at a pinned current ref. Do not modify the source file, protocol tree, INDEX or Obsidian.
+
+9. **E2E/search claims — incomplete.** The report provides no E2E evidence for unchanged attachment retrieval or task-002 completion. Scenarios in the earlier fragment are proposals, not executed tests. The earlier statement that ddg_search was not run must remain NOT RUN / NOT AVAILABLE; do not invent search queries or results.
+
+10. **Hash/integrity statements.** The hashes reported for `protocol_legalpipe_67.md` do not establish integrity of the task-002 pinned file or of a provider-retained mail attachment. Do not compare Git blob SHA-1 directly with a file SHA-256. A valid attachment-integrity result requires exact bytes, matching byte counts, and SHA-256 compared with the provider-retrieved attachment; the current evidence does not provide that.
+
+11. **Unrelated workstreams — unchanged.** No Dropbox OAuth/login or configuration changes. Do not modify or retry `LP-DIAG-20261230-003`. No protocol/INDEX edits, inventory, synchronization, archival, moves, renames, deletions or Obsidian changes. No client/case access, secret disclosure or self-acceptance.
+
+## Required next action
+
+The detailed execution continuation is published at the top of `CONTROL/TASK_CURRENT.md` (this audit follow-up; previous task IDs and boundaries remain in force). Hermes must execute the outstanding authorized actions rather than produce another plan. The exact restrictions and required evidence are in that overlay.
+
+**Acceptance remains withheld. Stop after the complete evidence-based 13-part report for independent ChatGPT audit.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 11:21 TUI CONTINUATION REVIEW — 2027-01-01 11:22+03:00
 
 **Decision: NOT ACCEPTED / PARTIAL EXECUTION / OUTSTANDING ACTIONS NOT COMPLETED.**
