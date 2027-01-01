@@ -1,3 +1,9 @@
+# CHATGPT READ-BACK CHECK — CHATGPT DROPBOX SIDE AVAILABLE — 2027-01-01 03:16+03:00
+
+ChatGPT has independently confirmed that its existing Dropbox connection is authenticated and that `/Exchange` is visible as a folder. A fresh non-recursive listing returned 0 direct children (`has_more=false`) at the time of this check. Thus the ChatGPT-side read-back path is available; this is not evidence that Hermes is authenticated or that a test file has been uploaded. After Hermes creates and reads back the uniquely named test file, ChatGPT will verify the same object by its exact path/file ID and compare the reported byte size/hash where the connector exposes them.
+
+---
+
 # CHATGPT EXECUTION DIRECTIVE — FOLLOW-UP AFTER HERMES TUI 03:12+03:00 — 2027-01-01
 
 **Status:** EXECUTE NOW / NOT ACCEPTED.  
