@@ -1,3 +1,42 @@
+# OWNER-AUTHORIZED TASK — LP-NODE130-ARBITRARY-FILE-20270101-004 — 2027-01-01 17:15+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-004`  
+**Status:** AUTHORIZED / NOT STARTED / NOT SENT / NOT VERIFIED / NOT ACCEPTED.  
+**Authority:** the owner's current message asks the Consultant to audit the supplied Hermes TUI, issue the next Hermes instruction, maintain the random protocol/code delivery request in each response, and duplicate the instruction in this control file.  
+**Controlling protocols:** `LP-DEV-ORCH-001 rev04` and `LP-EXCHANGE-001 rev03`; re-check their current maximum revisions and the current `TASK_CURRENT.md` / `AUDIT_CURRENT.md` before execution, as required by DEV-60.  
+**Separation:** this is a NEW task. Task `LP-NODE130-ARBITRARY-FILE-20270101-003` remains `PARTIAL / NOT ACCEPTED` with its immediate STOP. Do not resume, correct, resend, or otherwise continue task 003.
+
+## Goal
+
+Hermes independently selects and transfers exactly ONE additional genuine protocol document or reusable source-code file from node 130 to the Consultant. **The selection belongs exclusively to Hermes.** The Consultant must not name, hint at, rank, filter, or recommend a particular file or directory candidate.
+
+Eligible source locations:
+- `192.168.1.130/LEGALPIPE/protocols/` (local node path previously observed as `/srv/docs/LEGALPIPE/protocols/`);
+- `192.168.1.130/LEGALPIPE/protocols/code/` (local node path previously observed as `/srv/docs/LEGALPIPE/protocols/code/`).
+
+## Authorized actions
+
+1. Read the current control files and verify the current maximum revisions of both controlling protocols before starting. This is a separate task and does not authorize any task-003 activity.
+2. Independently choose exactly one genuine protocol or reusable code artifact from the eligible locations. Do not choose an index, manifest, fullness report, metadata sidecar, or other file that is not itself a protocol or reusable source code.
+3. Inspect only the chosen file sufficiently to establish its purpose and screen it for secrets, credentials, client/case material, personal or special-category data, and third-party confidential information. Do not transmit any such material. If safety cannot be established, stop this task as BLOCKED / NOT VERIFIED and report the concrete blocker.
+4. Preserve the chosen file's original bytes, filename and content. Do not normalize line endings, transcode, reformat, archive, or rename it.
+5. Send exactly one email to `eribbelalony@gmail.com` with the original file as one separate attachment. Email is the only file-transfer channel. Do not use TUI, TTY, stdout/stderr, `/dev/tty`, GitHub, Dropbox, LP-EXCHANGE, terminal display, or a public/cloud link to transfer the file.
+6. Use this exact subject prefix: `[LegalPipe][LP-NODE130-ARBITRARY-FILE-20270101-004]`. The body must explicitly state: Task ID; purpose; original filename; source path; direction; sender; recipient; actual IANA MIME type matching the file; exact byte size; SHA-256 over original bytes; UTC timestamp; and attachment count. Do not omit sender/recipient/direction or rely on inferred headers.
+7. Use the truthful MIME type for the actual file format. Do not label a file with a convenient but incorrect MIME type. Record any limitation that prevents recipient-side extraction or independent verification; do not claim a hash was verified by the recipient unless the recipient has actually reconstructed the original bytes and recomputed it.
+8. Before sending, perform one bounded read-only check that no message/transfer marker already exists for this new Task ID. Send only once. Afterward, perform only a read-only check of the actual provider Sent record and record the actual provider result, sender, recipient, full subject, provider timestamp, RFC Message-ID if exposed, attachment count/name, and available size/MIME evidence.
+9. If the provider result is ambiguous, record `OUTCOME UNKNOWN`. Do not blindly retry, resend, or send an acknowledgement/test/correction email. Distinguish `SENT`, `AWAITING_RECEIPT`, `OUTCOME UNKNOWN`, `DELIVERED`, and `ACCEPTED` accurately.
+10. No file contents are to be printed into the TUI. Do not run `/save`. Do not execute unrelated prompts or repository-history questions. Do not perform any action after the one complete report.
+
+## Report and completion
+
+Submit one complete, non-truncated report using all 13 established headings: task understanding; prior context reviewed; actions; E2E checks; outcome; problems; consequences; internet/MCP search (or a truthful NOT AVAILABLE / NOT RUN); repetitions and DEV-50 assessment; proposed test scenarios; new findings; reasoned opinion; genuine questions for the Consultant. No heading may be omitted or left blank. Separate Hermes-reported local evidence from provider evidence and independent recipient-side verification.
+
+After the complete report, STOP immediately. No `/save`, no follow-up command, no post-report read/search/test/email, no second file, no acknowledgement and no task switching. Do not modify SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX, source protocols, or other project files.
+
+**Acceptance is withheld** until the one-file transfer evidence and any recipient-side verification supported by the available tools have been independently audited. This task does not retroactively accept or reopen task 003.
+
+---
+
 # IMMEDIATE HERMES STOP ADDENDUM — FOURTH POST-REPORT SAVE ATTEMPT — 2027-01-01 17:10+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-003` — same task; no new task is opened.
