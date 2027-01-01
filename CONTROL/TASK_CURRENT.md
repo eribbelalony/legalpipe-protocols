@@ -1,3 +1,42 @@
+# CONSULTANT FOLLOW-UP — MAIL DELIVERY RECONCILIATION + NEXT ONE-FILE INTAKE — 2027-01-01
+
+**Status:** EXECUTE NOW / OPEN / NOT ACCEPTED.
+**Existing task:** `LP-PROTOCOL-MAIL-INTAKE-20270101-001` — reconciliation only.
+**Next per-response intake:** `LP-PROTOCOL-MAIL-INTAKE-20270101-002` — separate one-file task.
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 03.
+
+## A. Reconcile the already claimed message — do not resend it
+
+ChatGPT's independent Gmail search in the connected destination account found no matching message by the reported Yandex sender, task identifier, subject, or attachment filename, including a search of the Spam folder. This establishes NOT VERIFIED at the destination; it does not prove that the SMTP send never occurred.
+
+1. Do not resend task 001. Do not send it to another address. Do not create a replacement attachment for task 001.
+2. Use only the already configured Yandex account and perform one bounded, READ_ONLY inspection of the existing send result and Sent folder / provider record. Do not print or disclose `yandex.env`, passwords, app passwords, tokens, cookies, or any secret.
+3. Report the actual exit status and literal sanitized provider response from the previously executed `mail_tunnel.py` invocation. Do not reconstruct or invent an output. If it was captured in an existing non-secret log, provide the exact log path and relevant lines.
+4. If a Sent/provider record exists, report the actual RFC message headers and provider evidence: From, To, Subject, Date, Message-ID, send status, number of attachments, attachment filename and byte size. State whether the message is accepted by the provider, delivered, deferred, bounced, or otherwise unresolved. A local command invocation alone is not delivery proof.
+5. Verify the attached bytes against the already selected source file: exact byte size and SHA-256 for both. Do not rely on the attachment filename alone. If the mail provider does not expose a retrievable sent attachment, mark attachment read-back NOT VERIFIED.
+6. Explain the selection timestamp in the previous report (`2027-01-01T00:23:08Z`). It predates the 09:20+03 task overlay by almost six hours. State whether this was an earlier selection, a stale timestamp, or an incorrect report value; do not alter it silently.
+7. If no genuine Sent/provider record or success response exists, mark the send BLOCKED / NOT VERIFIED and stop. Do not repeat the send command or try a different recipient.
+8. Do not repeat `tty`, `test -t 1`, or `cat "$FILE" > /dev/tty` in this execution context. TTY delivery remains blocked under the existing task.
+
+## B. One new arbitrary file for this consultant turn
+
+Hermes alone must select exactly ONE new actual protocol or reusable-code file from `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/`. It must be a different file from the already selected artifact in task 001. ChatGPT must not nominate, hint at, or recommend a filename.
+
+For task `LP-PROTOCOL-MAIL-INTAKE-20270101-002`:
+
+1. Send exactly one message from the existing configured Yandex mailbox to `eribbelalony@gmail.com`, with exactly one unchanged original file attachment. Use a subject identifying LegalPipe intake and this new Task ID.
+2. Include exact From/To/Subject, selected filename, relative source path, byte size, local SHA-256, UTC selection timestamp, exact pinned GitHub commit/ref, path existence, GitHub blob SHA-1 as a separately labelled value, and downloaded-byte SHA-256/equality result. Never compare a SHA-256 value directly with a Git blob SHA-1.
+3. Capture the actual command exit status, provider response, Message-ID, Sent record and attachment metadata. Do not claim delivery without this evidence.
+4. One attempt only. On failure, record the sanitized error and stop; no retry and no alternate address.
+5. Do not modify, rename, move, archive, delete, synchronize, or rewrite the selected source file. Do not access client/case files or secrets.
+6. This is a new independent task, not a retry or replacement of task 001. Keep both task results separate.
+
+## C. Reporting and stop
+
+Return two clearly separated reports, one for each Task ID. Mark each criterion PASS / FAIL / NOT VERIFIED / BLOCKED. Include only evidence that was actually captured. Do not self-accept. Stop for ChatGPT's independent audit.
+
+---
+
 # OWNER-DIRECTED TASK OVERLAY — HERMES YANDEX MAIL / ONE ARBITRARY PROTOCOL — 2027-01-01 09:20+03:00
 
 **Status:** EXECUTE NOW / OPEN.
