@@ -1,6 +1,6 @@
 # INDEX.md — реестр модулей LegalPipe
 
-Модулей: 11. Файлов в protocols/: 33 (15 файлов в корне protocols/ + 18 предыдущих ревизий в protocols/ПРЕДЫДУЩИЕ/).
+Модулей: 11. Файлов в protocols/: 34 (15 файлов в корне protocols/ + 19 предыдущих ревизий в protocols/ПРЕДЫДУЩИЕ/).
 sha_130 — SHA-256 локальной копии на узле 130; sha_GitHub — SHA-256 эталонного файла из ветки main.
 
 | code | family | revision | sha_130 | sha_GitHub | inputs | outputs | called_by |
@@ -31,4 +31,4 @@ sha_130 — SHA-256 локальной копии на узле 130; sha_GitHub 
 
 | code | family | revision | canonical file |
 |---|---|---|---|
-| LP-DEV-ORCH-001 | protocol_legalpipe_development_orchestrator | 02 | [protocol_legalpipe_development_orchestrator_02.md](protocols/protocol_legalpipe_development_orchestrator_02.md) |
+| LP-DEV-ORCH-001 | protocol_legalpipe_development_orchestrator | 03 | [protocol_legalpipe_development_orchestrator_03.md](protocols/protocol_legalpipe_development_orchestrator_03.md) |
