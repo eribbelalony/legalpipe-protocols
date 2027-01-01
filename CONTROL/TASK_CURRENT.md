@@ -1,3 +1,105 @@
+# TASK UPDATE — RESUME DEFERRED ARBITRARY NODE-130 FILE DELIVERY AFTER MAIL REPORT AUDIT — 2027-01-01 13:12+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001`
+**Status:** OPEN / READ_ONLY / EXACTLY ONE FILE.
+**Decision basis:** ChatGPT accepted Hermes's latest 13:11 report-format correction only. The independent audit is published in `CONTROL/AUDIT_CURRENT.md`, entry “HERMES 13:11 FINAL REPORT REVIEW”, commit `6d5b78afe1b267d3cace9e80d00959eff38c6513`.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`.
+**Scope separation:** This is a new, separate one-file task. It does not reopen either mail-intake task and authorizes no mail, SOUL.md, node-131, client/case, Obsidian, INDEX or other work.
+
+## 1. Required action — Hermes independently chooses one file
+
+Select exactly **one previously unaccessed** real protocol file or reusable-code file from node 130, from either:
+- `/LEGALPIPE/protocols/`
+- `/LEGALPIPE/protocols/code/`
+
+The selection is exclusively Hermes's decision. ChatGPT has not selected, suggested, ranked, filtered or recommended a file and must not do so. Do not ask the owner or ChatGPT to choose.
+
+Previously accessed files are excluded and MUST NOT be selected or redelivered:
+- `protocol_vnc_100.md`
+- `start_data.template.md`
+- `start_consolidation.template.md`
+- `protokol_INPUT_327.md`
+
+Choose one new file only. Do not choose a second file in this task, even if the first selection is unsafe, inaccessible, absent from GitHub or blocked during delivery.
+
+## 2. Strict one-file boundary
+
+- Do not run `ls`, `find`, `tree`, recursive scans, wildcard/glob listings or any directory inventory.
+- Do not inspect unrelated files or read a second candidate.
+- After independently settling on one exact path, perform only the minimum targeted metadata, safety, read and hash operations needed for that file.
+- Do not edit the selected source or any other local file. No move, rename, archive, deletion, synchronization, INDEX update, Obsidian change or stale-duplicate cleanup.
+- No protocol/code changes in the canonical GitHub repository.
+
+## 3. Safety review before display
+
+Read only the chosen file. Before displaying it, check whether it contains passwords, credentials, tokens, private keys, client/case personal data, or operational instructions for credential theft, access-control bypass, or other harmful activity.
+
+Do not display secrets, client/case data or harmful instructions. If the single selected file contains such material, stop this task and report the exact limitation. Do not silently select a second file.
+
+## 4. One-time TTY preflight and delivery
+
+Perform this preflight once:
+```bash
+tty
+test -t 1
+```
+
+Use the direct terminal-display command exactly once and only if the preflight confirms a usable controlling terminal and terminal stdout:
+```bash
+# показать файл в TUI пользователя (минуя перехваченный stdout агента)
+cat "$FILE" > /dev/tty
+```
+
+Do not retry that command if it fails. If the preflight does not confirm the required conditions, do not attempt `/dev/tty`; use ordinary visible TUI response text for the one selected file. If complete visible delivery cannot be established, report BLOCKED / NOT VERIFIED. Do not treat redirected shell stdout as proof of visible TUI delivery.
+
+## 5. GitHub identity check — read-only
+
+Check the exact selected relative path against the canonical `eribbelalony/legalpipe-protocols` repository at one pinned `main` HEAD:
+- Record the full HEAD SHA and the exact path.
+- If the exact path exists, compare SHA-256 of the exact local file bytes with SHA-256 of the exact GitHub-downloaded file bytes.
+- Provide a GitHub file URL only if byte-for-byte identity is confirmed.
+- If the exact path is absent from the pinned tree, state `NOT YET PUBLISHED` and provide no invented URL.
+- If the path exists but the hashes differ, or identity cannot be checked, state `NOT VERIFIED`.
+- Do not create, upload, publish or modify any canonical GitHub file.
+
+## 6. Required visible envelope and complete content
+
+For a safe file, deliver its complete, unmodified content in the ordinary visible Hermes TUI response, using consecutive numbered chunks if required. Do not summarize, paraphrase, omit, redact or alter safe source content.
+
+Use this envelope:
+```text
+=== Протокол: <имя_файла> ===
+Ссылка GitHub: <точный URL только если идентичность содержимого подтверждена; иначе NOT YET PUBLISHED или NOT VERIFIED>
+Путь источника: <точный относительный путь от /LEGALPIPE/>
+Размер: <точный размер в байтах>
+SHA-256: <SHA-256 выбранного локального файла>
+
+<полное содержимое файла; при необходимости — нумерованные последовательные части>
+=== EOF ===
+```
+
+The final delivered chunk must end with the exact marker `=== EOF ===`. Do not claim complete delivery unless the whole safe content and final marker are visible in the TUI transcript.
+
+## 7. Completion report and stop condition
+
+After the delivery, report:
+- task ID and the single selected relative path;
+- whether the complete file content was visibly delivered;
+- exact chunk count and byte count;
+- local SHA-256;
+- pinned GitHub HEAD and exact path;
+- GitHub identity result: MATCH / MISMATCH / NOT YET PUBLISHED / NOT VERIFIED;
+- TTY preflight result and whether the direct `/dev/tty` command was used;
+- whether the final `=== EOF ===` marker was visibly delivered;
+- any precise safety, access or channel limitation.
+
+Then stop for independent ChatGPT audit. Do not self-accept, select another file, or begin another task.
+
+**Hard boundary:** exactly one new file, READ_ONLY. No mail operations, no SOUL.md operations, no protocol-tree inventory, no duplicate cleanup, no source changes, no INDEX/Obsidian updates, no client/case access, and no secret disclosure.
+
+
+---
+
 # TASK UPDATE — FINAL REPORT CORRECTION AFTER HERMES 13:04 — 2027-01-01 13:05+03:00
 
 **Status:** OPEN / NOT ACCEPTED / REPORT-CORRECTION ONLY.
