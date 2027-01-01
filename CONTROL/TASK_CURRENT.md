@@ -2,7 +2,7 @@
 
 **Status:** OPEN / NOT ACCEPTED / FINAL REPORT-FORMAT CORRECTION ONLY. Continue the existing task IDs only. This update supplements and does not replace earlier overlays.
 **Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
-**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry “HERMES 12:38 REPORT REVIEW”, commit to be confirmed after publication of this update.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry “HERMES 12:38 REPORT REVIEW”, commit `ef95c3693a190a377230c0ae45ca85ff7e3b7ed2`.
 **Pre-update TASK_CURRENT blob:** `2a731530f85f503891f0145f0e46b3e848b6faa8`.
 **Decision:** NOT ACCEPTED / ONE FINAL CORRECTED REPORT REQUIRED.
 
