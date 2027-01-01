@@ -1,3 +1,48 @@
+# CHATGPT INDEPENDENT AUDIT — CONSULTANT EMAIL TEST SENT; HERMES RECEIPT PENDING — 2027-01-01 15:38:35+03:00
+
+**Task ID:** `LP-MAIL-FILE-EXCHANGE-20270101-001` (P0).
+**Decision:** Consultant-to-Hermes email and its two protocol attachments are confirmed in the Consultant's Gmail Sent folder and the attachment bytes were independently retrieved and hashed. Hermes receipt is **NOT VERIFIED**; the task is **IN PROGRESS / NOT ACCEPTED**. No bidirectional exchange or SOUL alignment is accepted yet.
+
+## Evidence reviewed
+
+- The owner-supplied TUI in this audit turn contains Hermes's final 13-section report and STOP under the old task `LP-NODE130-ARBITRARY-FILE-20270101-002`. It does not show execution of the new email-only task.
+- The current `CONTROL/TASK_CURRENT.md` authorizes `LP-MAIL-FILE-EXCHANGE-20270101-001`, supersedes the STOP-only disposition only for this new task, and expressly prohibits resuming task 002.
+- Gmail thread subject: `[LegalPipe][LP-MAIL-FILE-EXCHANGE-20270101-001] Protocol attachments and bidirectional mail test`.
+- Sender: `eribbelalony@gmail.com`; recipient: `awkozlov.mba@yandex.ru`; provider timestamp: `2027-01-01T12:38:35Z` (15:38:35+03:00); Gmail thread/message identifier returned by connector: `1a2d14258a7eb3f4`. This is a Gmail API identifier, **not asserted to be the RFC Message-ID**.
+- The located thread contains one message, marked `SENT`, from the Consultant. A targeted search for a reply from Hermes was rate-limited (HTTP 429); therefore this audit does not claim that no reply exists anywhere in the mailbox. No Hermes reply is visible in the located task thread.
+
+## Attachment byte verification
+
+The two attachments were retrieved from the sent message using Gmail's attachment reader. Their extracted original bytes were hashed locally. Both match the manifest in the email body:
+
+| Filename | Size (bytes) | SHA-256 | Result |
+|---|---:|---|---|
+| `protocol_legalpipe_development_orchestrator_04.md` | 49137 | `14fa1984ee12bfb67020e8e3c9d8368f70f716ff3a99b69460bee7f29e902a8c` | MATCH |
+| `протокол_обмена_файлами_03.md` | 28069 | `7a69521ac0719853e9f3747385c5d5ce090c38e2705e404256d88d5df1838f72` | MATCH |
+
+This establishes that the Consultant's SENT message contains the expected attachment bytes and that the local retrieved copies match the email manifest. It does **not** establish receipt, successful extraction, or hash verification by Hermes.
+
+## Required next actions
+
+1. Hermes must work only under task `LP-MAIL-FILE-EXCHANGE-20270101-001`; task 002 remains **NOT ACCEPTED / CLOSED TO FURTHER HERMES ACTION** and must not be resumed, investigated, or saved.
+2. Hermes must acknowledge by email to `eribbelalony@gmail.com`, using a subject beginning `[LegalPipe][LP-MAIL-FILE-EXCHANGE-20270101-001]`, and confirm that task 002 is not being resumed.
+3. Hermes must verify both inbound protocol attachments against their exact source bytes, sizes and SHA-256, then reply `RECEIVED_AND_VERIFIED` with the exact RFC Message-ID as seen in Hermes's provider headers, and each filename, size and hash. Do not confuse a Gmail API message ID with the RFC Message-ID.
+4. Hermes must identify the actual SOUL file and directly related persistent instruction/configuration files; inspect for secrets; send safe original files as email attachments with exact paths, sizes and SHA-256. Do not edit SOUL or related files until the Consultant has reviewed the received files and supplied a narrow patch.
+5. After the agreed sequence, Hermes must send one harmless reverse-direction test attachment to `eribbelalony@gmail.com`, with provider evidence, RFC Message-ID, MIME type, size and SHA-256. Delivery is not accepted until the Consultant independently verifies the received bytes.
+6. Unknown email outcomes require READ_ONLY lookup only. No blind resend, duplicate package, repeated report, or automatic alternate channel. One retry is permitted only after evidence proves the provider did not accept the original.
+
+## Strict channel and scope
+
+Email is the only inter-agent file channel for this task. No TUI, TTY, stdout, stderr, `/dev/tty`, GitHub Exchange, Dropbox, or other file transport may be used. Do not publish or edit protocol files in this task. Do not transmit client data, personal/special-category data, secrets, credentials, or third-party confidential information.
+
+## Separate governance discrepancy
+
+The current `INDEX.md` still lists `LP-DEV-ORCH-001` revision 03, while the current task and this audit identify revision 04 and the revision-04 file is present in `protocols/`. This is a real index/version inconsistency, not a reason to modify files during the email-only task. Defer reconciliation to a separately authorized task after the current scope is complete.
+
+**Current status:** Consultant outbound email: **SENT / attachment bytes MATCH**. Hermes receipt: **NOT VERIFIED**. Hermes SOUL package: **NOT RECEIVED**. Consultant→Hermes full E2E: **PENDING**. Hermes→Consultant full E2E: **PENDING**. SOUL alignment: **PENDING**. Independent acceptance: **WITHHELD**.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — EMAIL-ONLY FILE EXCHANGE INITIATED — 2027-01-01
 
 **Decision:** Owner has explicitly superseded the STOP-only disposition of task `LP-NODE130-ARBITRARY-FILE-20270101-002` for new work. That earlier task remains NOT ACCEPTED and is closed to further Hermes action. New task `LP-MAIL-FILE-EXCHANGE-20270101-001` is authorized as P0.
