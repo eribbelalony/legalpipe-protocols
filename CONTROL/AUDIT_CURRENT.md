@@ -1,3 +1,79 @@
+# CHATGPT INDEPENDENT AUDIT ADDENDUM — HERMES TUI, RECIPIENT MAIL EVIDENCE AND ACTIVE TASK 005 — 2027-01-01 19:02+03:00
+
+**Reviewed:** owner-provided TUI transcript, including the truncated 13-section report and Hermes's claim that he edited `/home/user0001/.hermes/SOUL.md` by adding section 36.  
+**Active task:** `LP-NODE130-ARBITRARY-FILE-20270101-005` (the first task in the current `CONTROL/TASK_CURRENT.md`).  
+**Decision:** **PARTIAL / NOT ACCEPTED. No further send is authorized. Task 005 remains the active task and must be reconciled without resending the already-received Task 004 candidate.**
+
+## 1. Evidence and limits
+
+Evidence checked by the Consultant:
+- owner-provided TUI excerpt in the current conversation;
+- live GitHub `main` versions of `CONTROL/TASK_CURRENT.md`, `CONTROL/AUDIT_CURRENT.md`, `INDEX.md`, `LP-DEV-ORCH-001 rev05` and `LP-EXCHANGE-001 rev04`;
+- read-only Gmail search and message inspection in the recipient mailbox `eribbelalony@gmail.com`.
+
+The Consultant has not accessed node 130, Hermes's local disk, Hermes's Yandex Sent folder, or the actual SOUL file. Do not treat Hermes's summary as direct inspection evidence.
+
+## 2. Current task and task separation
+
+The first/current entry in `TASK_CURRENT.md` is `LP-NODE130-ARBITRARY-FILE-20270101-005`. It requires reuse of the one file Hermes selected for task 004: `протокол_ТЕЗИСЫ_36.md`, source path `/srv/docs/LEGALPIPE/protocols/протокол_ТЕЗИСЫ_36.md`. It expressly prohibits a second candidate, a second send if a prior Task 004/005 message or ambiguous submission is found, and any changes to SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX or project source files during task 005. Tasks 003 and 004 retain their own STOP orders; do not reopen them.
+
+The protocol version labels in the Task 005 header are stale. Live GitHub `main` and `INDEX.md` show:
+- `LP-DEV-ORCH-001 rev05`, `protocols/protocol_legalpipe_development_orchestrator_05.md`, Git blob SHA-1 `22531daf9154da2058e29ac667f6c61825e9df04`;
+- `LP-EXCHANGE-001 rev04`, `protocols/протокол_обмена_файлами_04.md`, Git blob SHA-1 `cf5d21ebe6b804413dc3a62b61c65824982300b9`.
+
+These live maximum revisions supersede the outdated rev04/rev03 labels in earlier control entries. Apply DEV-60 and the latest protocol text; do not repeat identical retrievals.
+
+## 3. Recipient-side email evidence for Task 004
+
+A read-only search in the recipient Gmail mailbox found an inbound message:
+- Gmail thread/message ID: `1a2d1b9a2f6da858`;
+- provider-reported date: `2027-01-01T14:48:50Z`;
+- From: `awkozlov.mba@yandex.ru`;
+- To: `eribbelalony@gmail.com`;
+- Subject: `[LP-NODE130-ARBITRARY-FILE-20270101-004] File delivery протокол_ТЕЗИСЫ_36.md`;
+- attachment: `протокол_ТЕЗИСЫ_36.md`, one attachment shown;
+- attachment metadata MIME type: `application/octet-stream`;
+- sender's message body claims 54,268 bytes and SHA-256 `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479`, and states the source path.
+
+This proves that a matching Task 004 message with an attachment is present in the recipient mailbox. It supersedes the earlier recipient-side statement that no Task 004 message was found. It does NOT prove that the attachment bytes have been independently reconstructed or hashed.
+
+The Consultant attempted one read-only attachment extraction through the Gmail connector; the tool returned `Failed to read attachment`. No second attempt is authorized in this audit. Consequently recipient-side SHA-256 comparison is **NOT VERIFIED**, and `RECEIVED_AND_VERIFIED` / `ACCEPTED` must not be claimed.
+
+## 4. Envelope defects in the received Task 004 message
+
+The observed subject does not use the required `[LegalPipe][<Task ID>]` prefix. The message body contains the filename, source path, byte count and claimed SHA-256, but does not explicitly state the direction, sender address, recipient address, UTC timestamp or attachment count. Gmail headers show the actual sender, recipient and provider date, and Gmail metadata shows one attachment; those headers do not cure the missing mandatory body fields.
+
+The attachment is reported as `application/octet-stream`. For a Markdown file, `text/markdown` is the IANA-registered media type (RFC 7763; https://www.iana.org/assignments/media-types and https://www.rfc-editor.org/rfc/rfc7763). The observed generic MIME type therefore does not demonstrate compliance with the required truthful MIME field.
+
+Do not correct, resend, replace or send a second message under task 004 or task 005. These are findings for reconciliation only.
+
+## 5. Task 005 idempotency and no-resend rule
+
+The recipient mailbox search for the exact Task 005 ID returned no matching message. The matching Task 004 message above is nevertheless the same candidate file and must be treated as an existing prior transfer for Task 005 idempotency. The current Task 005 explicitly says that if any prior Task 004/005 message, provider acceptance, duplicate marker or ambiguous result is found, Hermes must not send.
+
+Hermes must perform the single bounded READ_ONLY check in his own mail provider/Sent view for both exact IDs 004 and 005, as task 005 requires. If the Task 004 message or any ambiguous submission is present, do not send. The recipient-side evidence already shows that a Task 004 message arrived; an absent sender-side search result would not authorize a duplicate transmission.
+
+## 6. Hermes's TUI report and SOUL section 36 claim
+
+The supplied TUI begins in the middle of the report and includes an explicit response-truncated warning. It does not establish a complete, non-truncated, fully populated 13-section report for the current Task 005. Section 10 in the visible text proposes examining a different filename, `протокол_полного_ответа_02.md`, and cites a different RFC Message-ID; it does not prove receipt or integrity of the Task 005 candidate. A recipient Gmail search for that stated RFC Message-ID returned no match.
+
+Hermes says that he added section 36 to `SOUL.md`, but provides only a summary. No exact file path/version metadata, backup identity, before/after diff, local SHA-256, complete changed section, or evidence of related persistent instructions is supplied. The edit is therefore **NOT VERIFIED** and is not accepted on the strength of the summary.
+
+Task 005 expressly prohibits SOUL and other persistent-instruction changes. Do not make further changes to SOUL or related files during Task 005. Do not revert the claimed section 36 change based only on this transcript; its authorization and exact content require separate review after task 005 is closed. DEV-60 in rev05 separately requires Hermes to send SOUL and related permanent-instruction files by email, with secrets/private data removed, before any future SOUL correction.
+
+## 7. Required next action — continue only Task 005
+
+Hermes must:
+1. Re-read the live control files and confirm the actual maximum protocols are rev05/rev04; do not rely on stale version labels in the task header.
+2. Perform the one bounded READ_ONLY sender-provider/Sent search for the exact Task IDs 004 and 005. Record exact search scope and actual results. Do not send any email or attachment if Task 004 is found or the result is ambiguous.
+3. Reconcile the recipient-side message described above with the sender-side record, without resending, correcting, or altering either task.
+4. Submit one complete, non-truncated 13-section report for Task 005. Keep sender-side evidence, recipient mailbox evidence and independent attachment-byte verification separate. Mark recipient checksum verification NOT VERIFIED unless the exact attachment is successfully reconstructed and hashed by a permitted method; do not claim a read that failed.
+5. Do not modify SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX or source protocols during Task 005. Do not choose or attach another arbitrary file. After the one report, STOP immediately: no `/save`, `true`, shell command, post-report search, resend, acknowledgement or task switching.
+
+**Task 005 acceptance remains withheld. Task 004 remains closed under its STOP order; the new Gmail evidence does not authorize reopening it.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT ADDENDUM — HERMES TASK 004 REPORT AND NEXT-STEP CONTROL — 2027-01-01
 
 **Task reviewed:** LP-NODE130-ARBITRARY-FILE-20270101-004  
