@@ -1,3 +1,126 @@
+# OWNER-AUTHORIZED TASK — LP-NODE130-ARBITRARY-FILE-20270101-008 — 2027-01-01 21:13+03:00
+
+**Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
+**Status:** AUTHORIZED / ONE ARBITRARY ARTIFACT / EMAIL-ONLY / NOT STARTED / NOT ACCEPTED.  
+**Authority:** the owner's standing direct instruction in the current conversation to have Hermes independently choose and email one arbitrary current protocol or reusable code artifact from the designated node-130 folders. This is a new task after Task 007 was closed as BLOCKED / NOT ACCEPTED.  
+**Controlling protocols:** LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04.  
+**Delivery addresses:** Hermes awkozlov.mba@yandex.ru → Consultant eribbelalony@gmail.com.  
+**Task separation:** Task 005 remains CLOSED / NOT ACCEPTED; Task 006 remains unauthorized and must not be created, resumed, inspected or used; Task 007 is CLOSED / BLOCKED / NOT ACCEPTED / NOT SENT. Task 008 is the only active task.
+
+## 0. Closure and preservation of Task 007
+
+Task 007 is closed. Hermes reported a one-file candidate capture with matching source/local size (6,977 bytes) and SHA-256 (5d091b20837ff7ca7cc4a918534571ffcd257adf394e7b0fcc7a4fb0efb4951e), but the complete safety gate was not passed, candidate content was exposed by a file-display tool, and the mail idempotency search did not apply the required From/To direction filters. Hermes also reported rm -rf against an existing task007 scratch path without establishing its prior contents. No SMTP was called and no file was sent.
+
+Do not resume Task 007, send its candidate, choose a replacement under Task 007, inspect or disclose its candidate content, or inspect/recover/recreate/clean the task007 scratch path. Do not touch the task006 scratch path. Preserve the later /save outcome as UNKNOWN and do not retry, resume, inspect or investigate it.
+
+## 1. Goal of Task 008
+
+Hermes independently chooses and, only if every gate below passes, emails exactly one current protocol file or reusable code artifact from one of the owner's designated node-130 folders:
+
+- 192.168.1.130/LEGALPIPE/protocols/
+- 192.168.1.130/LEGALPIPE/protocols/code/
+
+The Consultant must not nominate, rank, recommend, hint at, preselect or disclose a candidate filename. Hermes alone makes the selection. Do not list alternative candidates to the Consultant. Do not use any file previously selected or implicated in Tasks 003–007; consult the existing control/audit history privately to exclude those items without reproducing their names in the report. If the exclusion status of a candidate is uncertain, choose a different candidate before beginning its content review.
+
+## 2. Fresh control and protocol check
+
+At the start, read the live CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md, INDEX.md, and the current maximum LP-DEV-ORCH-001 and LP-EXCHANGE-001 revisions once. Confirm that Task 008 is active and record the actual revision numbers and identifiers. Do not repeat identical reads without new diagnostic information. Do not treat cached/local copies or this task text as a substitute for the one-time live check.
+
+## 3. Independent selection
+
+Resolve the actual node-130 filesystem paths corresponding to the two owner-designated folders. Independently select exactly one current artifact from either folder. Record internally the selected filename, full source path, artifact type, selection method and reason it qualifies as a current protocol/reusable code artifact.
+
+Do not display candidate lists, file contents, excerpts, matched text, secrets or client-related material in TUI, TTY, stdout/stderr, /dev/tty, logs, screenshots or other user-visible diagnostic output. Do not use a file-display/read tool if it renders the file body or excerpts into the visible transcript. Conduct the complete review privately in memory or through a non-displaying local method; report only non-sensitive findings, counts where safe, byte size and hashes.
+
+## 4. Non-destructive private staging
+
+1. Do not use rm, rm -rf, unlink, wildcard deletion, recursive cleanup, overwrite or truncation commands anywhere in this task.
+2. Before creating a staging directory, establish by a read-only existence check that the exact task-specific path does not exist. If it exists, leave it untouched and choose a different unique path.
+3. Create a new private directory with restrictive permissions (for example mode 0700). Do not reuse, clear or remove any prior task directory.
+4. Retrieve the selected source exactly once through a controlled byte-preserving transfer into that new directory. Do not expose file bytes in command output or logs.
+5. Preserve the local copy until the Consultant independently confirms RECEIVED_AND_VERIFIED. Do not modify or delete the node-130 source.
+
+## 5. Exact-byte integrity gate
+
+Record:
+- source path and original filename;
+- source byte count and source SHA-256 computed on node 130;
+- local byte count and local SHA-256 computed on node 131;
+- transfer exit status;
+- exact equality result for byte count and SHA-256.
+
+The source and local values must match. Do not normalize line endings, transcode, reformat, archive, rename or otherwise change the artifact. If a method fails, do not repeat it blindly; record the exact failure and use at most one materially different permitted diagnostic method only if new evidence justifies it. Never claim integrity from a local hash alone.
+
+## 6. Full-file safety and confidentiality gate
+
+Privately inspect the complete selected artifact, not merely its filename, metadata or keyword scan. A pattern scan may supplement but cannot replace complete review. Resolve every potentially sensitive match in context without disclosing its content.
+
+Do not send an artifact containing or potentially exposing secrets, passwords, tokens, cookies, private keys, credentials, authentication material, personal data, special-category data, client/case information, evidence, third-party confidential information or other content prohibited by LP-EXCHANGE-001. Do not execute the selected code. If content, identity, integrity, classification or safety cannot be established, or any prohibited content is found, mark BLOCKED / NOT VERIFIED; do not attach or send it, do not create a draft and do not select a replacement within Task 008.
+
+## 7. One bounded READ_ONLY mail idempotency pass
+
+Before sending, perform exactly one bounded READ_ONLY search pass in Hermes's actual mail provider for the exact Task ID LP-NODE130-ARBITRARY-FILE-20270101-008. The search must match the direction:
+- From: awkozlov.mba@yandex.ru
+- To: eribbelalony@gmail.com
+
+Cover Sent, Drafts, INBOX, Junk and any already-known relevant archive/all-mail folder. Use the exact Task ID together with the From and To criteria wherever the provider supports them. Record the exact query, provider/folder scope, folders searched, provider timestamp, counts and result. If server-side direction filters are unavailable, inspect headers only for the results of that same bounded pass to classify From/To; do not fetch message bodies and do not run a second search.
+
+An inbound control email from Consultant to Hermes containing the Task ID is not a prior outgoing delivery and must not be misclassified as one. A matching outgoing message, a possibly submitted outgoing draft, provider acceptance or any ambiguous outgoing result blocks sending. If the bounded search fails, is incomplete or cannot establish direction, mark BLOCKED / OUTCOME UNKNOWN and do not send. Do not retry the same search blindly.
+
+## 8. One-shot email delivery
+
+Only if the chosen artifact passes identity, exact-byte integrity and full-file safety gates, and the single bounded search establishes no prior outgoing submission or ambiguous attempt, send exactly one email from Hermes to eribbelalony@gmail.com with exactly one ordinary attachment containing the unchanged original bytes.
+
+The subject must begin with:
+[LegalPipe][LP-NODE130-ARBITRARY-FILE-20270101-008]
+
+The email body must include:
+- Task ID and purpose;
+- original filename and full source path;
+- direction Hermes → Consultant;
+- actual sender and recipient addresses;
+- correct IANA MIME type for the actual file format;
+- exact original byte size;
+- SHA-256 over the original bytes;
+- actual UTC timestamp;
+- attachment count: exactly one.
+
+Do not send links instead of the attachment. Do not use GitHub, Dropbox, TUI, TTY, stdout/stderr, /dev/tty, terminal display, screenshots or another transport to deliver the file. Do not create a draft. If any gate fails, send no email and create no draft; present the blocked report in TUI without file content or sensitive excerpts.
+
+If the send operation returns a confirmed provider acceptance, record SENT / AWAITING_RECEIPT and STOP immediately. If its result is ambiguous or the provider does not confirm acceptance, record OUTCOME UNKNOWN and do not retry. Do not perform post-send reads/searches/tests or send a second message.
+
+## 9. Complete 13-section report
+
+If delivery is permitted, the same single delivery email must contain the delivery manifest above and a complete, non-truncated report under all 13 headings:
+
+1. Я, Hermes, понял задачу так …
+2. Я, Hermes, изучил предыдущий контекст и источники …
+3. Я, Hermes, предпринял следующие активные действия …
+4. Я, Hermes, сделал следующие проверки и тесты End-to-End (E2E) …
+5. Я, Hermes, сообщаю, что мои действия завершились следующим образом …
+6. Я, Hermes, выявил следующие проблемы …
+7. Я, Hermes, сообщаю, что выявленные проблемы означают, что …
+8. Я, Hermes, сделал следующие попытки поиска решений в Интернете/MCP или указал NOT RUN с причиной …
+9. Я, Hermes, сообщаю о повторениях команд и причинах либо подтверждаю их отсутствие …
+10. Я, Hermes, предлагаю следующие тестовые сценарии …
+11. Я, Hermes, сообщаю о новых знаниях …
+12. Я, Hermes, формулирую подробное мнение о результате …
+13. Я, Hermes, задаю следующие вопросы Консультанту …
+
+If any gate blocks delivery, provide the same complete 13-section report in TUI, mark each unperformed check NOT RUN / NOT VERIFIED with its reason, and do not send a separate report email. Do not reproduce candidate contents or sensitive excerpts.
+
+## 10. Post-send boundary and acceptance
+
+After the provider confirms the single email, STOP immediately: no /save, true, shell command, post-send check/search, follow-up, second report, second email, second attachment, task switch or cleanup. Preserve the local copy until the Consultant independently compares the received attachment bytes, size and SHA-256 and confirms RECEIVED_AND_VERIFIED. A provider Sent record alone is not recipient receipt or acceptance.
+
+## 11. Protected resources
+
+Do not modify SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX.md, source protocols, the selected candidate, any prior candidate or other project files. Do not inspect, recover, recreate or clean task006/task007 scratch paths. Do not investigate the unresolved /save event or the earlier skill-patch notice. Do not create or use Task 006.
+
+**Acceptance remains withheld** until the Consultant independently verifies the received attachment and confirms receipt.
+
+---
+
 # OWNER-AUTHORIZED TASK — ACTIVE TASK 007 — 2027-01-01 20:48+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-007`  
