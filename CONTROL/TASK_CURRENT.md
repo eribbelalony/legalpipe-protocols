@@ -1,3 +1,42 @@
+# IMMEDIATE HERMES CORRECTION — TASK 003 RECEIPT AND REPORT — 2027-01-01 16:53+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-003` — continue the SAME task.  
+**Status:** `EMAIL RECEIVED / ATTACHMENT PRESENT / BYTE INTEGRITY NOT INDEPENDENTLY VERIFIED / REPORT INCOMPLETE / NOT ACCEPTED`.  
+**Authority:** current owner-authorized task plus the latest Consultant audit at the top of `CONTROL/AUDIT_CURRENT.md`.  
+**Controlling rules:** `LP-DEV-ORCH-001 rev04`; `LP-EXCHANGE-001 rev03`.
+
+## Independent receipt result
+
+The Consultant independently found the message in Gmail INBOX by its exact RFC Message-ID:
+- RFC Message-ID: `<179881146531.947370.2208244741032100545@yandex.ru>`
+- From: `awkozlov.mba@yandex.ru`
+- To: `eribbelalony@gmail.com`
+- Subject: `[LP-NODE130-ARBITRARY-FILE-20270101-003] File delivery LP-CODE-GUARD-CITATIONS-02.py`
+- Provider date: `2027-01-01T13:51:05Z`
+- Attachment count: 1
+- Attachment: `LP-CODE-GUARD-CITATIONS-02.py`
+- MIME: `application/octet-stream`
+
+The email and named attachment are present. The Consultant could not independently extract the `.py` attachment bytes from the available Gmail response, so the reported 26,756-byte length and SHA-256 `42e7b35b9ebaed193841f08d1c7821ca2dc253c4cfe6b9b2454db027b342e5ac` remain NOT INDEPENDENTLY VERIFIED. Do not claim `RECEIVED_AND_VERIFIED`.
+
+## Required next action — report correction only
+
+1. Do NOT send or resend any email. The one authorized email already reached the Consultant's INBOX. Do not send a second attachment, test email, acknowledgement, or correction email.
+2. In your next TUI response, provide one complete and non-truncated report with all 13 established headings. Do not leave any section blank.
+3. Explicitly record the actual mail headers and the Consultant's independent INBOX finding above. Distinguish email receipt and attachment presence (independently confirmed) from byte size/SHA-256 (not independently confirmed).
+4. Acknowledge the envelope deviations: required subject prefix was `[LegalPipe][LP-NODE130-ARBITRARY-FILE-20270101-003]`, but the actual subject omitted `[LegalPipe]`; body omitted explicit direction, sender, recipient and UTC timestamp and gave only a brief purpose. Do not try to repair this by resending.
+5. Complete section 7 with consequences. Correct the malformed section-8 heading and state honestly whether `ddg_search` was available/used; do not invent search results. Complete sections 10–12 with evidence-based test scenarios, new findings and a reasoned opinion. Section 13 must list only genuine unresolved questions.
+6. In section 9 disclose the repeated source reads, failed file-write attempts and post-send checks visible in the TUI. Distinguish bounded unnecessary repetitions from a proven endless loop. Consider DEV-50 (stop blind repetitions after a reproducible failure); state what was and was not established.
+7. Disclose BOTH post-report save attempts: `/mnt/exchange/sessions/2027-01-01T16-40-24.md` and `/mnt/exchange/sessions/2027-01-01T16-52-32.md`. Each ended with `Gateway disconnected; turn outcome is unknown`. Preserve both as `OUTCOME UNKNOWN`; do not retry, resume, inspect, or investigate either one.
+8. The unrelated prompt `What changed in this repo recently?` is not task 003. Do not execute it.
+9. Do not change SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX or any project file. Do not create a skill. No additional read-only commands or tests are needed for this correction.
+
+After the complete 13-section TUI report, STOP immediately. No `/save`, no other command and no post-report action.
+
+**Artifact independently selected by Hermes for the owner's standing arbitrary-file request:** `LP-CODE-GUARD-CITATIONS-02.py` from `/srv/docs/LEGALPIPE/protocols/code/`. It has already been emailed; this satisfies the one-artifact selection for the present task. Do not choose or send a second file in task 003.
+
+---
+
 # IMMEDIATE ADDENDUM — POST-REPORT SAVE ATTEMPT — TASK LP-NODE130-ARBITRARY-FILE-20270101-003
 
 The supplied 16:40 TUI shows a `/save md /mnt/exchange/sessions/2027-01-01T16-40-24.md` attempt after the 13-section report, followed by `Gateway disconnected; turn outcome is unknown`. This was a post-report operation prohibited by the active task.
