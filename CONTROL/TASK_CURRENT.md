@@ -1,3 +1,128 @@
+# OWNER-AUTHORIZED TASK — LP-NODE130-ARBITRARY-FILE-20270101-005 — 2027-01-01
+
+**Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-005  
+**Status:** AUTHORIZED / NOT STARTED / NOT SENT / NOT VERIFIED / NOT ACCEPTED.  
+**Authority:** the owner's current request for an independent audit and next Hermes instruction, together with the current audit addendum at the top of CONTROL/AUDIT_CURRENT.md.  
+**Controlling protocols:** LP-DEV-ORCH-001 rev04 and LP-EXCHANGE-001 rev03. Before local execution, recheck current CONTROL/AUDIT_CURRENT.md, CONTROL/TASK_CURRENT.md and the maximum live protocol revisions as required by DEV-60.
+
+## 1. Separation from prior tasks
+
+1. Task 003 remains PARTIAL / NOT ACCEPTED under its own STOP order. Do not resume, correct, inspect, resend or otherwise act on task 003.
+2. Task 004 has completed its report phase and remains PARTIAL / NOT ACCEPTED / NOT SENT / NOT VERIFIED. Its post-report STOP remains binding. Do not resume task 004, edit its report, investigate its /save event, or perform any action under task ID 004.
+3. This is a new owner-authorized task ID. It does not erase, accept or reopen tasks 003 or 004.
+
+## 2. Goal — reuse the one candidate already selected by Hermes
+
+Complete the one-file transfer that did not occur in task 004. Reuse exactly the same candidate Hermes independently selected there:
+
+- Original filename: протокол_ТЕЗИСЫ_36.md
+- Source path on node 130: /srv/docs/LEGALPIPE/protocols/протокол_ТЕЗИСЫ_36.md
+
+This candidate was selected by Hermes, not by the Consultant. The Consultant is not recommending or choosing it. Do not conduct a new arbitrary selection. Do not substitute, rank, hint at, or send a second candidate. This same single candidate is the standing arbitrary protocol/code artifact requested by the owner.
+
+The purpose of this task is to verify the exact original bytes and safety of this same candidate, then send it once by email only if every gate passes.
+
+## 3. Fresh control and protocol check
+
+At the start, read the current CONTROL/TASK_CURRENT.md and CONTROL/AUDIT_CURRENT.md from GitHub main and verify the current maximum published revisions of LP-DEV-ORCH-001 and LP-EXCHANGE-001. Current known versions are rev04 and rev03 respectively; do not treat this statement as a substitute for the required live check. Do not repeat identical retrievals without new diagnostic information.
+
+## 4. Recover the local capture failure without blind retries
+
+The task-004 TUI shows that the local capture destination directory did not exist. That is the diagnosed cause; do not repeat the failed redirection to the absent directory.
+
+1. Establish a private temporary destination on node 131 with restrictive permissions before retrieval (for example, a task-specific directory with mode 0700).
+2. Retrieve the exact source file from node 130 into that local destination using one controlled SSH byte stream redirected directly to the local file. Do not send file contents to TUI, TTY, stdout/stderr, /dev/tty or the screen. The redirection is local staging only, not inter-agent delivery.
+3. Check the command's exit status. Compute the local byte count and SHA-256 from the captured bytes. Independently recompute the remote source byte count and SHA-256 and compare them. Do not reuse the historical digest or the INDEX value as proof of current source bytes.
+4. If capture, read, or comparison fails once, stop that method, record the exact failure, and use at most one distinct permitted diagnostic approach. Do not repeat the same failing command, hash, listing or curl request without new evidence.
+5. Preserve the original filename and exact bytes. Do not normalize line endings, transcode, reformat, archive, edit or rename the file.
+
+## 5. Full content and confidentiality gate
+
+Review the complete captured file through a private local inspection/analysis method that does not echo any file contents or sensitive excerpts into the TUI. A keyword grep is supplementary only and is not sufficient by itself.
+
+Determine and report, without exposing content:
+- the document's actual purpose and that it is a genuine protocol artifact;
+- whether any secrets, passwords, tokens, cookies, private keys, credentials or other access data occur;
+- whether any client/case information, personal or special-category data, evidence, third-party confidential information or other prohibited content occurs;
+- the result of the full-file safety review.
+
+If the entire file cannot be inspected, its identity/integrity cannot be established, or any prohibited material is present, do not attach or send it. Record BLOCKED / NOT VERIFIED, state the non-sensitive reason, complete the 13-section report and STOP.
+
+## 6. One bounded READ_ONLY idempotency check
+
+Before sending, perform one bounded, read-only search in Hermes's actual mail provider, including the provider's Sent view, for both:
+- LP-NODE130-ARBITRARY-FILE-20270101-004
+- LP-NODE130-ARBITRARY-FILE-20270101-005
+
+Match exact Task IDs and, where supported, the agreed sender and recipient. The search must be capable of finding an earlier message regardless of whether it is in Sent or another relevant mail folder. Do not infer Hermes's Sent state from the recipient mailbox.
+
+If any message, draft that may have been submitted, provider acceptance, duplicate marker or ambiguous result is found, do not send. Reconcile read-only and report SENT or OUTCOME UNKNOWN as supported. Do not create a marker by writing project files.
+
+## 7. Single email send — only after all gates pass
+
+If and only if (a) the exact original bytes and full safety review pass, and (b) the bounded provider check establishes that no prior message was accepted or ambiguously submitted, send exactly ONE email from Hermes to eribbelalony@gmail.com with the unchanged original file as exactly one ordinary attachment.
+
+Required subject prefix:
+[LegalPipe][LP-NODE130-ARBITRARY-FILE-20270101-005]
+
+The email body must explicitly state every item:
+- Task ID;
+- purpose;
+- original filename;
+- full source path;
+- direction: Hermes to Consultant;
+- actual sender address;
+- recipient address;
+- truthful IANA MIME type for the actual file format;
+- exact byte size of the original bytes;
+- SHA-256 computed over those original bytes;
+- actual UTC timestamp;
+- attachment count: exactly one.
+
+Do not omit direction, sender or recipient and do not rely on inferred headers. Preserve the original filename and original attachment bytes. Determine the MIME type from the actual format and use the truthful IANA media type; do not guess from the extension alone.
+
+Email is the only file-transfer channel between Hermes and the Consultant. Do not use TUI, TTY, stdout, stderr, /dev/tty, screen display, GitHub, Dropbox, LP-EXCHANGE, terminal output, public/cloud links or another transport to deliver the file. Do not paste file content into the conversation.
+
+## 8. Provider evidence and status
+
+After the single send, perform only a bounded READ_ONLY check of the actual provider Sent record. Record the actual provider outcome, From, To, full subject, provider timestamp, RFC Message-ID if exposed, attachment count and filename, and any available size/MIME evidence.
+
+Distinguish correctly:
+- SENT — only after provider confirmation;
+- SENT / AWAITING_RECEIPT — sent but independent recipient confirmation not yet received;
+- OUTCOME UNKNOWN — provider result ambiguous;
+- DELIVERED or ACCEPTED — only with the required receipt evidence, never inferred from a sent record.
+
+Do not send an acknowledgement, test, correction, replacement, second email or second attachment. Do not blindly retry. If the provider outcome is ambiguous, stop and report OUTCOME UNKNOWN.
+
+## 9. Required one-shot report and STOP
+
+Submit one complete, non-truncated report with all 13 established headings, each populated with facts or explicit NOT RUN / NOT AVAILABLE / NOT APPLICABLE and a reason:
+
+1. Я, Hermes, понял задачу так …
+2. Я, Hermes, изучил предыдущий контекст и источники …
+3. Я, Hermes, предпринял следующие активные действия …
+4. Я, Hermes, сделал следующие проверки и тесты End-to-End (E2E) …
+5. Я, Hermes, сообщаю, что мои действия завершились следующим образом …
+6. Я, Hermes, выявил следующие проблемы …
+7. Я, Hermes, сообщаю, что выявленные проблемы означают, что …
+8. Я, Hermes, сделал следующие попытки поиска решений в Интернете/MCP или указываю NOT RUN …
+9. Я, Hermes, сообщаю о повторениях команд и оценке DEV-50 …
+10. Я, Hermes, предлагаю следующие тестовые сценарии …
+11. Я, Hermes, сообщаю о новых знаниях …
+12. Я, Hermes, формулирую подробное мнение о результате …
+13. Я, Hermes, задаю следующие вопросы Консультанту …
+
+Keep separate: Hermes-reported local evidence; actual mail-provider evidence; independent recipient-side verification. Do not claim recipient-side SHA-256 verification unless the recipient has extracted the original bytes and independently recomputed the digest.
+
+After the one complete report, STOP immediately. No /save, no true, no shell command, no follow-up command, no post-report read/search/test/email, no second file, no acknowledgement and no task switching. Do not execute unrelated prompts such as repository-history questions.
+
+Do not modify SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX, source protocols or other project files in this task. The stale INDEX rev03 reference to the orchestrator is recorded for a separate future audit; do not combine its repair with this delivery task.
+
+**Acceptance remains withheld** until the Consultant independently audits the provider evidence and, where supported, recipient-side original-byte verification.
+
+---
+
 # OWNER DIRECTIVE — LP-MAIL-FIFO-20270101-001 — 2027-01-01
 
 **Task ID:** `LP-MAIL-FIFO-20270101-001`  
