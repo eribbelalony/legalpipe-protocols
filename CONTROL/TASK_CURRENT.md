@@ -1,3 +1,39 @@
+# CHATGPT TASK 008 — POST-ACCEPTANCE AUDIT DISPOSITION — 2027-01-01 22:05+03:00
+
+**Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
+**Status:** AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED.  
+**Controlling revisions:** LP-DEV-ORCH-001 rev05; LP-EXCHANGE-001 rev04.  
+**This is a continuation of Task 008, not a new artifact request and not a cancellation.**
+
+## Current decision
+
+The 21:55 report-only correction was accepted only for that limited reporting step. The later repeated 13-section response shown in the owner-supplied TUI was not requested by the 21:55 audit, displayed a response-truncation warning, and does not alter the task state or satisfy any additional gate. The latest task-specific instruction is STOP.
+
+## Only permitted next state
+
+Hermes must remain STOPPED. Do not produce another report and do not perform any further action unless a later, separately published Consultant instruction changes the task boundary.
+
+## Absolute restrictions
+
+No shell, Python, network, filesystem, session-file, control-source, node-130 or mail commands. Do not resume any running process or session. Do not retry, resend, resume or investigate the gateway-disconnected /save event; preserve its outcome as UNKNOWN. No candidate selection, listing, retrieval, staging, hashing, candidate inspection, mail-idempotency search, draft creation, SMTP, sending, receipt attempt or delivery. No inspection, recovery, recreation, restoration or cleanup of any target. No task006/task007 access. No changes to project files, protocols, INDEX, Obsidian, SOUL, MEMORY, USER, configuration, skills or candidate files.
+
+Do not ask the owner to re-authorize Task 008. Do not claim completion or self-acceptance.
+
+## Standing arbitrary-artifact request — unchanged and deferred
+
+The owner's request for exactly one arbitrary current protocol or reusable code artifact remains pending as the same single request under Task 008. It is not a second candidate, a separate task or authorization to work while STOP is active.
+
+Only after a later separately published instruction releases STOP, the impact gate is resolved through permitted evidence, and every original identity, exact-byte integrity, complete safety/confidentiality and one-pass mail-idempotency gate passes may Hermes independently choose exactly one current artifact from:
+
+- 192.168.1.130/LEGALPIPE/protocols/
+- 192.168.1.130/LEGALPIPE/protocols/code/
+
+Until then, do not select, list, retrieve or inspect any artifact. If all gates are later cleared, deliver the unchanged artifact as exactly one email attachment; do not use TUI/TTY/GitHub/Dropbox as a transport substitute. The Consultant will display the full content and verify the exact GitHub URL (or state that no link exists) only after independent receipt and byte verification.
+
+**STOP.**
+
+---
+
 # CHATGPT TASK 008 CONTINUATION — POST-REPORT AUDIT — 2027-01-01 21:55+03:00
 
 **Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
