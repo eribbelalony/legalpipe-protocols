@@ -1,3 +1,42 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES YANDEX MAIL INTAKE RESULT — 2027-01-01
+
+**Decision:** NOT ACCEPTED for mail delivery. GitHub-side protocol identity: PASS. Destination receipt and attachment read-back: NOT VERIFIED.
+**Task:** `LP-PROTOCOL-MAIL-INTAKE-20270101-001` — OPEN / NOT ACCEPTED.
+**Separate next intake:** `LP-PROTOCOL-MAIL-INTAKE-20270101-002` — assigned in the current task overlay.
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 03 (`protocols/protocol_legalpipe_development_orchestrator_03.md`).
+**Evidence basis:** Owner-provided Hermes TUI excerpt; current GitHub reads of `TASK_CURRENT.md`, `AUDIT_CURRENT.md`, and orchestrator revision 03; independent fetch and SHA-256 calculation for the selected GitHub file; searches of the connected Gmail mailbox. No direct access to Hermes runtime, node 130, node 131, Yandex Sent, or the physical received attachment is claimed.
+
+## Findings
+
+1. **Correct delivery channel — PASS.** The current owner overlay in `CONTROL/TASK_CURRENT.md` explicitly authorizes one email from Hermes's existing Yandex mailbox to `eribbelalony@gmail.com`, with exactly one unchanged file attachment. This is not a prohibited substitute for TTY; it is the active task's designated channel. The task does not authorize Dropbox OAuth or change any other workstream.
+
+2. **Hermes-selected file identity — PARTIAL.** The TUI identifies `/srv/docs/LEGALPIPE/protocols/protocol_legalpipe_67.md`, 287,961 bytes, with local SHA-256 `9e79e141bd5faf5ec0f2d9141430721b806fc55b09340ade690927c33c83557c`. Hermes states it selected the file without ChatGPT nomination. ChatGPT has no direct access to node 130 and therefore cannot independently confirm the source path or hash of the local file itself.
+
+3. **GitHub file identity — PASS.** ChatGPT independently fetched `protocols/protocol_legalpipe_67.md` at pinned commit `840f591fcc980b499bd244c0df783500b8c9bc48`. The downloaded file is 287,961 bytes and its independently computed SHA-256 is `9e79e141bd5faf5ec0f2d9141430721b806fc55b09340ade690927c33c83557c`. The GitHub blob SHA-1 is `216fd68699cc4f98f6d1d3cdf235e71cbc0e9772`. The same blob and file size are present at the then-current `main` path. SHA-1 and SHA-256 are different algorithms and must not be compared directly. This proves the claimed local SHA-256 value matches the GitHub bytes, conditional on Hermes's local hash claim being accurate.
+
+4. **Gmail destination search — NO MATCH FOUND.** Searches in the connected Gmail account returned no matching thread for the reported sender `awkozlov.mba@yandex.ru`, the reported subject/task identifiers, or `protocol_legalpipe_67.md`. Searches included `in:anywhere`, the Sent folder, and `in:spam`. A separate date-bounded inbox search returned five recent threads, none matching this intake. The Gmail connector is therefore reading the expected destination mailbox, but no independently visible incoming copy was found. This is evidence about the connected Gmail account only; it does not prove that the Yandex SMTP send never occurred.
+
+5. **Send and attachment evidence — NOT VERIFIED.** The TUI shows the command line used to invoke `mail_tunnel.py` and a narrative statement that the email and attachment were sent. It does not show the actual command exit status, provider success response, Sent-folder record, RFC Message-ID, actual message headers, attachment count/name/byte size from the provider, or a retrievable attachment. ChatGPT cannot accept a shell command shown without its result as proof of delivery.
+
+6. **Selection timestamp discrepancy — NOT VERIFIED.** The report gives `2027-01-01T00:23:08Z` (03:23:08+03:00) as the selection timestamp, whereas the current mail task overlay is dated 09:20+03:00. The timestamp precedes that task overlay by almost six hours. Hermes must explain whether it describes an earlier file selection, a stale timestamp, or an erroneous report value. It must not be silently changed.
+
+7. **TTY handling — PASS.** Hermes did not repeat the prohibited TTY check or redirection in this execution context. The active task explicitly selected email as the delivery route. Do not retry TTY here.
+
+8. **Report completeness — PARTIAL / NOT ACCEPTED.** The TUI provides useful file identity metadata and the intended From/To/Subject, but does not provide the required sent-message record, Message-ID, actual provider status, or attachment metadata. The independent GitHub verification fills only the GitHub-side hash check; it does not establish that the attachment was sent or received.
+
+9. **Other workstreams — UNCHANGED.** `LP-DROPBOX-MCP-20270101-001` and `LP-DIAG-20261230-003` remain separate. This mail task does not authenticate Dropbox, prove a Dropbox round-trip, or close either task. No OAuth, scope, source-protocol, INDEX, or filesystem mutation is authorized by this audit.
+
+## Required next action
+
+1. Reconcile task `LP-PROTOCOL-MAIL-INTAKE-20270101-001` with one bounded READ_ONLY inspection of the existing Yandex send result and Sent/provider record. Do not resend, use another recipient, repeat the send command, or expose secrets. Supply actual exit status/provider response, Message-ID, real headers, attachment metadata, source-versus-attachment byte size and SHA-256, and an explanation of the timestamp.
+2. If no genuine Sent/provider record or success response exists, mark the send BLOCKED / NOT VERIFIED and stop. A provider Sent record alone does not prove Gmail arrival; ChatGPT will perform another independent mailbox read-back only after the actual Message-ID/evidence is supplied.
+3. Execute the new separate one-file request `LP-PROTOCOL-MAIL-INTAKE-20270101-002` as recorded at the top of `CONTROL/TASK_CURRENT.md`: Hermes independently selects one different arbitrary protocol/reusable-code file, sends one unchanged attachment, captures the provider record and full metadata, and does not retry on failure.
+4. Keep acceptance withheld until independent destination read-back succeeds and the attached bytes are verified.
+
+**Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES TUI / YANDEX MAIL PROTOCOL INTAKE — 2027-01-01
 
 **Decision:** NOT ACCEPTED for the requested one-file mail intake; prior Dropbox and diagnostic workstreams remain OPEN / NOT ACCEPTED.
