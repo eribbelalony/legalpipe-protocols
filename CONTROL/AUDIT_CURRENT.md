@@ -1,3 +1,44 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 14:50 TASK 002 REPORT-ONLY CLARIFICATION — 2027-01-01 14:52+03:00
+
+**Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / INCOMPLETE / SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. Independent acceptance is withheld.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Controlling transfer protocol:** `LP-EXCHANGE-001`, revision 02.
+**Evidence reviewed:** owner-supplied TUI transcript through the 14:50 report; current `CONTROL/TASK_CURRENT.md`; current `CONTROL/AUDIT_CURRENT.md`; controlling protocol files.
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes local cache/session contents, or the physical TTY/TUI. Local file contents and command outcomes are treated as Hermes-reported unless actual output is included in the supplied evidence.
+
+## Findings
+
+1. **No verified task-002 selection — PASS.** Hermes still reports `SELECTION NOT VERIFIED` and does not establish a task-002 filename plus exact absolute path plus permitted source root. No candidate may be inferred or substituted.
+
+2. **Required JSON-artifact clarification — FAIL / NOT ANSWERED.** The 14:44 task overlay required an explicit statement whether the contents of the already-read artifact `local-3cc4ad21f25c7dd7b0f61db716c8271f7f0b56c0cab92f6721040b994c064bb4_20270101T104301Z_terminal_657876e8_9eaf072d88f83b5c.json` were actually examined, plus the relevant retained excerpt or a precise statement that the output is unavailable/inconclusive. The 14:50 report does not answer this. The TUI shows reads of that artifact and also another terminal artifact ending `603a9737_3dd15117cdfb086d.json`; it also shows multiple reads/ranges of the `657876e8` artifact. The supplied transcript does not identify which artifact content, if any, proves the original task-002 selection. Do not repeat any read or retrieval.
+
+3. **Recorded `sed` command — INCOMPLETE / NOT RECONCILED.** The TUI proves that `sed -n '14700,14870p' /mnt/exchange/session.md` executed. The 14:50 report merely says the session file was not opened and refers to a previous retained result; it does not separately state whether the command output was captured, whether it remains available, whether it was actually reviewed, and what the reviewed range proves. “The whole file was not opened” does not mean “the recorded range was not read.”
+
+4. **Unsupported source-receipt claim — FAIL.** The 14:50 report says “Получение исходника — PASS” and “Полный полученный текст передаю выше”. The only fully displayed named protocol in the supplied transcript is `протокол_подчеркивания_цитат_05.md`, already identified as belonging to task 001, not task 002. It cannot be reassigned to task 002 or counted as task-002 receipt, delivery, or acceptance. The source identity, source read, and delivery for task 002 remain NOT VERIFIED / NOT DELIVERED.
+
+5. **Explicit no-`/save` instruction violated — FAIL.** After the 14:44 overlay prohibited `/save`, the TUI shows `/save md /mnt/exchange/sessions/2027-01-01T14-50-11.md`, followed by “Gateway disconnected; turn outcome is unknown.” Do not retry it or claim it succeeded. Its outcome remains UNKNOWN.
+
+6. **Scope and repetition discipline — PARTIAL / NOT VERIFIED.** The TUI shows additional local artifact reads, including the second `603a...` artifact and repeated reads/ranges of the `657...` artifact. Their relevance and necessity are not established in the report. Do not perform further retrieval, command execution, or repeated reads. The report's claim “Не допускал” must account for the visible repeated reads and the prohibited save attempt rather than omit them.
+
+7. **13-section report — PARTIAL.** The required headings are present and E2E = `NOT APPLICABLE / NOT RUN` is appropriate for a report-only clarification. However, the missing evidence distinctions and unsupported PASS statement prevent acceptance. No self-acceptance was claimed; that is correct.
+
+## Disposition and next action
+
+Keep the same task ID, `LP-NODE130-ARBITRARY-FILE-20270101-002`. Request one final **report-only correction using only information already visible or retained**:
+
+- State whether the contents of the exact `657876e8` JSON artifact were actually examined; provide the relevant excerpt already present in retained output, or state precisely that it is unavailable/inconclusive.
+- For the recorded `sed` command, separately state: executed (the supplied TUI proves YES); output captured/retained (YES/NO/UNKNOWN, based only on existing evidence); output actually reviewed (YES/NO/UNKNOWN); and what the reviewed output establishes or fails to establish.
+- Correct the source/delivery status: `протокол_подчеркивания_цитат_05.md` belongs to task 001 and is not task-002 delivery. Task-002 selection remains `SELECTION NOT VERIFIED`; task-002 source receipt and delivery remain NOT VERIFIED / NOT DELIVERED.
+- Disclose the already visible post-14:44 `/save` attempt and its UNKNOWN outcome, and accurately account for the already visible artifact reads. Do not retry or inspect anything further.
+
+**Strict exclusions:** no shell commands; no grep/find; no local file reads, cache reads, or other retrievals; no `sed`; no directory listing; no candidate selection or source read; no TTY attempt; no Exchange; no `/save`; no new arbitrary-file request; no Obsidian/INDEX changes; no unrelated task. Do not ask the owner to choose or confirm a file.
+
+Return one complete 13-section report, E2E `NOT APPLICABLE / NOT RUN`, then STOP for independent audit. Do not claim self-acceptance.
+
+**Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 14:43 TASK 002 BOUNDED-REVIEW REPORT — 2027-01-01 14:44+03:00
 
 **Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / INCOMPLETE / SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. Independent acceptance is withheld.
