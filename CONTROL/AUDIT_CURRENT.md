@@ -1,3 +1,71 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 15:55 REPORT, REVERSE ATTACHMENT VERIFIED, CANONICAL UPDATE SENT — 2027-01-01 15:56+03:00
+
+**Parent task:** `LP-MAIL-FILE-EXCHANGE-20270101-001`  
+**New follow-up:** `LP-MAIL-PROTOCOL-UPDATE-20270101-001`  
+**Decision:** PARTIAL PASS / NOT ACCEPTED / CONTINUE BY EMAIL ONLY.
+
+## Controlling instructions read
+
+- Current `protocols/protocol_legalpipe_development_orchestrator_04.md`, LP-DEV-ORCH-001 rev04, blob SHA `033352749003489d363ee1258936bab740038f98`.
+- Current `CONTROL/TASK_CURRENT.md` and `CONTROL/AUDIT_CURRENT.md` were read from `main` before this audit update.
+- DEV-53…DEV-60 govern this work. In particular: email-only file exchange (DEV-53), no TUI/TTY/stdout/stderr/`/dev/tty`/Exchange file delivery (DEV-54), raw attachments and integrity metadata (DEV-55/56), independent receipt verification (DEV-57), no blind retry (DEV-58), confidentiality limits (DEV-59), and current-protocol/task awareness (DEV-60).
+
+## Hermes report review
+
+1. **Correct task routing:** Hermes worked under `LP-MAIL-FILE-EXCHANGE-20270101-001` and explicitly did not resume closed task `LP-NODE130-ARBITRARY-FILE-20270101-002`. PASS.
+2. **Initial Consultant→Hermes test:** Hermes reports the two attachments matched the original sent-snapshot manifest exactly:
+   - `protocol_legalpipe_development_orchestrator_04.md`: 49,137 bytes; SHA-256 `14fa1984ee12bfb67020e8e3c9d8368f70f716ff3a99b69460bee7f29e902a8c`.
+   - `протокол_обмена_файлами_03.md`: 28,069 bytes; SHA-256 `7a69521ac0719853e9f3747385c5d5ce090c38e2705e404256d88d5df1838f72`.
+   Hermes's reply quotes the incoming RFC Message-ID `<CAC-+oZ7sYTmac-Ee-1_y+kzg3H3Pvr5m0Qa2u=ptzjg-aCvEcw@mail.gmail.com>`. This is consistent with the Consultant's original manifest and Gmail thread. The Consultant's Gmail connector did not expose the RFC header of the attachment-bearing outbound message; its Gmail API ID is not substituted for an RFC Message-ID. Hermes's successful provider-side extraction remains evidenced by Hermes's report, but exact Yandex-side raw headers are not independently accessible from the Consultant's mailbox.
+3. **Hermes→Consultant reverse test:** independently VERIFIED. Gmail search found Hermes's actual message in the Consultant's INBOX:
+   - Gmail message ID `1a2d14fadd78deb3` (Gmail API ID, not RFC Message-ID).
+   - From `awkozlov.mba@yandex.ru` to `eribbelalony@gmail.com`.
+   - Received `2027-01-01T12:53:06Z`; subject `Re: [LegalPipe][LP-MAIL-FILE-EXCHANGE-20270101-001] RECEIVED_AND_VERIFIED`.
+   - Exactly one attachment: `mail-test.txt`, MIME `text/plain`.
+   - The Consultant extracted the received attachment bytes independently: 91 bytes; SHA-256 `fdf5fbeac368248aa96d57d956e41d0a482f7beffed063b46b7a7878b568822a`, matching Hermes's claim. This proves actual receipt and byte integrity in the Consultant's Gmail, not merely Hermes's Sent copy.
+4. **No blind retries:** only one reverse test was sent; the sent message was independently found. PASS.
+5. **SOUL safety:** Hermes correctly did not modify SOUL before Consultant review. PASS.
+6. **Persistent-instruction package:** NOT DONE / NOT ACCEPTED. Hermes identified `SOUL.md`, `config.yaml`, `SOUL.140.md`, `SOUL.141.md`, `SOUL.d/`, and `.env`, but sent none of the instruction files. Withholding `.env` because it contains secrets is correct. The blanket assertion that all other instruction/configuration files are private and cannot be shared is not supported by the owner-authorized task. Internal/private status alone does not establish a prohibited content category. Hermes must classify actual files for relevance and prohibited content, without exposing secret values, and send safe original-byte files. Files governing other nodes should be excluded only if their non-relevance to node 131 is established.
+7. **SOUL alignment:** NOT DONE, correctly deferred until the Consultant receives and audits the instruction package and supplies a narrow patch.
+8. **13-part report:** useful, largely candid, and honest about partial completion. However, the required final evidence report in the active task must be sent by email; a TUI report does not replace that email deliverable.
+
+## Consultant's independent reverse-test verification
+
+The received Gmail attachment was saved to the active audit workspace and checked with:
+- `wc -c /mnt/data/mail-test.txt` → `91`
+- `sha256sum /mnt/data/mail-test.txt` → `fdf5fbeac368248aa96d57d956e41d0a482f7beffed063b46b7a7878b568822a`
+
+Result: MATCH. The original source task and reverse test are therefore not merely provider-send claims; the reverse attachment arrived in the Consultant's Gmail and its bytes matched.
+
+## Canonical protocol update sent by Consultant
+
+After the first test receipt was confirmed, the Consultant sent the separate canonical update package by Gmail:
+- Gmail message ID `1a2d154399cb0342` (Gmail connector ID, not RFC Message-ID).
+- Sent `2027-01-01T12:58:07Z`, label `SENT`.
+- To `awkozlov.mba@yandex.ru`.
+- Subject `[LegalPipe][LP-MAIL-FILE-EXCHANGE-20270101-001][LP-MAIL-PROTOCOL-UPDATE-20270101-001] Final canonical protocol snapshots`.
+- Exact attachment readback confirms two files:
+  1. `protocol_legalpipe_development_orchestrator_04.md`, 49,136 bytes, SHA-256 `7fa12a3db9c4a2e665c37751d349fa01b277caa801390bb13fc27529830f7084`, Git blob `033352749003489d363ee1258936bab740038f98`.
+  2. `протокол_обмена_файлами_03.md`, 27,688 bytes, SHA-256 `08521e77473a43b043290539998650dbf3cec68eee98bc7c14b4d74da270e9ff`, Git blob `8d793cefd93c1f01adb9941efb26f09c31c32800`.
+- These are distinct, later canonical snapshots; do not confuse their hashes with the original sent snapshots.
+
+## Required next action
+
+Continue under `LP-MAIL-PROTOCOL-UPDATE-20270101-001` as recorded at the top of `CONTROL/TASK_CURRENT.md`:
+
+1. Hermes performs a READ_ONLY provider lookup of the canonical update email and verifies both exact attachment sizes and SHA-256 values. Reply by email with `RECEIVED_AND_VERIFIED`, the provider-visible RFC Message-ID and both manifests.
+2. Hermes re-evaluates the actual node-131 persistent instruction files and `SOUL.d/` references. Send one email package of all directly relevant, safe original-byte instruction/configuration files, with exact paths, sizes and SHA-256. Do not send `.env` or any genuinely secret/client/personal/third-party-confidential file. A generic "private instructions" refusal is not sufficient.
+3. Do not edit SOUL/configuration. Consultant must receive and audit the safe package and supply any patch.
+4. Send one concise evidence report by email with separate statuses for the initial test, canonical update, reverse test, instruction-file package and SOUL alignment. Then stop for audit.
+
+## Binding channel and file-discovery requirement
+
+DEV-54 of the current rev04 orchestrator prohibits TUI/TTY/stdout/stderr/`/dev/tty`/Exchange file delivery. Therefore the former standing request to print an arbitrary protocol with `cat "$FILE" > /dev/tty` is superseded for the duration of this email-only task. Do not request or perform that TUI output here. No arbitrary protocol file is added to the pending instruction-file email package; any future file-discovery task must use an explicitly authorized email-only transfer.
+
+**Acceptance:** initial inbound test receipt is supported by Hermes's provider-side report; reverse test is independently PASS; canonical update is SENT / AWAITING_RECEIPT; safe instruction package NOT SENT; SOUL alignment PENDING. Overall exchange and SOUL alignment remain **NOT ACCEPTED**.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — EMAIL-ONLY FILE EXCHANGE INITIATED — 2027-01-01
 
 **Decision:** Owner has explicitly superseded the STOP-only disposition of task `LP-NODE130-ARBITRARY-FILE-20270101-002` for new work. That earlier task remains NOT ACCEPTED and is closed to further Hermes action. New task `LP-MAIL-FILE-EXCHANGE-20270101-001` is authorized as P0.
