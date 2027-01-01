@@ -1,3 +1,47 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 11:59 CONTINUATION REVIEW — 2027-01-01 12:00+03:00
+
+**Decision: NOT ACCEPTED / PARTIAL EXECUTION.** The selected protocol's content identity is independently corroborated against canonical GitHub; the remaining evidence and SOUL rule correction are outstanding.
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`.
+**Evidence reviewed:** Owner-supplied Hermes TUI transcript through the 11:59+03:00 report; fresh GitHub reads through the connected GitHub integration; current `AUDIT_CURRENT.md` and `TASK_CURRENT.md`.
+**Access limitation:** ChatGPT does not have direct access to node 130/131, Hermes local filesystem, live TUI, local Obsidian or Yandex mailbox. Local claims remain attributed to Hermes unless supported by retained evidence.
+
+## Findings
+
+1. **Overall execution — NOT ACCEPTED / PARTIAL.** The report contains thirteen numbered sections, but the visible transcript contains truncation notices and a duplicated/repeated section 11. It does not form one clean, non-duplicated, evidence-complete final report. The 11:59 `/save` result is “Gateway disconnected; turn outcome is unknown”; do not claim that save succeeded or failed.
+
+2. **Task 001 — READ_ONLY correctly retained.** Hermes reports no new mail operations in this continuation. Keep `LP-PROTOCOL-MAIL-INTAKE-20270101-001` READ_ONLY / NOT VERIFIED. No send, resend, acknowledgement, mailbox search, folder lookup, tunnel check, SMTP/IMAP/authentication/DNS/allow-list/configuration probe, recipient or attachment change, or rollback is authorized.
+
+3. **Task 002 — NOT VERIFIED / evidence incomplete.** Hermes identifies marker line numbers in `/mnt/exchange/sessions/2027-01-01T10-19-47.md`, but provides no short sanitized surrounding excerpts establishing the outcome of the original one-shot delivery through the correct final EOF. The report explicitly says `2027-01-01T10-44-50.md` was not read completely. Use only those two designated records. Do not reread a completed successful first-record read merely to regenerate output. If the second record truly was not read to completion, the active task permits one bounded single-pass streaming read of that exact record only. Otherwise mark the evidence INCONCLUSIVE / NOT VERIFIED. No substitute log or session is allowed.
+
+4. **SOUL.md section 35 — CHANGE CLAIMED; CONTENT NOT ACCEPTED.** The latest transcript shows an append script with a pre-edit SHA-256 `9bfe942f5e29acbb978c68aacc4ccfaba7140e8974cfc0a1cadc0f8af5a33c49`, backup path `/home/user0001/legalpipe/backups/SOUL.md.bak.20270101T115200`, backup SHA-256 equal to that pre-edit hash, reported size 60,520 bytes before and 61,451 after, and reported post-edit SHA-256 `cfaaf74f7b2811410f5be66bf19977f1861381445fc9b61acce2c18bc9d29923`. These are Hermes-reported local values, not independently verified by ChatGPT.
+   
+   The exact text embedded in the shown append script covers prompt acknowledgement, interim acknowledgement, no silent ignoring, and stopping blind retries. It does **not** explicitly distinguish command invocation, provider acceptance, Sent-folder archival, and recipient delivery as four separate states, as required by the active task. The transcript shows a `tail -20` command invocation but no captured output proving the final persisted section, its occurrence count, or its complete content. Also reconcile the earlier claim of a 60,520-to-61,142-byte edit with the latest script's reported pre-edit state of 60,520 bytes and the original baseline hash; do not invent an explanation.
+   
+   Do not append the whole section again. Inspect retained output for the already-run bounded read first. If it is not retained, use only the single bounded read already authorized by TASK_CURRENT. If the current section is present exactly once but lacks the required state distinction, the previously authorized correction is limited to adding the missing distinction sentence after creating and verifying a fresh backup. Do not expose surrounding SOUL content.
+
+5. **Anti-loop — NOT VERIFIED / corrective proof still missing.** Hermes admits the earlier repeated `mail.py folders` invocations. The current report still lacks the exact retained line numbers, timestamps, sanitized outputs and exit statuses needed to explain whether any new diagnostic fact justified the second invocation. It does not prove which anti-loop instruction was in force at that time. DEV-21 and DEV-50 remain the applicable requirements. Do not rerun the repeated command, `mail_tunnel.py check`, SMTP, TTY, or any previously failed method. Separate rules that predated the incident from the later section 35 addition.
+
+6. **Selected arbitrary protocol — CONTENT IDENTITY PASS; HERMES TUI/EXCHANGE TRANSFER NOT SHOWN.** Hermes independently selected `protokol_INPUT_327.md`. ChatGPT independently fetched the canonical GitHub file at `protocols/protokol_INPUT_327.md`. Its UTF-8 byte count is 79,684 and its SHA-256 is `905a1c6fc2b82081d9988a323bbb92338ffa7f9805d3e0b6e0e22cc7db67a15b`, matching the local size and SHA-256 reported by Hermes. GitHub blob SHA-1: `4facc050a4bd38663046fb2262832f74c5230550`. URL: https://github.com/eribbelalony/legalpipe-protocols/blob/main/protocols/protokol_INPUT_327.md.
+   
+   This independently corroborates the local file identity (conditional on the accuracy of Hermes's local digest) and makes its full canonical content available to ChatGPT. It does not prove that the Hermes TUI or Exchange transmission itself succeeded. No further TUI delivery, `/dev/tty` attempt, Exchange write, alternate credential, or public re-publication is needed or authorized for this selected file.
+
+7. **TTY and save state — BLOCKED / UNKNOWN.** The active overlay prohibits `cat "$FILE" > /dev/tty`, `tty`, `test -t 1`, and another TUI delivery attempt. This specific prohibition overrides the general preferred TTY template. The 11:59 save state remains UNKNOWN; do not retry or duplicate it.
+
+8. **E2E and search — PARTIAL.** The grep/tail checks and SOUL append are not, by themselves, E2E validation of the mail acknowledgement workflow. The listed scenarios are proposals, not executed tests. `ddg_search` was not run; retain NOT RUN / NOT AVAILABLE. Do not invent test output or search results.
+
+9. **Protocol hygiene — NO CLEANUP TASK TRIGGERED.** No corporate protocol source edit is evidenced. Do not start a protocol-tree inventory, duplicate cleanup, archive/move/rename/delete, synchronization, INDEX update, or Obsidian change under this continuation.
+
+10. **Token / permission question — NO.** Do not request or create a token, initiate OAuth, change credentials, inspect or edit allow-lists, or broaden permissions. The evidence does not justify a permission change.
+
+11. **Unchanged workstreams.** Do not modify `LP-DIAG-20261230-003`, perform Dropbox OAuth/login/configuration work, access client/case documents, or expose secrets. Do not self-accept.
+
+## Required next action
+
+Continue only the existing task IDs and only the evidence steps in the latest top entry of `CONTROL/TASK_CURRENT.md`. Keep Task 001 READ_ONLY. Finish the evidence review of the two designated session records only. Verify the currently claimed SOUL section without blindly re-appending it; if correction is necessary, add only the missing explicit distinction of the four mail states. Reconcile anti-loop behavior from retained evidence only. For the already selected `protokol_INPUT_327.md`, record the independent GitHub content identity result and do not repeat delivery. Produce one clean, complete, non-duplicated thirteen-part report. Then stop for independent audit. **Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 11:51 FINAL REPORT REVIEW — 2027-01-01 11:52+03:00
 
 **Decision: NOT ACCEPTED / PARTIAL EXECUTION / REQUIRED EVIDENCE STILL MISSING.**
