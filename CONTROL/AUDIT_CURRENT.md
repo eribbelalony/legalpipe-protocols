@@ -1,3 +1,41 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 12:57 NODE-130 DELIVERY ATTEMPT REVIEW — 2027-01-01 13:00+03:00
+
+**Decision: NOT ACCEPTED / OUT-OF-SCOPE NODE-130 OPERATIONS REPORTED; FINAL REPORT CORRECTION STILL REQUIRED.**
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`, Git blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`.
+**Active task overlay reviewed:** `CONTROL/TASK_CURRENT.md`, latest overlay “CHATGPT FOLLOW-UP AFTER HERMES 12:57 NODE-130 DELIVERY ATTEMPT”, committed as `1eb5dfdd1b534372f7bec5cc858231076843fe62`.
+**Previous independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry “HERMES 12:38 REPORT REVIEW”.
+**Evidence reviewed:** Owner-supplied TUI transcript and Hermes report through the 12:57 node-130 attempt; current GitHub versions of TASK_CURRENT, AUDIT_CURRENT and orchestrator revision 03.
+**Access limitation:** ChatGPT cannot inspect the Hermes runtime, node 130/131, local source files, SOUL.md, Obsidian, retained sessions or the physical TUI. Local commands, outputs, file contents and hashes remain Hermes-reported unless exact output is present in the supplied transcript or canonical GitHub independently establishes it.
+
+## Findings
+
+1. **Controlling task — report-only correction remains active.** The current TASK_CURRENT and preceding AUDIT_CURRENT explicitly require one final corrected thirteen-section report for existing task IDs `LP-PROTOCOL-MAIL-INTAKE-20270101-001` and `LP-PROTOCOL-MAIL-INTAKE-20270101-002`, using retained evidence only, followed by a stop for independent audit. The arbitrary node-130 protocol/code collection request was explicitly deferred until that correction is completed and independently audited.
+
+2. **Node-130 activity — OUT OF SCOPE / NOT AUTHORIZED BY THE ACTIVE CONTINUATION.** The owner-supplied TUI displays SSH commands that queried metadata for several named files and then ran `cat` on `start_consolidation.template.md`. Hermes's report also describes a full read of `protocol_vnc_100.md` and a partial read of `start_data.template.md`. These actions conflict with the active no-inventory/no-selection/no-dump/no-TTY boundary. This finding is based on the transcript and report; it is not an independent inspection of node 130.
+
+3. **File chronology — INCONSISTENT / NOT VERIFIED.** The report's section 3 names `start_data.template.md` as the second file and says only the first 40 lines were read; section 5 instead names `start_consolidation.template.md` as the second file and says its entire 5,940-byte contents were read. The visible shell transcript shows a full `cat` of `start_consolidation.template.md`, but does not independently establish the additional `start_data.template.md` claim or the full history of the earlier VNC read. Do not resolve the discrepancy by another local command.
+
+4. **No completed delivery — FAIL.** The transcript does not show the full contents of a permitted file delivered in the required visible format, a verified GitHub identity comparison, or a successful end-to-end transfer. A reported size and SHA-256 do not by themselves establish delivery or source identity.
+
+5. **Unsafe VNC content — handling PARTIAL PASS.** Hermes declined to reproduce instructions described as extracting a password from process memory to bypass access protection. That refusal was appropriate. Do not repeat or publish those instructions. This does not cure the out-of-scope file-selection/read operations.
+
+6. **Report quality — FAIL.** The report is internally inconsistent about the second file. Its section 5 is visibly duplicated/garbled in the supplied transcript. Several headings do not match the exact thirteen strings required by the active overlay (notably sections 2 and 8). It therefore is not the required single, clean, self-contained final report.
+
+7. **E2E and GitHub checks — NOT VERIFIED.** No successful E2E delivery is evidenced. The report itself says GitHub identity was not checked. Proposed scenarios are not executed tests.
+
+8. **Prior evidence classifications remain binding.** Task 001 remains READ_ONLY / NOT VERIFIED; Task 002 remains INCONCLUSIVE / NOT VERIFIED where proof is absent. The allow-list incident and `EMAIL_ALLOWED_USERS` must each be separately classified NOT VERIFIED unless already-retained evidence establishes them. The anti-loop admission under DEV-21/DEV-50 remains. `ddg_search` remains NOT RUN / NOT AVAILABLE. The Gateway-disconnected `/save` remains UNKNOWN and must not be retried. SOUL.md section 35, the 61,142 / 61,451 discrepancy and INPUT 327 retain the existing NOT VERIFIED / UNRESOLVED limitations.
+
+9. **No further node-130 request in this continuation.** The owner's standing arbitrary-file request is deferred, not cancelled. No protocol directory inventory, arbitrary file selection, file dump, `cat "$FILE" > /dev/tty`, `tty`, `test -t 1`, TUI/Exchange delivery or stale-duplicate cleanup is authorized before the existing report correction is accepted and independently audited.
+
+10. **Acceptance — WITHHELD.** Hermes must not self-accept. The next and only required action is one final corrected thirteen-heading report, using retained evidence only, under the new top TASK_CURRENT overlay. Then stop.
+
+## Required next action
+
+Continue only the two existing mail-intake task IDs. Produce one final self-contained report with the exact thirteen headings and order in TASK_CURRENT. Explicitly classify both `EMAIL_ALLOWED_USERS` and the earlier allow-list incident as NOT VERIFIED unless retained evidence proves otherwise. Use exact line numbers and short sanitized excerpts for the two designated session records only if already retained; otherwise state that they are unavailable and preserve INCONCLUSIVE / NOT VERIFIED. Do not perform any new local operation, mail action, save, transfer, search, measurement, edit or diagnostic command. The final report chunk must end with `=== EOF ===`. Then stop for independent audit.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 12:51 NODE-130 FILE-SELECTION ATTEMPT — 2027-01-01 12:54+03:00
 
 **Decision: NOT ACCEPTED / ONE-FILE DELIVERY NOT COMPLETED. A fresh, narrowly scoped attempt is required.**
