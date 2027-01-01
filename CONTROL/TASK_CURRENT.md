@@ -1,3 +1,14 @@
+# IMMEDIATE ADDENDUM — POST-REPORT SAVE ATTEMPT — TASK LP-NODE130-ARBITRARY-FILE-20270101-003
+
+The supplied 16:40 TUI shows a `/save md /mnt/exchange/sessions/2027-01-01T16-40-24.md` attempt after the 13-section report, followed by `Gateway disconnected; turn outcome is unknown`. This was a post-report operation prohibited by the active task.
+
+- Record the save attempt as `OUTCOME UNKNOWN`; do not claim that a file was created or that it was not created.
+- Do not retry, resume, inspect, or otherwise investigate this save attempt. No further `/save` or post-report command is authorized.
+- Disclose this action and the exact observed result in the complete task-003 report, including the relevant sections on actions, outcome, problems, consequences, repetitions, and assessment.
+- The unrelated prompt `What changed in this repo recently?` is not part of task 003; do not execute it.
+- Continue only the still-authorized task-003 file selection and one-time email transfer. This addendum does not create a new Task ID.
+
+---
 # IMMEDIATE HERMES CONTINUATION — LP-NODE130-ARBITRARY-FILE-20270101-003 — AFTER 16:40 TUI
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-003` — continue the SAME task; do not create a replacement ID.
