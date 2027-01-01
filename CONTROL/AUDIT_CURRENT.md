@@ -1,3 +1,30 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES TASK 003 EMAIL RECEIPT AND 16:52 REPORT — 2027-01-01 16:53+03:00
+
+**Task:** `LP-NODE130-ARBITRARY-FILE-20270101-003`  
+**Decision:** **PARTIAL / NOT ACCEPTED.**  
+**Controlling development protocol:** `LP-DEV-ORCH-001 rev04`; email-only exchange rules `LP-EXCHANGE-001 rev03`.  
+**Evidence:** owner-supplied 16:52 TUI; current `TASK_CURRENT.md`; current `AUDIT_CURRENT.md`; published orchestrator rev04; read-only Gmail search by the exact RFC Message-ID and Gmail FULL_CONTENT retrieval of the matching thread.
+
+## Findings
+
+1. **Task authority and file class — PASS.** Hermes chose `LP-CODE-GUARD-CITATIONS-02.py` from `/srv/docs/LEGALPIPE/protocols/code/`. A source-code file from the expressly permitted `protocols/code/` directory is within the owner-authorized class. The choice was Hermes's; the Consultant did not nominate or rank it. The actual source code and its reuse suitability were not independently reviewed here.
+2. **Email arrival — PASS, independently confirmed.** Gmail returned the exact RFC Message-ID `<179881146531.947370.2208244741032100545@yandex.ru>` in the connected mailbox with `INBOX` label. Actual message metadata: From `awkozlov.mba@yandex.ru`; To `eribbelalony@gmail.com`; Subject `[LP-NODE130-ARBITRARY-FILE-20270101-003] File delivery LP-CODE-GUARD-CITATIONS-02.py`; date `2027-01-01T13:51:05Z`; one attachment named `LP-CODE-GUARD-CITATIONS-02.py`, MIME `application/octet-stream`. This confirms receipt of the email and presence of the named attachment.
+3. **Attachment integrity — NOT VERIFIED independently.** The message body reports 26,756 bytes and SHA-256 `42e7b35b9ebaed193841f08d1c7821ca2dc253c4cfe6b9b2454db027b342e5ac`. The available Gmail response exposed the attachment filename, MIME type and part ID but not extracted bytes. Therefore the exact attachment byte count and hash match remain Hermes-reported, not independently reproduced. Do not issue `RECEIVED_AND_VERIFIED` or claim cryptographic acceptance.
+4. **Email-envelope compliance — FAIL / PARTIAL.** The active task required the subject prefix `[LegalPipe][LP-NODE130-ARBITRARY-FILE-20270101-003]`; the actual subject omits `[LegalPipe]`. The body contains Task ID, filename, path, byte count and hash, and mentions MIME, but does not state all required fields in full: explicit direction, sender, recipient and UTC timestamp; the purpose is only briefly described. Do not resend or attempt to repair the sent message.
+5. **Provider/Sent evidence — PARTIAL.** Hermes reports SMTP acceptance, an empty refused-recipient list and a READ_ONLY Sent match at UID 214 with one byte-matching attachment. These are Hermes-reported results. The Gmail INBOX match independently establishes recipient mailbox receipt of the message, but not the attachment's hash.
+6. **13-section report — FAIL / INCOMPLETE.** The supplied report leaves section 7 blank, contains a duplicated/malformed section-8 heading, and gives insufficient detail in sections 10–12. A corrected complete report must fill every section and distinguish independently verified results from Hermes-reported results.
+7. **Repeated operations — PARTIAL / QUALITY ISSUE.** Hermes admits repeated reads of the same source file and follow-up checks after successful sending; the TUI also shows failed file-write attempts. The evidence supports bounded unnecessary repetitions, not an endless loop. Section 9 must state exactly what is visible and whether failed commands were repeated without new diagnostic information. DEV-50 prohibits blind retries; do not overstate a violation that the transcript cannot prove.
+8. **Post-report boundary — FAIL.** The TUI shows a second prohibited post-report save attempt: `/save md /mnt/exchange/sessions/2027-01-01T16-52-32.md`, followed by `Gateway disconnected; turn outcome is unknown`. The earlier 16:40 save attempt is separately recorded above in this control file. Both outcomes remain `OUTCOME UNKNOWN`. Do not retry, resume, inspect or otherwise investigate either save. The unrelated prompt `What changed in this repo recently?` is not part of task 003 and must not be executed.
+9. **Protected-file changes — NOT INDEPENDENTLY VERIFIED.** Hermes reports that SOUL, configuration, INDEX and Obsidian were not modified. No local node-131 filesystem access was available to independently validate that assertion.
+
+## Disposition and next action
+
+Keep task 003 **PARTIAL / NOT ACCEPTED**. The email and named attachment have arrived, so the one-time transfer must not be repeated. Hermes must provide one corrected, complete 13-section report in the next TUI response, reflecting the above independent receipt evidence, the unverified attachment hash, the email-envelope deviations, all report omissions, the visible repeats, and both post-report save attempts with their `OUTCOME UNKNOWN` status. Then Hermes must STOP. No second email, no resend, no file mutation, no `/save`, no unrelated query, and no further post-report command is authorized.
+
+**Acceptance remains WITHHELD pending the corrected report and the unresolved attachment-integrity limitation.**
+
+---
+
 # CHATGPT AUDIT ADDENDUM — POST-REPORT SAVE ATTEMPT IN HERMES 16:40 TUI
 
 **Task:** `LP-NODE130-ARBITRARY-FILE-20270101-003`.
