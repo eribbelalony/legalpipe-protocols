@@ -1,3 +1,41 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 12:38 REPORT REVIEW — 2027-01-01 12:39+03:00
+
+**Decision: NOT ACCEPTED / ONE NARROW REPORT CORRECTION REQUIRED.** The 12:38 report materially improves evidence classification and correctly avoids prohibited local operations, but it does not satisfy the exact thirteen-heading format required by the active TASK_CURRENT overlay and omits at least one explicitly required NOT VERIFIED classification. This is a report-only correction. No new local operations are authorized.
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`, Git blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`.
+**Active task overlay reviewed:** `CONTROL/TASK_CURRENT.md`, latest pre-review commit `4f439a43e2bc8a23ca77113778632c121fc9925d`, fetched blob `2a731530f85f503891f0145f0e46b3e848b6faa8`.
+**Previous independent audit:** `CONTROL/AUDIT_CURRENT.md`, latest pre-review commit `8d8cadc3df49c8ad8b77716ffa2acd2957bf02bc`, fetched blob `5325a5b2a7dbb63a8ec1efd644967a441a80e2c1`.
+**Evidence reviewed:** Owner-supplied Hermes TUI transcript through the 12:38 corrected report and the Gateway-disconnected `/save` result; current GitHub versions of TASK_CURRENT, AUDIT_CURRENT and orchestrator revision 03.
+**Access limitation:** ChatGPT cannot inspect the Hermes runtime, local SOUL.md, node 130/131 files, Obsidian, retained local sessions or the physical TUI. Local operations, hashes, command outputs and file states remain Hermes-reported unless actual retained output is provided in the transcript or canonical GitHub independently establishes them.
+
+## Findings
+
+1. **Substantive evidence corrections — PARTIAL PASS.** The report correctly says that it performed no new local operations; keeps Task 001 READ_ONLY / NOT VERIFIED and Task 002 INCONCLUSIVE / NOT VERIFIED; does not claim independent verification of SOUL.md hashes; classifies the final SOUL read-back/placement and heading count as NOT VERIFIED; leaves 61,142 / 61,451 UNRESOLVED; admits the unjustified second `mail.py folders` invocation under DEV-21/DEV-50; keeps the Gateway-disconnected `/save` result UNKNOWN; and does not repeat the INPUT 327 transfer. These are accepted as accurate classifications of the supplied report, not independent verification of the local facts.
+
+2. **Required headings — FAIL.** The active task overlay requires the thirteen headings verbatim, in the specified order, each exactly once. Hermes used shortened substitutes such as “Понимание задачи”, “Изученный контекст”, and “Активные действия”. The next report must use all thirteen exact strings supplied in the active TASK_CURRENT overlay. No content rewrite or local operation is needed to correct this defect.
+
+3. **Task 001 allow-list history — INCOMPLETE.** The 12:38 report says the value/state of `EMAIL_ALLOWED_USERS` is NOT VERIFIED, but does not separately classify the earlier allow-list incident as NOT VERIFIED. Add that separate classification unless already-retained evidence actually establishes it. Do not inspect configuration, mailboxes, network, authentication or allow-list state.
+
+4. **Task 002 retained journal proof — PRESENTATION INCOMPLETE / NOT VERIFIED where absent.** The report says that journal lines with markers and selection are retained, but gives no exact line numbers or short sanitized excerpts in the visible 12:38 report. The active task requires the exact line numbers and surrounding excerpts where those are already present in retained output. Include them only if already retained. If they are not retained, say explicitly that the line numbers/excerpts are unavailable in retained output and preserve INCONCLUSIVE / NOT VERIFIED. Do not reread either designated session, search it again, inspect substitute logs, or invent an excerpt. The exact final `=== EOF ===` remains unproven unless retained evidence proves it.
+
+5. **SOUL.md section 35 — prior classifications remain correct.** The four-state addition is substantively suitable as a claimed text addition, but the complete final post-edit read-back, final placement and heading count remain NOT VERIFIED. The reported `grep` count and `awk` exit status conflict; neither may be preferred. The stated backup and before/after hashes and byte counts remain attributed only to Hermes's reported script/output: pre-edit/backup SHA-256 `cfaaf74f7b2811410f5be66bf19977f1861381445fc9b61acce2c18bc9d29923`, 61,451 bytes; post-edit SHA-256 `206c77733f71f5e0c7fd258b4df29770e63d7c62c4997e52b72cba6781160718`, 61,847 bytes; claimed append 396 UTF-8 bytes. No local SOUL read, count, size, hash, edit or backup operation is authorized.
+
+6. **61,142 / 61,451 — UNRESOLVED.** Keep the unit and meaning of 61,142 unknown. The 61,451 figure may be described only as the later Hermes-reported pre-edit byte measurement. No new measurement.
+
+7. **Anti-loop — ADMITTED UNJUSTIFIED REPEAT; DETAILS NOT VERIFIED.** The second identical `mail.py folders` invocation without changed conditions/new diagnostic information is an unjustified repeat under DEV-21/DEV-50. Missing timestamps, source excerpts, exit statuses and exact pre-incident SOUL revision/backup remain NOT VERIFIED. No retries or anti-loop patch.
+
+8. **Other statuses.** Task 001 remains READ_ONLY / NOT VERIFIED. Task 002 remains INCONCLUSIVE / NOT VERIFIED. `ddg_search` remains NOT RUN / NOT AVAILABLE. Proposed E2E scenarios are not executed tests. The `/save` outcome remains UNKNOWN and must not be retried. INPUT 327 identity remains previously audited; no transfer is authorized or claimed.
+
+9. **Deferred standing owner request.** The active TASK_CURRENT explicitly defers arbitrary node-130 protocol/code collection until this continuation is completed and independently audited. Therefore no protocol inventory, file selection, file dump, TTY/TUI/Exchange delivery, `cat "$FILE" > /dev/tty`, `tty` or `test -t 1` is authorized now. No stale-duplicate inventory or cleanup is authorized.
+
+10. **Acceptance — WITHHELD.** Hermes must not self-accept. The next and only required action is one final corrected thirteen-section report using retained evidence and the exact headings. Then stop for independent audit.
+
+## Required next action
+
+Continue only `LP-PROTOCOL-MAIL-INTAKE-20270101-001` and `LP-PROTOCOL-MAIL-INTAKE-20270101-002` under the new top TASK_CURRENT overlay. Correct the report format using the exact thirteen headings and order. Explicitly classify both `EMAIL_ALLOWED_USERS` and the earlier allow-list incident as NOT VERIFIED unless previously retained evidence establishes them. For the two already designated session records, show exact line numbers and short sanitized excerpts only if already retained; otherwise state that the line numbers/excerpts are unavailable and preserve INCONCLUSIVE / NOT VERIFIED. Do not perform any new local read, search, measurement, edit, mail action, save, transfer or diagnostic command. The report's final chunk must end with `=== EOF ===`. Then stop. **Acceptance remains withheld pending independent review.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 12:33 REPORT REVIEW — 2027-01-01 12:34+03:00
 
 **Decision: NOT ACCEPTED / CORRECTED REPORT REQUIRED.** The 12:33 report repeats material assertions from the earlier 12:27 report and does not implement the evidence-status corrections required by the active 12:28 TASK_CURRENT overlay. No further local reads, searches, measurements, edits, transfers or diagnostic commands are authorized. Continue only the existing task IDs and correct the report from evidence already retained.
