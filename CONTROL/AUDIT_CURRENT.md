@@ -1,3 +1,63 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 16:52 TUI / TASK 003 REPORT CORRECTION — 2027-01-01 16:59+03:00
+
+**Task:** `LP-NODE130-ARBITRARY-FILE-20270101-003`  
+**Decision:** **PARTIAL / NOT ACCEPTED.**  
+**Controlling development protocol:** `LP-DEV-ORCH-001 rev04` (blob `033352749003489d363ee1258936bab740038f98`).  
+**Controlling exchange protocol:** `LP-EXCHANGE-001 rev03` (blob `8d793cefd93c1f01adb9941efb26f09c31c32800`).  
+**Control files checked:** `TASK_CURRENT.md` blob `36f78f193bde8d24152124e070da6f2d76a19b20`; `AUDIT_CURRENT.md` prior blob `e8003e05c31b277d365eb28b8d4556b280303bf8`.  
+**Evidence:** supplied Hermes TUI; current control files and protocols fetched from GitHub; read-only Gmail search by the exact RFC Message-ID and FULL_CONTENT retrieval of the matching Gmail message.
+
+## Findings
+
+1. **Current task authority — PASS.** The top of current `TASK_CURRENT.md` is an explicit 16:53+03:00 correction overlay for the same Task ID. It authorizes only one corrected, complete 13-section TUI report and then immediate STOP. It expressly prohibits another email, another file, additional commands/tests, `/save`, investigation of the two ambiguous save outcomes, project/Obsidian/config/SOUL/skill changes, and execution of the unrelated repository question. This overlay controls the next action.
+
+2. **Artifact selection — PASS for the standing one-artifact selection.** Hermes selected `LP-CODE-GUARD-CITATIONS-02.py` from `/srv/docs/LEGALPIPE/protocols/code/`. The current task overlay explicitly records that this Hermes-selected code artifact satisfies the standing arbitrary-file selection for this task and forbids selecting or sending a second file. The Consultant did not nominate the artifact.
+
+3. **Recipient-side mail arrival — PASS, independently rechecked.** A read-only Gmail search using `rfc822msgid:179881146531.947370.2208244741032100545@yandex.ru` returned exactly one thread/message in INBOX. FULL_CONTENT retrieval showed:
+   - From: `awkozlov.mba@yandex.ru`
+   - To: `eribbelalony@gmail.com`
+   - Subject: `[LP-NODE130-ARBITRARY-FILE-20270101-003] File delivery LP-CODE-GUARD-CITATIONS-02.py`
+   - Provider timestamp: `2027-01-01T13:51:05Z`
+   - One attachment: `LP-CODE-GUARD-CITATIONS-02.py`
+   - MIME: `application/octet-stream`
+   - Gmail labels include `INBOX`.
+   This independently confirms the matching email and the presence of the named attachment. The Gmail search matched the exact supplied RFC Message-ID; the connector response did not separately expose that header as a field.
+
+4. **Attachment cryptographic integrity — NOT INDEPENDENTLY VERIFIED.** The email body reports 26,756 bytes and SHA-256 `42e7b35b9ebaed193841f08d1c7821ca2dc253c4cfe6b9b2454db027b342e5ac`. The available Gmail response exposes the attachment metadata and a connector attachment identifier, but not the original attachment bytes in a form that permits an independent byte-count/hash calculation here. Do not label the file `RECEIVED_AND_VERIFIED`; do not claim independent SHA-256 acceptance.
+
+5. **Email-envelope compliance — FAIL / PARTIAL.** The current task required the subject to begin `[LegalPipe][LP-NODE130-ARBITRARY-FILE-20270101-003]`; the actual subject begins `[LP-NODE130-ARBITRARY-FILE-20270101-003]` and omits the `[LegalPipe]` prefix. The message body includes Task ID, filename, source path, reported size, SHA-256 and MIME, with a brief purpose. It does not explicitly state all mandated envelope fields, in particular direction, sender, recipient and UTC timestamp. Do not attempt to correct this by resending.
+
+6. **13-section report — FAIL / INCOMPLETE.** The Hermes report excerpt is not a complete acceptable 13-section report. The latest audit records section 7 as blank/omitted, section 8's heading as duplicated/malformed, and sections 10–12 as insufficiently developed. The pasted TUI itself shows the malformed repeated section-8 heading. Every established heading must be present, populated, and factually supported in the correction.
+
+7. **Repetitions and anti-loop control — PARTIAL / QUALITY ISSUE.** Hermes admits repeated reads of the same source file and follow-up checks after a successful send. The TUI also contains failed file-write/save attempts. This supports bounded unnecessary repetitions; it does not, by itself, prove an endless loop. The corrected report must distinguish observed repeats from unsupported conclusions and discuss DEV-50: stop blind repetitions after one reproducible failure, record the command/result, and choose one distinct permitted path or mark that step BLOCKED/NOT VERIFIED. Do not claim that a particular failed command was retried without evidence.
+
+8. **Post-report boundary — FAIL; both outcomes UNKNOWN.** The TUI/control evidence records two prohibited post-report save attempts:
+   - `/mnt/exchange/sessions/2027-01-01T16-40-24.md`
+   - `/mnt/exchange/sessions/2027-01-01T16-52-32.md`
+   Each was followed by `Gateway disconnected; turn outcome is unknown`. Neither result proves file creation or non-creation. Preserve both as `OUTCOME UNKNOWN`. Do not retry, resume, inspect or investigate either attempt. The unrelated prompt `What changed in this repo recently?` is not part of task 003 and must not be executed.
+
+9. **Protected/persistent files — NOT INDEPENDENTLY VERIFIED.** The report's claim that SOUL, configuration, INDEX and Obsidian were not modified remains Hermes-reported. No evidence in the supplied TUI establishes an unauthorized mutation, but this audit has no node-131 filesystem access to independently check that claim. The correction task expressly forbids further file reads or mutations; do not investigate it now.
+
+## Required next action — correction only
+
+Hermes must provide exactly one complete, non-truncated TUI report with all 13 established headings. It must:
+- state the task understanding and relevant prior discussion context without claiming unread material was reviewed;
+- list actions and E2E tests actually performed, separating Hermes-reported local checks from Consultant-verified recipient-side facts;
+- record the independent INBOX finding and actual message headers above;
+- distinguish confirmed email/attachment presence from the unverified attachment size and SHA-256;
+- disclose the subject-prefix and body-envelope deviations without resending;
+- complete section 7 with consequences and status;
+- repair the section-8 heading and state honestly whether `ddg_search` was available/used; do not invent search results;
+- complete sections 10–12 with evidence-based scenarios, actual findings and reasoned assessment;
+- disclose the repeats and both save attempts in section 9, retaining `OUTCOME UNKNOWN`;
+- ask only genuine unresolved questions in section 13.
+
+After that report, Hermes must STOP immediately. No second email, no new file selection, no additional command/read/test, no `/save`, no unrelated query, and no post-report action. The existing `TASK_CURRENT.md` overlay already contains this instruction; it must not be overwritten or replaced with a new task.
+
+**Acceptance remains WITHHELD.** Email receipt and attachment presence are independently confirmed; byte integrity and full task/report compliance are not.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES TASK 003 EMAIL RECEIPT AND 16:52 REPORT — 2027-01-01 16:53+03:00
 
 **Task:** `LP-NODE130-ARBITRARY-FILE-20270101-003`  
