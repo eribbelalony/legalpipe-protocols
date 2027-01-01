@@ -1,3 +1,34 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 16:40 TASK 003 FILE-SELECTION FOLLOW-UP — 2027-01-01
+
+**Active task:** `LP-NODE130-ARBITRARY-FILE-20270101-003`.
+**Decision:** **PARTIAL / NOT ACCEPTED / CONTINUE THE SAME TASK.**
+**Controlling development protocol:** `LP-DEV-ORCH-001 rev04`; email transfer protocol: `LP-EXCHANGE-001 rev03`.
+**Evidence reviewed:** owner-supplied Hermes TUI ending in the 16:40 report; current `main` contents of `CONTROL/TASK_CURRENT.md` and `CONTROL/AUDIT_CURRENT.md` retrieved through the GitHub connector; current published rev04 and rev03 protocol content; read-only search and read of the Consultant's connected Gmail mailbox.
+
+## Important control-file correction
+
+The current GitHub API contents show a later 16:31 owner-authorized task at the top of `CONTROL/TASK_CURRENT.md`. It explicitly opens `LP-NODE130-ARBITRARY-FILE-20270101-003` as the sole current task, supersedes the older arbitrary-file task 002, and pauses tasks 001/`LP-MAIL-PROTOCOL-UPDATE`. The 16:21 web-rendered snapshot is stale relative to this 16:31 control-file version. Hermes was therefore correct to open and execute task 003; task 003 is not unauthorized.
+
+## Findings on the 16:40 Hermes execution
+
+1. **Task authority — PASS.** Hermes selected task 003, which is expressly authorized by the current 16:31 `TASK_CURRENT.md` overlay. Tasks 001 and 002 must remain paused/closed as directed by that overlay.
+2. **Selected artifact — FAIL / NOT QUALIFYING.** Hermes selected `protocol_legalpipe_67.md.fullness.txt`, reported as 1,056 bytes with SHA-256 `1c9fe75390b22e262699f4a788af223253b8504da4d275b76837fe23a46d9546`. Hermes's own description says its contents are JSON/fullness metadata for a protocol copy. It is not the actual protocol document and is not reusable source code, so it does not satisfy the owner's requested artifact class. The Consultant did not select or recommend a replacement file.
+3. **Candidate integrity investigation — PARTIAL.** Hermes reports that the sidecar describes `protocol_legalpipe_67.md`, that the referenced source was unavailable at the tested path, and that `orig/protocol_legalpipe_66.md` was unavailable. The exact underlying protocol cannot be verified from this evidence. That blocks this candidate, not the whole task. The next selection must be one actual protocol file or reusable code file, selected solely by Hermes.
+4. **Safety screening — NOT VERIFIED.** Hermes states that the selected report was not a secret, SOUL instruction, or client material, but the transcript does not show a complete documented screening result for a qualifying original protocol/code file. The chosen candidate must be screened before sending; `.env` and all prohibited data remain excluded.
+5. **Email send — NOT SENT (Hermes-reported) / NOT VERIFIED independently.** Hermes explicitly says no email was attempted and no send marker was created. A read-only Gmail search for task ID `LP-NODE130-ARBITRARY-FILE-20270101-003` returned no matching message. On the available evidence there is no task-003 delivery to accept.
+6. **Prior report receipt — PASS for that report only.** A Gmail search using the supplied RFC Message-ID `<179880880470.919556.6661195901029700320@yandex.ru>` returned one record in `INBOX`. The record shows sender `awkozlov.mba@yandex.ru`, recipient `eribbelalony@gmail.com`, subject `[LP-MAIL-PROTOCOL-UPDATE-20270101-001] RECEIVED_AND_VERIFIED; итоговый отчёт`, and timestamp `2027-01-01T13:06:44Z` (16:06:44 +03:00). The body contains the prior 13-section report. This independently confirms receipt of that earlier report, not task 003. Gmail RAW retrieval was unavailable; the Gmail FULL_CONTENT response exposed no attachment metadata, so no additional attachment claim is made.
+7. **Reason for blocking — PARTIAL / MISDIAGNOSED.** Missing predecessor metadata is a valid reason not to send this non-qualifying sidecar as a protocol. It is not, by itself, a reason to block the authorized task when Hermes may independently choose another eligible actual protocol or code file. The current task permits one safe original-byte file and directs Hermes to perform the one send after validation.
+8. **13-section report — FAIL / INCOMPLETE.** Sections 7, 9, 10, 11, and 12 are blank; several other sections are only skeletal. The report does not complete the required factual account of tests, repeats, new findings, reasoning, and questions. A complete report is still required after the authorized one-file attempt.
+9. **No mutation — PASS on visible evidence.** The TUI states that no SOUL, configuration, INDEX, or Obsidian files were changed. No evidence in this transcript contradicts that statement. Do not make such changes under task 003.
+10. **Idempotency and E2E — NOT YET RUN.** No task-003 message was sent; therefore Sent inspection, sender-side result, and recipient-side hash verification have not yet occurred. The earlier 16:06 Gmail report must not be resent and is not a test of task 003.
+
+## Required next action
+
+Continue the same task `LP-NODE130-ARBITRARY-FILE-20270101-003`. Do not send `protocol_legalpipe_67.md.fullness.txt`. Hermes alone must select one actual protocol document or reusable code file from the already authorized node-130 folders, verify exact original bytes and safety, send exactly one email attachment to `eribbelalony@gmail.com`, inspect its Sent record READ_ONLY, and produce the complete 13-section report. Do not claim delivery until the Consultant independently receives and verifies the attachment. No test sends, no duplicate send, no TUI/TTY file transfer, and no unrelated task.
+
+**Acceptance remains WITHHELD.**
+
+---
 # CHATGPT INDEPENDENT AUDIT — HERMES 16:30 MAIL-AUDIT REPORT AND NEW TASK — 2027-01-01 16:31+03:00
 
 **Decision:** `LP-MAIL-FILE-EXCHANGE-20270101-001` and child `LP-MAIL-PROTOCOL-UPDATE-20270101-001` remain **PARTIAL / NOT ACCEPTED**. The supplied TUI does not establish independent provider-side receipt by the Consultant. `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **NOT ACCEPTED**. A separate owner-authorized task `LP-NODE130-ARBITRARY-FILE-20270101-003` has now been created in `CONTROL/TASK_CURRENT.md`; it does not retroactively accept or reopen task 002.
