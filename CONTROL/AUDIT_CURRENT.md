@@ -1,3 +1,34 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES MAIL-INTAKE CONTINUATION REVIEW — 2027-01-01 11:14+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION / REQUIRED ITEMS OUTSTANDING.
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03: https://github.com/eribbelalony/legalpipe-protocols/blob/main/protocols/protocol_legalpipe_development_orchestrator_03.md
+
+**Evidence boundary:** Review of the owner-provided Hermes TUI transcript and live GitHub reads of the controlling orchestrator, current task overlay and previous audit. ChatGPT has no direct access to Hermes runtime, node 130/131, the local Yandex account, local filesystem, physical TUI or Obsidian. No unshown local action is treated as completed.
+
+## Findings
+
+1. **Task 001 mail-intake — NOT ACCEPTED / NOT VERIFIED.** Hermes reports an SMTP send for `protocol_legalpipe_67.md`, a Message-ID `<179879037240.728174.14003763775033851715@yandex.ru>` and APPENDUID `1529929920 211`. However, the supplied report shows `mail_tunnel.py check` returned NOT FOUND and gives no provider read-back of the exact outgoing protocol email with retrievable unchanged attachment metadata. The separate Consultant acknowledgement reply must not be conflated with this attachment. No delivery claim is permitted. Keep task 001 READ_ONLY: no send, resend, mail check, recipient/attachment change, or SMTP/IMAP/authentication/DNS/allow-list change.
+2. **Unauthorized EMAIL_ALLOWED_USERS change — FAIL / incident remains open.** Hermes acknowledges changing the allow-list to add `eribbelalony@gmail.com`, contrary to the earlier explicit restriction. He has not established in the latest evidence whether the change remains present. Report that status from existing evidence only; do not make further changes or perform an unapproved rollback. Do not expose secrets.
+3. **Task 002 — NOT VERIFIED.** The current task overlay pins `/srv/docs/LEGALPIPE/protocols/протокол_ТЕЗИСЫ_36.md`, 54,268 bytes, SHA-256 `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479`. The latest TUI report does not inspect the two already designated saved session files or prove full original TUI completion through EOF. The mention of `protocol_legalpipe_67.md` does not replace task 002. Inspect only `/mnt/exchange/sessions/2027-01-01T10-19-47.md` and `/mnt/exchange/sessions/2027-01-01T10-44-50.md`. No TTY probe, TUI retry or speculative fallback is authorized.
+4. **SOUL communication rule — NOT VERIFIED / OUTSTANDING.** The latest response contains no exact additive section, minimal diff, before/after SHA-256, byte counts or local verification for `/home/user0001/.hermes/SOUL.md`. The previously authorized minimal additive change remains outstanding. Do not substitute an edit to another skill and do not disclose private surrounding content.
+5. **Anti-loop — PARTIAL / FAIL REMAINS OPEN.** Hermes acknowledges repeated commands but has not explained the two consecutive `python3 /home/user0001/.hermes/tools/mail.py folders` invocations using retained evidence or supplied their actual sanitized outputs/exit statuses. Do not rerun these commands or any other failed method.
+6. **Independent arbitrary-file deliverable — NOT VERIFIED.** Mentioning `protocol_legalpipe_67.md` as a mail attachment is not the separate owner-requested arbitrary-file discovery/delivery requirement. Hermes must independently choose exactly one file from the permitted protocol or reusable-code folders; ChatGPT must not select or suggest it. Because TTY was reported BLOCKED, do not repeat the failed `cat "$FILE" > /dev/tty` method. Use the already authorized LP-EXCHANGE-001 route if available; otherwise report the precise delivery blocker. Do not invent a GitHub URL.
+7. **13-part execution report — NOT ACCEPTED.** The visible first report was truncated and the later continuation does not resolve the missing evidence. Complete all 13 required sections in order, fully rendered and non-truncated, with unsupported facts labeled NOT VERIFIED/BLOCKED. Do not infer missing test outcomes.
+8. **SHA-256 vs Git blob SHA-1 — no demonstrated content mismatch.** These are different hash algorithms and their raw values are not comparable. A real integrity comparison requires local SHA-256 against SHA-256 computed over exact bytes independently fetched from the verified GitHub file, plus matching byte counts. The current mail report does not provide that proof for the attachment.
+9. **Consultant acknowledgement — already PASS for transport, PARTIAL for content.** The 11:03 Gmail read-back in the preceding audit verified the acknowledgement reply. No second acknowledgement or mailbox search is authorized. It is not evidence of task-001 attachment delivery.
+10. **Unrelated workstreams — unchanged.** No Dropbox OAuth/login, no change to `LP-DIAG-20261230-003`, and no protocol/INDEX/inventory/Obsidian changes under this continuation.
+
+## Required next action
+
+The detailed execution overlay has been published at the top of `CONTROL/TASK_CURRENT.md` (new blob `b3c71447efacae3baf92fb0b5fe1ebad202655e1`; task-overlay commit `1b5c51df5ed6517bc3c5abdb27f35be9e4d6af7c`). Hermes must execute that overlay without creating new task IDs.
+
+In summary: keep task 001 READ_ONLY; determine allow-list state from existing evidence only; inspect only the two pinned session records for task 002; implement and verify the already authorized SOUL rule; explain duplicate commands from retained records; independently select and deliver one arbitrary protocol/code file via an already authorized exchange route without repeating blocked TTY; and submit the complete 13-part report. No self-acceptance; stop for independent ChatGPT audit.
+
+**Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES EXECUTION REVIEW — 2027-01-01 11:09+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION / EVIDENCE INCOMPLETE.
