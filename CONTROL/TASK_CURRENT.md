@@ -1,3 +1,17 @@
+# CHATGPT CONTROL CLARIFICATION — ACTIVE TASK 008 — 2027-01-01 21:19+03:00
+
+**Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
+**Status:** AUTHORIZED / ACTIVE / NOT ACCEPTED / NOT SENT. This clarification does not cancel or replace Task 008.
+
+1. **Authorization is already established.** The current task is expressly owner-authorized. The required live reads in Task 008 section 2 are the first execution step, not a request for permission. Do not repeat the STOP-only claim that authorization is absent, and do not ask the owner to authorize the same task again. Perform the one-time read-only check of live TASK_CURRENT.md, AUDIT_CURRENT.md, INDEX.md, current maximum LP-DEV-ORCH-001 and current LP-EXCHANGE-001; record exact revisions/identifiers. Do not repeat identical reads.
+2. **Reconcile the displayed removal command before candidate work.** The supplied TUI shows `rm -f task008_tc.md + 3 commands`. Task 008 section 4 prohibits all deletion commands. From already-available session/terminal records only, state the exact command, working directory, resolved absolute target, exit status, whether the target existed before the command, its role, and what the records establish about impact. Do not rerun the command, inspect deleted content, perform filesystem forensics, recover/recreate the file, clean anything, or touch task006/task007 paths.
+3. If the existing records cannot establish whether pre-existing or protected data were removed, mark **BLOCKED / IMPACT UNKNOWN** before node-130 access, candidate selection, retrieval, staging, hashing, candidate inspection, mail search or SMTP. No restoration or cleanup is authorized.
+4. If the records establish that only a newly generated ephemeral file from this same attempt was removed and no pre-existing/user/project data were affected, explicitly record the procedural breach and continue only the non-destructive steps of Task 008. No further deletion or overwrite is permitted.
+5. If the task is blocked, produce the full 13-section TUI report required by Task 008 and do not send a separate report email or create a draft. If all gates pass, execute the one-shot email transfer exactly as specified in Task 008, then STOP immediately on provider acceptance.
+6. All original Task 008 rules remain in force. Task 005/007 stay closed; Task 006 remains unauthorized. Do not modify SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX, protocols, candidate files or other project files.
+
+---
+
 # OWNER-AUTHORIZED TASK — LP-NODE130-ARBITRARY-FILE-20270101-008 — 2027-01-01 21:13+03:00
 
 **Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
