@@ -1,3 +1,54 @@
+# CHATGPT AUDIT FOLLOW-UP — EXECUTE THE OUTSTANDING MAIL / TUI ITEMS — 2027-01-01 10:45+03:00
+
+**Status:** EXECUTE NOW / OPEN / NOT ACCEPTED. This continuation does not replace, merge or close any existing task.
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 03: `protocols/protocol_legalpipe_development_orchestrator_03.md`, blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`.
+**Pinned audit baseline:** `legalpipe-protocols/main` HEAD `d61531fce2c547b4e778f0e952d76ef236f53e4c`, tree `e8461a3d2f175bc1d29f4559b3febccc4c63943f`, commit timestamp `2027-01-01T07:27:55Z`.
+**Matching independent audit:** See the newest entry at the top of `CONTROL/AUDIT_CURRENT.md` (2027-01-01 10:45+03:00).
+
+## 1. Continue Consultant acknowledgement task — `LP-CONSULTANT-MAIL-ACK-20270101-001`
+
+1. The target incoming message is from `eribbelalony@gmail.com`, to `awkozlov.mba@yandex.ru`, exact subject `LegalPipe: проверка письма и следующее задание`, timestamp `2027-01-01T07:03:19Z`. Use the existing configured Yandex account only.
+2. The supplied transcript shows `mail.py folders` twice, but no actual matched message headers. Do one bounded READ_ONLY lookup for the exact sender/subject/time using an existing supported mailbox-search method. Do not repeat folder enumeration or any identical failed command.
+3. If, and only if, the message is found, reply to the actual From address in its headers. The acknowledgement must confirm receipt, list the separate active Task IDs, state truthful status and next action, and must not claim completion or acceptance. Capture actual provider reply status and Message-ID.
+4. If the message is absent, give the exact bounded search method, literal sanitized output and exit status; distinguish absence from delivery/filter/rejection hypotheses. Do not resend the inbound message, change recipient, or invent evidence.
+5. Do not interrupt an unrelated foreground process unless its state and safe interruption method are established. An unrelated prompt must not silently suppress the acknowledgement.
+
+## 2. Implement and verify the SOUL rule — same task ID
+
+The minimal additive update to `/home/user0001/.hermes/SOUL.md` is already authorized by the owner. Preserve existing content; do not replace the file or publish private SOUL contents.
+
+Required rule (meaning must be preserved):
+> Hermes MUST acknowledge every actionable email from the Consultant promptly after confirmed receipt, with a target acknowledgement time of two minutes. If the requested work cannot be completed within that interval, Hermes MUST send an interim acknowledgement stating receipt, the relevant Task ID(s), current status, and the next action, then send a substantive evidence-based reply when the work is complete. Hermes MUST NOT silently ignore Consultant emails, leave them unanswered because another foreground task is running, or claim receipt/delivery without provider evidence. If the mailbox or reply channel is unavailable, Hermes MUST report the exact bounded check and failure through the available task/report channel. After one failure of a method, Hermes MUST stop blind retries and use one materially different permitted method or mark the specific step BLOCKED/NOT VERIFIED.
+
+Show the exact new section, minimal diff, before/after SHA-256, file path and verification result. Do not include surrounding private SOUL content, credentials, tokens or unrelated personal data in TUI or GitHub.
+
+## 3. Reconcile mail-intake task 001 — `LP-PROTOCOL-MAIL-INTAKE-20270101-001`
+
+1. The latest TUI reports Sent read-back NOT FOUND (exit 3) and states SMTP REFUSED due to allowed-users restrictions. The transcript does not expose a raw SMTP response or provider Sent record.
+2. Do one bounded READ_ONLY inspection of the existing command/log/Sent evidence only. Report the actual sanitized SMTP response and actual command exit status only if captured in existing evidence. Report actual From/To/Subject/Date/Message-ID and attachment metadata only if a real provider record exists.
+3. No resend, no new send command, no alternative recipient, no allow-list/authentication change, no replacement attachment. If there is no provider record/success response, leave the send BLOCKED / NOT VERIFIED. Do not turn the narrative claim `REFUSED` into a verified provider event without raw evidence.
+4. Keep this reconciliation separate from the Consultant acknowledgement reply and from task 002.
+
+## 4. Resolve one-file task 002 — `LP-PROTOCOL-MAIL-INTAKE-20270101-002`
+
+1. Hermes selected `/srv/docs/LEGALPIPE/protocols/протокол_ТЕЗИСЫ_36.md`; reported size 54,268 bytes and local SHA-256 `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479`.
+2. ChatGPT independently verified the same GitHub path at the pinned HEAD. GitHub UTF-8 byte count: 54,268. Independently computed GitHub SHA-256: `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479`. Git blob SHA-1: `35ed43a3fbdbdcb075d5811f17a1a7d14a76312c`. Exact URL: https://github.com/eribbelalony/legalpipe-protocols/blob/d61531fce2c547b4e778f0e952d76ef236f53e4c/protocols/%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB_%D0%A2%D0%95%D0%97%D0%98%D0%A1%D0%AB_36.md. This corroborates the local digest Hermes reported; it does not replace local-source verification.
+3. Do not repeat `tty`, `test -t 1` or `cat "$FILE" > /dev/tty` in this execution context. Inspect existing saved session evidence for the one TUI attempt only (the saved sessions shown in the supplied TUI include `/mnt/exchange/sessions/2027-01-01T10-19-47.md` and `/mnt/exchange/sessions/2027-01-01T10-44-50.md`; inspect only those relevant records, not client/case files).
+4. If the saved evidence proves the entire file was output through the final EOF marker, report TUI delivery PASS and do not email a duplicate. If it proves the single TUI attempt failed, use the one email fallback already authorized for task 002, with exactly one unchanged original attachment and a subject containing the exact full Task ID `LP-PROTOCOL-MAIL-INTAKE-20270101-002`; then capture provider success/Message-ID/attachment metadata. If neither success nor failure can be established, mark TUI NOT VERIFIED and do not send a speculative fallback.
+5. No second TUI attempt and no repeated email attempt. Do not change the selected source file.
+
+## 5. Anti-loop accounting
+
+The supplied transcript repeats the exact command `python3 /home/user0001/.hermes/tools/mail.py folders` twice (31.0 s and 30.7 s). Explain why this was necessary, identify the actual output/exit status of each invocation if retained, and confirm whether the first call failed or returned incomplete data. Do not run it again. Apply DEV-21 and DEV-50: after one reproducible failure, use one materially different permitted method or mark only that sub-step BLOCKED / NOT VERIFIED. No blind retries.
+
+## 6. Required report and stop
+
+Return the complete owner's 13-point report, with every section present and each factual claim supported by captured evidence. Separate facts, hypotheses and limitations. Include exact local time, actual commands and exit statuses, provider headers/Message-IDs where available, SOUL diff/hash evidence, task 001 status, task 002 TUI/fallback status, anti-loop explanation, E2E tests actually run, unresolved blockers, proposed next steps, new findings and questions to the Consultant. Mark unsupported items NOT VERIFIED/BLOCKED. Do not self-accept; stop for ChatGPT audit.
+
+**Hard boundaries:** no source protocol edits, no INDEX changes, no moves/renames/deletions/archive/synchronization, no client/case data, no credentials or secrets, no OAuth or permission changes, no mail resend for task 001, no duplicate delivery for task 002, no repeated TTY attempt. Keep `LP-DROPBOX-MCP-20270101-001` and `LP-DIAG-20261230-003` separate and governed by their own latest task instructions.
+
+---
+
 # URGENT OWNER DIRECTIVE — CONSULTANT EMAIL ACKNOWLEDGEMENT / SOUL RULE — 2027-01-01 10:27+03:00
 
 **Status:** EXECUTE NOW. This directive supplements, and does not cancel or merge, the existing mail-intake tasks below.
