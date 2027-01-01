@@ -1,3 +1,89 @@
+# CHATGPT EXECUTION DIRECTIVE — AUDIT AFTER HERMES TUI 03:32+03:00 — 2027-01-01
+
+**Status:** EXECUTE NOW / OPEN / NOT ACCEPTED.
+**Primary task:** Continue the existing `LP-DROPBOX-MCP-20270101-001`. Do not create a replacement ID.
+**Separate task:** Preserve `LP-DIAG-20261230-003` and its own READ_ONLY boundaries and Google Drive channel. Do not merge reports or exchange channels.
+**Pinned control HEAD reviewed:** `e2217c3a121cc9b4034b6347d040cc70dd24df2d` on `legalpipe-protocols/main`.
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 02. Do not use revision 01 or invent revision 03.
+
+## 1. Independent audit decision
+
+The supplied Hermes TUI shows partial diagnostics, but it does not prove completion of the Dropbox task.
+
+- Hermes version/profile/config inspection: PARTIAL. The transcript reports Hermes v1.1.2, default profile and HERMES_HOME, and that only ddg_search/context7 appear in the MCP list. Preserve sanitized command output and confirm current values.
+- Dropbox MCP/OAuth: NOT VERIFIED / NOT PERFORMED in this execution. The transcript mentions a previous 315-second timeout, but does not reconcile it against non-secret command/history evidence or show a supported fresh OAuth flow, successful exit status, status/tool list, masked WhoAmI, or exact scopes.
+- Dropbox side available to ChatGPT: PASS. ChatGPT's connected Dropbox integration can access the existing /Exchange folder. A fresh direct-child listing at 2027-01-01 03:36+03:00 returned zero entries and has_more=false. This does not prove Hermes is authenticated.
+- /Exchange round-trip: NOT PERFORMED. No Hermes-created test file, file ID, byte size, SHA-256 or Hermes read-back is present.
+- Node-130 inventory: PARTIAL / NOT AUDITABLE. Hermes reports 473 entries (452 files + 21 directories) and saved tree/hash files under /tmp/inv130, but the complete path/type/size/mtime/SHA-256 listing and duplicate candidates were not supplied in the TUI. A claimed count is not the inventory evidence.
+- Obsidian note: PARTIAL / NOT VERIFIED. Hermes reports an append to 03_ЗНАНИЯ/УРОКИ/УРОК_ВЫВОД_ФАЙЛА_В_TUI.md, a commit 5a7e16f and push to hub140. The transcript does not prove the absolute path, exact diff, pre/post hashes, clean status, commit contents, remote identity/branch or remote read-back. The earlier broad git add -A must not be repeated.
+- One-file intake: BLOCKED / NOT VERIFIED. The supplied transcript records tty not a tty, test -t 1 exit 1 and /dev/tty unavailable. No complete Hermes-selected file was delivered through EOF. Do not repeat this failed route in the same execution context.
+- 13-item Dropbox report: NOT ACCEPTED. The repeated/truncated generic 13-point self-report is not the 13 required evidence fields in section 10 of CONTROL/TASK_DROPBOX_MCP_20270101.md.
+- Anti-loop: FAIL. The TUI repeats substantially identical BLOCKED status passages and duplicates report material without new evidence. This contradicts DEV-50/DEV-51.
+
+Acceptance is withheld. Hermes must not self-accept.
+
+## 2. Dropbox execution — immediate priority
+
+1. Read the current owner directive and the complete canonical CONTROL/TASK_DROPBOX_MCP_20270101.md. Retain the same task ID.
+2. On node 131, inspect only bounded, relevant surfaces: installed Hermes version, active profile/HERMES_HOME, exact Dropbox MCP config entry (without secrets), installed relevant skills, and the installed-version outputs of hermes mcp --help and hermes mcp login --help. Do not repeat the broad recursive ~/.hermes grep that timed out (exit 124).
+3. Reconcile the previously reported 315-second timeout using non-secret history/log evidence. Establish whether it was already the same supported fresh OAuth flow against https://mcp.dropbox.com/mcp. If it was, do not repeat that route; report its sanitized result and use only a different documented route if one is supported by installed-version documentation. If it was not, execute exactly one supported fresh OAuth flow. Do not reuse any old callback code/state and do not duplicate an existing server entry.
+4. Use the already logged-in Dropbox browser session on node 131 for the flow. Do not impersonate a trusted DCR client. Do not use VNC or the unrelated password 0. Keep any redirect paste-back inside the active CLI prompt; never transmit a URL, code, state, token, cookie or secret through ChatGPT or ordinary chat.
+5. Approve only scopes already authorized by the owner. If Full Dropbox, account-wide, materially broader or different scopes are requested, stop at that exact permission gate and report the app access type and exact scopes. Do not click through and do not request routine re-approval for actions already authorized.
+6. On success, report the actual CLI exit code, hermes mcp status, exact discovered tool names, masked WhoAmI result and permission scopes. Enable only identity, /Exchange listing/metadata/content read, upload/create and download/read-back. Exclude sharing, file requests, broad account-wide search, deletion, restore and unrelated tools.
+7. Inspect only /Exchange and its direct children. Create exactly one uniquely named harmless test text file, read it back through Hermes MCP, and report exact path, file ID, UTC timestamp, byte size and SHA-256. Do not overwrite or delete it. ChatGPT has a working Dropbox connection and will independently inspect the same object by exact path/file ID after Hermes supplies those identifiers.
+8. Only after the test round-trip succeeds, upload the same unchanged Hermes-selected protocol/code file specified in section 5 below. Do not use TUI, GitHub raw-file commits or Google Drive as a substitute for this Dropbox exchange.
+9. If the single authorized flow fails, capture the exact sanitized error, stop that route and continue all independent authorized work. Do not send another status-only BLOCKED response.
+
+## 3. Audit the existing Obsidian update — no further writes unless necessary
+
+Inspect and report the update already claimed for 03_ЗНАНИЯ/УРОКИ/УРОК_ВЫВОД_ФАЙЛА_В_TUI.md:
+- exact absolute note path;
+- pre-write and post-write SHA-256 and byte counts;
+- exact diff and changed-path list;
+- git status --short and git show --stat --oneline -1;
+- commit SHA and sanitized literal push output;
+- verified hub140 remote URL/identity and proof that the intended remote branch contains the commit.
+
+Do not repeat git add -A. Do not alter source protocols or INDEX. If the update is already committed and pushed, do not create another commit merely to restate it. Stage only the exact authorized note if a necessary uncommitted correction is independently established.
+
+## 4. READ_ONLY inventory and separate diagnostic
+
+1. Supply the complete recursive READ_ONLY inventory of 192.168.1.130/LEGALPIPE/protocols/, including ПРЕДЫДУЩИЕ/, code/ and all nested directories. For every item include relative path, type, byte size, mtime and SHA-256. Reconcile the total files/directories against the reported 473 entries.
+2. List suspected same-family stale/obsolete duplicates separately, with the evidence for each match. Do not move, rename, archive, delete or synchronize anything. Any cleanup must be a later separate task after ChatGPT review.
+3. Pin one current legalpipe-protocols/main HEAD for every GitHub comparison. Give complete common/local-only/GitHub-only path lists and comparable byte-derived hashes; do not compare SHA-256 with Git blob SHA-1 as though they were the same digest. Include INPUT 327 byte counts and SHA-256 values without revealing its contents.
+4. Keep LP-DIAG-20261230-003 separate and READ_ONLY under its own current directive and Google Drive channel. Dropbox failure must not stop independent diagnostic steps; Dropbox must not be substituted for that task. Do not conflate its report with the Dropbox 13-item report.
+
+## 5. One-file intake — Hermes chooses; ChatGPT must not nominate
+
+For this consultant turn, independently select exactly ONE actual protocol or reusable-code file from 192.168.1.130/LEGALPIPE/protocols/ or 192.168.1.130/LEGALPIPE/protocols/code/. ChatGPT must not name, hint at or recommend any filename.
+
+Report the exact local relative path, byte size, SHA-256 and whether that exact path/content exists in the pinned GitHub tree. Do not invent a GitHub URL. The same execution context has already reported no controlling TTY; do not repeat tty, test -t 1 or cat "$FILE" > /dev/tty in that context. Only if a genuinely new execution context exists, verify its controlling TTY once. If a real controlling TTY is available, show the complete selected file through EOF using:
+
+```bash
+# показать файл в TUI пользователя (минуя перехваченный stdout агента)
+cat "$FILE" > /dev/tty
+```
+
+Required presentation:
+
+```text
+=== Протокол: <имя_файла> ===
+Ссылка GitHub: <точный URL только если точный файл существует в GitHub и совпадение подтверждено>
+
+<полное содержимое файла в Markdown>
+=== EOF ===
+```
+
+If no genuine controlling TTY is available, mark TUI delivery BLOCKED / NOT VERIFIED. Do not fake the output, claim EOF, or use a prohibited substitute. Upload this same unchanged file to /Exchange only after the Dropbox test round-trip succeeds.
+
+## 6. Required report and limits
+
+Submit one complete, non-truncated, non-duplicated 13-item report matching section 10 of CONTROL/TASK_DROPBOX_MCP_20270101.md exactly. Each of its 13 fields must be marked PASS / FAIL / NOT VERIFIED / BLOCKED and supported by literal sanitized evidence. Do not replace that required report with the generic Hermes 13-point conversational template.
+
+No source protocol edits, INDEX edits, canonical sync, archive, moves, renames, deletions, sidecars, secrets, client/case files, personal data or unrelated Dropbox/Drive browsing. Keep both task IDs open until their own evidence is independently reviewed. Apply LP-DEV-ORCH-001 revision 02 DEV-46…DEV-51: narrow blockers, no blind retries, no repeated confirmation requests, and independent continuation. Stop for ChatGPT audit; no self-acceptance.
+
+---
+
 # CHATGPT READ-BACK CHECK — CHATGPT DROPBOX SIDE AVAILABLE — 2027-01-01 03:16+03:00
 
 ChatGPT has independently confirmed that its existing Dropbox connection is authenticated and that `/Exchange` is visible as a folder. A fresh non-recursive listing returned 0 direct children (`has_more=false`) at the time of this check. Thus the ChatGPT-side read-back path is available; this is not evidence that Hermes is authenticated or that a test file has been uploaded. After Hermes creates and reads back the uniquely named test file, ChatGPT will verify the same object by its exact path/file ID and compare the reported byte size/hash where the connector exposes them.
