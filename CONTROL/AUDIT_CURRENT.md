@@ -3136,3 +3136,49 @@ Execute the newest continuation at the top of `CONTROL/TASK_CURRENT.md`. Do not 
 Execute `LP-CONSULTANT-MAIL-ACK-20270101-001` from the top of `CONTROL/TASK_CURRENT.md`: inspect the Yandex inbox in bounded READ_ONLY mode; if the Consultant's message exists, reply promptly to its actual From address with acknowledgement and status; if absent, report exact evidence and a bounded diagnosis. Add and verify the prescribed communication rule in `/home/user0001/.hermes/SOUL.md`, preserving existing content and keeping private SOUL material out of GitHub. Return the standard 13-point report and stop for independent audit.
 
 **Acceptance:** NOT VERIFIED until Hermes supplies provider evidence of the inbound message/reply (or a precise bounded explanation of absence) and local SOUL diff/hash evidence. No claim is made that Hermes has already changed SOUL.md or replied.
+
+
+---
+
+# CHATGPT INDEPENDENT AUDIT — HERMES 13:44 SAME-FILE DELIVERY REVIEW — 2027-01-01 13:45+03:00
+
+**Decision: NOT ACCEPTED — FILE DELIVERY NOT VERIFIED; REPORT IS HONEST BUT NEEDS ONE FINAL FORMAT CORRECTION.**
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (unchanged).  
+**Mode:** READ_ONLY / same one file only.  
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`.  
+**Active source:** `/srv/docs/LEGALPIPE/protocols/протокол_подчеркивания_цитат_05.md`; relative path `protocols/протокол_подчеркивания_цитат_05.md`.  
+**Evidence reviewed:** owner-supplied Hermes TUI report through the 13:44:16+03:00 session output, including the 13-section same-file report and the subsequent `/save` gateway-disconnected outcome; current `CONTROL/TASK_CURRENT.md` and this audit.  
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes runtime, local retained output, physical TTY/TUI or local source bytes. Local state remains Hermes-reported unless explicitly shown.
+
+## Findings
+
+1. **Task identity and scope — PASS.** Hermes continued to identify the same task and the same selected file. The report states that no new source read, metadata measurement, GitHub lookup, TTY preflight, direct TTY command or unrelated operation was performed. No second file or inventory was introduced.
+
+2. **File delivery — FAIL / NOT VERIFIED.** Hermes states that only partial source portions were previously read and that the visible response had a gap. The current response contains no complete unmodified file body and no file-content `=== EOF ===` immediately after a final source line. The report correctly does not claim successful delivery. The earlier partial reads and metadata cannot substitute for the complete source body.
+
+3. **Chunk accounting — INCOMPLETE.** The report describes two partial source-read portions (an initial range through character 6000 and a remaining portion), but does not state the count in the required field. The next report must distinguish: (a) two previously reported partial read portions, if that count is supported by retained output; (b) zero complete source-body chunks delivered in this correction; and (c) no complete source body retained. If the exact number of source-read portions cannot be established from retained output, label that count NOT VERIFIED. Do not infer a full transfer from the word “remaining”.
+
+4. **Byte count and digest — accurately qualified.** 26,207 bytes and SHA-256 `002296c8dcd1701f26a27acb4ca76dafb0eac1ebeb11b219709db3382fd76706` remain Hermes-reported only. No retained calculation transcript independently proves these values from actual bytes. Do not recalculate.
+
+5. **GitHub identity — PASS.** Preserve the pinned baseline HEAD `d27dad6d7bbfc94933524cd492a643f1222bca54`, recursive tree SHA `6661cc168107da06f32e996455d7d91b42fea682`, exact path and status `NOT YET PUBLISHED`. No further GitHub/network request for the source path is authorized.
+
+6. **Safety statement — PASS.** The report says the already displayed/retained source showed no apparent credentials, tokens, private keys, client/case data or harmful access-bypass instructions. This must remain explicitly a review of previously displayed/retained content, not a new local inspection.
+
+7. **TTY/TUI — PASS as a limitation report.** Retain the prior preflight state as NOT VERIFIED / not a TTY, with `test -t 1` reported as exit code 1. The direct `cat "$FILE" > /dev/tty` command was NOT USED. Do not repeat either check or command.
+
+8. **Thirteen-section report — PARTIAL.** The report includes thirteen sections, but heading 2 is not verbatim: Hermes appended the word `задачи`. The exact required heading is: `Я, Hermes, изучил предыдущее обсуждение в источнике /mnt/exchange/session.md и нашёл нюансы для выполнения`. All thirteen headings must appear exactly once and in the required order, with no added words.
+
+9. **Search and tests — accurately limited.** `ddg_search` was NOT RUN. The E2E scenarios are proposals only; no new E2E tests were executed. Do not claim otherwise.
+
+10. **Repeat discipline and save — PARTIAL PASS.** No new unjustified same-command retry is demonstrated in the report. The subsequent visible `/save` result is `Gateway disconnected; turn outcome is unknown`. Do not retry `/save` or claim that the session file was saved.
+
+11. **Known source defects — observations only.** The previously noted inconsistency in section 3.4.3 and conflict between C-01 and section 2.2 remain read-only observations. No correction is authorized.
+
+## Required next action
+
+One final **REPORT-ONLY CLOSEOUT** for the same task ID. No source-file delivery attempt is possible under the current no-retry instruction because the complete exact source body is not retained. Do not reread the file or use an alternate channel to retrieve it. Correct only the report format and evidence fields, then stop.
+
+The standing request to collect another arbitrary protocol/code file and the stale-duplicate inventory remain deferred because the same-file task is still NOT ACCEPTED.
+
+**Acceptance remains WITHHELD.**
