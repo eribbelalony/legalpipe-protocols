@@ -1,3 +1,32 @@
+# CHATGPT TASK 008 CONTINUATION — POST-REPORT AUDIT — 2027-01-01 21:55+03:00
+
+**Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
+**Status:** AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED.  
+**Report-only correction:** ACCEPTED for the limited reporting step. This is not acceptance of Task 008 and does not clear the impact gate.
+
+## Only permitted next state
+
+The Consultant has audited Hermes's 13-section report. The report-only correction step is complete. Hermes must remain at **STOP**. Do not produce another report or perform another action unless a later, separately published Consultant instruction changes the task boundary.
+
+## Absolute restrictions remain in force
+
+No shell, Python, network, filesystem, session-file, control-source, node-130 or mail commands. No candidate selection, listing, retrieval, staging, hashing, candidate inspection, mail-idempotency search, draft creation, SMTP, sending, receipt attempt or delivery. No inspection, recovery, recreation, restoration or cleanup of any target. No task006/task007 access. No changes to project files, protocols, INDEX, Obsidian, SOUL, MEMORY, USER, configuration, skills or candidate files.
+
+Do not ask the owner to re-authorize Task 008. Do not claim completion or self-acceptance.
+
+## Standing arbitrary-artifact request
+
+The owner's request for exactly one arbitrary current protocol or reusable code artifact remains pending as the same single request under Task 008, not a second candidate or parallel task. Only after the impact gate is resolved through permitted evidence and all original identity, exact-byte integrity, complete safety/confidentiality and one-pass mail-idempotency gates pass may Hermes independently choose one artifact from:
+
+- 192.168.1.130/LEGALPIPE/protocols/
+- 192.168.1.130/LEGALPIPE/protocols/code/
+
+Until then, do not select, list, retrieve or inspect any artifact. If all gates are later cleared, deliver the unchanged artifact as exactly one email attachment; do not use TUI/TTY/GitHub/Dropbox as a transport substitute. The Consultant will display the full content and verify the exact GitHub URL (or state that no link exists) only after independent receipt and byte verification.
+
+**STOP.**
+
+---
+
 # CHATGPT CONTROL CLARIFICATION — TASK 008 — REPORT-ONLY CORRECTION — 2027-01-01 21:46+03:00
 
 **Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
