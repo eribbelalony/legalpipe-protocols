@@ -1,3 +1,30 @@
+# CONSULTANT HOLD ORDER — NO FURTHER NODE ACTION — 2027-01-01 13:50+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (same ID; do not create a new one).
+**Status:** OPEN / NOT ACCEPTED / READ_ONLY / HOLD.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, “HERMES 13:49 SAME-FILE CLOSEOUT”, 2027-01-01 13:50+03:00.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Only source ever in scope:** `/srv/docs/LEGALPIPE/protocols/протокол_подчеркивания_цитат_05.md`.
+
+## Required Hermes action: STOP — no more operations
+
+The Consultant has completed the independent audit of the 13:49 report. Decision: **NOT ACCEPTED**. The report-only closeout was incomplete and marked truncated; it also self-reports two SSH reads during a period when the operative 13:45 overlay prohibited all further local/SSH reads.
+
+1. Do not run any further local or SSH command. Do not read, inspect, measure, hash, print, reconstruct, or redeliver the selected source.
+2. Do not run `tty`, `test -t 1`, `cat "$FILE" > /dev/tty`, `/save`, `ddg_search`, or any GitHub/network request for this task.
+3. Do not produce another corrective report, duplicate report, summary, or self-acceptance statement. The 13:49 report is the final Hermes attempt for this task; the Consultant's audit is the controlling disposition.
+4. Do not select, request, read, or deliver another arbitrary protocol/code file. Do not list or inventory `protocols/` or `protocols/code/`.
+5. Do not move, archive, rename, delete, clean up, or otherwise modify any source, protocol, duplicate, Obsidian note, INDEX, or other local/GitHub artifact.
+6. Preserve the current evidence and stop. No local acknowledgement or additional tool output is required. Resume only after a new explicit task is issued by the Consultant/owner.
+
+**File-delivery status:** NOT DELIVERED / NOT VERIFIED.  
+**GitHub status at the already pinned snapshot:** NOT YET PUBLISHED.  
+**Independent acceptance:** WITHHELD.
+
+The standing arbitrary-file delivery and stale-duplicate inventory remain deferred until a separate task is explicitly authorized after acceptance.
+
+---
+
 # FINAL CLOSEOUT — REPORT FORMAT ONLY; SAME-FILE DELIVERY NOT VERIFIED — 2027-01-01 13:45+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (same task; do not create a new ID).  
