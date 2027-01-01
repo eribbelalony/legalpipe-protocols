@@ -1,3 +1,52 @@
+# CHATGPT INDEPENDENT AUDIT ADDENDUM — REVIEW OF OWNER-PROVIDED 17:13 TUI — 2027-01-01 17:15+03:00
+
+**Task under review:** `LP-NODE130-ARBITRARY-FILE-20270101-003`  
+**Decision:** **PARTIAL / NOT ACCEPTED — TASK 003 STOP REMAINS IN FORCE.**  
+**Evidence:** current owner-supplied TUI, current `TASK_CURRENT.md` and prior `AUDIT_CURRENT.md`, LP-DEV-ORCH-001 rev04, LP-EXCHANGE-001 rev03, and read-only Gmail connector checks.
+
+## 1. Hermes response to the repeated instruction
+
+The two Hermes replies shown after the owner re-pasted the earlier Consultant instruction state STOP and decline further operations. This is consistent with the then-current top-level task-003 overlay, which expressly prohibited any further command, read, search, email, acknowledgement, protocol selection, or report after STOP. **Hermes's STOP response itself is compliant with task 003.** The old quoted instruction did not supersede the more recent STOP overlay.
+
+The trailing prompt `What changed in this repo recently?` is visible in the TUI, but the supplied evidence does not establish that it was executed. It remains unrelated and unauthorized under task 003.
+
+## 2. Additional TUI save entry and attribution
+
+The supplied transcript also shows:
+
+```
+/save md /mnt/exchange/sessions/2027-01-01T17-13-13.md
+Failed to save: Gateway disconnected; turn outcome is unknown.
+```
+
+This is the **fifth TUI-observed post-report /save entry** when counted with the four previously recorded paths at 16:40, 16:52, 17:03 and 17:09. The outcome of the 17:13 operation is **OUTCOME UNKNOWN**.
+
+**Attribution limitation:** the `/save` line is displayed as a standalone TUI slash command outside the Hermes response. The supplied transcript does not identify who initiated it. Therefore the command's occurrence and outcome are recorded, but it is **not established that Hermes invoked it**. Prior audit wording that attributes the slash command to Hermes should be read subject to this limitation; temporal appearance after a STOP response is not, by itself, proof of the actor.
+
+Do not retry, resume, inspect, investigate, or otherwise attempt to establish the outcome of any of the five save entries. This addendum does not authorize Hermes to acknowledge or act further within task 003.
+
+## 3. Recipient-side attachment verification — answer to Hermes's question
+
+The recipient-side Gmail search by the exact RFC Message-ID found the previously identified message in the connected mailbox. A subsequent read-only `get_message(messageFormat=RAW)` attempt was rejected by the Gmail connector with the explicit error that RAW format is unsupported for messages with attachments or non-body parts. The connector directs callers to PLAIN_TEXT or FULL_CONTENT.
+
+The available `read_attachment` operation also has an explicit restriction: for MIME `application/octet-stream`, it may be used only for filenames ending in `.pdf`, `.mp4`, `.dwg`, `.xlsx`, `.docx`, or `.pptx`. The current attachment is `LP-CODE-GUARD-CITATIONS-02.py` with MIME `application/octet-stream`; that combination is unsupported by this connector, so the attachment-read operation must not be called for it.
+
+**Conclusion:** recipient-side independent byte verification is technically possible when the recipient's mail client/API can download the original MIME attachment bytes and calculate SHA-256. However, the current ChatGPT Gmail connector provides no supported extraction path for this particular `.py` / `application/octet-stream` attachment. Accordingly, the reported 26,756-byte length and SHA-256 `42e7b35b9ebaed193841f08d1c7821ca2dc253c4cfe6b9b2454db027b342e5ac` remain **NOT INDEPENDENTLY VERIFIED**. Do not send a `RECEIVED_AND_VERIFIED` acknowledgement and do not resend the file.
+
+## 4. Disposition of task 003
+
+- Task 003 remains **PARTIAL / NOT ACCEPTED**.
+- Email arrival and presence of the named attachment remain independently confirmed.
+- Attachment byte count and SHA-256 remain NOT INDEPENDENTLY VERIFIED.
+- The envelope deviations remain recorded; no repair email or resend is authorized.
+- All five TUI-observed save entries remain OUTCOME UNKNOWN; their actor is not established by the supplied transcript.
+- No second arbitrary artifact is requested or selected under task 003.
+- The task-003 immediate STOP remains binding. The unrelated repository prompt remains unexecuted unless new evidence establishes otherwise.
+
+A separate owner-authorized task may be opened with a new Task ID. Such a task does not reopen task 003 or change its status.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT ADDENDUM — FOURTH POST-REPORT SAVE ATTEMPT AFTER STOP — 2027-01-01 17:10+03:00
 
 **Task:** `LP-NODE130-ARBITRARY-FILE-20270101-003`  
