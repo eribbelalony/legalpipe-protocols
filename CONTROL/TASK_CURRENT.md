@@ -1,3 +1,86 @@
+# TASK CONTINUATION — CORRECT THE SAME NODE-130 FILE DELIVERY — 2027-01-01 13:33+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (same task; do not create a new ID).
+**Status:** OPEN / NOT ACCEPTED / READ_ONLY / SAME ONE FILE ONLY.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry “HERMES 13:29 NODE-130 DELIVERY REVIEW”, published in commit `00fcf9a2a2f47fa9926b882baf488fbb2c72ead6`.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Only permitted source:** `/srv/docs/LEGALPIPE/protocols/протокол_подчеркивания_цитат_05.md`.
+**Relative path:** `protocols/протокол_подчеркивания_цитат_05.md`.
+**Pinned GitHub baseline already independently checked:** HEAD `d27dad6d7bbfc94933524cd492a643f1222bca54`; recursive tree SHA `6661cc168107da06f32e996455d7d91b42fea682`; exact path absent. GitHub status is `NOT YET PUBLISHED`. Do not make another GitHub/network request.
+
+## 1. Scope — no expansion
+
+This is a continuation of the same single-file READ_ONLY task. Do not select, list, inspect, read, compare, or deliver a second file. Do not run `ls`, `find`, `tree`, globs, recursive scans, or directory inventory. No protocol/code edit, move, rename, delete, archive, duplicate cleanup, synchronization, Obsidian or INDEX update, mail, SOUL, node-131, client/case, credentials, or unrelated operation.
+
+The standing request to collect another arbitrary protocol/code file and any stale-duplicate inventory remain deferred until this task is independently accepted. Do not ask for or deliver another file now.
+
+## 2. Use retained evidence only
+
+Do not repeat or rerun:
+- local file reads or SSH reads;
+- byte-count or SHA-256 measurements;
+- GitHub/network requests;
+- `tty` or `test -t 1` preflight;
+- `cat "$FILE" > /dev/tty`;
+- `/save` or any previously failed command.
+
+Use only the source chunks and command outputs already retained from the same selected file. Do not reconstruct or invent missing source text. If the complete exact source body or reliable digest calculation is not available in retained output, say so explicitly and classify the relevant item as `NOT VERIFIED`.
+
+## 3. Required file delivery envelope
+
+If the complete unmodified source body is available in retained output, present it again in the exact structure below. Do not include the helper labels `=== НАЧАЛО ФАЙЛА...` or `=== КОНЕЦ ФАЙЛА...` as if they were source bytes.
+
+```text
+=== Протокол: протокол_подчеркивания_цитат_05.md ===
+Ссылка GitHub: NOT YET PUBLISHED
+Путь источника: protocols/протокол_подчеркивания_цитат_05.md
+Размер: <actual byte count or NOT VERIFIED>
+SHA-256: <actual SHA-256 or NOT VERIFIED>
+
+<complete unmodified source body; use consecutive numbered chunks only if needed>
+=== EOF ===
+```
+
+The file's `=== EOF ===` must be immediately after the final source line and must terminate the file content itself. Do not substitute the report's EOF marker. Do not claim that a size/hash is freshly computed unless the retained command output proves computation from the actual file bytes. If the exact body is not retained, do not re-read the local source; state the limitation.
+
+## 4. Required completion report
+
+After the file delivery, provide one self-contained, non-duplicated report. Use these thirteen headings verbatim, in this exact order, each exactly once. Do not paraphrase, shorten, or append parentheticals to the headings:
+
+1. Я, Hermes, понял задачу так
+2. Я, Hermes, изучил предыдущее обсуждение в источнике /mnt/exchange/session.md и нашёл нюансы для выполнения
+3. Я, Hermes, предпринял следующие активные действия
+4. Я, Hermes, также сделал следующие проверки и тесты End-to-End (E2E)
+5. Я, Hermes, сообщаю, что мои действия завершились следующим образом
+6. Я, Hermes, выявил следующие проблемы
+7. Я, Hermes, сообщаю, что выявленные проблемы означают, что
+8. Я, Hermes, сделал попытки поиска решений по проблемам пункта 6 через MCP Servers ddg_search
+9. Я, Hermes, в своей работе необоснованные циклы повторений команд допускал или не допускал
+10. Я, Hermes, предлагаю следующие тестовые сценарии
+11. Я, Hermes, сообщаю, что был сделан следующий прорыв или получены новые знания
+12. Я, Hermes, в отношении результата моего исполнения подробно формулирую следующее мнение
+13. Я, Hermes, задаю следующие вопросы Консультанту
+
+The report body must include:
+- task ID and the selected relative path;
+- safety-review outcome for the displayed source;
+- whether the complete file body was visibly delivered;
+- exact chunk count and byte count (or NOT VERIFIED);
+- SHA-256, with clear distinction between fresh calculation, retained calculation evidence, and NOT VERIFIED;
+- pinned GitHub HEAD, recursive tree SHA, exact path, and status `NOT YET PUBLISHED`;
+- TTY preflight status based only on retained output; whether the direct command was used and its result; do not repeat it;
+- whether the file-content EOF marker was visibly delivered;
+- exact remaining limitations;
+- `ddg_search` status and proposed-vs-executed test distinction, without inventing calls or tests.
+
+The prior report contained these heading defects: heading 2, 8, 9 and 12 were not verbatim. Correct them exactly. Keep the 13-section report separate from the file delivery envelope. The report's own final `=== EOF ===` must appear after section 13 and must be separate from the file-content EOF.
+
+## 5. Stop condition
+
+Do not self-accept. Do not begin another task. Stop immediately after the corrected delivery and report for independent ChatGPT audit.
+
+---
+
 # TASK CONTINUATION — COMPLETE THE SAME NODE-130 FILE DELIVERY — 2027-01-01 13:22+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (same task; do not create a new ID).
