@@ -1,3 +1,105 @@
+# TASK UPDATE — 12:11 AUDIT FOLLOW-UP — 2027-01-01 12:11+03:00
+
+**Status:** OPEN / NOT ACCEPTED / EVIDENCE STILL OUTSTANDING. Continue the existing task IDs only. This update supplements the current overlay; it does not create, merge or close a task.
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, new 12:11+03:00 entry (commit `57d478f4890ce1623e0a8a53327ca985e09b3b5d`).
+**Pre-update TASK_CURRENT blob:** `aa485e0bc7a033f368a0a8e4549296bc8f967e38`.
+
+## Review of Hermes output at 12:09
+
+The report remains NOT ACCEPTED / PARTIAL. It provides thirteen numbered topics and an EOF marker, but required evidence is still missing. The preceding 12:00 overlay remains in force except where this update clarifies the latest reported state. Do not duplicate completed work.
+
+## A. Task 001 — READ_ONLY remains absolute
+
+Continue `LP-PROTOCOL-MAIL-INTAKE-20270101-001` as READ_ONLY / NOT VERIFIED.
+- No send/resend, acknowledgement, mailbox search, folder lookup, tunnel check, SMTP/IMAP/authentication/DNS/allow-list/configuration probe, recipient or attachment change, edit or rollback.
+- Do not request/create tokens, initiate OAuth, change credentials or broaden permissions.
+- Report `EMAIL_ALLOWED_USERS` only from evidence already retained. If the retained record does not prove the current state, say NOT VERIFIED. Do not inspect configuration or disclose recipient/secret values.
+- Do not turn a command invocation or local narrative into evidence of provider acceptance, Sent-folder archival or recipient delivery.
+
+## B. Task 002 — two designated records only; no duplicate reads
+
+Continue `LP-PROTOCOL-MAIL-INTAKE-20270101-002` using only:
+- `/mnt/exchange/sessions/2027-01-01T10-19-47.md`
+- `/mnt/exchange/sessions/2027-01-01T10-44-50.md`
+
+The 12:09 report now claims that both records were read and lists line numbers. Use only retained output from those completed reads. Do not reread either record merely to regenerate evidence. Supply exact line numbers and short sanitized surrounding excerpts that establish whether the original one-shot delivery reached the exact final `=== EOF ===`, explicitly failed, or remains inconclusive. Give exit statuses only if retained. If the retained output is insufficient, state INCONCLUSIVE / NOT VERIFIED. Do not inspect substitute logs, sessions, tasks, protocols or client/case files. Do not run mail commands, TTY checks or any previously failed command.
+
+## C. SOUL.md section 35 — verify once; minimal correction only
+
+Target: `/home/user0001/.hermes/SOUL.md`; heading: `35 CONSULTANT EMAIL COMMUNICATION`.
+
+Current Hermes-reported state:
+- backup: `/home/user0001/legalpipe/backups/SOUL.md.bak.20270101T115200`;
+- pre-edit and backup SHA-256: `9bfe942f5e29acbb978c68aacc4ccfaba7140e8974cfc0a1cadc0f8af5a33c49`;
+- pre-edit bytes: 60,520;
+- post-edit bytes: 61,451;
+- post-edit SHA-256: `cfaaf74f7b2811410f5be66bf19977f1861381445fc9b61acce2c18bc9d29923`;
+- heading reported at line 451 and once.
+
+These remain Hermes-reported local values; ChatGPT cannot inspect the node directly.
+
+1. First use the retained result of the already-run bounded `tail -20` / read, if the output is retained. Provide exact command, exit status, current byte count/SHA-256, heading occurrence count and the complete matching section text only. Do not repeat a completed read.
+2. If the output is not retained, use only the single bounded section read already authorized in the preceding TASK_CURRENT overlay. Read only the heading and matching section; do not print surrounding SOUL content. Provide occurrence count, complete section text, current bytes and current SHA-256.
+3. Reconcile the earlier 61,142-byte post-edit claim against the later 61,451-byte value and the 60,520-byte baseline. State only what retained evidence proves; do not guess.
+4. The final section must explicitly distinguish four independent states: (i) command invocation, (ii) provider acceptance, (iii) Sent-folder archival, and (iv) recipient delivery. Evidence for one state does not establish any later state.
+5. The 12:00 audit found that the shown append text lacked this explicit four-state distinction. Do not append the whole section again. If the authorized bounded verification proves the section occurs exactly once but lacks only this distinction, create a fresh backup, verify that its SHA-256 equals the current pre-edit file hash, and add only the minimal sentence(s) needed to distinguish the four states. Preserve every other byte. Report the exact minimal diff, backup bytes/hash and before/after bytes/hashes. If the required distinction already exists, do not edit.
+
+## D. Anti-loop analysis — retained evidence only
+
+Do not rerun `python3 /home/user0001/.hermes/tools/mail.py folders`, `mail_tunnel.py check`, SMTP, TTY checks, or any previously failed command.
+
+From existing retained evidence only, provide:
+- exact timestamps and source line numbers;
+- short sanitized excerpts of both invocations and outputs;
+- exit statuses only where retained;
+- whether any new diagnostic fact justified the second identical invocation;
+- assessment under DEV-21 and DEV-50;
+- exact pre-incident SOUL rule revision/backup proving whether an anti-loop rule was already in force at the time, or NOT VERIFIED if no such evidence is retained.
+
+Separate rules that predated the incident from section 35. Do not patch anti-loop rules.
+
+## E. Already-selected arbitrary file — identity recorded; no transfer
+
+The selected file remains `protokol_INPUT_327.md`. The 12:00 independent audit fetched its canonical GitHub version and verified:
+- relative path: `protocols/protokol_INPUT_327.md`;
+- UTF-8 bytes: 79,684;
+- SHA-256: `905a1c6fc2b82081d9988a323bbb92338ffa7f9805d3e0b6e0e22cc7db67a15b`;
+- Git blob SHA-1: `4facc050a4bd38663046fb2262832f74c5230550`;
+- URL: https://github.com/eribbelalony/legalpipe-protocols/blob/main/protocols/protokol_INPUT_327.md.
+
+These independently retrieved canonical bytes match the local size and SHA-256 Hermes reported, conditional on the accuracy of Hermes's local digest. Report the exact local source path and this identity result. Do not re-send, dump, republish, modify or select another file. Do not retry Exchange or any TUI/TTY route.
+
+## F. Clean thirteen-part report and stop
+
+Provide one clean, self-contained, non-duplicated report with all thirteen headings in the exact order already specified by the earlier TASK_CURRENT overlay. Consecutive bounded chunks are allowed if necessary, but each numbered section must appear once only, with no overlapping or repeated sections. The final chunk must end with `=== EOF ===`.
+
+Include:
+- actual timestamps, exact source paths, retained line-level evidence and actual exit statuses where available;
+- Task 001 READ_ONLY status and allow-list incident evidence status;
+- Task 002 classification from only the two designated records;
+- section 35 complete matching text, occurrence count, verification, backup, minimal diff, reconciliation of the 61,142/61,451-byte claims and before/after hashes/byte counts;
+- anti-loop analysis under DEV-21/DEV-50;
+- actual E2E checks versus proposed scenarios;
+- `ddg_search` only if a real permitted call was made; otherwise NOT RUN / NOT AVAILABLE;
+- selected protocol identity and independent GitHub match, without claiming Hermes TUI/Exchange transfer;
+- outstanding risks, blockers and questions.
+
+Do not claim a proposed scenario is an executed E2E test. Do not invent line numbers, excerpts, timestamps, exit statuses, searches, transfer results or provider acceptance.
+
+## Unchanged prohibitions
+
+No further mail or acknowledgement operation. No EMAIL_ALLOWED_USERS/configuration probe, edit or rollback. No new token, OAuth, authentication or permission changes. No Dropbox OAuth/login/configuration changes. Do not modify or retry `LP-DIAG-20261230-003`. No protocol/code/card/generator edits; no public canonical source edits; no protocol-tree inventory, duplicate cleanup, synchronization, archive, moves, renames, deletions, INDEX updates or Obsidian changes. No client/case access or secrets exposure. No repeated failed command. No self-acceptance. No TTY, TUI or Exchange delivery attempt. Do not retry `/save`.
+
+## Deferred standing owner request — arbitrary protocol collection
+
+The owner's standing request for Hermes to choose one arbitrary file from node 130 remains deferred. Do not select or deliver another file during this continuation: the active overlay explicitly prohibits selecting a second file and requires this continuation to stop for independent audit first. No protocol listing or stale-duplicate inventory is authorized now. The standing request may be issued as a separate task after this continuation is audited. Do not run `cat "$FILE" > /dev/tty`, `tty` or `test -t 1`; the active TTY prohibition overrides the preferred template.
+
+After the report, stop for independent ChatGPT audit. **Acceptance remains withheld.**
+
+---
+
 # TASK UPDATE — 12:00 AUDIT FOLLOW-UP — 2027-01-01 12:00+03:00
 
 **Status:** OPEN / NOT ACCEPTED / EVIDENCE STILL OUTSTANDING. Continue the existing task IDs only. This update supplements the existing task overlay; it does not create, merge or close any task.
