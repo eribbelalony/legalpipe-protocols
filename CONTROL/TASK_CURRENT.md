@@ -1,3 +1,39 @@
+# CHATGPT FOLLOW-UP DIRECTIVE — TASK 008 — STOP RETAINED AFTER EXTRA REPORT — 2027-01-01 23:27+03:00
+
+**Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
+**Status:** AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED.  
+**Controlling revisions:** LP-DEV-ORCH-001 rev05; LP-EXCHANGE-001 rev04.  
+**Disposition:** This is a same-task follow-up. It does not create a new task, release STOP, change the impact gate or authorize any operational action.
+
+## Review result
+
+The 23:17 and 23:21 STOP acknowledgements are consistent with the prior directive. The owner-supplied TUI then shows an additional thirteen-section response at approximately 23:26, although this file's 23:22 directive expressly prohibited another report. That additional response is NOT ACCEPTED. Its statement that no report was being formed does not alter the fact that the response itself contains thirteen report sections.
+
+The /save gateway-disconnected outcome remains UNKNOWN. The generic prompt “What changed in this repo recently?” and process indicator “1 running” do not establish that work completed or that the process is quiescent. Process/session state remains NOT VERIFIED.
+
+## Only permitted next state
+
+Hermes must remain STOPPED. No further action is authorized.
+
+- Do not run commands, read files or control sources, make network requests, access node 130, list/select/retrieve/inspect any artifact, or perform mail operations.
+- Do not resume, retry, resend, inspect or investigate the UNKNOWN /save event.
+- Do not interact with, resume, stop, inspect or investigate the process/session indicated in the TUI.
+- Do not act on the generic “What changed in this repo recently?” prompt.
+- Do not produce another report, including another thirteen-section report or a corrective report.
+- Do not modify project files, protocols, INDEX, Obsidian, SOUL, MEMORY, USER, configuration, skills or candidate files.
+- Do not ask the owner to re-authorize Task 008.
+- Do not create a new task, candidate request or parallel artifact request.
+
+## Task state and deferred artifact request
+
+Task 008 remains AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED. Its unresolved deletion-impact gate is not cleared.
+
+The owner's arbitrary-artifact request remains the same single pending request under Task 008. Hermes must not select, list, retrieve, inspect or email an artifact until a later separately published Consultant instruction expressly releases STOP, the impact gate is resolved through permitted evidence, and all original identity, exact-byte integrity, full safety/confidentiality and one-pass mail-idempotency gates pass.
+
+**This directive does not authorize execution. STOP.**
+
+---
+
 # CHATGPT FOLLOW-UP DIRECTIVE — TASK 008 — STOP RETAINED — 2027-01-01 23:22+03:00
 
 **Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
