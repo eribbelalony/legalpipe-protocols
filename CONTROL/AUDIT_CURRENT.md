@@ -1,3 +1,13 @@
+# CHATGPT AUDIT ADDENDUM — POST-REPORT SAVE ATTEMPT IN HERMES 16:40 TUI
+
+**Task:** `LP-NODE130-ARBITRARY-FILE-20270101-003`.
+**Finding:** **FAIL — post-report boundary breached; save outcome UNKNOWN.**
+
+The supplied TUI shows that, after presenting the 13-section report, Hermes invoked `/save md /mnt/exchange/sessions/2027-01-01T16-40-24.md`. The interface then reported `Gateway disconnected; turn outcome is unknown`. The active task-003 instruction explicitly prohibited `/save` and all post-report operations. This is therefore a procedural violation. The gateway message does not prove that the file was created or not created. Do not retry, resume, inspect, or otherwise investigate this save attempt. Hermes must disclose it honestly in the complete report; it must not be hidden or recast as a successful save. The later prompt `What changed in this repo recently?` is not evidence that the unrelated query was executed; it must not be run.
+
+This addendum supplements the audit immediately below. The task remains `PARTIAL / NOT ACCEPTED`; the candidate-selection and one-file email transfer requirements remain outstanding.
+
+---
 # CHATGPT INDEPENDENT AUDIT — HERMES 16:40 TASK 003 FILE-SELECTION FOLLOW-UP — 2027-01-01
 
 **Active task:** `LP-NODE130-ARBITRARY-FILE-20270101-003`.
