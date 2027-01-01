@@ -2042,3 +2042,32 @@ Hermes must execute the newest continuation already present in `CONTROL/TASK_CUR
 Execute the newest continuation at the top of `CONTROL/TASK_CURRENT.md`. Do not repeat the prior report or rerun already completed checks absent a specific integrity gap. Provide the missing full package evidence and full per-path reconciliation for the pinned HEAD/tree, resolve the exact 09:26 record, complete the bounded KKS trace with excerpts, and return a non-truncated 13-section report. Preserve Bridge and Obsidian gates. No arbitrary-file delivery attempt is authorized until the 09:26 selection is resolved. No self-acceptance.
 
 **Acceptance remains withheld.**
+
+---
+
+# CHATGPT INDEPENDENT AUDIT — CONSULTANT EMAIL ACKNOWLEDGEMENT GAP — 2027-01-01 10:27+03:00
+
+**Decision:** COMMUNICATION CONTROL DEFECT IDENTIFIED; execution by Hermes NOT VERIFIED. This note does not close or alter the separate mail-intake tasks.
+**Task:** `LP-CONSULTANT-MAIL-ACK-20270101-001`.
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 03.
+
+## Evidence reviewed
+
+1. The supplied Hermes TUI shows a Consultant instruction sent to `awkozlov.mba@yandex.ru`, followed by Hermes selecting a file and beginning the requested work. The excerpt ends with a separate foreground Qwen prompt and one running process. This supports the possibility that execution was still in progress; it does not prove that the incoming email was received or read by Hermes.
+2. The connected Gmail account contains the Consultant's outbound message, sender `eribbelalony@gmail.com`, recipient `awkozlov.mba@yandex.ru`, subject `LegalPipe: проверка письма и следующее задание`, timestamp `2027-01-01T07:03:19Z` (10:03:19+03:00), message/thread ID `1a2d00f649b022a7`. The message body contains the explicit task instructions and evidence requirements.
+3. Gmail search of the connected destination account did not show an incoming reply from `awkozlov.mba@yandex.ru` by 10:27+03:00. This mailbox is the Consultant's Gmail account, not Hermes's Yandex mailbox. Therefore this search cannot establish whether the message reached Hermes's Yandex inbox, whether it was read, or why no reply was sent.
+4. The preceding TUI report claimed a Yandex sender identity, but the actual Yandex Sent/Inbox records and provider logs are not accessible to ChatGPT in this audit. No delivery/read/SMTP rejection claim is made.
+
+## Findings
+
+- **No reply presented to owner by 10:27+03:00:** confirmed from the supplied TUI and current conversation state.
+- **Cause:** NOT VERIFIED. Plausible explanations include an unfinished foreground task or missing mailbox polling/notification, but neither is established by the available evidence.
+- **Process defect:** the current task/report flow does not visibly guarantee prompt acknowledgement of Consultant email. A durable SOUL rule is required so that a long-running task cannot silently suppress communication.
+- **Mail-intake task 001:** remains separately OPEN / NOT ACCEPTED. Do not resend it.
+- **Mail-intake task 002:** remains separately governed by the existing top-level task overlay. Do not merge it with this acknowledgement task.
+
+## Required action assigned to Hermes
+
+Execute `LP-CONSULTANT-MAIL-ACK-20270101-001` from the top of `CONTROL/TASK_CURRENT.md`: inspect the Yandex inbox in bounded READ_ONLY mode; if the Consultant's message exists, reply promptly to its actual From address with acknowledgement and status; if absent, report exact evidence and a bounded diagnosis. Add and verify the prescribed communication rule in `/home/user0001/.hermes/SOUL.md`, preserving existing content and keeping private SOUL material out of GitHub. Return the standard 13-point report and stop for independent audit.
+
+**Acceptance:** NOT VERIFIED until Hermes supplies provider evidence of the inbound message/reply (or a precise bounded explanation of absence) and local SOUL diff/hash evidence. No claim is made that Hermes has already changed SOUL.md or replied.
