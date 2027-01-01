@@ -52,7 +52,12 @@ Deliver the complete exact content, preserving all characters, with consecutive 
 `Ссылка GitHub: <exact URL only if that exact path exists at a verified current ref>`
 `<полное содержимое Markdown>`
 
-TTY was already reported BLOCKED. Do not repeat the failed `cat "$FILE" > /dev/tty` command, run TTY probes, or claim that a file appeared in TUI. Use the already permitted LP-EXCHANGE-001/protocol exchange route if actually available. Otherwise identify the exact blocker and preserve the complete selected file through an already authorized safe exchange mechanism, or report that delivery remains BLOCKED. A future use of the owner's TUI command is permitted only after new evidence establishes that the TTY failure condition has changed; no such evidence is currently supplied. A GitHub URL may be shown only after verifying that exact path at a pinned current ref.
+TTY was already reported BLOCKED. Do not repeat the failed `cat "$FILE" > /dev/tty` command, run TTY probes, or claim that a file appeared in TUI. Use the already permitted LP-EXCHANGE-001/protocol exchange route if actually available. Otherwise identify the exact blocker and preserve the complete selected file through an already authorized safe exchange mechanism, or report that delivery remains BLOCKED. A future use of the owner's TUI command is permitted only after new evidence establishes that the TTY failure condition has changed; no such evidence is currently supplied. The exact owner-preferred command template is:
+```bash
+# показать файл в TUI пользователя (минуя перехваченный stdout агента)
+cat "$FILE" > /dev/tty
+```
+**Do not execute or retry this command in the present blocked TTY state.** A GitHub URL may be shown only after verifying that exact path at a pinned current ref.
 
 ### F. Complete 13-part report — required, no truncation
 
