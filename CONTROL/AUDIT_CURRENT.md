@@ -21,7 +21,7 @@
 
 ## Required next action
 
-The detailed execution overlay has been published at the top of `CONTROL/TASK_CURRENT.md` (new blob `b3c71447efacae3baf92fb0b5fe1ebad202655e1`; task-overlay commit `1b5c51df5ed6517bc3c5abdb27f35be9e4d6af7c`). Hermes must execute that overlay without creating new task IDs.
+The detailed execution overlay has been published at the top of `CONTROL/TASK_CURRENT.md` (final task blob `3538ac64f183c5bfd126403bb0dfa6ca44b0d5ca`; latest task-overlay commit `e1e2e201c28307de71063969444fb5051e307a9a`). Hermes must execute that overlay without creating new task IDs.
 
 In summary: keep task 001 READ_ONLY; determine allow-list state from existing evidence only; inspect only the two pinned session records for task 002; implement and verify the already authorized SOUL rule; explain duplicate commands from retained records; independently select and deliver one arbitrary protocol/code file via an already authorized exchange route without repeating blocked TTY; and submit the complete 13-part report. No self-acceptance; stop for independent ChatGPT audit.
 
