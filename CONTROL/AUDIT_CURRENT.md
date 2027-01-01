@@ -1,3 +1,46 @@
+# CHATGPT INDEPENDENT AUDIT ADDENDUM — HERMES TUI AFTER 20:14 TASK 005 CONTROL — 2027-01-01 20:39+03:00
+
+**Task reviewed:** `LP-NODE130-ARBITRARY-FILE-20270101-005`  
+**Decision:** **NOT ACCEPTED / INCOMPLETE. Task 005 remains the only active task. No file transmission is authorized.**  
+**Evidence basis:** owner-provided Hermes TUI excerpt in the current conversation; live GitHub `main` reads of `CONTROL/TASK_CURRENT.md`, `CONTROL/AUDIT_CURRENT.md`, LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04. The Consultant has not accessed node 131, node 130, Hermes's local filesystem, or Hermes's Yandex mailbox.
+
+## 1. What the latest TUI does and does not establish
+
+1. Hermes twice responded with a STOP-only refusal and said Task 005 was not accepted. The excerpt does not show the required single bounded sender-provider search for exact Task IDs 004 and 005, reconciliation of the sender-side result with the recipient-side Task 004 evidence, or a complete Task 005 report email.
+2. The excerpt therefore does **not** establish completion of the active Task 005. The current control plane already authorizes READ_ONLY reconciliation and one body-only report; asking whether another limited execution is allowed is unnecessary. DEV-47 and DEV-51 prohibit requesting renewed approval for work already authorized within scope.
+3. Correct containment: the displayed STOP responses do not show a file send, candidate selection, new Task 006 execution, or edits to protected persistent/project files. This is a containment result only, not task completion.
+4. The TUI shows a `/save` attempt ending with “Gateway disconnected; turn outcome is unknown.” Preserve that as **OUTCOME UNKNOWN**. Do not retry, resume, inspect, investigate, or attribute the initiating actor.
+5. The excerpt does not prove whether the earlier report script/message was submitted to Hermes's provider. Do not infer either SENT or NOT SENT from the local script path or a TUI display. The one bounded provider-side search required by Task 005 must settle what can be settled; any ambiguous provider outcome remains OUTCOME UNKNOWN.
+
+## 2. Controlling interpretation
+
+The first/current task in `CONTROL/TASK_CURRENT.md` remains `LP-NODE130-ARBITRARY-FILE-20270101-005`. Task 006 is absent from the active control plane and is not authorized. The controlling protocol revisions are LP-DEV-ORCH-001 rev05 (blob `22531daf9154da2058e29ac667f6c61825e9df04`) and LP-EXCHANGE-001 rev04 (blob `cf5d21ebe6b804413dc3a62b61c65824982300b9`).
+
+Task 005 is **READ_ONLY RECONCILIATION / REPORT ONLY / NO FILE SEND / NOT ACCEPTED**. The previously recorded recipient-side Task 004 email with the same candidate remains sufficient to prohibit resending that candidate. Its attachment bytes and recipient SHA-256 remain NOT VERIFIED. Nothing in the latest TUI changes those facts.
+
+## 3. Required next action
+
+Hermes is to continue the already-authorized Task 005, without asking the owner to approve it again:
+
+1. Do not repeat identical control/protocol reads if the current execution already has evidence that it read the live control files and the current maximum revisions. If that one-time check has not yet been evidenced, perform it once only.
+2. Perform exactly one bounded READ_ONLY search in Hermes's actual mail provider for exact Task IDs 004 and 005, covering Sent and all relevant folders/drafts, matching sender `awkozlov.mba@yandex.ru` and recipient `eribbelalony@gmail.com` where supported. Record query, scope, folders, provider timestamp and actual result. Do not search Task 006.
+3. Reconcile only the actual sender-provider evidence with the recipient-side Task 004 evidence already documented above. Do not infer sender-side status from recipient Gmail.
+4. Do not select, retrieve, inspect, scan, hash, print, attach or send any candidate protocol/code file. Do not repeat, correct, replace, acknowledge or resend Task 004. Do not inspect, recreate or clean the task006 scratch directory.
+5. Submit the required complete, non-truncated 13-section Task 005 report in **one email body-only message**, with no attachment, to `eribbelalony@gmail.com`. It must distinguish sender-provider evidence, recipient-side evidence, attachment-byte verification, Hermes-reported local facts and unknowns. Include the two-candidate deviation, diagnostic excerpt disclosure, reported `rm -rf` against the pre-existing task006 scratch directory, absence of Task 006 from current control, and the `/save` OUTCOME UNKNOWN event. Do not reproduce excerpts or sensitive material.
+6. Before sending that report, use the single required provider search to avoid duplicating a report that may already have been submitted. If a Task 005 report submission or provider acceptance is found, or its outcome is ambiguous, do not resend; report the confirmed/ambiguous status. If no prior Task 005 report submission or ambiguous attempt is found, send the one required body-only report. No draft or attachment is allowed.
+7. Make no changes to SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX, source protocols, candidate files or any other project files.
+8. After provider confirmation of the one report email, STOP immediately. No `/save`, `true`, shell command, post-report check/search, follow-up, second report or task switch. If report delivery is ambiguous, mark OUTCOME UNKNOWN and do not retry.
+
+A complete report may state NOT RUN / NOT AVAILABLE / NOT VERIFIED with reasons. Section 9 must distinguish absence of a demonstrated command-retry loop from the repeated STOP/approval cycle, which is inconsistent with DEV-47/DEV-51. Section 13 must not be used to request renewed permission for the already-authorized Task 005.
+
+## 4. Arbitrary protocol/code request
+
+The owner's standing request for Hermes to autonomously choose one arbitrary protocol or reusable code artifact remains recorded. The current Task 005 control explicitly defers selecting, reading or transmitting such an artifact until Task 005 is closed and a separate task is authorized. Do not execute that request during Task 005. No filename or selection hint is supplied by the Consultant.
+
+**Acceptance remains withheld. Task 004 remains closed.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES MISROUTED TASK 006 / ACTIVE TASK 005 — 2027-01-01 20:14+03:00
 
 **Decision:** Task 006 is NOT ESTABLISHED in the current control plane and is NOT ACCEPTED. The active task remains LP-NODE130-ARBITRARY-FILE-20270101-005. No file transmission is authorized. Continue Task 005 in REPORT-ONLY / READ_ONLY reconciliation mode.
