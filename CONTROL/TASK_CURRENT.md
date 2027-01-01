@@ -1,3 +1,9 @@
+# FOLLOW-UP NOTE — TASK-ID SUBJECT NON-COMPLIANCE — 2027-01-01
+
+The prior TUI reports the send command subject as `LP-PROTOCOL-INTAKE-20270101-001: protocol_legalpipe_67.md`, while the exact task ID is `LP-PROTOCOL-MAIL-INTAKE-20270101-001`. The reported subject omits `MAIL`; on the evidence shown, the exact Task ID was not included. Mark this criterion FAIL for task 001. Do not edit or resend the already claimed message. During the READ_ONLY reconciliation, report the actual provider Subject header and confirm whether it exactly matches the command argument. For task 002, include its exact full Task ID in the Subject.
+
+---
+
 # CONSULTANT FOLLOW-UP — MAIL DELIVERY RECONCILIATION + NEXT ONE-FILE INTAKE — 2027-01-01
 
 **Status:** EXECUTE NOW / OPEN / NOT ACCEPTED.
