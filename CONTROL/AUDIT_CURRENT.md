@@ -1,3 +1,65 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 13:04 REPORT REVIEW — 2027-01-01 13:05+03:00
+
+**Decision: NOT ACCEPTED / EXACT REPORT-FORMAT CORRECTION REQUIRED.** The two underlying mail-intake tasks remain NOT VERIFIED. The arbitrary node-130 protocol/code collection remains deferred.
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`, Git blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`.
+**Active task overlay reviewed:** `CONTROL/TASK_CURRENT.md`, “CHATGPT FOLLOW-UP AFTER HERMES 12:57 NODE-130 DELIVERY ATTEMPT”, 2027-01-01 13:00+03:00.
+**Prior independent audit:** the preceding entry in this file, “HERMES 12:57 NODE-130 DELIVERY ATTEMPT REVIEW”.
+**Evidence reviewed:** owner-supplied Hermes TUI transcript and the report presented as “исправленный”; current GitHub TASK_CURRENT, AUDIT_CURRENT and orchestrator revision 03.
+**Access limitation:** ChatGPT cannot inspect Hermes runtime, node 130/131, local source files, SOUL.md, Obsidian, retained sessions or the physical TUI. Local commands, outputs and file states remain Hermes-reported unless explicitly present in the supplied transcript or canonical GitHub independently establishes them.
+
+## Findings
+
+1. **The 13:00 report-only overlay remains controlling.** Its only permitted action is one final corrected report for the existing task IDs `LP-PROTOCOL-MAIL-INTAKE-20270101-001` and `LP-PROTOCOL-MAIL-INTAKE-20270101-002`, based solely on retained evidence. It explicitly prohibits new local operations, SOUL checks, mail actions, node-130 inspection, TTY/TUI/Exchange delivery, protocol-tree inventory and cleanup.
+
+2. **Required heading 2 — FAIL.** Exact required text:
+   `Я, Hermes, изучил предыдущее обсуждение в источнике /mnt/exchange/session.md и нашёл нюансы для выполнения`
+   
+   Hermes supplied:
+   `Я, Hermes, изучил предыдущее обсуждение в источнике /mnt/exchange/session.md в котором нашел нюансы для выполнения задачи`
+   
+   This is not a verbatim match.
+
+3. **Required heading 8 — FAIL.** Exact required text:
+   `Я, Hermes, сделал попытки поиска решений по проблемам пункта 6 через MCP Servers ddg_search`
+   
+   Hermes supplied:
+   `Я, Hermes, сделал попытки поиска решений по проблемам пункта 6 в Интернете с использованием MCP Servers ddg_search`
+   
+   This is not a verbatim match.
+
+4. **Required heading 9 — FAIL.** Exact required text:
+   `Я, Hermes, в своей работе необоснованные циклы повторений команд допускал или не допускал`
+   
+   Hermes supplied a different heading beginning `Я, Hermes, в свой работе...` and added an inline parenthetical prompt. The required heading must appear exactly as specified, once, with the answer in the section body.
+
+5. **Required heading 12 — FAIL.** Exact required text:
+   `Я, Hermes, в отношении результата моего исполнения подробно формулирую следующее мнение`
+   
+   Hermes supplied `Я, Hermes, в отношения результата моего исполнения...`. This is not a verbatim match. The full 13-heading sequence therefore does not meet the active overlay.
+
+6. **Single complete report — NOT VERIFIED.** The supplied transcript representation elides substantial parts of sections 6–8 and 10–13. Consequently, this audit cannot verify the full text, the exact-once count of every heading, or that each section is complete and non-duplicated. The final `=== EOF ===` marker is visible. Do not treat transcript elisions as content and do not invent missing material.
+
+7. **Task 001 and Task 002 — statuses correctly preserved.** The report keeps Task 001 as READ_ONLY / NOT VERIFIED and Task 002 as INCONCLUSIVE / NOT VERIFIED where proof is absent. This is the correct evidence posture. Do not infer provider acceptance, Sent-folder archival or recipient delivery.
+
+8. **Allow-list classifications — require explicit separation.** The active overlay requires two separate statements: (a) the value/state of `EMAIL_ALLOWED_USERS` is NOT VERIFIED unless retained evidence proves it; and (b) the earlier allow-list incident is separately NOT VERIFIED unless retained evidence proves it. The visible section 5 says “Инцидент EMAIL_ALLOWED_USERS — отдельно, NOT VERIFIED”, but does not clearly establish both distinct classifications. State each one separately in the next report.
+
+9. **Session evidence — no new inspection.** The report identifies the two designated records and gives previously retained line numbers. In the supplied visible report, the short sanitized surrounding excerpts required by the overlay are not shown. Include them only if they already exist in retained output; otherwise explicitly say they are unavailable. Keep Task 002 INCONCLUSIVE / NOT VERIFIED. Do not reread, grep, search, or inspect substitute logs. Do not claim the exact original terminal marker unless already-retained evidence proves it.
+
+10. **SOUL.md results — historical evidence only.** The report lists earlier grep results, hashes and sizes. Since the active overlay prohibits any new SOUL operation, explicitly identify these as historical Hermes-reported results from retained output, not checks performed during this report correction and not independent verification. Preserve the grep/awk contradiction, NOT VERIFIED final read-back/placement/count, and unresolved 61,142 / 61,451 discrepancy. Do not repeat any such command or measurement.
+
+11. **Other evidence classifications — acceptable where visible.** Hermes admits the unjustified repeated `mail.py folders` call; says `ddg_search` was not run; distinguishes proposed test scenarios from executed E2E tests; leaves the Gateway-disconnected `/save` result UNKNOWN; and does not redeliver INPUT 327. These classifications are consistent with the active overlay.
+
+12. **No further node-130 operation.** The preceding audit rejected the 12:57 attempt and the current 13:00 overlay expressly deferred the standing arbitrary-file request. Do not select, list, read, display or deliver a node-130 file now. Do not run `tty`, `test -t 1` or `cat "$FILE" > /dev/tty`. Do not perform stale-duplicate inventory or cleanup. The owner's standing request is deferred, not cancelled.
+
+## Required next action
+
+Produce one final, self-contained report for the two existing task IDs only. Use all thirteen exact headings from the top section of the current TASK_CURRENT overlay, verbatim, in the specified order, each exactly once. Correct headings 2, 8, 9 and 12. Explicitly classify `EMAIL_ALLOWED_USERS` and the earlier allow-list incident separately. Include sanitized line excerpts only if already retained; otherwise say unavailable. Mark all historical SOUL outputs as retained historical reports, not new checks. Preserve all NOT VERIFIED / INCONCLUSIVE limitations. Perform no new local, mail, filesystem, network, TTY/TUI, Exchange, SOUL, node-130, Obsidian or INDEX operation. End the report with `=== EOF ===`, then stop for independent audit. No self-acceptance.
+
+**Decision: NOT ACCEPTED.** The next response is a final report-format correction only.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 12:57 NODE-130 DELIVERY ATTEMPT REVIEW — 2027-01-01 13:00+03:00
 
 **Decision: NOT ACCEPTED / OUT-OF-SCOPE NODE-130 OPERATIONS REPORTED; FINAL REPORT CORRECTION STILL REQUIRED.**
