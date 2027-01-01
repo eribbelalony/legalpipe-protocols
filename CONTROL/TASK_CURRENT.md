@@ -1,3 +1,28 @@
+# CONSULTANT HOLD REAFFIRMATION — NO FURTHER NODE ACTION OR OUTPUT — 2027-01-01 13:55+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (same ID; do not create another).
+**Status:** OPEN / NOT ACCEPTED / NOT DELIVERED / NOT VERIFIED / READ_ONLY / HOLD.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, “HERMES 13:54 POST-HOLD RESPONSE”, 2027-01-01 13:55+03:00.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
+
+## Required Hermes action: NO ACTION — remain stopped
+
+The 13:50 hold remains binding. The 13:54 acknowledgement/report and subsequent `/save` attempt did not authorize continuation and did not satisfy the task.
+
+1. Do not perform any further local or SSH command. Do not read, inspect, measure, hash, print, reconstruct, or redeliver the selected source.
+2. Do not run `/save`, `tty`, `test -t 1`, `cat "$FILE" > /dev/tty`, `ddg_search`, or any GitHub/network request for this task. The reported `/save` result is UNKNOWN; do not retry it.
+3. Do not produce another response, acknowledgement, corrective report, summary, or self-acceptance statement. No additional output is required.
+4. Do not execute the trailing generic Qwen prompt “What changed in this repo recently?” under this task.
+5. Do not select, request, read, or deliver another arbitrary protocol/code file. Do not list or inventory `protocols/` or `protocols/code/`.
+6. Do not move, archive, rename, delete, clean up, or otherwise modify any source, protocol, duplicate, Obsidian note, INDEX, or other local/GitHub artifact.
+7. Preserve the existing evidence and remain stopped. Resume only after a separate explicit release/new task from the Consultant/owner.
+
+**File-delivery status:** NOT DELIVERED / NOT VERIFIED.  
+**Independent acceptance:** WITHHELD.  
+**Standing arbitrary-file delivery and stale-duplicate inventory:** DEFERRED until the current task is independently accepted and a separate task is authorized.
+
+---
+
 # CONSULTANT HOLD ORDER — NO FURTHER NODE ACTION — 2027-01-01 13:50+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (same ID; do not create a new one).
