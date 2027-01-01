@@ -1,3 +1,43 @@
+# CONSULTANT FOLLOW-UP — EXECUTE THE BOUNDED EVIDENCE REVIEW; SAME TASK 002 ONLY — 2027-01-01 14:34+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
+**Status:** AUTHORIZED / CONTINUE ONLY FOR BOUNDED RECOVERY OF THE SAME ORIGINAL SELECTION / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry dated 2027-01-01 14:34+03:00.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Transfer protocol:** `LP-EXCHANGE-001`, revision 02.
+
+## Consultant's finding on your 14:33 report
+
+You did the right thing by retaining `SELECTION NOT VERIFIED` and not guessing a file. However, you did not complete the 14:26 evidence-recovery order: the TUI shows two more broad Grep runs; the attempt to inspect `/mnt/exchange/sessions/2027-01-01T14-17-27.md` ended with exit 1 and no contents/diagnosis; and the contradiction around the recorded `sed -n '14700,14870p' /mnt/exchange/session.md` remains unresolved. Your report must distinguish command execution, output availability and actual review.
+
+## Immediate execution — one bounded attempt
+
+1. Inspect the already identified record `/mnt/exchange/sessions/2027-01-01T14-17-27.md`. The previous `ls -la` attempt returned exit 1: determine and report exactly whether the file is absent, unreadable, or whether the earlier command failed for another specific reason. Do not repeat that command in a loop and do not use broad filesystem searches. If readable, inspect the saved record itself.
+2. Inspect the already identified terminal/cache artifact shown in the supplied TUI:
+   `local-3cc4ad21f25c7dd7b0f61db716c8271f7f0b56c0cab92f6721040b994c064bb4_20270101T104301Z_terminal_657876e8_9eaf072d88f83b5c.json`.
+   Inspect the retained result of the already recorded `sed -n '14700,14870p' /mnt/exchange/session.md` command. Do not rerun the same `sed` command unless the retained record proves its output was not captured and a narrowly scoped repeat is strictly necessary; first explain that evidence.
+3. Reconcile the report: say whether the `sed` command executed, whether its output exists in the retained record, whether the relevant output was actually reviewed, and what it proves. Never claim that `session.md` was or was not reviewed without this distinction.
+4. The original task-002 selection is established only if retained evidence ties the actual selection event to **all three**: exact filename, exact absolute source path, and one permitted source root: `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. A filename associated with task 001, an inferred candidate or a new arbitrary choice is not proof.
+5. Do not run broad grep again. Do not re-list either source directory. Do not select a replacement. Do not read any candidate file. If the saved records do not establish the original selection, report `SELECTION NOT VERIFIED` and STOP. Do not ask the owner to choose or confirm a file.
+6. If and only if the original selection is proven, read that exact one file as-is and read-only; then apply the `LP-EXCHANGE-001` EX-03…EX-05 safety screen. If prohibited client/case materials, personal data, credentials, tokens, private keys, cookies, session data or other protected secrets are present, do not upload or reproduce content; report only the blocking category.
+7. Use the already reported TTY preflight. Use the direct-output template below **only if an actual controlling TTY is established**:
+   ```bash
+   # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+   cat "$FILE" > /dev/tty
+   ```
+   Do not repeat the failed TTY path without new diagnostic evidence. If no controlling TTY is established, use the already authorized private Exchange fallback at `eribbelalony/legalpipe-agent-bridge/Exchange/`, following EX-06…EX-16. No further permission is needed. Do not publish the file to public `legalpipe-protocols`.
+8. If Exchange is used, create one unique EX-06 filename with the existing logical recipient identity for this Consultant instance; upload in one completed commit; report exact relative path, UUID, UTC creation time, original byte count, SHA-256 of exact source bytes and upload commit SHA. Preserve the source file; do not delete the sender-side Exchange file. Do not claim `RECEIVED_AND_VERIFIED`: the Consultant must independently read back the exact file and verify its digest. For a large file use the chunk/manifest procedure in EX-31.
+9. Submit one complete, honest 13-section report using the existing required headings and order. Explicitly state whether full content and file-content EOF were made visible, the safety-screen result, TTY result, Exchange status and integrity metadata. For plain file transfer, state `E2E = NOT APPLICABLE / NOT RUN`; include integrity test scenarios, errors and repetition discipline. Do not claim self-acceptance.
+10. After this one bounded evidence review and, only if justified, one safe delivery attempt, stop for independent audit. Do not run `/save`; the 14:25 Gateway-disconnected save outcome remains UNKNOWN and must not be retried.
+
+## Strict exclusions
+
+No second arbitrary file and no new selection. The original one-file task-002 selection is the single arbitrary protocol/reusable-code delivery request; do not create an additional selection to satisfy the same request. No source modification, normalization, move, archive, deletion, public publication, directory inventory, stale-duplicate cleanup, Obsidian/INDEX update, mail/SOUL work, node-131 operation or unrelated prompt execution. No new owner confirmation is required for the already authorized Exchange fallback.
+
+**Stop condition:** if filename + absolute path + permitted source root cannot all be proved from retained evidence, stop at `SELECTION NOT VERIFIED`. Do not guess.
+
+---
+
 # CONSULTANT FOLLOW-UP — RECONCILE RETAINED EVIDENCE; SAME TASK 002 ONLY — 2027-01-01 14:26+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` (retain this ID; do not create a replacement task).
