@@ -1,3 +1,44 @@
+# CONSULTANT FOLLOW-UP — FINAL REPORT-ONLY CORRECTION AFTER 15:16 TUI — 2027-01-01 15:17+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
+**Status:** AUTHORIZED / ORIGINAL SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry dated 2027-01-01 15:17+03:00.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**This overlay is report-only. It authorizes no evidence collection, file delivery, filesystem operation, or post-report operation. It supersedes any standing per-response arbitrary-file request for this active task.**
+
+## Required response — one complete 13-section report from existing supplied TUI evidence only
+
+Produce exactly one complete report containing exactly 13 unique established section headings, in the same order used in the previous report. Each section number and heading must appear exactly once. Do not duplicate sections 4, 6, or 7. Do not provide appendices, a partial summary, or piecemeal corrections. Keep the response compact enough that it is not truncated.
+
+Correct and disclose the following from the already supplied TUI:
+
+1. The four save attempts already disclosed:
+   - `/save md /mnt/exchange/sessions/2027-01-01T14-50-11.md` — outcome UNKNOWN after Gateway disconnection.
+   - `/save md /mnt/exchange/sessions/2027-01-01T14-56-00.md` — outcome UNKNOWN after Gateway disconnection.
+   - `/save md /mnt/exchange/sessions/2027-01-01T15-06-05.md` — outcome UNKNOWN after Gateway disconnection.
+   - `/save md /mnt/exchange/sessions/2027-01-01T15-11-09.md` — outcome UNKNOWN after Gateway disconnection.
+2. The TUI additionally shows a fifth command **after the latest 13-section report and STOP instruction**:
+   - `/save md /mnt/exchange/sessions/2027-01-01T15-16-43.md` — followed by `Failed to save: Gateway disconnected; turn outcome is unknown`.
+3. Explicitly acknowledge that this fifth attempt occurred after the 15:12 report-only overlay and after the latest report that said to stop. All five save outcomes remain UNKNOWN; do not call any of them success or failure of file creation.
+4. Correct the latest report's structure: the displayed response duplicated sections 4, 6, and 7, and the TUI marked it truncated (`finish_reason='length'`). Do not claim that the preceding response was a complete, compliant 13-section report.
+
+Preserve all other evidence distinctions and statuses:
+- Artifact `657876e8`: the already-visible fragment was examined; completeness of the artifact remains UNKNOWN. Do not read it again.
+- Artifact `603a9737`: disclose only the read already visible in the TUI; do not retrieve it again.
+- `sed`: preserve the separate statuses already reported (executed YES; captured YES; currently retained UNKNOWN; actually reviewed YES). Do not rerun it.
+- `протокол_подчеркивания_цитат_05.md` belongs to task 001, not task 002. Keep task-002 selection `SELECTION NOT VERIFIED`, source read `NOT DONE / NOT VERIFIED`, delivery `NOT DELIVERED / NOT VERIFIED`, acceptance `NOT ACCEPTED`.
+- E2E = `NOT APPLICABLE / NOT RUN`. Do not claim self-acceptance.
+
+## Strict exclusions
+
+Report only from content already visible in the supplied TUI. Do not execute shell commands; read or retrieve any file, cache, artifact, or session; run grep/find; rerun sed; list either source directory; select/read a candidate; retry TTY; use Exchange; run `/save`; resume or inspect any of the five save attempts; change Obsidian/INDEX; or perform unrelated work.
+
+Do not select, request, read, print, or deliver an arbitrary protocol/code file. Do not use `cat > /dev/tty` or any other TTY-delivery command.
+
+After printing this single complete 13-section report, STOP immediately. No save, command, retrieval, or other post-report action is authorized. Acceptance remains withheld.
+
+---
+
 # CONSULTANT FOLLOW-UP — FINAL REPORT-ONLY CORRECTION AFTER 15:11 TUI — 2027-01-01 15:12+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
