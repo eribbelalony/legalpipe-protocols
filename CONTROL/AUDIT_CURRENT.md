@@ -1,3 +1,31 @@
+# AUDIT ADDENDUM — INDEPENDENT GMAIL READ-BACK OF HERMES REPLY — 2027-01-01 11:03+03:00
+
+**Correction to the 11:01 audit:** The acknowledgement/reply delivery is now independently verified in the connected Gmail mailbox. This does not change the mail-intake attachment decision.
+
+## New verified evidence
+
+- Gmail thread internal ID: `1a2d00f649b022a7`; thread contains two messages.
+- Hermes reply's Gmail internal message ID: `1a2d042e596d2114` (this is a Gmail API message ID, **not** the RFC `Message-ID` header).
+- From: `awkozlov.mba@yandex.ru`.
+- To: `eribbelalony@gmail.com`.
+- Subject: `Re: [Hermes] LegalPipe: проверка письма и следующее задание`.
+- Date: `2027-01-01T07:59:32Z` = `2027-01-01 10:59:32+03:00`.
+- Gmail label: `INBOX` (also `UNREAD` at read-back).
+- The returned full plain-text body states that Hermes found the incoming message at Yandex INBOX UID 1987, gives its From/To/Subject/date/Message-ID, and says the mail-intake task-001 file/attachment delivery is NOT VERIFIED.
+- Gmail read-back returned no attachment IDs or attachment metadata for this reply. Therefore this reply is evidence of acknowledgement-channel delivery, **not** evidence that a protocol file was attached or delivered.
+- The connector did not expose the RFC Message-ID header in this read-back. Do not report the Gmail internal ID as an RFC Message-ID.
+
+## Revised findings
+
+1. **Consultant acknowledgement transport — PASS.** The reply reached the connected Gmail mailbox from the configured Yandex address, with the sender, recipient, subject, and timestamp above.
+2. **Acknowledgement content — PARTIAL.** The body truthfully records the inbound message and task-001 non-delivery. It lists tasks 001 and 002, but does not show the complete status/next-action matrix for every independent open workstream. No second acknowledgement is required; report this content limitation without resending.
+3. **Mail-intake task 001 — still NOT ACCEPTED / NOT VERIFIED.** The reply has no protocol attachment metadata and explicitly says no provider attachment evidence exists. No attachment delivery may be inferred from this reply.
+4. **Task 002, SOUL rule, anti-loop and 13-part report — unchanged from the 11:01 audit.** These still require the evidence and actions listed in the latest task overlay.
+
+**No further acknowledgement email, task-001 resend, or mail retry is authorized.** The 11:01 task continuation is updated below to use this verified read-back.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES TUI CONTINUATION REVIEW — 2027-01-01 11:01+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION / EVIDENCE INCOMPLETE. The incoming Consultant email is reported as found, but its acknowledgement reply is not independently verified. The SOUL rule has no implementation evidence. Mail-intake delivery and the one-file TUI result remain unverified. The anti-loop violation and incomplete report remain unresolved.
