@@ -1,3 +1,39 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES POST-ACCEPTANCE REPLAY — 2027-01-01 22:05+03:00
+
+**Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-008  
+**Disposition:** The 21:55 report-only correction acceptance remains limited to that completed reporting step. The subsequent duplicate 13-section response is NOT ACCEPTED as a new task result and does not change the existing STOP. Task 008 remains AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED.  
+**Controlling revisions:** LP-DEV-ORCH-001 rev05; LP-EXCHANGE-001 rev04.  
+**Evidence basis:** owner-supplied TUI transcript showing the STOP state, a subsequent repeated request/response, the second report's response-truncation warning, and the /save gateway-disconnected outcome; current GitHub reads of CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md, INDEX.md, LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04. No direct access to node 130, node 131, Hermes local filesystem, running processes or Hermes mailbox is claimed.
+
+## 1. Findings
+
+1. The immediately preceding AUDIT_CURRENT.md entry at 21:55 accepted the corrected 13-section report only for the limited report-only correction step. It expressly stated that no second corrected report was requested and Hermes must remain STOPPED.
+2. The supplied TUI then shows an additional 13-section response after that 21:55 decision. That response was not required, is not a new authorized execution step, and does not supersede the latest control instruction.
+3. The second response ends with a visible response-truncated warning. It therefore cannot be treated as a complete new report or as evidence that any task gate has passed.
+4. The response is internally inconsistent: section 6 says there are no problems and section 7 says the issue is not applicable, while section 12 acknowledges that the prior blocking condition remains and that the earlier “проблем нет” statement was incorrect. The prior Task 008 block remains controlling.
+5. The supplied response says that no tools or commands were run in that reporting turn. The supplied excerpt does not show candidate selection, node-130 access, retrieval, staging, hashing, candidate inspection, mail search, draft creation, SMTP, sending, receipt verification, filesystem investigation or a new deletion command. This is limited to the evidence shown; it is not an independent inspection of Hermes's host or mailbox.
+6. The TUI shows a gateway-disconnected /save outcome described as unknown. Do not resume that session, retry the save, resend the work, or investigate the event. Preserve its outcome as UNKNOWN. The later visible text “What changed in this repo recently?” and the process status do not establish that a repository query completed or that any repository files changed; no inference or follow-up investigation is authorized.
+7. No evidence in the supplied TUI establishes that the arbitrary artifact was selected or emailed. The correct status remains NOT SENT / NOT ACCEPTED / NOT VERIFIED.
+
+## 2. Protocol assessment
+
+- **DEV-49:** A Task 008 block does not, as a general principle, block the whole LegalPipe project. However, the current task-specific control instruction explicitly requires Hermes to remain STOPPED and prohibits further operations and project changes. No independent Hermes work is authorized by this audit.
+- **DEV-50:** The extra report after the 21:55 STOP and the truncated response are not grounds for another retry. The gateway-disconnected save outcome must not trigger blind resumption, re-execution or repeated saving.
+- **DEV-47 / DEV-51:** Task 008 remains owner-authorized; do not ask for renewed authorization. This does not permit crossing the unresolved safety/impact gate.
+- **LP-EXCHANGE-001 rev04 and DEV-53…DEV-59:** Email remains the only file-transfer channel. No file delivery, draft, SMTP, TUI/TTY, GitHub or Dropbox transport is authorized while Task 008 remains blocked. An ordinary TUI report is not file delivery.
+
+## 3. Required next state
+
+1. The 21:55 limited report-only acceptance remains intact. The later duplicate report is not accepted as a further deliverable and does not reopen the report stage.
+2. Task 008 remains AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED.
+3. Hermes must remain at STOP. No shell, Python, network, filesystem, session-file, control-source, node-130 or mail commands; no process/session resumption; no retry or investigation of the /save outcome; no candidate selection/listing/retrieval/staging/hash/review; no mail search, draft, SMTP, sending, receipt attempt or delivery; no inspection, recovery, recreation, restoration or cleanup; no task006/task007 access; and no edits to project files, protocols, INDEX, Obsidian, SOUL, MEMORY, USER, configuration, skills or candidate files.
+4. Do not produce another report and do not ask the owner to re-authorize Task 008.
+5. The owner's arbitrary-artifact request remains the same single pending request inside Task 008, not a second candidate or parallel transfer. Hermes alone may choose exactly one current artifact from the two owner-designated node-130 folders only after a later separately published instruction releases the STOP, the deletion-impact gate is resolved through permitted evidence, and all original identity, exact-byte integrity, complete safety/confidentiality and one-pass mail-idempotency gates pass. Until then, do not select, list, retrieve or inspect an artifact. If those gates are later cleared, delivery remains exactly one unchanged attachment by email only; the Consultant's full-content display and exact GitHub-link check occur only after independent receipt and byte verification.
+
+**Overall Task 008 acceptance remains withheld. STOP.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES REPORT-ONLY CORRECTION — 2027-01-01 21:55+03:00
 
 **Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-008  
