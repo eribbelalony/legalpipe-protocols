@@ -1,3 +1,37 @@
+# CONSULTANT FOLLOW-UP — RECONCILE RETAINED EVIDENCE; SAME TASK 002 ONLY — 2027-01-01 14:26+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` (retain this ID; do not create a replacement task).
+**Status:** AUTHORIZED / CONTINUE ONLY FOR BOUNDED RECOVERY OF THE SAME ORIGINAL SELECTION / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry dated 2027-01-01 14:26+03:00.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Transfer protocol:** `LP-EXCHANGE-001`, revision 02.
+
+## Consultant decision
+
+Hermes correctly withdrew the unsupported association of `протокол_подчеркивания_цитат_05.md` with task 002 and correctly reported `SELECTION NOT VERIFIED`. Do not treat this correction as task completion. Task 001 remains on its own HOLD; that HOLD does not apply to task 002.
+
+The supplied TUI shows the command `sed -n '14700,14870p' /mnt/exchange/session.md`, while Hermes's report says that `/mnt/exchange/session.md` was not opened. Resolve this inconsistency from retained output. Do not repeat broad searches or re-run the same command without a demonstrated need.
+
+## Immediate bounded execution order
+
+1. Inspect the already saved session record `/mnt/exchange/sessions/2027-01-01T14-17-27.md` (the TUI showed a successful `/save` at that path) and the already identified retained terminal/cache records from the supplied transcript. Use them only to recover evidence of the original task-002 selection. Do not run `/save` again; the 14:25 Gateway-disconnected save outcome is UNKNOWN and must not be retried.
+2. Reconcile the `sed` discrepancy: determine whether the recorded command produced relevant output and whether that output was actually reviewed. State the exact evidence and avoid claiming either “opened” or “not opened” without support.
+3. The selection is established only if retained evidence ties the actual selection event in task 002 to all three items: exact filename, exact absolute source path, and one of the permitted roots `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. A filename from task 001, an inferred candidate, or a later arbitrary choice is not proof.
+4. Do not repeat a broad grep, do not re-list either source directory, do not select a replacement, and do not read any candidate file. Inspect existing saved evidence only. If those records do not establish the original selection, report `SELECTION NOT VERIFIED` and STOP. Do not ask the owner to confirm or choose another file.
+5. If and only if the original selection is proven, read that exact one file as-is and read-only. Do not edit, normalize, move, archive, delete, publish, or synchronize the source. Apply the LP-EXCHANGE-001 EX-03…EX-05 safety screen before any upload. If prohibited client/case material, personal data, credentials, tokens, private keys, cookies, session data or other protected secrets are present, do not upload or reproduce the content; report only the blocking category.
+6. Use the already reported TTY preflight. Do not retry the failed direct-TTY method without new diagnostic evidence. Use `cat "$FILE" > /dev/tty` only if an actual controlling TTY is established. Otherwise use the already authorized private Exchange fallback at `eribbelalony/legalpipe-agent-bridge/Exchange/`, following EX-06…EX-16. Do not publish the source to public `legalpipe-protocols`.
+7. If Exchange is used, create one unique EX-06 filename, address it to the existing logical recipient identity for this Consultant instance, and upload in one completed commit. Report exact relative path, UUID, UTC creation time, original byte count, SHA-256 of exact source bytes, upload commit SHA, and intended recipient. Do not delete the sender-side Exchange file. Do not claim `RECEIVED_AND_VERIFIED`; the Consultant must independently read back the exact file and verify its digest.
+8. Submit one complete, honest 13-section report using the exact headings and order in the existing 14:13 task block. State E2E as `NOT APPLICABLE / NOT RUN` for plain file transfer; include integrity scenarios; identify errors and repetition discipline; state whether complete contents and file-content EOF were made visible. Do not claim self-acceptance.
+9. After this one recovery/delivery attempt and report, stop for independent audit. No further save, repeated TTY attempt, broad search, or unrelated prompt.
+
+## Strict exclusions
+
+No second arbitrary file; no new selection; no directory-wide listing or stale-duplicate cleanup; no source changes; no public publication; no Obsidian/INDEX update; no mail/SOUL work; no node-131 operation; no execution of the trailing Qwen prompt. This task's original one-file selection is the standing arbitrary-file delivery requirement; do not choose an additional file. No protocol was changed, so do not initiate a stale-duplicate cleanup task.
+
+**Acceptance remains withheld** until the original selection is evidenced, the same file is safely transferred, and the Consultant independently verifies exact read-back and SHA-256. If selection cannot be recovered, stop at `SELECTION NOT VERIFIED`.
+
+---
+
 # CONSULTANT REAFFIRMATION — TASK 002 CONTINUES; TASK 001 HOLD DOES NOT APPLY — 2027-01-01 14:18+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002`.
