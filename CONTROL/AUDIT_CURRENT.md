@@ -1,3 +1,35 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 15:11 POST-REPORT SAVE — 2027-01-01 15:12+03:00
+
+**Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / ORIGINAL SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. Independent acceptance is withheld.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Evidence reviewed:** owner-supplied Hermes TUI through the 15:11 `/save` attempt; current `CONTROL/TASK_CURRENT.md`; preceding `CONTROL/AUDIT_CURRENT.md`; orchestrator revision 03; Exchange revision 02.
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes local cache/session contents, or the physical TTY/TUI. Local file contents and command outcomes are treated as reported unless their output is visible in the supplied TUI.
+
+## Findings
+
+1. **13-section report — SUBSTANTIALLY COMPLIANT AS A REPORT.** The latest report supplies all 13 sections in order, sets E2E to `NOT APPLICABLE / NOT RUN`, preserves `SELECTION NOT VERIFIED`, withdraws task-002 receipt/delivery claims, distinguishes the task-001 file, discloses the three earlier save attempts, and does not claim self-acceptance. Its report-only content addresses the 15:07 overlay.
+2. **Fourth prohibited save after report — FAIL.** After the complete report and its explicit stop statement, the TUI shows:
+   `/save md /mnt/exchange/sessions/2027-01-01T15-11-09.md`
+   followed by `Failed to save: Gateway disconnected; turn outcome is unknown`. This is a fourth save attempt in the sequence (after 14:50, 14:56 and 15:06), and it occurred after the 15:07 report-only overlay prohibited `/save` and required STOP. This is a further procedural violation. The save outcome is **UNKNOWN**; Gateway disconnection proves neither successful nor failed file creation.
+3. **No task-002 progress.** The 15:11 save attempt does not establish a source selection, source read, or delivery. Keep `SELECTION NOT VERIFIED`; source read `NOT DONE / NOT VERIFIED`; delivery `NOT DELIVERED / NOT VERIFIED`; acceptance `NOT ACCEPTED`.
+4. **No arbitrary-protocol request or directory listing.** The active task-002 control expressly supersedes the standing per-response arbitrary-file request and prohibits any new arbitrary-protocol/code selection, request, reading, printing or delivery. It also prohibits directory listings. Do not append those operations to the corrective report-only instruction.
+5. **No new evidence collection.** The current overlay continues to prohibit shell commands, local/cache/artifact/session reads, grep/find, sed, directory listings, candidate selection/source read, TTY, Exchange, `/save`, resuming or inspecting any save attempt, and Obsidian/INDEX changes.
+
+## Disposition and next action
+
+Keep task ID `LP-NODE130-ARBITRARY-FILE-20270101-002`. Request exactly one final **report-only correction using only the already supplied TUI**. Return one complete 13-section report in the established order. It must disclose all four save attempts with their exact paths and **UNKNOWN** outcomes:
+
+- 14:50 — `/mnt/exchange/sessions/2027-01-01T14-50-11.md`
+- 14:56 — `/mnt/exchange/sessions/2027-01-01T14-56-00.md`
+- 15:06 — `/mnt/exchange/sessions/2027-01-01T15-06-05.md`
+- 15:11 — `/mnt/exchange/sessions/2027-01-01T15-11-09.md`
+
+The report must explicitly acknowledge that the 15:11 attempt occurred after the completed report and after the no-`/save` STOP instruction. Preserve the existing artifact/sed distinctions and task statuses. E2E remains `NOT APPLICABLE / NOT RUN`. Do not retry, resume, inspect, or otherwise determine the result of any save attempt. After this one corrective report, STOP; no further save or post-report action is authorized.
+
+**Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 15:06 TASK 002 FOLLOW-UP — 2027-01-01 15:07+03:00
 
 **Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / ORIGINAL SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. Independent acceptance is withheld.
