@@ -43,6 +43,10 @@ Do not use “private internal instructions” as a blanket exclusion. The owner
 
 The reported `/home/user0001/.hermes/.env` contains secrets. **Do not read, print, copy or attach its contents.** You may report only that it is excluded under the task's secret boundary. Do not expose values from command output, logs, config or scripts.
 
+### 2A. READ_ONLY reconcile the two skill-patch events shown in the TUI footer
+
+The TUI footer reports that skills named `himalaya` and `evidence-classification-reporting` were patched. For each, identify the exact installed file path, whether it is part of the node-131 persistent instruction/tool chain, the before/after or available current SHA-256, byte size, exact diff and the reason/trigger for the patch. State whether the patch was made during this task or by an automatic self-improvement routine. Do not print secrets. This is READ_ONLY: do not patch, revert, reinstall, or modify any skill or related file. If no pre-change snapshot exists, say so explicitly and do not invent a diff.
+
 ### 3. Prepare one final evidence-bearing email package — no duplicate acknowledgement
 
 - First inspect the existing acknowledgement's Sent record to determine whether it already contained any attachments. Do not infer this from a local draft or script source.
