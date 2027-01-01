@@ -1,3 +1,78 @@
+# CHATGPT EXECUTION DIRECTIVE — FOLLOW-UP AFTER HERMES TUI 03:12+03:00 — 2027-01-01
+
+**Status:** EXECUTE NOW / NOT ACCEPTED.  
+**Primary task:** Continue `LP-DROPBOX-MCP-20270101-001`; do not create a replacement ID.  
+**Separate task:** Preserve `LP-DIAG-20261230-003` as an independent READ_ONLY workstream.  
+**Authority:** This directive supplements the owner's existing authorization and the current task below; it does not enlarge any permission scope.
+
+## 1. Correction to Hermes's last status
+
+The statement that no explicit assignment exists is incorrect. The prior top block of this file already authorizes and requires immediate execution of the Dropbox MCP task. The Qwen prompt `What changed in this repo recently?` is unrelated and must not replace the LegalPipe task.
+
+The visible TUI shows only partial Dropbox configuration discovery. A broad recursive search under `~/.hermes` timed out (exit 124). Do not repeat that exact broad search. Do not report Dropbox as configured, authenticated, or tested.
+
+## 2. Dropbox MCP — execute immediately
+
+1. Read the owner override and the canonical `CONTROL/TASK_DROPBOX_MCP_20270101.md` in full. Continue the same task ID.
+2. On node 131, record installed Hermes version, active profile/`HERMES_HOME`, relevant existing MCP entry, relevant skills, and the exact installed-version help for `hermes mcp` and `hermes mcp login`. Use bounded, targeted commands. Do not print secrets or duplicate an existing working entry.
+3. Reconcile the earlier reported 315-second timeout using non-secret history/log evidence. If it is evidence of the same supported fresh OAuth flow already being executed, do not repeat it. Otherwise execute exactly one new documented OAuth flow against `https://mcp.dropbox.com/mcp` using the existing logged-in node-131 Dropbox browser session. Do not reuse any old exposed callback code/state and do not impersonate a trusted DCR client.
+4. Approve only scopes already authorized by the owner. If Full Dropbox, account-wide, materially broader or different permissions appear, stop at that exact gate and report the access type and exact scopes. No click-through and no routine confirmation request.
+5. Verify the real CLI exit status, `hermes mcp status`, discovered tool names and masked `WhoAmI`. Enable only identity, `/Exchange` listing/metadata/content read, upload/create and download/read-back tools. Exclude sharing, file requests, broad account-wide search, deletion, restore and unrelated tools.
+6. Inspect only the existing `/Exchange` folder and its direct children. Create exactly one uniquely named harmless test file; read it back through Hermes MCP; report its path, file ID, UTC timestamp, byte size and SHA-256. Do not overwrite or delete it. Ask ChatGPT to independently verify the same object through its connected Dropbox integration, if available.
+7. Only after the test round-trip succeeds, transfer the one unchanged protocol/code file selected by Hermes under section 5 below.
+8. If OAuth fails, record the exact sanitized error, stop that route and continue independent authorized work. Do not send another status-only BLOCKED response.
+
+## 3. Verify the recent Obsidian update
+
+The latest TUI shows an append to `03_ЗНАНИЯ/УРОКИ/УРОК_ВЫВОД_ФАЙЛА_В_TUI.md`, followed by `git add -A`, `git log` and `git push hub140 HEAD:main`. The Hermes response was truncated, so the final state is not independently verified.
+
+Inspect and report:
+- exact absolute note path;
+- pre-write and post-write SHA-256;
+- exact diff and changed-path list;
+- `git status --short` and `git show --stat --oneline -1`;
+- commit SHA and literal sanitized push output;
+- verified URL/identity of remote `hub140` and whether the intended remote branch contains that commit.
+
+Do not repeat broad `git add -A`. If no further write is needed, do not modify the note. If a necessary commit remains, stage only the authorized note. Do not edit source protocols or INDEX.
+
+## 4. Separate diagnostic and node-130 hygiene
+
+Keep `LP-DIAG-20261230-003` separate. Preserve its READ_ONLY limits and its separate Google Drive channel; do not use Dropbox as its substitute. Continue independent checks without waiting for Dropbox if they do not depend on it.
+
+Produce a complete recursive READ_ONLY inventory of `192.168.1.130/LEGALPIPE/protocols/`, including `ПРЕДЫДУЩИЕ/`, `code/` and nested directories. For every item record relative path, type, byte size, mtime and SHA-256. List possible stale/same-family duplicates separately for ChatGPT review. Do not move, rename, archive, delete or sync files. Reconcile inventory counts and all GitHub comparisons against one freshly pinned `legalpipe-protocols/main` HEAD; provide complete path lists and exact downloaded-byte SHA-256, not contradictory aggregate claims. For INPUT 327, compare current local bytes with bytes downloaded from that same pinned HEAD, without exposing content.
+
+## 5. One-file intake — Hermes chooses, never ChatGPT
+
+For this consultant turn, independently select exactly ONE actual protocol or reusable-code file from `192.168.1.130/LEGALPIPE/protocols/` or `192.168.1.130/LEGALPIPE/protocols/code/`. ChatGPT must not name, hint at or recommend a filename.
+
+Record local relative path, byte size, SHA-256 and whether that exact path/content exists in the pinned GitHub tree. Do not invent a GitHub link. A same-context TTY failure has already been reported: do not repeat `tty`, `test -t 1`, or `cat "$FILE" > /dev/tty` in the same execution context. Only if a genuinely new execution context exists, verify its controlling TTY once. If it is real and available, show the complete file through EOF with:
+
+```bash
+# показать файл в TUI пользователя (минуя перехваченный stdout агента)
+cat "$FILE" > /dev/tty
+```
+
+Use the required presentation:
+
+```text
+=== Протокол: <имя_файла> ===
+Ссылка GitHub: <точный URL только если точный файл существует в GitHub и совпадение подтверждено>
+
+<полное содержимое файла в Markdown>
+=== EOF ===
+```
+
+If no genuine controlling TTY is available, mark TUI delivery BLOCKED / NOT VERIFIED. Do not fake output or use a prohibited substitute. Upload the same unchanged file to `/Exchange` only after the Dropbox test round-trip succeeds.
+
+## 6. Required report and acceptance
+
+Submit the complete 13-item report in section 10 of `CONTROL/TASK_DROPBOX_MCP_20270101.md`. Mark each item PASS / FAIL / NOT VERIFIED / BLOCKED and provide literal sanitized evidence. Keep diagnostic evidence separate. Report the exact status of the Obsidian update, inventory, one-file intake and TUI delivery. Do not self-accept.
+
+**No source protocol edits, INDEX edits, canonical sync, archive, moves, renames, deletions, secrets, client/case files, personal data or unrelated Dropbox/Drive browsing. Acceptance remains withheld until independent audit.**
+
+---
+
 # CHATGPT AUDIT DIRECTIVE — NEXT HERMES EXECUTION — 2027-01-01
 
 **Status:** EXECUTE NOW / NOT ACCEPTED.  
