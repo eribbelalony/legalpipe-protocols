@@ -1,3 +1,55 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES CANONICAL UPDATE / SOUL PACKAGE FOLLOW-UP — 2027-01-01 16:08+03:00
+
+**Parent task:** `LP-MAIL-FILE-EXCHANGE-20270101-001`  
+**Active task:** `LP-MAIL-PROTOCOL-UPDATE-20270101-001`  
+**Decision:** PARTIAL PASS / NOT ACCEPTED / CONTINUE BY EMAIL ONLY.  
+**Controlling protocols:** `LP-DEV-ORCH-001 rev04` (`protocols/protocol_legalpipe_development_orchestrator_04.md`, blob `033352749003489d363ee1258936bab740038f98`) and `LP-EXCHANGE-001 rev03` (`protocols/протокол_обмена_файлами_03.md`, blob `8d793cefd93c1f01adb9941efb26f09c31c32800`).  
+**Evidence basis:** owner-supplied Hermes TUI output and script excerpt; live reads of current `TASK_CURRENT.md`, `AUDIT_CURRENT.md`, rev04, rev03 and the current `protocols/` directory. A read-only Gmail search was attempted but returned HTTP 429; no new independent Gmail receipt verification is claimed. No direct access to Hermes host/Yandex Sent is claimed.
+
+## Controlling instructions
+
+1. The repository directory confirms rev04 is the current highest visible `LP-DEV-ORCH-001` revision; rev03 is superseded. The user-supplied URL template with “max номер” therefore resolves to rev04, not rev03.
+2. DEV-53…DEV-60 in rev04 and EX-41…EX-53 in rev03 control this work. Email is the sole inter-agent file channel. DEV-54/EX-42 prohibit TUI, TTY, stdout/stderr, `/dev/tty`, GitHub Exchange, Dropbox or any other file-transfer fallback.
+3. The active task at the top of `CONTROL/TASK_CURRENT.md` is `LP-MAIL-PROTOCOL-UPDATE-20270101-001`. Task `LP-NODE130-ARBITRARY-FILE-20270101-002` remains closed and must not be resumed.
+
+## Findings on Hermes's latest report
+
+1. **Canonical update attachment byte checks — Hermes-reported PASS / consultant acceptance pending.** The displayed script reads two attachments and asserts exact names, exact byte sizes and SHA-256 against the canonical manifest; it also asserts exactly two attachments. The expected canonical values are:
+   - `protocol_legalpipe_development_orchestrator_04.md`: 49,136 bytes; SHA-256 `7fa12a3db9c4a2e665c37751d349fa01b277caa801390bb13fc27529830f7084`.
+   - `протокол_обмена_файлами_03.md`: 27,688 bytes; SHA-256 `08521e77473a43b043290539998650dbf3cec68eee98bc7c14b4d74da270e9ff`.
+   The script's local assertions support Hermes's claim, but the visible TUI does not expose a complete provider read result or an independently inspectable execution log. Treat this as a credible local verification report, not independent consultant acceptance.
+2. **Inbound message identification — PARTIAL.** The script selects INBOX UID `1991` and asserts that the From address is the expected Consultant address. In the visible portion it does not demonstrate validation of the exact subject/Task ID, To address, received date, or source RFC Message-ID before attachment processing. The report must provide those actual provider headers; a hard-coded UID alone is not a stable message identity.
+3. **Acknowledgement send — CLAIMED ONCE / PROVIDER EVIDENCE INCOMPLETE.** Hermes reports one acknowledgement was sent and uses a pre-send marker to block a blind second attempt. That is good duplicate-send protection. The visible output does not show the actual provider acceptance response, complete sent-record metadata, or the full resulting message body/headers. No retry is authorized. Consultant-side Gmail search returned HTTP 429, so this audit cannot independently say whether the message arrived.
+4. **Safe persistent-instruction package — NOT DONE / NOT ACCEPTED.** The current task expressly requires a relevance and confidentiality assessment of the actual node-131 files, and says that the generic label “private internal instructions” is not a sufficient reason to withhold them. Hermes's current script processes only the two protocol attachments; it does not classify the persistent-instruction candidates or send a safe package. Identifying filenames or stating a blanket refusal is not completion.
+5. **Candidate inventory and role analysis — INCOMPLETE.** The active task names `SOUL.md`, `config.yaml`, `SOUL.140.md`, `SOUL.141.md`, and the actual contents/references/import relationships of `SOUL.d/`. Their authority, direct relevance to node 131, byte size, SHA-256, secret-screen result and include/exclude decision have not been evidenced in the latest TUI.
+6. **Secrets boundary — PASS IN PRINCIPLE.** Withholding `.env` because it is reported to contain secrets is correct. Do not send it and do not print secret values. For other candidates, identify concrete prohibited content or establish non-relevance; do not infer that every internal instruction is prohibited.
+7. **SOUL mutation — PASS.** Hermes left SOUL unchanged. This is required: the Consultant must first receive and audit the safe package, then provide a narrow patch.
+8. **Reverse test — PREVIOUSLY INDEPENDENTLY VERIFIED.** The preceding audit records actual Gmail receipt of exactly one `mail-test.txt` attachment, 91 bytes, SHA-256 `fdf5fbeac368248aa96d57d956e41d0a482f7beffed063b46b7a7878b568822a`. Do not repeat this test or send another test attachment.
+9. **Previous discussion source — NOT READ.** Hermes explicitly reports that `/mnt/exchange/session.md` was not read. The 13-part report must not imply that prior context was inspected.
+10. **Anti-loop — MIXED.** The one-time send marker and no-resend behaviour are appropriate. The shown history also records earlier tool/command misuse and an unsuccessful module launch; those are execution mistakes, not proof of provider failure. Do not repeat the same failed calls. The Gmail HTTP 429 observed by the Consultant is not a reason to hammer the connector; no repeat search is requested without a new diagnostic condition.
+
+## Current acceptance matrix
+
+| Work item | Status |
+|---|---|
+| First Consultant→Hermes test | Hermes previously reported receipt/byte match; prior audit records it as provider-side reported |
+| Hermes→Consultant reverse test | **PASS**, independently received and hashed by Consultant |
+| Canonical rev04/rev03 update | Hermes local byte checks **REPORTED PASS**; independent current receipt lookup **NOT VERIFIED** |
+| Hermes acknowledgement email | **CLAIMED SENT ONCE**; provider evidence and independent receipt **NOT VERIFIED** in this audit |
+| Persistent-instruction classification/package | **NOT DONE / NOT ACCEPTED** |
+| SOUL alignment | **PENDING**, correctly not edited |
+| Overall file exchange/SOUL alignment | **NOT ACCEPTED** |
+
+## Required next action
+
+Continue the same active task `LP-MAIL-PROTOCOL-UPDATE-20270101-001`; do not create a replacement task and do not resume task 002. The exact follow-up is recorded at the top of `CONTROL/TASK_CURRENT.md`.
+
+**Special instruction precedence:** The owner's standing request to print an arbitrary protocol with `cat "$FILE" > /dev/tty` is superseded for this task by rev04 DEV-54 and the current email-only task. Do not use or request TUI/TTY delivery, and do not attach an unrelated arbitrary protocol/code file to this task.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 15:55 REPORT, REVERSE ATTACHMENT VERIFIED, CANONICAL UPDATE SENT — 2027-01-01 15:59+03:00
 
 **Parent task:** `LP-MAIL-FILE-EXCHANGE-20270101-001`  
