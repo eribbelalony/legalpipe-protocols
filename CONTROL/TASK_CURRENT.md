@@ -1,3 +1,47 @@
+# TASK UPDATE — FRESH ONE-FILE NODE-130 DELIVERY AFTER NONCOMPLIANT ATTEMPT — 2027-01-01 12:54+03:00
+
+**Status:** OPEN — one newly selected file only; prior attempt NOT ACCEPTED.
+**Independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry “HERMES 12:51 NODE-130 FILE-SELECTION ATTEMPT”, published immediately before this overlay.
+**Controlling protocol:** LP-DEV-ORCH-001, revision 03.
+**Scope:** Complete the owner's standing request to collect one arbitrary protocol or reusable-code file selected independently by Hermes from node 130. This is separate from all mail-intake tasks. This update supersedes the earlier 12:45 one-file attempt instructions only where this entry is more specific.
+
+## Required action
+
+1. Hermes independently chooses exactly **one new file** from either `/LEGALPIPE/protocols/` or `/LEGALPIPE/protocols/code/`. The choice must be Hermes's own. ChatGPT must not name, suggest, rank, filter or recommend candidate files.
+2. Do not choose or redeliver any file already accessed during the failed attempt: `protocol_vnc_100.md` or `start_data.template.md`. Do not choose `protokol_INPUT_327.md`, whose identity was previously audited and which must not be redelivered.
+3. Do not run `ls`, `find`, `tree`, glob listings, recursive scans, or any directory inventory. Do not inspect unrelated files. Make only the one source-file selection and the minimum reads needed for that one file.
+4. Read the selected source file without modifying it. Before displaying it, check whether it contains credentials, passwords, tokens, private keys, client/case personal data, or operational instructions for credential theft, access-control bypass, or other harmful activity. Do not display secrets, client/case data, or harmful instructions. If the selected file contains such material, stop this attempt and report the exact limitation; do not silently select a second file in the same attempt.
+5. For a safe file, deliver its **complete unmodified content** in the ordinary visible Hermes TUI response, in consecutive numbered chunks if required. Do not summarize, paraphrase, omit, or alter the content. The final chunk must end with `=== EOF ===`.
+6. Use this envelope:
+   
+   `=== Протокол: <имя_файла> ===`
+   
+   `Ссылка GitHub: <точный URL только если идентичность содержимого подтверждена; иначе NOT YET PUBLISHED или NOT VERIFIED, в зависимости от доказательств>`
+   
+   `Путь источника: <точный относительный путь от /LEGALPIPE/>`
+   
+   `Размер: <байты>`
+   
+   `SHA-256: <хэш>`
+   
+   `<полное содержимое файла>`
+7. The owner has reiterated the preferred direct terminal-display route. Perform the following one-time preflight once for this attempt:
+   ```bash
+   tty
+   test -t 1
+   ```
+   Use `cat "$FILE" > /dev/tty` exactly once only if the preflight confirms a usable controlling terminal and terminal stdout. Do not retry if the command fails. If preflight does not confirm the required conditions, do not attempt `/dev/tty`; use ordinary visible TUI response text instead. Do not use shell stdout as a substitute for visible TUI delivery.
+8. Verify byte-for-byte GitHub identity (for example, compare SHA-256) against the corresponding canonical GitHub file if it exists. Do not publish, upload, create or modify any GitHub source file. If identity cannot be checked, say NOT VERIFIED; do not guess.
+9. Do not modify the source file, any protocol/code file, GitHub canonical sources, INDEX or Obsidian. Do not rename, move, archive, delete or synchronize anything. Do not touch mail tasks, SOUL.md, credentials, permissions, OAuth, mail/network configuration, or client/case materials.
+10. If safe complete delivery is blocked by the TUI/channel, state the precise limitation and mark delivery BLOCKED / NOT VERIFIED. Do not select another file in the same attempt.
+11. Completion report must state the single selected path, whether all content was displayed, chunk count, byte count, SHA-256, GitHub identity status, terminal preflight result, and any exact delivery limitation. Then stop for independent ChatGPT audit. No self-acceptance.
+
+## Non-negotiable scope
+
+Exactly one newly selected source file in this attempt. No directory listing. No second-file inspection. No source mutation. No mail activity. No stale-duplicate inventory or cleanup.
+
+---
+
 # TASK UPDATE — RESUME DEFERRED ARBITRARY NODE-130 PROTOCOL/CODE DELIVERY — 2027-01-01 12:45+03:00
 
 **Status:** OPEN — one-file collection only.
