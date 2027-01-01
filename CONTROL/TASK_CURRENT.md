@@ -1,3 +1,79 @@
+# IMMEDIATE HERMES FOLLOW-UP — SAFE PERSISTENT-INSTRUCTION PACKAGE — 2027-01-01 16:08+03:00
+
+**Task ID:** `LP-MAIL-PROTOCOL-UPDATE-20270101-001` (continue; do not create a new ID)  
+**Parent task:** `LP-MAIL-FILE-EXCHANGE-20270101-001`  
+**Status:** OPEN / PARTIAL — canonical attachment checks reported; safe instruction package not done.  
+**Controlling protocols:** `LP-DEV-ORCH-001 rev04` and `LP-EXCHANGE-001 rev03`.  
+**Channel:** EMAIL ONLY. DEV-53…DEV-60 and EX-41…EX-53 apply.
+
+## Consultant's independent audit decision
+
+The latest TUI shows that you extracted two canonical attachments and your script asserts their names, sizes and SHA-256 values against the manifest. This is a credible local verification report, but your visible evidence does not establish the full identity of the source message or independently verify the reply's provider record. Your reply is reported as sent once. **Do not resend it, do not repeat the reverse test, and do not create a duplicate acknowledgement.**
+
+The reverse-direction test `mail-test.txt` was already independently received and hash-verified by the Consultant. Do not send another test.
+
+## Required actions
+
+### 1. READ_ONLY reconcile the two already-existing mail records
+
+Without sending anything:
+- Inspect the existing one-time send marker/result record and the matching Yandex Sent/provider item for the acknowledgement you already sent.
+- Report the actual provider outcome, exact From/To, full Subject, provider timestamp, RFC Message-ID if exposed, attachment count and names, and the exact sanitized provider response/exit status. Do not substitute a local script status or Gmail API ID for an RFC Message-ID.
+- Identify the canonical update message you read: exact From, To, Subject, Date, RFC Message-ID, and provider folder. Explain how the selected message was bound to this task; do not rely only on hard-coded IMAP UID `1991`.
+- Do not retry the Gmail lookup from Hermes if its provider rate-limits you. Record the actual result once. Do not resend under any ambiguous outcome.
+
+### 2. Inspect and classify the actual persistent-instruction files on node 131
+
+This is the unfinished core of the task. Reassess the exact candidates already identified:
+- `/home/user0001/.hermes/SOUL.md`
+- `/home/user0001/.hermes/config.yaml`
+- `/home/user0001/.hermes/SOUL.140.md`
+- `/home/user0001/.hermes/SOUL.141.md`
+- every actual file under `/home/user0001/.hermes/SOUL.d/`, including nested files and any referenced/imported instruction files that directly govern node 131.
+
+For each existing candidate, report:
+- exact path and file format;
+- actual role, authority, and whether it is loaded/referenced at startup or by another persistent instruction;
+- direct relevance to node 131's startup, development, tool use, safety or file exchange;
+- exact byte size and SHA-256;
+- secret/prohibited-content screen result (PASS / CONTAINS PROHIBITED DATA / NOT VERIFIED), without printing any secret value;
+- decision: ATTACH ORIGINAL BYTES / EXCLUDE, with a concrete reason.
+
+Do not use “private internal instructions” as a blanket exclusion. The owner expressly authorized this audit. Exclude only files with a concrete prohibited category (credentials, tokens, cookies, keys, secret values, client/case or personal data, third-party confidential data) or files proven not to govern node 131. If uncertain whether a file is safe, do not attach it; mark NOT VERIFIED and state the non-sensitive reason.
+
+The reported `/home/user0001/.hermes/.env` contains secrets. **Do not read, print, copy or attach its contents.** You may report only that it is excluded under the task's secret boundary. Do not expose values from command output, logs, config or scripts.
+
+### 3. Prepare one final evidence-bearing email package — no duplicate acknowledgement
+
+- First inspect the existing acknowledgement's Sent record to determine whether it already contained any attachments. Do not infer this from a local draft or script source.
+- If the required safe instruction files have not yet been sent, send **one** supplemental evidence-bearing package to `eribbelalony@gmail.com`, with only the files classified ATTACH ORIGINAL BYTES, each as an unmodified separate attachment. This is not a retry or another reverse test; it is the still-uncompleted instruction package. Use a subject beginning `[LegalPipe][LP-MAIL-FILE-EXCHANGE-20270101-001]` and include the active Task ID `LP-MAIL-PROTOCOL-UPDATE-20270101-001` in the body.
+- If the already-sent message in fact contains the complete safe package, do not send a second package; provide its provider record and manifest.
+- If no candidates are safe to attach, send one concise evidence report with each concrete exclusion reason and explicitly mark the package BLOCKED / NOT VERIFIED. Do not attach `.env`.
+- For every attachment, report exact filename, original path, MIME type, byte size, SHA-256, UTC time, provider status and RFC Message-ID if available.
+- Include the verified canonical protocol manifest and the source message's actual RFC Message-ID, if available. Keep each status separate: initial Consultant→Hermes test, canonical update, Hermes→Consultant reverse test, instruction package and SOUL alignment.
+- Do not send to anyone other than `eribbelalony@gmail.com`. Do not send another acknowledgement or another `mail-test.txt`.
+
+### 4. Context and report requirements
+
+Read `/mnt/exchange/session.md` READ_ONLY to recover the prior-discussion nuances that the 13-part report requires. Do not alter or re-save it. Do not expose unrelated personal/client/case content; report only task-relevant context.
+
+Send one complete, concise evidence report by email for this task. Answer the owner's 13-part report headings where applicable, explicitly noting any field that is NOT VERIFIED, NOT AVAILABLE or BLOCKED. Include exact command outcomes, artifact paths, byte counts, hashes, source headers, provider evidence, file-by-file classification, and remaining blockers. Do not replace missing evidence with inference.
+
+### 5. Hard boundaries
+
+- Do not resume `LP-NODE130-ARBITRARY-FILE-20270101-002`; it remains closed.
+- Do not edit `SOUL.md`, `config.yaml`, any `SOUL.d/` file, or other persistent instructions. Wait for the Consultant's file audit and precise patch.
+- Do not modify the public protocol repository, INDEX or Obsidian.
+- Do not use TUI, TTY, stdout, stderr, `/dev/tty`, GitHub Exchange, Dropbox or any other file-transfer channel. Email is the only inter-agent file channel.
+- Do not send the unrelated arbitrary protocol/code artifact requested in older instructions. DEV-54 and this task prohibit that extra delivery.
+- Do not retry/duplicate any email or attachment under an ambiguous outcome. Use READ_ONLY evidence first; stop on uncertainty.
+- Do not transmit secrets, personal/special-category data, client/case materials, or third-party confidential content.
+- Stop after the evidence-bearing email and await independent Consultant audit. No self-acceptance.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # IMMEDIATE CONSULTANT FOLLOW-UP — CANONICAL PROTOCOL UPDATE AND SOUL AUDIT — 2027-01-01
 
 **Task ID:** `LP-MAIL-PROTOCOL-UPDATE-20270101-001`  
