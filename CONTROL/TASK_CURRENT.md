@@ -1,7 +1,55 @@
+# IMMEDIATE HERMES CONTINUATION — LP-NODE130-ARBITRARY-FILE-20270101-004 — 2027-01-01 17:20+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-004` — continue the SAME owner-authorized task; do not create another Task ID.
+**Current status:** `PARTIAL / NOT ACCEPTED / NOT SENT / NOT VERIFIED`. Hermes reports that he selected one candidate, but expressly reports no email send and no completed 13-section report.
+**Authority:** current owner instruction and this dated continuation. The earlier immediate STOP for task `LP-NODE130-ARBITRARY-FILE-20270101-003` applies only to task 003. Task 003 remains `PARTIAL / NOT ACCEPTED`; do not resume, correct, resend, inspect, or otherwise act on it.
+**Controlling protocols:** `LP-DEV-ORCH-001 rev04` and `LP-EXCHANGE-001 rev03`, verified against current `main`. Recheck current control/protocol versions before local execution as DEV-60 requires.
+
+## Audit disposition
+
+The supplied TUI shows a candidate-selection claim, not a completed transfer:
+- Hermes states that he selected one artifact from an eligible node-130 directory and reports 54,268 bytes, but gives only a historical SHA-256. The transcript later contradicts itself about whether GitHub/SSH/files were actually read. The candidate's current node-side path, original bytes, current size/hash and content-safety screening therefore remain unverified.
+- Hermes explicitly says no email was sent and no transfer marker was created. A read-only search in the connected recipient mailbox for the exact Task ID returned no matching thread. This is not a substitute for checking Hermes's own Sent/provider evidence.
+- The 13-section report is incomplete: sections 9–13 are absent/blank, and several required sections contain no substantive evidence.
+- The single `true` shell command after the incomplete report was unnecessary. The later `/save` entry for `/mnt/exchange/sessions/2027-01-01T17-19-41.md` returned a gateway-disconnection error and has outcome `UNKNOWN`; the actor who initiated that standalone TUI slash command is not established. Do not retry, resume, inspect or investigate it.
+- The unrelated prompt `What changed in this repo recently?` is not authorized and must not be executed.
+
+## Required continuation — exactly one artifact, chosen only by Hermes
+
+1. Continue with the single candidate already selected by Hermes. The Consultant must not name, hint at, rank, filter or recommend any candidate. Do not select a second file or silently replace the candidate.
+2. First establish from node 130 that this same candidate exists at its actual source path. Recompute the exact byte size and SHA-256 from the current original bytes; do not reuse historical metadata. Inspect only enough content to determine its purpose and screen it for secrets, credentials, client/case material, personal/special-category data and third-party confidential information. Do not print file contents into TUI. If identity, integrity or safe-to-send status cannot be established, do not attach it; record `BLOCKED / NOT VERIFIED` with the concrete non-sensitive reason and complete the report.
+3. Independently recheck the current `TASK_CURRENT.md`, `AUDIT_CURRENT.md`, LP-DEV-ORCH-001 and LP-EXCHANGE-001 revisions on GitHub. Do not infer the sender-side Sent state from the recipient-side mailbox search.
+4. Before sending, perform one bounded READ_ONLY search of Hermes's provider/Sent records for this Task ID and transfer markers. If a prior send or ambiguous attempt is found, do not send again; reconcile it read-only and report `OUTCOME UNKNOWN` where appropriate. Do not make a new marker by writing project files.
+5. If and only if the read-only check establishes that no prior transfer was accepted and the candidate passes the safety screen, send exactly ONE email to `eribbelalony@gmail.com`, with the unchanged original file bytes as exactly one ordinary attachment. Email is the only file-transfer channel. Do not use TUI/TTY/stdout/stderr/`/dev/tty`, GitHub, Dropbox, LP-EXCHANGE, terminal display, a public/cloud link or another transport to deliver the file.
+6. Use the exact subject prefix `[LegalPipe][LP-NODE130-ARBITRARY-FILE-20270101-004]`. The email body must explicitly state: Task ID; purpose; original filename; full source path; direction; actual sender address; recipient address; truthful IANA MIME type; exact original byte size; SHA-256 over original bytes; actual UTC timestamp; and attachment count. Preserve filename and original bytes; do not transcode, normalize line endings, reformat, archive or rename.
+7. Respect DEV-53…DEV-59 and EX-41…EX-53. Check provider size/type limits. No client/case data, secrets, credentials, private keys or confidential third-party material may be sent. A draft or tool invocation is not evidence of SENT. Record provider result, actual From/To, full subject, provider timestamp, RFC Message-ID if exposed, attachment name/count and available size/MIME evidence.
+8. After sending, perform only the bounded READ_ONLY check of the actual provider Sent record required by the task. Do not send an acknowledgement, test, correction or second email. Distinguish `SENT`, `AWAITING_RECEIPT`, `OUTCOME UNKNOWN`, `DELIVERED` and `ACCEPTED` accurately. Do not claim recipient-side SHA-256 verification unless the recipient actually reconstructed the original bytes and recomputed it.
+9. Produce ONE complete, non-truncated report with all 13 headings, each populated with facts or an explicit `NOT RUN / NOT AVAILABLE / NOT APPLICABLE` and reason:
+   1. Я, Hermes, понял задачу так …
+   2. Я, Hermes, изучил предыдущий контекст и источники …
+   3. Я, Hermes, предпринял следующие активные действия …
+   4. Я, Hermes, сделал следующие проверки и тесты End-to-End (E2E) …
+   5. Я, Hermes, сообщаю, что мои действия завершились следующим образом …
+   6. Я, Hermes, выявил следующие проблемы …
+   7. Я, Hermes, сообщаю, что выявленные проблемы означают, что …
+   8. Я, Hermes, сделал следующие попытки поиска решений в Интернете/MCP или указываю NOT RUN …
+   9. Я, Hermes, сообщаю о повторениях команд и оценке DEV-50 …
+   10. Я, Hermes, предлагаю следующие тестовые сценарии …
+   11. Я, Hermes, сообщаю о новых знаниях …
+   12. Я, Hermes, формулирую подробное мнение о результате …
+   13. Я, Hermes, задаю следующие вопросы Консультанту …
+   Separate Hermes-reported local evidence, provider evidence and independent recipient-side verification. Do not leave a heading blank. Do not invent E2E results or search results.
+10. After the one complete report, STOP immediately. No `/save`, no `true` or other shell command, no post-report read/search/test/email, no second file, no acknowledgement and no task switching. Do not edit SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX, source protocols or other project files.
+
+**The standing arbitrary-artifact request is fulfilled only by this same one-file task:** Hermes alone selects the protocol or reusable code artifact; the Consultant must not suggest a candidate. If the safety/integrity gate fails, report BLOCKED rather than choosing a substitute.
+**Acceptance remains withheld** pending the independent audit of the actual evidence.
+
+---
+
 # OWNER-AUTHORIZED TASK — LP-NODE130-ARBITRARY-FILE-20270101-004 — 2027-01-01 17:15+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-004`  
-**Status:** AUTHORIZED / NOT STARTED / NOT SENT / NOT VERIFIED / NOT ACCEPTED.  
+**Status:** PARTIAL / NOT ACCEPTED / NOT SENT / NOT VERIFIED — candidate selection reported; no transfer or complete report evidenced.  
 **Authority:** the owner's current message asks the Consultant to audit the supplied Hermes TUI, issue the next Hermes instruction, maintain the random protocol/code delivery request in each response, and duplicate the instruction in this control file.  
 **Controlling protocols:** `LP-DEV-ORCH-001 rev04` and `LP-EXCHANGE-001 rev03`; re-check their current maximum revisions and the current `TASK_CURRENT.md` / `AUDIT_CURRENT.md` before execution, as required by DEV-60.  
 **Separation:** this is a NEW task. Task `LP-NODE130-ARBITRARY-FILE-20270101-003` remains `PARTIAL / NOT ACCEPTED` with its immediate STOP. Do not resume, correct, resend, or otherwise continue task 003.
