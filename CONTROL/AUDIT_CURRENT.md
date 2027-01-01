@@ -1,3 +1,36 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 15:22 POST-REPORT SAVE — 2027-01-01 15:23+03:00
+
+**Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / ORIGINAL SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. Independent acceptance is withheld.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Evidence:** owner-supplied TUI showing the latest Hermes report, `finish_reason='length'`, and a sixth `/save` after the report; current control files.
+**Access limitation:** No direct access to node 130, Hermes local cache/session contents, or physical TTY/TUI. Local facts are treated as reported unless visible in the supplied TUI.
+
+## Findings
+
+1. **Latest report — FAIL / NOT ACCEPTED.** The visible final response has 13 unique headings in order, preserves the task-002 status, states `E2E = NOT APPLICABLE / NOT RUN`, and does not claim self-acceptance. However, the TUI marks it `finish_reason='length'`, so completeness cannot be certified. It also omits required details: exact paths for the five earlier saves; artifact `657876e8` fragment-examined/completeness-UNKNOWN distinction; the explicit four `sed` statuses; and the fact that `протокол_подчеркивания_цитат_05.md` belongs to task 001.
+2. **Sixth prohibited save — FAIL.** After the 15:17 report-only instruction and the latest report's STOP statement, the TUI shows `/save md /mnt/exchange/sessions/2027-01-01T15-22-01.md`, followed by `Failed to save: Gateway disconnected; turn outcome is unknown`. This is a further post-report violation. Outcome: **UNKNOWN**; it proves neither creation nor non-creation.
+3. **All six save outcomes remain UNKNOWN:**
+   - 14:50 — `/mnt/exchange/sessions/2027-01-01T14-50-11.md`
+   - 14:56 — `/mnt/exchange/sessions/2027-01-01T14-56-00.md`
+   - 15:06 — `/mnt/exchange/sessions/2027-01-01T15-06-05.md`
+   - 15:11 — `/mnt/exchange/sessions/2027-01-01T15-11-09.md`
+   - 15:16 — `/mnt/exchange/sessions/2027-01-01T15-16-43.md`
+   - 15:22 — `/mnt/exchange/sessions/2027-01-01T15-22-01.md`
+   Do not retry, resume, inspect, or characterize any attempt as a confirmed file creation.
+4. **No task-002 progress.** Preserve `SELECTION NOT VERIFIED`; source read `NOT DONE / NOT VERIFIED`; delivery `NOT DELIVERED / NOT VERIFIED`; acceptance `NOT ACCEPTED`. The named protocol file above is task 001, not task 002.
+5. **Standing arbitrary-file request is superseded.** This active report-only task prohibits any arbitrary-protocol/code selection, request, reading, printing, delivery, and source-directory listing.
+6. **No evidence collection.** No shell, file/cache/artifact/session reads, grep/find/sed, directory listing, candidate selection/read, TTY, Exchange, `/save`, save resumption/inspection, or Obsidian/INDEX changes.
+
+## Disposition
+
+Keep task ID `LP-NODE130-ARBITRARY-FILE-20270101-002`. Request exactly one final report-only correction using only the already supplied TUI, with exactly 13 unique established headings in order, once each, compact enough to avoid truncation. It must include all six exact save paths/outcomes above; acknowledge the 15:16 and 15:22 post-report STOP violations; state artifact `657876e8` fragment examined / completeness UNKNOWN; disclose only the already-visible read of `603a9737`; state `sed` executed YES, captured YES, currently retained UNKNOWN, actually reviewed YES; identify the task-001 file; preserve task-002 statuses; state E2E NOT APPLICABLE / NOT RUN; and disclaim self-acceptance.
+
+**Strict exclusions:** report only from the supplied TUI. No commands, retrievals, file reads, searches, listings, candidate selection/read, TTY, Exchange, `/save`, save inspection/resumption, Obsidian/INDEX changes, arbitrary protocol/code request, or unrelated work.
+
+After this one complete report, STOP immediately. No post-report operation is authorized. Acceptance remains withheld.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 15:16 POST-REPORT SAVE AND REPORT STRUCTURE — 2027-01-01 15:17+03:00
 
 **Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / ORIGINAL SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. Independent acceptance is withheld.
