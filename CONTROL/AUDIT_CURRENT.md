@@ -1,3 +1,87 @@
+# CHATGPT INDEPENDENT AUDIT ADDENDUM — HERMES TASK 007 REVIEW AND TASK 008 AUTHORIZATION — 2027-01-01 21:13+03:00
+
+**Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-007  
+**Disposition:** CLOSED / BLOCKED / NOT ACCEPTED / NOT SENT. No further execution under Task 007.  
+**Next task:** LP-NODE130-ARBITRARY-FILE-20270101-008, separately authorized in CONTROL/TASK_CURRENT.md.  
+**Controlling revisions:** LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04. The current INDEX.md lists these revisions; repository search found no rev06 orchestrator or rev05 exchange protocol.  
+**Evidence basis:** owner-provided Hermes TUI transcript and live GitHub main reads of CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md, INDEX.md, LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04. The Consultant has not accessed node 130, node 131, Hermes's local filesystem or Hermes's Yandex mailbox directly. Local commands, provider search results and hashes below are Hermes-reported, not independently re-run by the Consultant.
+
+## 1. Positive evidence reported by Hermes
+
+Hermes reports that he independently selected exactly one reusable code artifact from the owner-designated node-130 code folder. The Consultant did not nominate or hint at the selection.
+
+Hermes reports:
+- controlled retrieval from node 130 to node 131 completed with exit code 0;
+- source and local byte counts both equal 6,977 bytes;
+- source and local SHA-256 both equal 5d091b20837ff7ca7cc4a918534571ffcd257adf394e7b0fcc7a4fb0efb4951e;
+- local copy was not deleted;
+- no SMTP call was made and no file was sent.
+
+These are positive integrity and containment claims as reported by Hermes. They do not establish confidentiality or safe-to-send status.
+
+## 2. Safety and confidentiality gate
+
+**NOT VERIFIED / FAIL for acceptance.** Hermes expressly says that the complete safety decision was not established. A pattern scan and two pattern matches do not prove either that prohibited information is present or that it is absent. The task required complete private review, not a keyword scan alone.
+
+Hermes also admits that candidate-file content was displayed through a file-display tool, contrary to Task 007's prohibition on exposing file content in TUI/diagnostic display. Do not reproduce, retrieve, quote or further expose that content.
+
+No email transmission is authorized retrospectively. The candidate must not be re-sent, replaced or re-evaluated under Task 007.
+
+## 3. Mail idempotency evidence
+
+Hermes reports a subject-only IMAP search for the Task 007 identifier across INBOX, Sent, Drafts and Junk:
+- INBOX: five hits;
+- Sent: zero;
+- Drafts: zero;
+- Junk: zero.
+
+He then fetched headers for the five INBOX hits. According to his report, all five were inbound control messages from Consultant to Hermes. Those messages do not establish a prior outgoing file delivery by Hermes.
+
+However, the search did not apply the required sender and recipient direction filters (From Hermes and To Consultant) at search time, and the report omits the provider timestamp. The subsequent header fetch does not cure the missing bounded directional search. Therefore:
+- no prior outgoing submission is demonstrated by the reported results;
+- absence of a prior outgoing submission is NOT VERIFIED;
+- the search does not satisfy Task 007's exact idempotency requirement.
+
+Do not infer a duplicate send from the five inbound messages. Do not infer a clean no-duplicate result from the zero Sent count in this incompletely filtered search.
+
+## 4. Non-destructive staging failure
+
+Hermes admits running rm -rf against the existing task007 scratch path before establishing what it contained. Its former contents and any effect on prior markers are unknown. This is a material non-destructive-workflow failure.
+
+Do not recreate, inspect, recover, clean or otherwise touch that old task007 path under Task 008. Do not touch the task006 scratch path either. No deletion, overwrite or cleanup operation is authorized by this audit.
+
+## 5. Report and E2E status
+
+Hermes provided a 13-section report in the TUI. It clearly states that email delivery was not attempted and that no full E2E transfer occurred.
+
+No attachment reached the Consultant in this Task 007 execution. No recipient-side verification, attachment-byte reconstruction or independent digest comparison was possible. Status is NOT SENT / NOT VERIFIED, not DELIVERED or ACCEPTED.
+
+The absence of SMTP is the correct containment decision given the unresolved safety gate. It does not complete the task.
+
+## 6. Protocol and execution discipline
+
+The live control plane at the start of this work identified Task 007 as the sole active task; Tasks 005 and 006 were not to be resumed. The current INDEX.md lists LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04 as the current controlled revisions. Repository search found no higher numbered revisions.
+
+No repeated SMTP attempt is shown. The mail evidence shows a subject-only search followed by separate header fetches; these are not evidence of an SMTP retry loop, but they do not satisfy the required one bounded directional search. Hermes also reports repeated display/retrieval of task control text. Record these as bounded-search and evidence-register weaknesses, not proof of a send loop.
+
+The use of rm -rf and the candidate-content display remain substantive failures. The Consultant does not independently verify local file-system state or Hermes's mailbox.
+
+## 7. Additional unresolved event
+
+After the 13-section TUI report, Hermes's /save attempt for the session dated 2027-01-01T21-10-57 returned “Gateway disconnected; turn outcome is unknown.” Preserve this as OUTCOME UNKNOWN. Do not retry, resume, inspect or investigate it under Task 008.
+
+The earlier Task 005 audit's unresolved skill-patch notice and earlier scratch-directory events remain governed by their existing STOP boundaries. Task 008 does not authorize forensic review or cleanup of those matters.
+
+## 8. Final disposition and next action
+
+Task 007 is CLOSED / BLOCKED / NOT ACCEPTED / NOT SENT. Do not resume it, do not send the previously selected candidate, do not create a draft for it, and do not select a replacement within Task 007.
+
+The owner's standing request for Hermes to autonomously select and email one arbitrary current protocol or reusable code artifact remains active. A separate Task 008 is therefore authorized in CONTROL/TASK_CURRENT.md. The Consultant must not name, rank, suggest or hint at the artifact.
+
+**Consultant decision:** Task 007 is not accepted. The next permitted attempt is a fresh, independent selection under Task 008, with stricter non-disclosure, non-destructive staging, complete safety review and direction-filtered mail idempotency controls.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT ADDENDUM — HERMES TASK 005 REPORT RECONCILIATION — 2027-01-01 20:48+03:00
 
 **Reviewed task:** `LP-NODE130-ARBITRARY-FILE-20270101-005`  
