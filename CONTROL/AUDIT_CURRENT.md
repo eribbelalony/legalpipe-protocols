@@ -1,3 +1,41 @@
+# CURRENT INDEPENDENT AUDIT — Hermes TUI through 03:00+03:00 — 2027-01-01
+
+**Decision:** NOT ACCEPTED / EXECUTION REQUIRED.  
+**Immediate priority:** `LP-DROPBOX-MCP-20270101-001` — OPEN / EXECUTE NOW / NOT ACCEPTED.  
+**Separate workstream:** `LP-DIAG-20261230-003` remains distinct; preserve its own evidence and exchange instructions.  
+**Evidence basis:** Owner-supplied Hermes TUI in the current conversation and independent GitHub read-back of current control documents. No direct access to Hermes runtime, node 131, node 130, Obsidian, or the user's local Dropbox/Drive sessions is claimed.
+
+## 1. Current controlling documents
+
+- `protocols/protocol_legalpipe_development_orchestrator_02.md` is the current orchestrator. `INDEX.md` points to revision 02. The protocol declares itself active and governs independent development streams.
+- Revision 02 is channel-neutral. DEV-46/DEV-49 say that an unavailable TTY, TUI, stdout, interface, service, or exchange channel blocks only the dependent step, not independent work. DEV-47/DEV-51 prohibit repeated approval requests for already-authorized low-risk work. DEV-50 prohibits blind retries after one reproducible failure.
+- The current top block of `CONTROL/TASK_CURRENT.md` sets Dropbox MCP and `/Exchange` as the immediate priority for `LP-DROPBOX-MCP-20270101-001`. The dedicated task explicitly prohibits Google Drive, TTY/TUI, and GitHub raw-file commits as substitutes for that Dropbox exchange.
+- The Google Drive instruction later in `AUDIT_CURRENT.md` belongs to the separate, earlier `LP-DIAG-20261230-003` workstream. It does not override the newer Dropbox task. The audit records that the ChatGPT Google Drive integration is unavailable in this environment; Hermes must not assume local Drive access either. Do not merge the two tasks or exchange channels.
+
+## 2. Review of Hermes execution
+
+1. **Dropbox MCP — NOT VERIFIED / NOT ACCEPTED.** The TUI reports a 315-second OAuth timeout, but does not establish the installed Hermes version, active profile/`HERMES_HOME`, existing MCP entry, local CLI help, exact supported command, OAuth method, requested scopes, actual CLI exit status, MCP tool discovery, masked account identity, or access to `/Exchange`. No test-file upload/read-back, file ID, byte count, SHA-256, or independent visibility proof is supplied. The previous timeout is not proof of a completed supported OAuth flow. Reconcile it against local non-secret logs before any new attempt; do not repeat an already executed identical route.
+2. **TUI presentation — partial only.** The earlier `start_data.template.md` text reached the TUI, as confirmed by the owner, so presentation as such is provisionally PASS. However, the supplied short text does not match the GitHub object linked to it. Independent GitHub read-back at the cited commit found the actual revision-16 object at 5,783 bytes; the short TUI text is not that object. The link/content integrity result is FAIL. Do not call the local file obsolete or move it without node-130 evidence.
+3. **Latest arbitrary file — NOT DELIVERED.** Hermes selected local `protocols/code/LP-CODE-00-README.md`, but reported that the path is absent from the pinned GitHub tree. The TUI also says delivery through `/dev/tty` failed. No full content through EOF was delivered in the supplied excerpt. Do not attach a fabricated GitHub URL; a local-only file can be described as local-only.
+4. **TTY — BLOCKED for the observed execution context.** The supplied outputs show `tty` = not a tty, `test -t 1` = exit 1, and `cat "$FILE" > /dev/tty` = no such device. Do not repeat these same checks or the same failed output route in this context. This blocks only TUI delivery, not Dropbox setup, read-only inventory, comparison, or report work.
+5. **Obsidian knowledge update — NOT VERIFIED / NOT DONE.** After the queued instruction to record successful TUI knowledge, the TUI shows reads of the existing lesson files but no write/update command or resulting changed content. Hermes's own report still says Obsidian was not updated. Reading a note is not updating it.
+6. **Inventory arithmetic — PARTIAL.** 452 files + 21 directories = 473 inventory records, which is internally consistent. However, the comparison classifications are contradictory: an earlier summary says 3 MISMATCH; a later summary says 6 MATCH / 0 MISMATCH; another line says 9/9 MATCH. These cannot all be accepted without one pinned GitHub HEAD and complete per-path evidence. The reported 443 LOCAL_ONLY and 24 GITHUB_ONLY remain summary claims only.
+7. **INPUT 327 — PROVISIONAL.** The complete SHA-256 shown by Hermes is `905a1c6fc2b82081d9988a323bbb92338ffa7f9805d3e0b6e0e22cc7db67a15b`. Current `INDEX.md` lists that value for both `sha_130` and `sha_GitHub`; this corroborates the expected digest but is not a fresh reproducible comparison of current local bytes against independently downloaded bytes. Do not expose the file contents.
+8. **Report quality — FAIL for acceptance.** The presented 13-section response is truncated and mixes summary assertions with missing evidence. The task remains OPEN / NOT ACCEPTED. Do not self-accept.
+9. **Anti-loop — FAIL historically; improve now.** Repeated near-identical BLOCKED summaries and repeated delivery attempts add no evidence. Apply DEV-50: record a failure once, stop that route, and continue independent work.
+
+## 3. Required execution
+
+Follow the new directive at the top of `CONTROL/TASK_CURRENT.md` and the existing canonical `CONTROL/TASK_DROPBOX_MCP_20270101.md`. Execute the Dropbox workstream first: inspect local Hermes version/profile/config/help, reconcile the reported timeout, perform only one fresh documented OAuth attempt if not already performed, respect the Full Dropbox permission gate, verify least-privilege tools and masked identity, then perform exactly one harmless `/Exchange` test-file round-trip and read-back. Only after that succeeds may Hermes upload its own independently selected unchanged protocol/code file.
+
+Keep `LP-DIAG-20261230-003` separate. Preserve its READ_ONLY limits and its own Google Drive instruction; if the existing Drive client cannot access the specified folder, block only Drive-dependent delivery and continue independent diagnostics. Do not use Dropbox as an unapproved substitute for that task.
+
+For the standing one-file intake, Hermes alone chooses exactly one local file. Do not repeat the failed `/dev/tty` attempt in the same execution context. Provide a correct GitHub URL only after exact file-byte identity is verified. Complete a READ_ONLY recursive node-130 protocol inventory, including `ПРЕДЫДУЩИЕ/`, `code/`, and nested folders; flag suspected duplicates but move nothing. Complete the explicitly authorized derived Obsidian knowledge-note update and report its exact path/time. No source protocol edits, sync, archive, moves, renames, deletions, INDEX edits, secrets, or client/case access.
+
+Acceptance remains withheld.
+
+---
+
 # INDEPENDENT AUDIT — HERMES TUI THROUGH 02:42:57+03:00 — 2027-01-01
 
 **Decision:** NOT ACCEPTED / EXECUTION REQUIRED.
