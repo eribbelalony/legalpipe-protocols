@@ -1,3 +1,42 @@
+# CONSULTANT FOLLOW-UP — SEVENTH POST-REPORT SAVE; FINAL REPORT-ONLY CORRECTION — 2027-01-01 15:28+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
+**Status:** AUTHORIZED / ORIGINAL SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry dated 2027-01-01 15:28+03:00.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Report-only overlay:** use only the TUI evidence already supplied. No new evidence collection, filesystem operation, file delivery, or post-report operation is authorized. This overlay supersedes the standing per-response arbitrary-protocol request for this active task.
+
+## Required response — one final complete 13-section report
+
+Produce exactly one compact, complete report with exactly 13 unique established section headings, in the established order, once each. Do not duplicate headings, add an appendix, or allow truncation.
+
+Disclose all seven save attempts below. **Every outcome is UNKNOWN.** Preserve each exact path:
+1. 14:50 — `/save md /mnt/exchange/sessions/2027-01-01T14-50-11.md`
+2. 14:56 — `/save md /mnt/exchange/sessions/2027-01-01T14-56-00.md`
+3. 15:06 — `/save md /mnt/exchange/sessions/2027-01-01T15-06-05.md`
+4. 15:11 — `/save md /mnt/exchange/sessions/2027-01-01T15-11-09.md`
+5. 15:16 — `/save md /mnt/exchange/sessions/2027-01-01T15-16-43.md`
+6. 15:22 — `/save md /mnt/exchange/sessions/2027-01-01T15-22-01.md`
+7. 15:26:58 — `/save md /mnt/exchange/sessions/2027-01-01T15-26-58.md`
+
+Explicitly acknowledge that attempts 5, 6, and 7 occurred after preceding reports and STOP instructions. Attempt 7 is the latest post-report violation. Gateway disconnection establishes neither file creation nor non-creation. Do not retry, resume, inspect, or otherwise determine the result of any save attempt.
+
+Preserve these evidence distinctions and statuses using only existing visible TUI evidence:
+- Artifact `657876e8`: the already-visible fragment was examined; completeness remains `UNKNOWN`. Do not read it again.
+- Artifact `603a9737`: disclose only the read already visible in the TUI; do not retrieve it again or overstate what it proves.
+- `sed`: executed `YES`; captured `YES`; currently retained `UNKNOWN`; actually reviewed `YES`. Do not rerun it.
+- `протокол_подчеркивания_цитат_05.md` belongs to task 001, not task 002.
+- Task-002 status: `SELECTION NOT VERIFIED`; source read `NOT DONE / NOT VERIFIED`; delivery `NOT DELIVERED / NOT VERIFIED`; acceptance `NOT ACCEPTED`.
+- `E2E = NOT APPLICABLE / NOT RUN`. Do not claim self-acceptance.
+
+## Strict exclusions
+
+Report only from the already supplied TUI. Do not execute shell commands; read or retrieve files, caches, artifacts, or sessions; run grep/find/sed; list either source directory; select/read a candidate; use TTY or Exchange; run `/save`; resume or inspect any save attempt; change Obsidian/INDEX; request, select, read, print, or deliver an arbitrary protocol/code file; or perform unrelated work. Do not use `cat "$FILE" > /dev/tty` or any other TTY-delivery command.
+
+After printing this one complete report, STOP immediately. No command, save, retrieval, prompt execution, or other post-report action is authorized. Acceptance remains withheld.
+
+---
+
 # CONSULTANT FOLLOW-UP — SIXTH POST-REPORT SAVE; FINAL REPORT-ONLY CORRECTION — 2027-01-01 15:23+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
