@@ -1,3 +1,48 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES TUI CONTINUATION REVIEW — 2027-01-01 11:01+03:00
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION / EVIDENCE INCOMPLETE. The incoming Consultant email is reported as found, but its acknowledgement reply is not independently verified. The SOUL rule has no implementation evidence. Mail-intake delivery and the one-file TUI result remain unverified. The anti-loop violation and incomplete report remain unresolved.
+
+**Evidence basis:** Owner-provided Hermes TUI transcript ending with the saved session `/mnt/exchange/sessions/2027-01-01T10-44-50.md`, plus live reads of the controlling revision-03 orchestrator, current task overlay and previous audit. ChatGPT has no direct access to Hermes runtime, node 130, node 131, local Yandex account, local filesystem, TUI or Obsidian.
+
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 03, blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`. Revisions 01 and 02 remain superseded.
+
+## Findings
+
+1. **Consultant incoming email — FOUND according to the supplied TUI evidence.** Hermes ran a bounded IMAP lookup and displayed a matching INBOX record: UID 1987; From `eribbelalony@gmail.com`; To `awkozlov.mba@yandex.ru`; exact subject `LegalPipe: проверка письма и следующее задание`; timestamp `2027-01-01T07:03:19Z`; a Message-ID was displayed. This improves the earlier 10:45 audit: the supplied transcript now contains a specific matching record. It is still owner-supplied TUI evidence, not direct access by ChatGPT to Yandex.
+
+2. **Consultant acknowledgement reply — NOT VERIFIED / NOT ACCEPTED.** The first reply attempt through `mail.py reply` failed with `Errno 101 Network is unreachable`. Hermes then ran `mail_tunnel.py send` to the same Gmail address with a `Re:` subject and a body file. The TUI excerpt does not show the raw command output, explicit exit status, provider Sent record, exact outgoing From header or a provider-generated Message-ID for that attempt. A later narrative Message-ID is not a substitute for provider read-back. Do not send a second reply. Reconcile only existing command output/logs and Sent-folder evidence.
+
+3. **Mail-intake task 001 — NOT ACCEPTED / BLOCKED or NOT VERIFIED.** The transcript contains earlier claims of Sent read-back `NOT FOUND`, SMTP `REFUSED`, and later a narrative claim of a sent message with Message-ID. It does not show a provider Sent record or retrievable attachment metadata proving that `protocol_legalpipe_67.md` was attached unchanged. The later visible `mail_tunnel.py send` invocation is for a `Re:` acknowledgement and does not, by itself, prove a protocol attachment. Do not resend, change recipient, alter allow-lists or authentication, or infer attachment delivery from a command duration or narrative claim.
+
+4. **Task 002 / arbitrary-file identity — CONFLICTING EVIDENCE; NOT VERIFIED AS A COMPLETE DELIVERY.** The 10:45 audit and task overlay pin the task-002 selection to `/srv/docs/LEGALPIPE/protocols/протокол_ТЕЗИСЫ_36.md`, 54,268 bytes, SHA-256 `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479`; ChatGPT independently verified matching GitHub bytes at pinned HEAD `d61531fce2c547b4e778f0e952d76ef236f53e4c`. The newer TUI excerpt also mentions `protokol_INPUT_327.md` (79,684 bytes) and `protocol_legalpipe_67.md` (287,961 bytes) without a clear, consistent mapping of each file to each Task ID. Do not select another file or change the task-002 selection. Inspect only the two already named saved session records to identify which action belongs to which task.
+
+5. **Task-002 TUI delivery — NOT VERIFIED.** The supplied material does not establish that the complete selected file, its last chunk and the exact `=== EOF ===` marker reached the user TUI. The current task overlay prohibits repeating TTY checks or the cat redirection in this execution context. No second TUI attempt is authorized. Use only the already authorized single email fallback if the saved session proves that the original single TUI attempt explicitly failed; if the evidence proves neither success nor failure, leave it NOT VERIFIED and do not send a speculative fallback.
+
+6. **SOUL.md communication rule — NOT IMPLEMENTED / NOT VERIFIED.** Hermes said it would add the rule and later read `SOUL.md`, but the supplied transcript contains no exact added section, minimal diff, before/after SHA-256, or local verification. The minimal additive change remains authorized by the current task overlay. Preserve the existing file; do not publish private surrounding content.
+
+7. **Anti-loop — FAIL / CORRECTIVE ACTION STILL REQUIRED.** The exact `python3 /home/user0001/.hermes/tools/mail.py folders` command was run twice consecutively (31.0 s and 30.7 s). No changed diagnostic condition or justification is shown. Hermes has not yet explained the duplicate invocation or shown each actual sanitized output/exit status. Do not run it again. The later distinct methods do not erase this unexplained repeat.
+
+8. **Required 13-part report — NOT PROVIDED.** The later summary is numbered 17–20 and repeats status claims, but it does not provide the requested 13 sections in the required order, evidence, E2E results, failure analysis, anti-loop explanation, test scenarios, opinion and questions. Contradictory file identities and send claims must be reconciled, not copied forward as facts.
+
+9. **E2E and external troubleshooting — NOT EVIDENCED.** The excerpt does not contain completed end-to-end acceptance tests for the acknowledgement or file attachment, nor traceable `ddg_search` results for any unresolved technical problem. Hermes must state what was and was not tested; it must not invent tests or search results.
+
+10. **Separate workstreams — UNCHANGED.** This mail/acknowledgement audit does not authenticate Dropbox, complete a Dropbox round-trip, or close `LP-DROPBOX-MCP-20270101-001` or `LP-DIAG-20261230-003`. Keep their READ_ONLY and channel boundaries intact. No protocol, INDEX, inventory, Obsidian or source-tree changes are authorized by this audit.
+
+## Required next action
+
+Execute the new continuation at the top of `CONTROL/TASK_CURRENT.md`. It is a continuation of existing task IDs, not a replacement task. In particular:
+
+- Record the incoming Consultant message as FOUND from the displayed UID/header evidence; inspect existing evidence for the acknowledgement send only. No second acknowledgement email.
+- Add and verify the already authorized minimal SOUL communication rule; show only the new section and minimal diff, plus exact before/after SHA-256 and path.
+- Reconcile task 001 READ_ONLY; no resend and no attachment or delivery claim without a provider record and retrievable attachment.
+- Inspect only the already saved session files for task 002. Do not change the pinned selected file, do not select another file, and do not repeat TTY checks or the TUI command.
+- Explain the two identical `mail.py folders` invocations and provide the complete 13-part report.
+- Keep Dropbox and diagnostic workstreams unchanged.
+
+**Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES TUI REVIEW — 2027-01-01 10:45+03:00
 
 **Decision:** NOT ACCEPTED / PARTIAL EXECUTION. Selected-file identity is independently corroborated against GitHub; mail acknowledgement, SOUL update, delivery outcome and full reporting remain unverified.
