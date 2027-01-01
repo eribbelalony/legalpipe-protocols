@@ -1,3 +1,45 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 13:49 SAME-FILE CLOSEOUT — 2027-01-01 13:50+03:00
+
+**Decision: NOT ACCEPTED / REPORT-ONLY CLOSEOUT FAILED. No further local action is authorized under this task.**
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-001` (retain the same ID; do not start another task).
+**Only source in scope:** `/srv/docs/LEGALPIPE/protocols/протокол_подчеркивания_цитат_05.md` (`protocols/протокол_подчеркивания_цитат_05.md`).
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`, blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`.
+**Latest operative task overlay reviewed:** top block of `CONTROL/TASK_CURRENT.md`, “FINAL CLOSEOUT — REPORT FORMAT ONLY; SAME-FILE DELIVERY NOT VERIFIED”, dated 2027-01-01 13:45+03:00.
+**Evidence reviewed:** owner-supplied Hermes TUI transcript through the 13:49 report and its terminal status; direct GitHub reads of the controlling protocol and current control files.
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes runtime, local retained logs, source bytes, or the physical TTY/TUI. Local command execution remains Hermes-reported unless explicitly present in the supplied TUI transcript.
+
+## Independent findings
+
+1. **Task identity and selected path — PASS.** Hermes names the existing task ID and the already selected relative and absolute path. No second file selection or directory inventory is reported.
+
+2. **Compliance with the 13:45 report-only restriction — FAIL by Hermes's own report.** The active overlay expressly prohibited any further local/SSH file read, measurement, TTY check, network request, or `/save`. Nevertheless, section 3 says that “in this turn” two SSH reads of the selected source were performed; section 4 describes two SSH calls and their returned data. This is a self-reported out-of-scope operation. ChatGPT has not independently inspected host logs, so the factual basis is Hermes's own attestation; it is sufficient to reject compliance with the instruction as reported.
+
+3. **Source delivery — NOT ACCEPTED / NOT VERIFIED.** Hermes expressly says the complete source body was not shown and that the visible output had a gap. No complete source-body chunk was delivered in the 13:49 correction. The exact complete body is not retained in the evidence supplied to ChatGPT. Do not reconstruct, reread, or redeliver it. File-content EOF is therefore **NOT DELIVERED**; the report's final `=== EOF ===` is only a report terminator and cannot stand in for source-file EOF.
+
+4. **Report completeness — FAIL / NOT VERIFIED.** The TUI transcript marks the response as `Response truncated (finish_reason='length')`. Although the visible text contains 13 numbered sections and a report terminator, the explicit truncation state prevents acceptance of the report as a verified complete delivery. The report also omits several mandatory closeout fields: explicit safety-review result; zero complete source-body chunks delivered in this correction; file-content EOF = NOT DELIVERED; TTY preflight status and direct-command status; E2E = NOT RUN; and the `/save` outcome. It does not consistently label the byte count and digest as Hermes-reported and not independently verified.
+
+5. **Metadata and GitHub identity — PARTIAL.** The reported byte count (26,207) and SHA-256 (`002296c8dcd1701f26a27acb4ca76dafb0eac1ebeb11b219709db3382fd76706`) remain Hermes-reported only; no independent calculation or verification is available. The pinned baseline was carried forward correctly: HEAD `d27dad6d7bbfc94933524cd492a643f1222bca54`, recursive tree SHA `6661cc168107da06f32e996455d7d91b42fea682`, exact path absent, status **NOT YET PUBLISHED**. No further GitHub lookup is needed or authorized.
+
+6. **Safety review — NOT PROVIDED in the Hermes report.** The prior audit recorded that the already displayed/retained source text showed no apparent credentials, tokens, private keys, client/case data, or harmful access-bypass instructions. That remains a review of previously displayed content only, not a new local inspection. Hermes omitted this required statement in the 13:49 report.
+
+7. **TTY/TUI — NOT PROVIDED as required.** The task required the retained preflight to be reported as NOT VERIFIED (prior output reported not a TTY and `test -t 1` exit 1), and `cat "$FILE" > /dev/tty` as NOT USED. Hermes did not state these facts in the report. No repeat is authorized.
+
+8. **Search and tests — PARTIAL.** Hermes correctly reports `ddg_search` as NOT RUN. The report does not explicitly state E2E tests = NOT RUN. The listed scenarios are proposals, not executed tests; some are unrelated to the narrowly scoped file-delivery closeout.
+
+9. **Repeat discipline and source issues — PARTIAL.** Hermes admits prior repeated reads and commands. The report identifies two source-text inconsistencies as observations and does not claim to have edited them. No source edit is reported. The report's two SSH reads are not necessarily identical commands, but both conflict with the current no-read instruction.
+
+10. **Save outcome — OMITTED FROM REPORT.** The supplied TUI shows `/save` ending with “Gateway disconnected; turn outcome is unknown”. The event must not be retried or described as successful. Hermes did not include this exact outcome in the 13-section report.
+
+11. **Independent acceptance — NOT GRANTED.** Hermes correctly states that it does not self-accept and says it stops. That does not cure the scope violation, missing report fields, truncation, or failed source delivery.
+
+## Audit decision and disposition
+
+The task remains **OPEN / NOT ACCEPTED / READ_ONLY**. The report-only closeout did not satisfy its required format and, by Hermes's own account, included prohibited SSH reads. The exact source remains undelivered and its body must not be reconstructed. No further correction attempt is authorized within the current task: the 13:45 overlay required one final report and then a stop for independent audit.
+
+The standing request to select and deliver another arbitrary protocol/code file, and the request to inventory and clean stale duplicates, remain **DEFERRED**. They are not authorized now.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 13:37 TASK-COMPLIANCE REVIEW — 2027-01-01 13:38+03:00
 
 **Decision: NOT ACCEPTED / ACTIVE NODE-130 DELIVERY TASK NOT EXECUTED.** Continue only the existing task ID `LP-NODE130-ARBITRARY-FILE-20270101-001`, using the one already selected file. No second file, inventory, cleanup, source edit, or unrelated task is authorized.
