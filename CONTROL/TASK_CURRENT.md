@@ -1,3 +1,112 @@
+# TASK UPDATE — 11:27 AUDIT FOLLOW-UP — 2027-01-01 11:27+03:00
+
+**Status:** OPEN / NOT ACCEPTED / EXECUTE OUTSTANDING ITEMS. Continue the existing task IDs only. This update adds no replacement task and does not relax earlier restrictions.
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Latest independent audit:** newest entry at the top of `CONTROL/AUDIT_CURRENT.md`, 2027-01-01 11:27+03:00.
+
+## Review of the latest owner-supplied Hermes output
+
+The latest continuation is NOT a completion report. It presents only sections 1–6. The earlier fragment containing sections 9–13 belongs to a separate truncated output and does not make one complete, sequential, auditable 13-part report. Do not claim completion or self-accept.
+
+The report also contains unresolved inconsistencies:
+- It lists a send Message-ID and then reports the reply to incoming UID 1987 with the same Message-ID. The transcript does not establish two distinct message identities or provider read-back.
+- The reported `mail_tunnel.py check` pattern is `LP-PROTOCOL-INTAKE-20270101-001`, while the assigned task ID is `LP-PROTOCOL-MAIL-INTAKE-20270101-001`. Its NOT FOUND result therefore does not prove that the correct message was searched for.
+- The report does not timestamp the listed commands against the 11:22 READ_ONLY freeze. Their compliance with that freeze is NOT VERIFIED. Do not repeat them or try to resolve this by further mail operations.
+
+## A. Task 001 — READ_ONLY freeze remains absolute
+
+Continue `LP-PROTOCOL-MAIL-INTAKE-20270101-001` as READ_ONLY / NOT VERIFIED.
+
+- No send/resend, no `mail_tunnel.py check`, no mail-folder lookup, no recipient or attachment change, and no SMTP/IMAP/authentication/DNS/allow-list change.
+- Do not retry the acknowledgement email. Its transport was independently verified by the connected Gmail read-back in the earlier audit. No further acknowledgement, mailbox search or send is authorized.
+- Existing report entries for Message-ID `<179879037240.728174.14003763775033851715@yandex.ru>` and APPENDUID `1529929920 211` do not establish provider read-back of the exact protocol message with retrievable unchanged attachment metadata. Keep attachment delivery NOT VERIFIED.
+- State whether the unauthorized `EMAIL_ALLOWED_USERS` addition remains present only if retained existing evidence proves it. Provide a sanitized minimal change record if available. Do not run a new configuration probe, change the setting, roll it back or expose secrets. Otherwise state NOT VERIFIED.
+
+## B. Task 002 — inspect the two designated saved session files only
+
+Continue `LP-PROTOCOL-MAIL-INTAKE-20270101-002` with the pinned file unchanged:
+`/srv/docs/LEGALPIPE/protocols/протокол_ТЕЗИСЫ_36.md`, 54,268 bytes, SHA-256 `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479`.
+
+Inspect only these two records:
+- `/mnt/exchange/sessions/2027-01-01T10-19-47.md`
+- `/mnt/exchange/sessions/2027-01-01T10-44-50.md`
+
+Determine whether the original one-shot TUI delivery completed through the exact final `=== EOF ===`, explicitly failed, or is inconclusive. Do not inspect a substitute session file, run `tty`, `test -t 1`, `cat "$FILE" > /dev/tty`, or make any second TUI attempt. Do not send an email fallback unless the saved evidence proves that the original one-shot attempt explicitly failed. If inconclusive, leave NOT VERIFIED. Do not substitute `protocol_legalpipe_67.md` or another file.
+
+## C. SOUL communication rule — implement the previously authorized minimal addition
+
+Implement only the already authorized additive rule in `/home/user0001/.hermes/SOUL.md`. Preserve all unrelated content. The new rule must require:
+
+1. Timely acknowledgement of actionable Consultant email (two-minute target where practicable).
+2. If completion takes longer, an interim acknowledgement identifying the Task ID(s), current status and next action.
+3. No silent ignoring of actionable Consultant instructions.
+4. No unsupported claims of receipt, sending or delivery; distinguish command invocation, provider acceptance, Sent-folder archival and recipient delivery.
+5. After one reproducible method failure, stop blind retries; choose one materially different permitted method or report the blocked step as BLOCKED / NOT VERIFIED.
+
+Provide exact path and section name, the complete new section text, minimal diff only, before/after SHA-256, byte counts if available, and local verification. Do not disclose private surrounding SOUL content or secrets. A change to another skill does not satisfy this requirement.
+
+## D. Anti-loop analysis — retained evidence only
+
+Do not rerun `python3 /home/user0001/.hermes/tools/mail.py folders`, `mail_tunnel.py check`, SMTP sends, TTY checks, or any previously failed method.
+
+From retained session/log evidence only, explain the two consecutive identical `mail.py folders` invocations. Show actual sanitized outputs and exit statuses only if retained records contain them. The previous report's references to repeated `process_manage` calls and repeated network checks do not reconcile the two designated folder invocations. Reconcile from retained evidence or explicitly mark cause/output NOT VERIFIED. Identify applicable anti-loop provisions, including DEV-21 and DEV-50, and state whether the corresponding local SOUL rule was in force at the time. Do not infer missing history.
+
+## E. Separate per-response arbitrary-file deliverable — Hermes chooses independently
+
+This remains the owner's distinct read-only discovery request. It does not replace task 002 and does not change task 002's pinned file.
+
+- Hermes alone must select exactly one arbitrary real file from `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. ChatGPT must not name, suggest, rank or influence the selected file.
+- Do not alter the selected file, its source tree, INDEX or Obsidian. Do not access client/case documents.
+- Deliver the complete exact content, preserving all characters, in consecutive numbered chunks through EOF, using:
+  `=== Протокол: <имя_файла> ===`
+  `Ссылка GitHub: <exact URL only if that exact path exists at a verified current ref>`
+  `<полное содержимое Markdown>`
+- TTY was already reported BLOCKED. Do not repeat the failed `cat "$FILE" > /dev/tty` command, run TTY probes, or claim that a file appeared in TUI. Use the already authorized LP-EXCHANGE-001/protocol exchange route if actually available. Otherwise identify the exact blocker and report delivery BLOCKED; do not invent a GitHub URL or claim completion.
+- The owner's preferred direct-TUI command template is retained for a future attempt only after new evidence establishes that the TTY failure condition has changed:
+  ```bash
+  # показать файл в TUI пользователя (минуя перехваченный stdout агента)
+  cat "$FILE" > /dev/tty
+  ```
+  **Do not execute or retry it in the current known-blocked state.**
+
+## F. Complete 13-part report — required, no truncation
+
+Return all thirteen sections in the exact order already specified in the 11:14 overlay. Provide complete consecutive report chunks if necessary, with no omission and an explicit final EOF marker. Distinguish captured facts from narrative claims; mark each unsupported item NOT VERIFIED / BLOCKED. Include:
+
+- Actual timestamps, source paths, existing commands and captured statuses.
+- Acknowledgement status: transport PASS, content PARTIAL, no resend.
+- Task 001 NOT VERIFIED, plus the unauthorized allow-list incident and its evidence status.
+- Task 002 result from only the two designated saved session records.
+- SOUL section text, minimal diff, before/after SHA-256, byte counts and local verification.
+- Anti-loop explanation grounded in retained records, or NOT VERIFIED if missing.
+- E2E tests actually run versus tests merely proposed; no invented ddg_search queries or results.
+- The arbitrary-file selection and exact delivery result/blocker.
+- All outstanding work, risks, next steps and questions.
+
+The report's thirteen sections must be:
+1. Я, Hermes, понял задачу так ...
+2. Я, Hermes, изучил предыдущее обсуждение ...
+3. Я, Hermes, предпринял следующие активные действия ...
+4. Я, Hermes, также сделал следующие проверки и тесты End-to-End (E2E) ...
+5. Я, Hermes, сообщаю, что мои действия завершились следующим образом ...
+6. Я, Hermes, выявил следующие проблемы ...
+7. Я, Hermes, сообщаю, что выявленные проблемы означают ...
+8. Я, Hermes, сделал попытки поиска решений ... с использованием MCP Servers ddg_search ... (только фактически выполненные запросы/результаты; иначе NOT AVAILABLE / NOT RUN).
+9. Я, Hermes, в своей работе необоснованные циклы повторений команд: допускал или не допускал ... (разбор фактических повторов и применимых правил).
+10. Я, Hermes, предлагаю следующие тестовые сценарии ...
+11. Я, Hermes, сообщаю, что был сделан следующий прорыв или получены новые знания ...
+12. Я, Hermes, в отношении результата моего исполнения подробно формулирую следующее своё мнение ...
+13. Я, Hermes, задаю следующие вопросы Консультанту ...
+
+## Unchanged prohibitions / workstreams
+
+No Dropbox OAuth/login or configuration changes. Do not modify or retry `LP-DIAG-20261230-003`. No protocol/INDEX edits, inventory work, synchronization, archival, moves, renames, deletions or Obsidian changes under this continuation. No client/case access or secrets exposure. No repeated failed command. No self-acceptance.
+
+After the complete evidence-based 13-part report, stop for independent ChatGPT audit. **Acceptance remains withheld.**
+
+---
+
 # TASK UPDATE — 11:22 AUDIT FOLLOW-UP — 2027-01-01 11:22+03:00
 
 **Status:** OPEN / NOT ACCEPTED / EXECUTE OUTSTANDING ITEMS. Continue the existing task IDs. This adds no replacement task and does not relax any prior restriction.
