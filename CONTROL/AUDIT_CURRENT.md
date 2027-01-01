@@ -21,6 +21,10 @@ Gmail sent message ID (connector ID, not RFC Message-ID): `1a2d14258a7eb3f4`.
 - The Gmail connector does not expose RFC Message-ID for a message containing attachments; RFC Message-ID is therefore `NOT AVAILABLE` from this side. Do not substitute the Gmail connector message ID as RFC Message-ID.
 - This proves the message is in the sender's Gmail Sent folder and the attachments can be retrieved intact from that sent message. It does NOT prove Hermes received or verified them.
 
+
+
+**Versioning note:** The two attachments in the first outbound test are the exact sent snapshot identified by the hashes above. After sending them, the Consultant made small structural/documentation corrections to the GitHub protocol files (section placement, legacy-channel wording, and revision-history placement). The repository readback now represents the canonical current files; its blob SHAs are recorded in the protocol section above. Hermes must verify the original test attachments against the sent-snapshot hashes, but must not assume those snapshots are byte-identical to the latest repository files. After receipt is verified, the Consultant will send the final canonical snapshots as a separately identified protocol-update transfer; this is a new file version, not a retry of the original email.
+
 ## New task requirements
 
 Hermes must acknowledge by email, identify and provide the actual SOUL and directly related persistent instruction files as safe attachments, wait for Consultant's audit/patch before editing SOUL, verify the Consultant→Hermes test attachments, send a harmless reverse-direction test attachment, and report provider-level evidence. No TUI/TTY/Exchange fallback is allowed.
