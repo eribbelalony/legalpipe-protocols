@@ -1,3 +1,75 @@
+# CHATGPT INDEPENDENT AUDIT ADDENDUM — HERMES TASK 004 REPORT AND NEXT-STEP CONTROL — 2027-01-01
+
+**Task reviewed:** LP-NODE130-ARBITRARY-FILE-20270101-004  
+**Decision:** **PARTIAL / NOT ACCEPTED / NOT SENT / NOT VERIFIED. The selected candidate is not cleared for transmission.**  
+**Evidence basis:** owner-provided TUI transcript in the current conversation; current GitHub main versions of CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md, INDEX.md, LP-DEV-ORCH-001 rev04 and LP-EXCHANGE-001 rev03. The Consultant has not independently accessed node 130, Hermes's local filesystem, or Hermes's sender-side mail provider in this audit.
+
+## 1. Task separation and active authority
+
+Task 004 was separately authorized and did not reopen task 003. Task 003 remains PARTIAL / NOT ACCEPTED under its own STOP order; no action on task 003 is authorized.
+
+The 17:20 continuation for task 004 required the same candidate, current-byte verification, substantive safety screening, one bounded sender-side READ_ONLY check, one email send only if all gates pass, a provider Sent check, a complete 13-section report, and immediate STOP after that report.
+
+The supplied TUI now shows a 13-section report for task 004. Accordingly, the 17:20 task's post-report STOP applies. The subsequent owner request for another action is handled as a separate task ID, not as post-report continuation of task 004. The task-004 result remains unaccepted.
+
+## 2. Current protocol versions
+
+The live GitHub main contains LP-DEV-ORCH-001 rev04 (blob 033352749003489d363ee1258936bab740038f98) and LP-EXCHANGE-001 rev03 (blob 8d793cefd93c1f01adb9941efb26f09c31c32800). A direct lookup for orchestrator rev05 returns 404; the current audit also records rev04 as the maximum published revision.
+
+INDEX.md still lists LP-DEV-ORCH-001 rev03 as canonical. That is a genuine index-governance inconsistency: current main contains rev04, while the index has not been brought up to date. Do not let the stale index override the actual current protocol file. Record index repair as a separate future task; it is not part of this one-file email transfer.
+
+## 3. Candidate identity and source bytes
+
+Hermes reports that he selected the single candidate protocol_ТЕЗИСЫ_36.md at /srv/docs/LEGALPIPE/protocols/protocol_ТЕЗИСЫ_36.md (the TUI displays the filename in Cyrillic as протокол_ТЕЗИСЫ_36.md). He reports 54,268 bytes and SHA-256 fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479.
+
+The reported digest matches the relevant hash recorded in the current repository index for the LP-PROT-TEZISY revision 36 entry. This correspondence is supporting metadata only; it is not independent proof of the current node-130 bytes.
+
+The TUI shows remote metadata and keyword-scan commands, but does not expose their raw results. More importantly, Hermes explicitly corrects his earlier statement: the attempted local capture failed because the destination directory did not exist, and a verified local copy was never created. The later SSH cat operation also exited with status 1. The source's exact current bytes therefore remain Hermes-reported, not independently established by the Consultant.
+
+## 4. Content review and safety gate
+
+The keyword grep is not a substantive review of the complete file. Hermes expressly acknowledges that he did not obtain and read the complete candidate content locally and that the secret scan cannot replace such a review.
+
+The file may be a genuine protocol document, but the current evidence does not establish that its contents are free of credentials, secrets, client/case information, personal or special-category data, or third-party confidential information. The candidate is therefore **NOT CLEARED FOR EMAIL**. No attachment may be sent until the exact original bytes are captured and the entire candidate is reviewed through a method that does not expose its contents in TUI.
+
+## 5. Email and E2E
+
+Hermes explicitly reports that no email-send action was invoked and no email was sent. He reports no Task 004 match in a bounded search of the latest 80 messages in each of three folders. This is sender-reported evidence only; it is not an independent inspection of the provider's full Sent history.
+
+No provider acceptance, Sent record, RFC Message-ID, transmitted attachment, recipient arrival, attachment reconstruction, or independent SHA-256 comparison is demonstrated. E2E is NOT RUN. Status must not be represented as SENT, DELIVERED or ACCEPTED.
+
+The prior no-match search does not authorize an email while the content-safety gate is still open. A new task must perform one bounded, exact Task-ID / recipient / sender-side search before any send. If any prior message or ambiguous provider result appears, do not send again.
+
+## 6. Report quality
+
+The supplied report includes all 13 requested section headings and contains a meaningful correction of earlier unsupported claims. This is an improvement and the correction is accepted as good reporting practice.
+
+However, the TUI also displays a response-truncated warning. Therefore the requirement for one complete, non-truncated report is not independently established. Several factual items remain Hermes-reported rather than evidenced by raw provider or local outputs. The report itself correctly concludes that task 004 is not accepted and no email was sent.
+
+## 7. Repetition and DEV-50
+
+Hermes acknowledges repeated retrieval of TASK_CURRENT.md and repeated remote metadata checks without a demonstrated change in source state. The transcript does not show a sustained infinite retry loop, and the repeated STOP text is not itself a command loop. Nevertheless, repeating the same read/check without new diagnostic information is unnecessary and conflicts with the purpose of DEV-50.
+
+The local-copy failure should have been treated as one reproducible failure: diagnose the absent destination directory, prepare a valid private destination once, and use one controlled capture. Do not repeat the same failed redirection or repeat identical remote hashes.
+
+## 8. Post-report actions and STOP
+
+After the report's EOF marker, the TUI shows /save md /mnt/exchange/sessions/2027-01-01T17-33-32.md followed by a gateway-disconnection / unknown-outcome message. Task 004 expressly prohibited /save and all post-report actions.
+
+Record this as a post-report prohibited event with outcome **UNKNOWN**. The actor who initiated the standalone slash command is not established by the transcript; do not attribute it to Hermes without evidence. Do not retry, resume, inspect or investigate the save attempt. The earlier standalone true command and unrelated repository-history prompt are also not task evidence; do not execute the unrelated prompt.
+
+The task-004 STOP remains binding for task 004. A separately authorized new task may proceed without reopening or modifying task 004 or task 003.
+
+## 9. Required next action
+
+A new owner-authorized task is opened in the current TASK_CURRENT.md overlay. It must reuse only the exact candidate already selected by Hermes for task 004. No second candidate, substitute file, or additional protocol/code artifact is requested. This preserves the user's arbitrary-choice rule: the only candidate was selected by Hermes, not by the Consultant.
+
+The new task must fix the capture-root cause, verify original bytes and safety, do one bounded sender-side idempotency check, and send one email with one unchanged attachment only if every gate passes. If any gate fails or the provider outcome is ambiguous, mark BLOCKED / NOT VERIFIED or OUTCOME UNKNOWN as applicable, report accurately, and STOP.
+
+**Acceptance of task 004 remains withheld. The candidate is not approved for transmission on the evidence currently available.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — MAILBOX FIFO RETENTION POLICY — 2027-01-01
 
 **Task:** `LP-MAIL-FIFO-20270101-001`  
