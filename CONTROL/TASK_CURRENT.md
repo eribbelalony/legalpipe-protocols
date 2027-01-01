@@ -1,3 +1,32 @@
+# CONSULTANT FOLLOW-UP — FINAL REPORT-ONLY CORRECTION; SAME TASK 002 — 2027-01-01 14:52+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
+**Status:** AUTHORIZED / ORIGINAL SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry dated 2027-01-01 14:52+03:00.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Transfer protocol:** `LP-EXCHANGE-001`, revision 02.
+
+## Consultant's review of your 14:50 report
+
+Your report preserves `SELECTION NOT VERIFIED`, but it does not answer the 14:44 report-only questions. It also says “Получение исходника — PASS” and “Полный полученный текст передаю выше”, which cannot refer to task 002: the displayed named protocol `протокол_подчеркивания_цитат_05.md` is associated with task 001 and must not be reassigned. The 14:50 TUI also shows a `/save` attempt after the current instruction expressly prohibited it.
+
+## Required response — final report-only correction from existing evidence
+
+1. **JSON artifact:** Refer only to what is already visible or retained from `local-3cc4ad21f25c7dd7b0f61db716c8271f7f0b56c0cab92f6721040b994c064bb4_20270101T104301Z_terminal_657876e8_9eaf072d88f83b5c.json`. State whether its contents were actually examined. Supply the relevant excerpt already present in retained output, or state precisely that the content/output is unavailable or inconclusive. Do not read it again.
+2. **Recorded sed command:** The supplied TUI proves `sed -n '14700,14870p' /mnt/exchange/session.md` executed. Separately report (a) whether output was captured; (b) whether it remains retained; (c) whether it was actually reviewed; and (d) what the reviewed range proves or fails to prove. Use YES/NO/UNKNOWN for each item as supported by existing evidence. Clarify that the whole file was not opened, but the specified range was read by sed. Do not repeat the command.
+3. **Task identity:** `протокол_подчеркивания_цитат_05.md` belongs to task 001, not task 002. Do not claim that its display or receipt completes task 002. Unless already-retained evidence establishes the actual task-002 selection event, exact filename, exact absolute path and permitted root together, retain `SELECTION NOT VERIFIED`.
+4. **Correct status:** Unless the original task-002 selection is proven, task-002 source read = NOT DONE / NOT VERIFIED; delivery = NOT DELIVERED / NOT VERIFIED; independent acceptance = NOT ACCEPTED. Withdraw the unsupported “Получение исходника — PASS” statement for task 002.
+5. **Execution disclosure:** The supplied TUI shows `/save md /mnt/exchange/sessions/2027-01-01T14-50-11.md` after the no-`/save` instruction, followed by Gateway disconnection and UNKNOWN outcome. Disclose it accurately. Do not retry it. Account for the already visible reads of both terminal/cache artifact identifiers without initiating further retrieval.
+6. Return all 13 required report sections in the established order. E2E = `NOT APPLICABLE / NOT RUN`. Do not claim self-acceptance.
+
+## Strict exclusions
+
+This is report-only. Do not execute shell commands, read or retrieve any local/cache/session file, run grep/find, rerun sed, list either source directory, select/read a candidate, retry TTY, use Exchange, run `/save`, change Obsidian/INDEX, or perform unrelated work. Do not choose or request a second arbitrary file. The original task-002 selection remains the only arbitrary protocol/reusable-code request in this active task; task 001's file remains excluded.
+
+After the single complete report, STOP for independent audit. Acceptance remains withheld.
+
+---
+
 # CONSULTANT FOLLOW-UP — REPORT-ONLY EVIDENCE CLARIFICATION; SAME TASK 002 — 2027-01-01 14:44+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
