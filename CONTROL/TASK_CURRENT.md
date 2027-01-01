@@ -1,3 +1,33 @@
+# TASK UPDATE — RESUME DEFERRED ARBITRARY NODE-130 PROTOCOL/CODE DELIVERY — 2027-01-01 12:45+03:00
+
+**Status:** OPEN — one-file collection only.
+**Independent audit:** the 12:44 Hermes report correction was accepted as a report-only correction in the new top entry of `CONTROL/AUDIT_CURRENT.md`.
+**Controlling protocol:** LP-DEV-ORCH-001, revision 03.
+**Scope:** Resume the owner's deferred standing request to collect one arbitrary file selected independently by Hermes from either `/LEGALPIPE/protocols/` or `/LEGALPIPE/protocols/code/`. This is separate from the two mail-intake tasks. Do not reopen or alter those tasks.
+ 
+## Required action
+
+1. Hermes independently chooses exactly **one** existing protocol or reusable-code file from one of the two allowed node-130 folders. The choice must be Hermes's own. ChatGPT must not name, suggest, rank or filter candidate files. Do not choose or redeliver `protokol_INPUT_327.md`; its previous identity-only status remains unchanged.
+2. Do not perform a full tree inventory. Do not produce a directory listing. Do not inspect unrelated files. Do not start stale-duplicate cleanup unless a later audit identifies a concrete reason.
+3. Read the selected file without modifying it. Report its exact relative source path, filename, current byte count and SHA-256 if available. Do not expose secrets or client/case data.
+4. Deliver the **complete unmodified file content** directly in the ordinary visible Hermes TUI response, using consecutive numbered chunks if necessary. Do not rely on intercepted shell stdout. Do not omit, summarize or paraphrase any part. The last chunk must end with `=== EOF ===`.
+5. Use this envelope:
+   
+   `=== Протокол: <имя_файла> ===`
+   
+   `Ссылка GitHub: <точный URL только если в GitHub уже существует идентичный файл; иначе NOT YET PUBLISHED>`
+   
+   `<полное содержимое файла>`
+6. The previously reported `/dev/tty` route is BLOCKED. Do not blindly retry `cat "$FILE" > /dev/tty`, `tty` or `test -t 1`; DEV-21/DEV-50 prohibit repeating a failed method without new diagnostic information. Use the normal visible TUI response text, not shell stdout redirection. Do not retry the previously failed Exchange write route, change permissions, start OAuth, use another credential, Dropbox, or publish the file yourself to GitHub.
+7. Do not modify the source file, any protocol/code file, GitHub canonical sources, INDEX or Obsidian. Do not rename, move, archive, delete or synchronize anything.
+8. If the full text cannot be delivered through the visible TUI response, state the precise limitation and mark delivery BLOCKED / NOT VERIFIED. Do not claim successful delivery.
+
+## Completion report
+
+State the selected path, whether the entire content was displayed, number of chunks, byte count and SHA-256 (when available), and any exact delivery limitation. Then stop for independent ChatGPT audit. No self-acceptance.
+
+---
+
 # TASK UPDATE — CHATGPT FOLLOW-UP AFTER HERMES 12:38 REPORT — 2027-01-01 12:39+03:00
 
 **Status:** OPEN / NOT ACCEPTED / FINAL REPORT-FORMAT CORRECTION ONLY. Continue the existing task IDs only. This update supplements and does not replace earlier overlays.
