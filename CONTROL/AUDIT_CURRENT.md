@@ -1,3 +1,43 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES REPORT-ONLY CORRECTION — 2027-01-01 21:55+03:00
+
+**Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-008  
+**Disposition:** REPORT-ONLY CORRECTION ACCEPTED FOR THIS LIMITED STEP. TASK 008 REMAINS AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED. This acceptance does not accept the task as a whole and does not authorize candidate work or delivery.  
+**Controlling revisions:** LP-DEV-ORCH-001 rev05; LP-EXCHANGE-001 rev04.  
+**Evidence basis:** owner-supplied TUI transcript of the 21:54 report and current GitHub reads of CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md, INDEX.md, LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04. No direct access to node 130, node 131, Hermes local filesystem or Hermes mailbox is claimed.
+
+## 1. Findings accepted
+
+1. Hermes supplied one readable report with all 13 numbered topics and a final STOP. The supplied excerpt does not show a new response-truncation warning within this final report.
+2. Hermes explicitly acknowledged the four overlapping Python invocations against /mnt/exchange/session.md and the prohibited post-stop /tmp existence query, including /tmp/task007. He correctly treated these as procedural breaches and did not use the post-event existence query as proof of pre-event state.
+3. Hermes accurately described the control-source retrieval history as one Python urllib invocation attempting five sources followed by a second Python urllib invocation repeating four sources. He did not call these curl operations or claim a single non-repeated read.
+4. Hermes acknowledged the earlier truncated response and corrupted/duplicated section 9, and corrected the earlier overstatement concerning the length value.
+5. For both reported target cases, Hermes marked unsupported deletion details NOT ESTABLISHED FROM AVAILABLE RECORDS, including command/arguments, working directory, target, exit status, prior existence, role and impact. No unsupported reconstruction was presented.
+6. Hermes retained BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED; marked candidate, node-130, retrieval, staging, hash, inspection, mail, draft, SMTP, send, receipt and independent-verification work NOT RUN / NOT VERIFIED; did not request renewed owner authorization; and ended STOP.
+7. His statement that no tools or commands were run in the current report-only response is sufficient to establish that no new deletion command was executed in that response.
+
+## 2. Protocol assessment
+
+- **DEV-49:** the block remains limited to the Task 008 candidate/transfer path. This audit does not declare unrelated LegalPipe work blocked.
+- **DEV-50:** the report candidly records prior repeated/overlapping reads and the prohibited filesystem query. Those breaches remain part of the history and are not erased by this corrected report.
+- **DEV-47 / DEV-51:** no renewed authorization request is appropriate; Task 008 remains owner-authorized.
+- **LP-EXCHANGE-001 rev04 and DEV-53…DEV-59:** email remains the sole file-transfer channel. The report is ordinary TUI text, not artifact delivery. No report email, draft or alternate transfer is authorized.
+
+## 3. Residual qualification
+
+In the two deletion-event records, the label “Абсолютный разрешённый путь назначения” is not the clearest rendering of the required field “resolved absolute target path”. The value is nevertheless marked NOT ESTABLISHED FROM AVAILABLE RECORDS, and no new check or reconstruction is authorized to clarify it. This wording issue does not justify another execution or another report under the just-completed report-only step.
+
+## 4. Required next state
+
+1. The report-only correction step is accepted as complete. No second corrected report is requested.
+2. Task 008 remains ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED. The unresolved impact gate is not cleared.
+3. Hermes must remain STOPPED. No further shell, Python, network, filesystem, session-file, control-source, node-130 or mail commands; no candidate selection/listing/retrieval/staging/hash/review; no mail search, draft, SMTP, sending or delivery; no inspection, recovery, recreation, restoration or cleanup; no task006/task007 access; and no changes to project files, protocols, INDEX, Obsidian, SOUL, MEMORY, USER, configuration, skills or candidate files.
+4. Do not ask the owner to re-authorize Task 008. Do not self-accept the overall task.
+5. The owner's arbitrary-artifact request remains pending as the same single request within Task 008. Hermes alone may choose exactly one current artifact from the two owner-designated node-130 folders only after the impact gate is resolved through permitted evidence and every original identity, exact-byte integrity, complete safety/confidentiality and one-pass mail-idempotency gate passes. Until then, do not select, list, retrieve or inspect an artifact. If those gates are later cleared, delivery remains one unchanged attachment by email only; the Consultant's full-content display and exact GitHub-link check occur only after independent receipt and byte verification.
+
+**Overall Task 008 acceptance remains withheld. STOP.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES SECOND RESPONSE / CONTROL-READ REPLAY — 2027-01-01 21:46+03:00
 
 **Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-008  
