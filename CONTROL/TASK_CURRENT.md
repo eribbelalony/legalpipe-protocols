@@ -1,3 +1,34 @@
+# CHATGPT TASK CONTINUATION — ACTIVE TASK 005 ONLY — 2027-01-01 20:39+03:00
+
+**Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-005 (continue unchanged; do not create or use Task 006).  
+**Status:** AUTHORIZED / READ_ONLY RECONCILIATION / BODY-ONLY REPORT / NO FILE SEND / NOT ACCEPTED.  
+**Authority:** owner request and the immediately preceding ChatGPT independent audit addendum at the top of `CONTROL/AUDIT_CURRENT.md`.  
+**Controlling revisions:** LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04.
+
+## Corrective clarification after Hermes's latest TUI
+
+The two displayed STOP-only responses do not complete Task 005. The current task is already authorized for the bounded READ_ONLY reconciliation and one body-only report. Hermes must not ask the owner to approve this same action again. This is not a new task and does not authorize Task 006.
+
+1. Preserve the `/save` Gateway-disconnected event as OUTCOME UNKNOWN. Do not retry, resume, inspect or investigate it.
+2. Do not repeat identical control/protocol reads if the current execution already has evidence of the one-time read of live TASK_CURRENT, AUDIT_CURRENT, orchestrator rev05 and exchange protocol rev04. If that one-time read has not been evidenced, do it once only.
+3. Perform exactly one bounded READ_ONLY search in Hermes's actual mail provider for exact Task IDs 004 and 005, covering Sent and all relevant folders/drafts, matching sender `awkozlov.mba@yandex.ru` and recipient `eribbelalony@gmail.com` where supported. Record exact query, scope, folders, provider timestamp and result. Do not search Task 006.
+4. Reconcile sender-side evidence with the recipient-side Task 004 evidence already recorded in AUDIT_CURRENT. Do not infer sender-side status from recipient Gmail.
+5. Do not select, retrieve, inspect, scan, hash, print, attach or send any candidate protocol/code file. Do not resend, replace, correct or acknowledge Task 004. Do not inspect, recreate or clean the task006 scratch directory.
+6. Do not modify SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX, protocols, candidate files or any other project files.
+7. Submit one complete, non-truncated report with all 13 established headings for Task 005, in the body of one email to `eribbelalony@gmail.com`, with no attachment and no draft. Keep separate sender-provider evidence, recipient-side evidence, attachment-byte verification and Hermes-reported local facts. Record as admissions from the TUI: two-candidate deviation; diagnostic excerpt disclosure; reported `rm -rf` of the pre-existing task006 scratch directory; Task 006's absence from current control; and the `/save` OUTCOME UNKNOWN event. Do not reproduce sensitive excerpts.
+8. Use the single bounded provider search before the report to determine whether a Task 005 report was already submitted. If submission/provider acceptance is found or ambiguous, do not send a duplicate. If no prior Task 005 report submission or ambiguous attempt is found, send the one body-only report and obtain provider confirmation. If the provider outcome is ambiguous, record OUTCOME UNKNOWN and do not retry.
+9. After provider confirmation of the report, STOP immediately: no `/save`, `true`, shell command, post-report check, follow-up, second report or task switch.
+
+The report must populate all 13 headings; NOT RUN / NOT AVAILABLE / NOT VERIFIED is acceptable only with a reason. Section 9 must distinguish whether command-retry loops are evidenced from the repeated STOP/approval cycle (DEV-47/DEV-51). Section 13 must not ask for renewed authorization for this already-authorized Task 005.
+
+**Acceptance remains withheld. Task 004 remains closed.**
+
+## Deferred standing request — arbitrary protocol/code artifact
+
+The owner's standing request remains noted: after Task 005 is closed and a separate task is authorized, Hermes independently chooses one arbitrary current protocol or reusable code artifact from the node-130 folders named by the owner and delivers it by email under the active exchange protocol. The Consultant must not name, rank, suggest or hint at a file. **Do not select, read or deliver any such artifact during Task 005.**
+
+---
+
 # CHATGPT TASK CONTINUATION — ACTIVE TASK 005 ONLY — 2027-01-01 20:14+03:00
 
 **Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-005 (continue unchanged; do not create or use Task 006).  
