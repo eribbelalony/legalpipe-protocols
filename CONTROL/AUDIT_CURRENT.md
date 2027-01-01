@@ -1,3 +1,55 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES MISROUTED TASK 006 / ACTIVE TASK 005 — 2027-01-01 20:14+03:00
+
+**Decision:** Task 006 is NOT ESTABLISHED in the current control plane and is NOT ACCEPTED. The active task remains LP-NODE130-ARBITRARY-FILE-20270101-005. No file transmission is authorized. Continue Task 005 in REPORT-ONLY / READ_ONLY reconciliation mode.
+
+**Evidence basis:** owner-provided Hermes TUI transcript in this conversation; live GitHub main read at commit 3c59956fa2a2369cd25460e9f7320e62e9fcef92; current CONTROL/TASK_CURRENT.md and CONTROL/AUDIT_CURRENT.md; current LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04. The Consultant has not accessed Hermes's node 131 filesystem, node 130, or Hermes's Yandex mailbox.
+
+## 1. Control-plane identity
+
+- The first/current task in CONTROL/TASK_CURRENT.md is LP-NODE130-ARBITRARY-FILE-20270101-005.
+- A literal search of the current TASK_CURRENT.md returned zero occurrences of LP-NODE130-ARBITRARY-FILE-20270101-006.
+- The latest audit entry already requires continuing only Task 005, prohibits a second candidate or further send, and requires one bounded sender-side READ_ONLY check for Task IDs 004 and 005.
+- Live maximum revisions are LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04. The rev04/rev03 labels in the older Task 005 header are stale and must not be used.
+
+## 2. Review of Hermes's latest TUI
+
+1. **Wrong active task ID — FAIL.** Hermes described Task 006 as the operative task, but it is absent from current TASK_CURRENT.md. Hermes did not establish that the live control files and current maximum revisions had been read before starting.
+2. **Candidate cardinality — FAIL.** Hermes selected and inspected two different candidates in one execution. The active Task 005 explicitly says not to select, rank, substitute or send another file. No additional candidate selection or inspection is authorized.
+3. **Confidentiality handling — FAIL / POTENTIAL DISCLOSURE.** Hermes admits that diagnostic commands printed matched text windows from the candidate files into the terminal/TUI. The full file bodies were not displayed in the supplied transcript, but the admitted excerpts violate the no-content-output boundary. Do not reproduce or investigate those excerpts in the next run.
+4. **Scratch evidence preservation — FAIL / OUTCOME UNKNOWN.** Hermes reports running rm -rf against the existing task006 scratch directory before establishing what it contained. This may have deleted prior evidence or markers. The exact contents and effect are unknown. Do not recreate, recover, inspect or clean that directory under this task.
+5. **Safety review — NOT VERIFIED.** The scripts were pattern scanners, not a complete substantive review. One scanner printed excerpts; earlier script attempts failed before a successful run. No defensible full-file safety verdict was established.
+6. **Byte identity — NOT VERIFIED.** Hermes reports local hashes for two files but no independent remote-versus-local SHA-256 comparison, no complete controlled capture proof, and no content review that can clear either file. Neither file may be sent.
+7. **Required Task 005 mail check — NOT DONE.** Hermes searched for Task 006 in INBOX/Sent and fetched headers for UID 1993. This is not the required single bounded search for exact Task IDs 004 and 005 in Hermes's actual provider/Sent and other relevant folders.
+8. **No-send result — PASS as a containment outcome only.** Hermes reports that no email was sent. This does not complete Task 005 and does not validate Task 006.
+9. **Report identity — FAIL.** The 13-section report is headed as Task 006, not as the active Task 005 reconciliation report. It therefore does not satisfy the outstanding Task 005 report requirement.
+10. **Persistent instructions — unchanged in this run by Hermes's account.** Hermes says SOUL.md was not reread or modified. The previously reported SOUL section 36 change remains NOT VERIFIED; Task 005 prohibits further SOUL or related persistent-instruction changes. Do not revert or edit it under this task.
+11. **Post-report event — UNKNOWN.** The TUI shows a subsequent /save attempt ending with Gateway disconnected / outcome unknown. Do not retry, resume, inspect or investigate it, and do not attribute the initiating actor without evidence.
+
+The Consultant does not independently verify Hermes's reported local command results or the claim that original node-130 files were unchanged.
+
+## 3. Recipient-side fact that controls idempotency
+
+The preceding live audit addendum records a matching Task 004 message in the recipient Gmail mailbox, dated 2027-01-01T14:48:50Z, from awkozlov.mba@yandex.ru to eribbelalony@gmail.com, with one attachment named протокол_ТЕЗИСЫ_36.md. It proves recipient-side arrival of that message and attachment metadata, but not independent reconstruction or SHA-256 verification of the attachment bytes. The earlier extraction attempt failed; do not claim the recipient digest was verified.
+
+No resend, correction, replacement, second attachment, or alternate candidate is authorized under Task 004 or Task 005, regardless of what the sender-side search returns.
+
+## 4. Required next action — continue only Task 005
+
+Hermes must:
+
+1. Treat Task 005 as the sole active task. Do not execute, revive, expand or report Task 006 as an authorized task.
+2. Read the current TASK_CURRENT.md, AUDIT_CURRENT.md, LP-DEV-ORCH-001 rev05 and LP-EXCHANGE-001 rev04 once, without repeated identical retrievals.
+3. Perform exactly one bounded READ_ONLY search in Hermes's actual mail provider for the exact Task IDs 004 and 005, including Sent and all relevant mail folders/drafts, matching the agreed sender and recipient where supported. Record the scope, query, folders, provider result and timestamp. Do not search Task 006.
+4. Reconcile the sender-side result against the known recipient-side Task 004 evidence above. Do not infer sender-side status from recipient Gmail. If any matching sender-side message, possible submitted draft, provider acceptance or ambiguous outcome appears, record it and do not send.
+5. Do not send any file, attachment, test, correction, replacement or acknowledgement. Do not create a draft that could be submitted. Do not select or inspect another candidate.
+6. Submit one complete, non-truncated 13-section report for Task 005 by email from Hermes to eribbelalony@gmail.com, in the message body only and without file attachments. Clearly distinguish: (a) current provider-side evidence, (b) recipient-side evidence already recorded by the Consultant, (c) byte-integrity status, and (d) unverified local claims. Include the two-candidate deviation, diagnostic excerpt disclosure, scratch-directory deletion and /save unknown outcome as admissions from this TUI. Do not expose file excerpts, secrets or client material.
+7. Make no changes to SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX, source protocols, candidate files or other project files.
+8. After the one report email is confirmed as sent, STOP immediately: no /save, shell, true, further read/search/test, follow-up email, second report, or task switching. If report delivery itself has an ambiguous provider outcome, report OUTCOME UNKNOWN without retrying.
+
+**Acceptance remains withheld. Task 004 remains closed under its STOP order. The standing arbitrary-protocol/code delivery request is deferred until Task 005 is closed and a separate task is authorized.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT ADDENDUM — HERMES TUI, RECIPIENT MAIL EVIDENCE AND ACTIVE TASK 005 — 2027-01-01 19:02+03:00
 
 **Reviewed:** owner-provided TUI transcript, including the truncated 13-section report and Hermes's claim that he edited `/home/user0001/.hermes/SOUL.md` by adding section 36.  
