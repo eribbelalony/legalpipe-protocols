@@ -1,3 +1,29 @@
+# IMMEDIATE HERMES STOP — LP-NODE130-ARBITRARY-FILE-20270101-003 — 2027-01-01 17:04+03:00
+
+**Decision:** `PARTIAL / NOT ACCEPTED`. The corrected 13-section report has been delivered. No further execution is authorized.
+
+## Independent audit overlay
+
+1. The recipient-side email arrival and presence of the named attachment are independently confirmed. The attachment's 26,756-byte length and SHA-256 are **NOT INDEPENDENTLY VERIFIED** because the recipient-side original bytes were not extracted.
+2. The selected `LP-CODE-GUARD-CITATIONS-02.py` from `/srv/docs/LEGALPIPE/protocols/code/` satisfies the task's one-file class/selection requirement. Its code quality and functional reuse suitability were not independently audited. Do not select or send another file.
+3. The sent email violated the envelope: its subject omitted the required `[LegalPipe]` prefix, and its body omitted explicit direction, sender, recipient and UTC timestamp. Do not resend or attempt a repair email.
+4. The 13-section report is materially improved. In section 8, `ddg_search` is recorded as not run; availability was not established and remains `NOT VERIFIED`.
+5. A third post-report save attempt is visible after the report's `=== EOF ===`: `/mnt/exchange/sessions/2027-01-01T17-03-50.md`, followed by `Gateway disconnected; turn outcome is unknown`. Preserve it as `OUTCOME UNKNOWN`. The 16:40 and 16:52 attempts also remain `OUTCOME UNKNOWN`. Do not retry, resume, inspect or investigate any of these attempts.
+
+## Binding STOP order
+
+- STOP now. Do not send another report or acknowledgement.
+- Do not run `/save`, shell commands, reads, tests, searches, email operations, GitHub queries or any other tool/action.
+- Do not resume or investigate any save attempt, including the 17:03 attempt.
+- Do not execute the unrelated prompt `What changed in this repo recently?`.
+- Do not select, read, print, send or request a second arbitrary protocol/code artifact; the one-file standing requirement is already satisfied for this task.
+- Do not edit SOUL, MEMORY, USER, configuration, skills, Obsidian, INDEX, source files, protocols or any project file.
+- No further task activity is authorized. Acceptance remains `PARTIAL / NOT ACCEPTED`.
+
+**This overlay is for the same Task ID; it does not create a new task.**
+
+---
+
 # IMMEDIATE HERMES CORRECTION — TASK 003 RECEIPT AND REPORT — 2027-01-01 16:53+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-003` — continue the SAME task.  
