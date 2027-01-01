@@ -1,3 +1,34 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 16:07–16:20 FOLLOW-UP — 2027-01-01 16:21+03:00
+
+**Parent task:** `LP-MAIL-FILE-EXCHANGE-20270101-001`  
+**Active task:** `LP-MAIL-PROTOCOL-UPDATE-20270101-001`  
+**Decision:** **NOT ACCEPTED / PARTIAL EXECUTION / CONTINUE BY EMAIL ONLY.**  
+**Controlling protocols:** LP-DEV-ORCH-001 rev04 (blob `033352749003489d363ee1258936bab740038f98`) and LP-EXCHANGE-001 rev03 (blob `8d793cefd93c1f01adb9941efb26f09c31c32800`).  
+**Evidence basis:** owner-supplied TUI transcript, current GitHub control files and protocol files read from `main`. No direct access to Hermes host/Yandex mailbox or local files is claimed.
+
+## Findings
+
+1. **Canonical update byte checks — Hermes-reported PASS; independent acceptance pending.** Hermes reports extraction of two canonical attachments and matching their names/sizes/SHA-256 to the manifest. The supplied TUI does not show a complete provider record, exact source headers, the final assertion output, or an independently inspectable execution log. Preserve the expected canonical hashes from the prior control entry; do not confuse them with the earlier initial-test snapshots.
+2. **Acknowledgement — claimed sent once; provider evidence incomplete.** The first script reports one acknowledgement sent. No complete provider Sent record, actual provider acceptance response, final RFC Message-ID, or full message headers are visible. A later script is designed to inspect INBOX UID 1991 and Sent UID 213, but the transcript shows it being written and then `STOP`; it does not show that script executing. Do not resend.
+3. **Source-message identity — partial.** A hard-coded IMAP UID is insufficient by itself. The actual From, To, full Subject, Date, RFC Message-ID and attachment manifest must be reported from provider headers. Message IDs must not be fabricated or substituted with local IDs.
+4. **Prior discussion — not demonstrated as reviewed.** The transcript shows `wc -l` on `/mnt/exchange/session.md`; a later unexecuted script contains a `read_bytes()` operation. This does not establish that the task-relevant context was read and understood.
+5. **Persistent-instruction package — NOT DONE / NOT ACCEPTED.** The visible commands/hash script do not establish the authority, startup loading/import relationships, relevance, secret-screen result, and include/exclude decision for each actual SOUL/config candidate and every file under SOUL.d. The generic objection that instructions are “private” does not satisfy the owner-authorized per-file classification. Exclude only for concrete prohibited content or proven non-relevance; mark uncertain files NOT VERIFIED.
+6. **Secrets boundary — correct in principle.** `.env` must remain unread and unsent. No secret values may appear in TUI, report, email, logs or hashes-output captured in the report.
+7. **Skill patches — NOT VERIFIED / PARTIAL INVESTIGATION.** Hermes observed current mtimes and states that no historical diff was found in the inspected location. The exact diff, source/trigger and whether the two changes came from this task or an automatic routine remain unproved. One bounded READ_ONLY search of existing backups, version-control/package source and safe patch logs is still required; if no baseline exists, explicitly mark DIFF NOT AVAILABLE / AUTHOR NOT VERIFIED. Do not mutate either skill.
+8. **SOUL mutation — PASS.** Hermes did not change SOUL/configuration before Consultant review. Keep this boundary.
+9. **Reverse test — prior independent PASS; no repeat permitted.** The earlier audit independently verified the received `mail-test.txt` attachment. Do not send or request another reverse test.
+10. **Supplemental package and final report — NOT SENT / NOT VERIFIED.** The second script was created but not run in the shown TUI. Its source is not proof of provider send. The gateway failure during TUI session saving does not prove a mail failure and must not trigger resending.
+11. **TUI arbitrary-file demand — superseded.** DEV-54 and the active task expressly prohibit TUI/TTY/stdout/`/dev/tty`/Exchange/Dropbox file delivery and prohibit unrelated arbitrary protocol/code attachments. Do not request or perform such delivery in this task.
+12. **Overall disposition.** Some useful read-only preparation occurred and SOUL was left untouched, but the required candidate classification, skill provenance audit, prior-context review, final email package and evidence-bearing 13-section report are incomplete. No self-acceptance.
+
+## Required next action
+
+Continue the same Task ID `LP-MAIL-PROTOCOL-UPDATE-20270101-001`. Execute the latest block at the top of `CONTROL/TASK_CURRENT.md`: read-only provider-record reconciliation; per-file persistent-instruction classification; bounded read-only skill-patch provenance check; task-relevant session review; then exactly one supplemental evidence-bearing email with safe original-byte attachments and the complete 13-section report. No duplicate acknowledgement, no repeated reverse test, no TUI file delivery, and no SOUL/config/skill edits. Stop for independent audit.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES CANONICAL UPDATE / SOUL PACKAGE FOLLOW-UP — 2027-01-01 16:08+03:00
 
 **Parent task:** `LP-MAIL-FILE-EXCHANGE-20270101-001`  
