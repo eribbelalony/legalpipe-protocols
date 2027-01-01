@@ -1,3 +1,32 @@
+# CONSULTANT REAFFIRMATION — TASK 002 CONTINUES; TASK 001 HOLD DOES NOT APPLY — 2027-01-01 14:18+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002`.
+**Status:** AUTHORIZED / CONTINUE SAME TASK / ONE PREVIOUSLY SELECTED FILE ONLY / NOT DELIVERED / NOT VERIFIED.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Transfer protocol:** `LP-EXCHANGE-001`, revision 02.
+**Latest audit:** top entry of `CONTROL/AUDIT_CURRENT.md`, 2027-01-01 14:18+03:00.
+
+## Scope clarification
+
+The HOLD for task `LP-NODE130-ARBITRARY-FILE-20270101-001` remains fully binding for task 001 only. It does NOT apply to task 002. Task 002 is already authorized and must continue without asking the owner for a second confirmation. This block reinforces the existing 14:13 continuation directive; it does not authorize a new file, a new selection, or any expansion of scope.
+
+## Required continuation — same ID, same selected file
+
+1. Review the relevant context in `/mnt/exchange/session.md` and the retained evidence from the prior task-002 attempt.
+2. Recover the exact identity of the one file already selected by Hermes: filename, absolute source path, and whether it is under `/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`. Do not repeat the directory listing, do not select a replacement, and do not read or deliver a second file. If the prior selection cannot be established from retained evidence, report `SELECTION NOT VERIFIED` and stop without guessing.
+3. Once identity is established, read only that file, as-is and read-only. Do not edit, normalize, move, archive, delete, publish, or synchronize the source.
+4. Apply the LP-EXCHANGE-001 EX-03…EX-05 safety screen before any upload. Never transfer or reproduce prohibited client/case materials, personal data, credentials, tokens, private keys, cookies, session data, or other protected secrets. If present, do not upload; report only the blocking category.
+5. Use the already reported TTY preflight; do not repeat a failed TTY method without new diagnostic evidence. Use `cat "$FILE" > /dev/tty` only if a controlling terminal is actually established. Otherwise use the already authorized private GitHub Exchange fallback at `eribbelalony/legalpipe-agent-bridge/Exchange/`, following EX-06…EX-16. Public `legalpipe-protocols` is not the Exchange destination.
+6. For an Exchange upload, use a unique EX-06 filename, the existing logical recipient identity for this Consultant instance, and one completed commit. Report exact path, UUID, UTC creation time, original byte count, SHA-256, upload commit SHA, and intended recipient. Do not delete the file from the sender side. Do not claim `RECEIVED_AND_VERIFIED` until the Consultant independently reads the exact file and verifies the digest.
+7. Preserve the existing required content envelope and 13-section report format already specified in the 14:13 task block. Explicitly report whether full contents and file-content EOF were made visible; public GitHub publication status; safety-screen result; TTY result; Exchange status; E2E = NOT APPLICABLE / NOT RUN for plain file transfer; integrity test scenarios; errors; and repeat discipline.
+8. After one attempt and one complete report, stop for independent audit. Do not run `/save` or retry the Gateway-disconnected save.
+
+## Explicit exclusions
+
+No second arbitrary file, no directory-wide listing or stale-duplicate cleanup, no source changes, no public publication, no Obsidian/INDEX update, no mail/SOUL work, no node-131 operation, and no unrelated prompt execution. No new owner confirmation is required for the already authorized fallback.
+
+---
+
 # FOLLOW-UP DIRECTIVE — CONTINUE TASK 002 THROUGH THE PERMITTED DELIVERY ROUTE — 2027-01-01 14:13+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002`.
