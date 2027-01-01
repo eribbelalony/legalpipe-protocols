@@ -1,3 +1,37 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 14:17 TASK 002 HOLD MISAPPLICATION — 2027-01-01 14:18+03:00
+
+**Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / INCOMPLETE / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. No self-acceptance.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Controlling transfer protocol:** `LP-EXCHANGE-001`, revision 02.
+**Evidence reviewed:** owner-supplied TUI transcript after the 14:13 task-002 continuation directive; current `CONTROL/TASK_CURRENT.md`; prior task-002 audit; orchestrator revision 03; Exchange revision 02.
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes local cache/session contents, the physical TTY/TUI, or the selected source. Local reads and command outcomes are treated as Hermes-reported unless their results are visibly present in the supplied transcript.
+
+## Findings
+
+1. **Task identity and authority — PASS.** Task 002 remains a separately authorized task. Task 001 remains OPEN / NOT ACCEPTED / NOT DELIVERED / NOT VERIFIED / READ_ONLY / HOLD. The task-001 HOLD applies only to task 001 and does not suspend task 002.
+
+2. **Evidence-recovery attempt — PARTIAL / NOT VERIFIED.** The supplied TUI shows Hermes fetched a pinned historical copy of `TASK_CURRENT.md`, searched it for selection-related terms, and attempted to inspect retained local terminal/cache JSON artifacts. The transcript does not show the actual recovered filename, exact source path, listing/cache contents, or a verified selection. It also does not show that `/mnt/exchange/session.md` was opened and reviewed. These attempts cannot be counted as successful recovery or as completion of the required session-context review.
+
+3. **HOLD application — FAIL.** After those evidence-recovery commands, Hermes stated: “HOLD сохранён. Новых действий не выполняю. Ожидаю отдельного явного распоряжения о снятии HOLD.” This incorrectly carries the task-001 HOLD into task 002. The top block of the current task file expressly says to continue task 002 and separately limits HOLD to task 001. No additional release is required for task 002.
+
+4. **Source identity, read, and delivery — NOT COMPLETED.** No selected filename/path is disclosed in the transcript. No successful source read, safety screen, byte count, SHA-256, full source body, content EOF, or transfer manifest is evidenced. The file remains NOT DELIVERED / NOT VERIFIED.
+
+5. **Fallback route — FAIL / NOT ATTEMPTED.** The 14:13 task overlay explicitly authorizes private GitHub Exchange under LP-EXCHANGE-001 revision 02 when the direct TTY route is unavailable. The transcript does not show a controlling TTY becoming available or an Exchange upload. DEV-05, DEV-18, DEV-21, DEV-46, DEV-49 and DEV-50 require a narrow, evidence-based blocker and use of a permitted alternative rather than stopping because one output channel failed. EX-33 and EX-34 confirm the fallback order and that TTY unavailability alone is not a global blocker.
+
+6. **Exchange safety gate remains mandatory.** Before upload, the selected file must be screened against EX-03…EX-05. Client/case materials, personal or special-category personal data, credentials, passwords, API tokens, private keys, cookies, session data, and other prohibited confidential material must not be uploaded or reproduced. If a prohibited category is present, do not upload; report only the category and mark the transfer BLOCKED / NOT VERIFIED.
+
+7. **Post-report save — UNKNOWN; do not retry.** The TUI shows `/save md /mnt/exchange/sessions/2027-01-01T14-17-27.md` ending with “Gateway disconnected; turn outcome is unknown.” Completion is not established. Do not retry or describe it as saved.
+
+8. **Unrelated prompt — OUT OF SCOPE.** The trailing Qwen prompt “What changed in this repo recently?” is unrelated to task 002 and is not authorized by the task overlay. Do not execute it as part of this task.
+
+9. **No source mutation or cleanup evidenced.** No source edit, public-repository publication, Obsidian/INDEX change, directory cleanup, duplicate move/archive/delete, node-131 operation, or second-file selection is authorized or evidenced.
+
+## Disposition
+
+Task 002 remains **AUTHORIZED / INCOMPLETE / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. The latest TUI does not close the task. Continue under the existing task ID and the top continuation block of `CONTROL/TASK_CURRENT.md`: review the relevant `/mnt/exchange/session.md` context, recover the identity of the already selected single file from retained evidence without re-listing or reselecting, and only then read and safely deliver that same file. If its identity cannot be recovered, report `SELECTION NOT VERIFIED` and stop without guessing. If the direct route is unavailable, use the expressly authorized private Exchange fallback after the safety gate. No second file, cleanup, source modification, or further owner confirmation is authorized.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES TASK 002 DELIVERY ATTEMPT — 2027-01-01 14:13+03:00
 
 **Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / INCOMPLETE / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. No self-acceptance.
