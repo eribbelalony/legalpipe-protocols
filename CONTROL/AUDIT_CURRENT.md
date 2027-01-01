@@ -30,7 +30,7 @@
 
 ## Disposition
 
-- Keep `LP-MAIL-FILE-EXCHANGE-20270101-001` and `LP-MAIL-PROTOCOL-UPDATE-20270101-001` at **PARTIAL / NOT ACCEPTED** until recipient-side evidence and all required criteria are independently satisfied.
+- Keep `LP-MAIL-FILE-EXCHANGE-20270101-001` and `LP-MAIL-PROTOCOL-UPDATE-20270101-001` at **PARTIAL / NOT ACCEPTED / PAUSED**. Do not continue either task under its old Task ID; any future continuation requires a separate explicit task.
 - Keep task `LP-NODE130-ARBITRARY-FILE-20270101-002` **NOT ACCEPTED**. Do not perform further work under that task.
 - The owner has issued a separate, narrowly scoped task `LP-NODE130-ARBITRARY-FILE-20270101-003`. Its authorization and exclusions are recorded at the top of `CONTROL/TASK_CURRENT.md`. It permits exactly one Hermes-selected, non-sensitive file to be delivered as an original-byte email attachment, and nothing else.
 - No conclusion is made here about the actual contents of Hermes's local skill, SOUL, configuration, Obsidian, or mail store beyond what is explicitly visible in the supplied TUI.
