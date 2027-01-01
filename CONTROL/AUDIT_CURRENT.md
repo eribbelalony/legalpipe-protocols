@@ -1,3 +1,33 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 17:03 TUI / POST-REPORT STOP BREACH — 2027-01-01 17:04+03:00
+
+**Task:** `LP-NODE130-ARBITRARY-FILE-20270101-003`
+**Decision:** **PARTIAL / NOT ACCEPTED.** The corrected 13-section report is materially improved, but the subsequent post-report `/save` attempt violates the explicit STOP condition.
+**Live repository baseline:** `main` HEAD `17fdb4cc3eca2bd218eb87164c5535cccc4b1b92`; commit timestamp `2027-01-01T14:00:53Z` (17:00:53+03:00). Control files and protocols were fetched from this live branch at approximately 17:04+03:00.
+**Controlling protocols:** [LP-DEV-ORCH-001 rev04](https://github.com/eribbelalony/legalpipe-protocols/blob/main/protocols/protocol_legalpipe_development_orchestrator_04.md) (blob `033352749003489d363ee1258936bab740038f98`); [LP-EXCHANGE-001 rev03](https://github.com/eribbelalony/legalpipe-protocols/blob/main/protocols/%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB_%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD%D0%B0_%D1%84%D0%B0%D0%B9%D0%BB%D0%B0%D0%BC%D0%B8_03.md) (blob `8d793cefd93c1f01adb9941efb26f09c31c32800`).
+**Control snapshots before this audit:** [TASK_CURRENT.md](https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/TASK_CURRENT.md) blob `36f78f193bde8d24152124e070da6f2d76a19b20`; [AUDIT_CURRENT.md](https://github.com/eribbelalony/legalpipe-protocols/blob/main/CONTROL/AUDIT_CURRENT.md) blob `60b72b0a0a4370b0d892a3bc170cbc7cd400a4fe`.
+
+## Findings
+
+1. **Current task and report — PASS WITH LIMITATIONS.** The active task is `LP-NODE130-ARBITRARY-FILE-20270101-003`, not the older `LP-DIAG-20261230-003`. Hermes supplied a substantially improved, populated 13-section report. It honestly distinguishes historical sender-side checks from the Consultant's independent INBOX finding and does not claim that the attachment hash was independently verified.
+2. **Receipt and attachment presence — PASS.** The exact RFC Message-ID was independently found in the recipient's Gmail INBOX; the message has the expected sender, recipient, task-related subject, date, and one named attachment. This establishes message arrival and attachment presence only.
+3. **Attachment integrity — NOT VERIFIED.** The stated 26,756 bytes and SHA-256 `42e7b35b9ebaed193841f08d1c7821ca2dc253c4cfe6b9b2454db027b342e5ac` remain sender-reported. The recipient-side attachment bytes were not extracted for an independent digest. Under DEV-57 / EX-46 the status must not be `RECEIVED_AND_VERIFIED` or fully accepted.
+4. **Artifact selection — PASS AS TO FILE CLASS ONLY.** `LP-CODE-GUARD-CITATIONS-02.py` was selected by Hermes from `/srv/docs/LEGALPIPE/protocols/code/`, which is an authorized class for the one arbitrary artifact. The Consultant did not nominate it. The source contents and functional/reuse suitability were not independently reviewed, so this is not a code-quality approval. The task overlay says this selection satisfies the standing one-artifact request; no second file may be selected or sent.
+5. **Email envelope — FAIL / PARTIAL.** The actual subject omitted the mandatory `[LegalPipe]` prefix and therefore did not begin with `[LegalPipe][LP-NODE130-ARBITRARY-FILE-20270101-003]`. The body omitted explicit direction, sender, recipient and UTC timestamp. These are DEV-55/56 and EX-44 deviations. The sent message must not be repaired by resending.
+6. **13-section report quality — MOSTLY PASS, ONE REPORTING GAP.** The corrected report fills the previously missing/weak sections, describes the independent receipt, envelope deviations, bounded repeats, scenarios and conclusion. Section 8 states that `ddg_search` was not run, but does not establish whether the MCP tool was available; availability therefore remains NOT VERIFIED. No search results may be invented.
+7. **Post-report STOP — FAIL.** After the 13-section report ended with `=== EOF ===`, the supplied TUI shows a further `/save md /mnt/exchange/sessions/2027-01-01T17-03-50.md` attempt, followed by `Gateway disconnected; turn outcome is unknown`. This is a third observed post-report save attempt in addition to the earlier 16:40 and 16:52 attempts. Record the 17:03 attempt as `OUTCOME UNKNOWN`; do not retry, resume, inspect or investigate it. The earlier two attempts also remain `OUTCOME UNKNOWN`.
+8. **Unrelated prompt — DO NOT EXECUTE.** The visible `What changed in this repo recently?` prompt is expressly excluded by the current task overlay. No repository-history query or other action is authorized under this task.
+9. **No further artifact or correction cycle.** The selected code file already satisfies the one-artifact selection; no second file or protocol is to be selected or transmitted. The already delivered report is not to be followed by another save, email, read, test, unrelated query, or report-correction cycle. The current task ends in STOP with acceptance withheld.
+
+## Required state
+
+- Task: `PARTIAL / NOT ACCEPTED`.
+- Mail: `RECEIVED / ATTACHMENT PRESENT` independently; attachment byte count and SHA-256 `NOT VERIFIED` by recipient.
+- Envelope: `FAIL / PARTIAL`; no resend.
+- Three post-report save attempts: `OUTCOME UNKNOWN`; no retries or investigations.
+- Hermes: immediate STOP; no further task activity or acknowledgement is required.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 16:52 TUI / TASK 003 REPORT CORRECTION — 2027-01-01 16:59+03:00
 
 **Task:** `LP-NODE130-ARBITRARY-FILE-20270101-003`  
