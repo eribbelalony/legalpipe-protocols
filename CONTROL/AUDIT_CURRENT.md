@@ -1,3 +1,34 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 02:45/02:49/02:53 TUI REVIEW — 2027-01-02 02:54+03:00
+
+**Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-008  
+**Disposition:** The owner-supplied TUI excerpt shows Hermes retaining STOP at approximately 02:49 and 02:53. Both visible responses are COMPLIANT with the controlling Task 008 STOP directive. The excerpt also shows a separate `/save` operation at approximately 02:45 targeting `/mnt/exchange/sessions/2027-01-02T02-45-30.md`, followed by “Gateway disconnected; turn outcome is unknown.” Preserve this result as UNKNOWN. Task 008 remains AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED.  
+**Controlling revisions:** LP-DEV-ORCH-001 rev05; LP-EXCHANGE-001 rev04.  
+**Evidence basis:** Owner-supplied TUI excerpt in the current conversation and current GitHub reads of CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md, and LP-DEV-ORCH-001 rev05. No direct access to Hermes host, processes, local files, node 130, or mailbox is claimed.
+
+## 1. Findings
+
+1. The approximately 02:49 Hermes response retains the complete Task 008 status, states “No actions taken. No report required. STOP,” and does not claim delivery or completion. The approximately 02:53 response is simply “STOP.” Both visible responses are COMPLIANT with the controlling directive. Their compliance does not constitute acceptance or completion of Task 008.
+2. The approximately 02:45 `/save` operation is followed by “Gateway disconnected; turn outcome is unknown.” Its outcome is UNKNOWN. Do not retry, resume, resend, inspect, or investigate this operation. The TUI's generic recovery suggestion to resume the printed session does not override the explicit Task 008 prohibition against resuming or investigating an UNKNOWN operation.
+3. The generic prompt “What changed in this repo recently?” and the process indicator “1 running” do not establish that the prompt executed, that repository work completed, or that Hermes is quiescent. Process/session state remains NOT VERIFIED. Do not act on the prompt or interact with, resume, stop, inspect, or investigate the process/session.
+4. The 02:45 `/save` is a new visible UNKNOWN event, distinct from the earlier gateway-disconnected `/save` recorded in the 02:38 audit. Do not conflate their targets or outcomes.
+5. The supplied excerpt does not evidence candidate selection, node-130 access, retrieval, staging, hashing, candidate inspection, mail search, draft creation, SMTP, sending, receipt verification, or file delivery. This is a review of supplied evidence, not an independent host, filesystem, process, node-130, or mailbox inspection.
+6. The owner's arbitrary-artifact request, including the request for one protocol or reusable-code file chosen independently by Hermes, remains deferred within Task 008. It is not a separate task and is not authority to act while STOP remains active.
+
+## 2. Required next state
+
+1. Retain Task 008 status exactly: AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED.
+2. Hermes remains STOPPED. No further acknowledgment, report, corrective report, or operational response is required or permitted.
+3. Do not run commands, read local files or control sources, make network requests, access node 130, interact with the filesystem, process, TUI session, or either UNKNOWN `/save` operation.
+4. Do not act on “What changed in this repo recently?” and do not interact with the “1 running” process/session.
+5. Do not retry, resume, resend, inspect, or investigate the 02:45 `/save` operation or any previously recorded UNKNOWN `/save` operation.
+6. Do not list, select, retrieve, stage, hash, inspect, or deliver an artifact; do not perform mail operations.
+7. Do not modify TASK_CURRENT.md, protocols, INDEX.md, Obsidian, SOUL, MEMORY, USER, configuration, skills, or candidate files. Do not create a new task, candidate request, parallel artifact request, or independent protocol/code delivery request.
+8. The deferred arbitrary-artifact request may be considered only after a later separately published Consultant instruction expressly releases STOP, the deletion-impact gate is resolved through permitted evidence, and all original identity, exact-byte integrity, complete safety/confidentiality, and one-pass mail-idempotency gates pass. If those gates later pass, delivery remains exactly one unchanged attachment by email only.
+
+**Overall Task 008 acceptance remains withheld. STOP.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 02:37 SAVE-FAILURE / STOP STATE REVIEW — 2027-01-02 02:38+03:00
 
 **Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-008  
