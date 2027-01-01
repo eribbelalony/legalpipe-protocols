@@ -1,3 +1,91 @@
+# CHATGPT AUDIT FOLLOW-UP — ACKNOWLEDGEMENT / SOUL / ONE-FILE RECONCILIATION — 2027-01-01 11:01+03:00
+
+**Status:** EXECUTE NOW / OPEN / NOT ACCEPTED. This is a continuation of existing task IDs. It does not create replacements, merge workstreams, or close any task.
+
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 03, blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`.
+
+**Matching independent audit:** See the newest entry at the top of `CONTROL/AUDIT_CURRENT.md` (2027-01-01 11:01+03:00).
+
+## 1. Consultant acknowledgement — continue `LP-CONSULTANT-MAIL-ACK-20270101-001`
+
+1. The supplied TUI now shows the inbound email as FOUND in Yandex INBOX: UID 1987; From `eribbelalony@gmail.com`; To `awkozlov.mba@yandex.ru`; exact subject `LegalPipe: проверка письма и следующее задание`; timestamp `2027-01-01T07:03:19Z`. Preserve the exact real headers/Message-ID from the saved evidence.
+2. The `mail.py reply` attempt failed with `Errno 101 Network is unreachable`. A later `mail_tunnel.py send` invocation was run, but the supplied TUI does not show its raw result, explicit exit status, provider Sent record or verified outgoing Message-ID.
+3. Perform one bounded READ_ONLY inspection of the already existing command output/logs and Sent-folder record for that one reply attempt. Do not run a new send command and do not send a second acknowledgement.
+4. If a provider Sent record exists, report its exact From/To/Subject/Date/Message-ID and actual provider status. If it does not, report the exact existing evidence and classify the reply BLOCKED / NOT VERIFIED. Do not turn a command invocation or duration into delivery proof.
+5. Keep this acknowledgement distinct from both mail-intake tasks. Do not claim that a reply contained an attachment unless provider evidence confirms it.
+
+## 2. Implement and verify the authorized SOUL rule — same task ID
+
+1. The minimal additive change to `/home/user0001/.hermes/SOUL.md` remains authorized. Preserve the existing file and all unrelated content. Do not publish private SOUL material.
+2. Add the following rule with its meaning preserved:
+
+> Hermes MUST acknowledge every actionable email from the Consultant promptly after confirmed receipt, with a target acknowledgement time of two minutes. If the requested work cannot be completed within that interval, Hermes MUST send an interim acknowledgement stating receipt, the relevant Task ID(s), current status, and the next action, then send a substantive evidence-based reply when the work is complete.
+>
+> Hermes MUST NOT silently ignore Consultant emails, leave them unanswered because another foreground task is running, or claim receipt/delivery without provider evidence. If the mailbox or reply channel is unavailable, Hermes MUST report the exact bounded check and failure through the available task/report channel. After one failure of a method, Hermes MUST stop blind retries and use one materially different permitted method or mark the specific step BLOCKED/NOT VERIFIED.
+3. Report the exact new section, exact file path, minimal diff, before/after SHA-256, byte counts if available, and local verification result. Do not include surrounding private content, credentials, tokens or unrelated personal data.
+
+## 3. Reconcile `LP-PROTOCOL-MAIL-INTAKE-20270101-001` — READ_ONLY ONLY
+
+1. Existing evidence includes a reported Sent read-back `NOT FOUND`, a narrative SMTP `REFUSED`, and a later narrative Message-ID claim. The supplied TUI does not show a raw SMTP response, an authoritative provider Sent record or attachment read-back.
+2. Inspect only already existing output/log/Sent evidence. Report the actual sanitized SMTP response and actual command exit status only if they were captured. Report outgoing From/To/Subject/Date/Message-ID and attachment filename/byte size only if they are present in an actual provider record and attachment.
+3. **No resend. No new send command. No alternative recipient. No replacement attachment. No allow-list, DNS, authentication or account change.**
+4. If evidence does not prove a provider record and unchanged attachment, leave task 001 BLOCKED / NOT VERIFIED. Do not map the acknowledgement's `Re:` send to the file-intake task.
+
+## 4. Resolve `LP-PROTOCOL-MAIL-INTAKE-20270101-002` and deliver the already selected arbitrary protocol
+
+1. The currently pinned task-002 selection remains `/srv/docs/LEGALPIPE/protocols/протокол_ТЕЗИСЫ_36.md`, 54,268 bytes, local SHA-256 `fce35d399baf39df91371bca3c3ea8b0146e0aea6f0e2745e3e6825965f02479`. ChatGPT independently verified the same 54,268 downloaded GitHub bytes and SHA-256 at pinned HEAD `d61531fce2c547b4e778f0e952d76ef236f53e4c`. Exact pinned URL: https://github.com/eribbelalony/legalpipe-protocols/blob/d61531fce2c547b4e778f0e952d76ef236f53e4c/protocols/%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%BB_%D0%A2%D0%95%D0%97%D0%98%D0%A1%D0%AB_36.md.
+2. The newer TUI also mentions `protokol_INPUT_327.md` and `protocol_legalpipe_67.md`, but does not map them consistently to the active Task IDs. Do not select another file or change the task-002 selection. Inspect only these already saved session records: `/mnt/exchange/sessions/2027-01-01T10-19-47.md` and `/mnt/exchange/sessions/2027-01-01T10-44-50.md`. Do not inspect client/case files.
+3. Determine whether the one already attempted task-002 TUI delivery contains the complete file through its final chunk and exact `=== EOF ===` marker. Report the evidence and exact session location.
+4. The current execution context has already been directed not to repeat `tty`, `test -t 1` or `cat "$FILE" > /dev/tty`. **Do not run any of them again. Do not make a second TUI attempt.**
+5. If the saved evidence proves complete delivery through EOF, report PASS and do not email a duplicate. If it proves the single TUI attempt explicitly failed, use only the one email fallback already authorized for task 002, with exactly one unchanged original attachment and a subject containing the exact Task ID `LP-PROTOCOL-MAIL-INTAKE-20270101-002`; then capture provider success/Message-ID/attachment metadata. If neither success nor failure can be established, mark NOT VERIFIED and do not send a speculative fallback.
+6. If the existing TUI delivery is confirmed complete, present/identify the already selected file using this format, without altering its contents:
+
+```text
+=== Протокол: протокол_ТЕЗИСЫ_36.md ===
+Ссылка GitHub: https://github.com/eribbelalony/legalpipe-protocols/blob/main/protocols/протокол_ТЕЗИСЫ_36.md
+
+<полное содержимое файла в Markdown>
+=== EOF ===
+```
+
+The link may be reported only while the exact GitHub path still exists and byte identity is confirmed. Do not invent a URL for a LOCAL_ONLY file.
+
+## 5. Anti-loop accounting
+
+1. The exact command `python3 /home/user0001/.hermes/tools/mail.py folders` was run twice consecutively (31.0 s and 30.7 s). Do not run it again.
+2. Explain why the second identical invocation was necessary, identify the actual sanitized output and exit status of each invocation if retained, and confirm whether the first call failed or returned incomplete data. If the reason cannot be established, say so plainly.
+3. Do not repeat `mail_tunnel.py check`, SMTP send, or any other failed method without new diagnostic information. Apply DEV-21 and DEV-50.
+
+## 6. Required complete 13-part report
+
+Return all thirteen points below in order. Do not replace them with a short status list or different numbering. Mark each claim PASS / FAIL / NOT VERIFIED / BLOCKED where applicable and include only evidence actually captured.
+
+1. `I, Hermes, understood the task as ...`
+2. `I, Hermes, studied the previous discussion in /mnt/exchange/session.md and found these execution nuances ...`
+3. `I, Hermes, performed these active actions ...`
+4. `I, Hermes, performed these checks and end-to-end (E2E) tests ...`
+5. `I, Hermes, report that my actions ended as follows ...`
+6. `I, Hermes, identified these problems ...`
+7. `I, Hermes, report that the identified problems mean ...`
+8. `I, Hermes, searched the Internet for solutions to the problems in item 6 using the ddg_search MCP server. The searches returned these proposals ...` If no search was appropriate or the MCP was unavailable, state that precisely; do not invent searches or results.
+9. `I, Hermes, did / did not make unjustified command repetition loops ...` Explain the two identical folder invocations and whether anti-loop instructions exist in `/home/user0001/.hermes/SOUL.md`.
+10. `I, Hermes, propose these test scenarios ...`
+11. `I, Hermes, report the following breakthrough or new knowledge ...`
+12. `I, Hermes, give my detailed assessment of the result ...`
+13. `I, Hermes, ask the Consultant these questions ...`
+
+No self-acceptance. Stop after the evidence-based report for independent ChatGPT audit.
+
+## 7. Unchanged restrictions
+
+- Do not retry Dropbox OAuth/login, register another MCP/client, alter scopes/permissions, or substitute Google Drive.
+- Do not change the separate `LP-DIAG-20261230-003` READ_ONLY workstream.
+- Do not edit source protocols, INDEX, node-130 inventory, or Obsidian for this mail/SOUL continuation.
+- Do not access or expose client/case materials, credentials, app passwords, OAuth tokens or unrelated personal data.
+- Do not repeat a failed command without new diagnostic information; do not request the owner's repeated confirmation for already authorized low-risk steps.
+
+---
+
 # CHATGPT AUDIT FOLLOW-UP — EXECUTE THE OUTSTANDING MAIL / TUI ITEMS — 2027-01-01 10:45+03:00
 
 **Status:** EXECUTE NOW / OPEN / NOT ACCEPTED. This continuation does not replace, merge or close any existing task.
