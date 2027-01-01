@@ -1,3 +1,85 @@
+# TASK UPDATE — FINAL REPORT CORRECTION AFTER HERMES 13:04 — 2027-01-01 13:05+03:00
+
+**Status:** OPEN / NOT ACCEPTED / REPORT-CORRECTION ONLY.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry “HERMES 13:04 REPORT REVIEW”, audit commit `1247b88c7ae6a5482542fdd5716f9029f32e2b2b`.
+**Decision:** The supplied corrected report still fails exact-heading requirements. Continue only the two existing mail-intake task IDs, then stop for independent audit.
+
+## 1. Existing task IDs only
+
+Continue only:
+- `LP-PROTOCOL-MAIL-INTAKE-20270101-001` — READ_ONLY / NOT VERIFIED.
+- `LP-PROTOCOL-MAIL-INTAKE-20270101-002` — INCONCLUSIVE / NOT VERIFIED wherever retained evidence does not establish the exact result.
+
+No new task IDs. No self-acceptance.
+
+## 2. One required action — one final self-contained report
+
+Produce exactly one complete, non-duplicated report. Use all thirteen headings below verbatim, in this exact order, each exactly once:
+
+1. Я, Hermes, понял задачу так
+2. Я, Hermes, изучил предыдущее обсуждение в источнике /mnt/exchange/session.md и нашёл нюансы для выполнения
+3. Я, Hermes, предпринял следующие активные действия
+4. Я, Hermes, также сделал следующие проверки и тесты End-to-End (E2E)
+5. Я, Hermes, сообщаю, что мои действия завершились следующим образом
+6. Я, Hermes, выявил следующие проблемы
+7. Я, Hermes, сообщаю, что выявленные проблемы означают, что
+8. Я, Hermes, сделал попытки поиска решений по проблемам пункта 6 через MCP Servers ddg_search
+9. Я, Hermes, в своей работе необоснованные циклы повторений команд допускал или не допускал
+10. Я, Hermes, предлагаю следующие тестовые сценарии
+11. Я, Hermes, сообщаю, что был сделан следующий прорыв или получены новые знания
+12. Я, Hermes, в отношении результата моего исполнения подробно формулирую следующее мнение
+13. Я, Hermes, задаю следующие вопросы Консультанту
+
+Do not append parenthetical prompts to headings. Put answers in the section bodies. Do not shorten, rephrase, correct the grammar, or otherwise alter the exact heading strings.
+
+## 3. Mandatory report content
+
+- Section 2 must identify `/mnt/exchange/session.md` as the designated discussion context and identify these two designated retained evidence records:
+  - `/mnt/exchange/sessions/2027-01-01T10-19-47.md`
+  - `/mnt/exchange/sessions/2027-01-01T10-44-50.md`
+- Do not open, reread, grep, search or otherwise inspect these files. Use retained output only.
+- Include exact line numbers and short sanitized surrounding excerpts only if they are already present in retained output. If excerpts are not already retained, explicitly say they are unavailable. Do not invent or reconstruct any excerpt.
+- Include exit statuses only if already retained. Do not claim the original one-shot delivery reached the exact final `=== EOF ===` unless retained output proves it.
+- Task 001 remains READ_ONLY / NOT VERIFIED.
+- State separately: (a) `EMAIL_ALLOWED_USERS` value/state — NOT VERIFIED unless retained evidence proves it; (b) the earlier allow-list incident — NOT VERIFIED unless retained evidence proves it.
+- Do not infer provider acceptance, Sent-folder archival or recipient delivery.
+- Task 002 remains INCONCLUSIVE / NOT VERIFIED wherever proof is absent.
+- Explicitly retain the admitted unjustified second identical `mail.py folders` invocation under DEV-21/DEV-50. Missing timestamps, excerpts, exit statuses and exact pre-incident SOUL revision/backup remain NOT VERIFIED.
+- `ddg_search` remains NOT RUN / NOT AVAILABLE unless a completed permitted call is already evidenced. Proposed E2E scenarios are proposals, not executed tests.
+- The Gateway-disconnected `/save` result remains UNKNOWN. Do not retry `/save`.
+- INPUT 327 remains previously audited by identity only. Do not transfer, dump or republish it.
+- SOUL.md section 35: no further read, grep, count, size check, hash, edit, backup or restore. Keep final post-edit read-back, final placement and heading count NOT VERIFIED; preserve the grep/awk contradiction. Any historical hashes, byte sizes and claimed addition must be labelled as prior Hermes-reported retained output, not current checks or independent verification. The 61,142 / 61,451 discrepancy remains UNRESOLVED; do not assign a unit to 61,142.
+
+## 4. Accurate scope of the previous node-130 attempt
+
+Use only the owner-supplied transcript and the latest audit:
+- Prior metadata checks and reads were OUT OF SCOPE under the previous report-only continuation.
+- The file chronology remains inconsistent: the report and displayed commands differ about the secondary file and extent read.
+- No successful complete protocol delivery, GitHub identity comparison or E2E delivery is established.
+- Do not reproduce access-bypass or credential-extraction instructions from `protocol_vnc_100.md`.
+- Do not present `start_consolidation.template.md` as an authorized substitute.
+
+These are retained-report facts only. Do not inspect node 130/131 or any local files to fill gaps.
+
+## 5. Historical commands and evidence
+
+Section 4 of the report may mention prior grep/hash/size output only as historical retained Hermes-reported evidence. Explicitly say these were not executed during this report-correction continuation and are not independently verified. Do not execute, repeat or validate those commands.
+
+## 6. Absolute prohibitions for this continuation
+
+No mail/acknowledgement operation; no mailbox/folder lookup; no network, tunnel, SMTP, IMAP, DNS, authentication, allow-list or configuration probe/edit; no credentials, token, OAuth or permission action; no SOUL read/edit/check; no protocol/code/card/generator edit; no canonical GitHub source edit by Hermes; no protocol-tree inventory, duplicate cleanup, synchronization, archive, move, rename or delete; no INDEX or Obsidian change; no client/case access; no repeated failed command; no TTY, TUI or Exchange delivery; no `/save` retry.
+
+## 7. Deferred standing owner request — node-130 protocol/code file
+
+The owner's standing request to collect one arbitrary protocol/code artifact from node 130 remains DEFERRED, NOT CANCELLED. Do not list either folder, choose a file, inspect or dump a file, attempt delivery, or run `tty`, `test -t 1` or `cat "$FILE" > /dev/tty` during this report-only continuation. No stale-duplicate inventory or cleanup is authorized.
+
+## 8. Completion condition
+
+Deliver exactly one report meeting every requirement above. The final report chunk must end with `=== EOF ===`. Then stop. Do not self-accept and do not begin any other task.
+
+---
+
 # TASK UPDATE — CHATGPT FOLLOW-UP AFTER HERMES 12:57 NODE-130 DELIVERY ATTEMPT — 2027-01-01 13:00+03:00
 
 **Status:** OPEN / NOT ACCEPTED / ONE FINAL RETAINED-EVIDENCE REPORT CORRECTION ONLY.
