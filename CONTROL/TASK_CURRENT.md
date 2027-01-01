@@ -1,3 +1,19 @@
+# IMMEDIATE HERMES STOP ADDENDUM — FOURTH POST-REPORT SAVE ATTEMPT — 2027-01-01 17:10+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-003` — same task; no new task is opened.
+
+The owner-supplied TUI now shows a further `/save md /mnt/exchange/sessions/2027-01-01T17-09-15.md` attempt after Hermes had explicitly stated STOP. The interface returned `Gateway disconnected; turn outcome is unknown`.
+
+- Record this fourth observed post-report save attempt (after the 16:40, 16:52 and 17:03 attempts) as `OUTCOME UNKNOWN`.
+- Do not retry, resume, inspect, investigate, or otherwise act on this save attempt.
+- The existing binding STOP order remains fully in force. Do not send another report or acknowledgement; do not run commands, reads, tests, searches, email operations, GitHub queries, saves, or any other action.
+- Do not select, request, read, print, or send another arbitrary protocol/code artifact in task 003. The one-artifact requirement for this task is already satisfied.
+- The prompt `What changed in this repo recently?` remains unrelated and must not be executed.
+
+This addendum records new TUI evidence only. It does not reopen task 003, alter its `PARTIAL / NOT ACCEPTED` status, or authorize any further Hermes activity.
+
+---
+
 # IMMEDIATE HERMES STOP — LP-NODE130-ARBITRARY-FILE-20270101-003 — 2027-01-01 17:04+03:00
 
 **Decision:** `PARTIAL / NOT ACCEPTED`. The corrected 13-section report has been delivered. No further execution is authorized.
