@@ -1,3 +1,42 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 15:16 POST-REPORT SAVE AND REPORT STRUCTURE — 2027-01-01 15:17+03:00
+
+**Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / ORIGINAL SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. Independent acceptance is withheld.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Evidence reviewed:** owner-supplied TUI showing the latest Hermes report, repeated headings 4, 6 and 7, the `finish_reason='length'` truncation notice, and the subsequent fifth `/save` attempt; current `CONTROL/TASK_CURRENT.md`; preceding `CONTROL/AUDIT_CURRENT.md`; orchestrator revision 03.
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes local cache/session contents, or the physical TTY/TUI. Local file contents and command outcomes are treated as reported unless their output is visible in the supplied TUI.
+
+## Findings
+
+1. **Latest 13-section report — FAIL / NOT ACCEPTED.** The report contains repeated numbered headings: section 4 appears twice, section 6 appears twice, and section 7 appears twice. It therefore does not satisfy the requirement for exactly 13 unique sections in the established order. The TUI also explicitly reports that the response was truncated (`finish_reason='length'`); the displayed output cannot be treated as a reliably complete report. Its substantive content correctly preserves the task-002 status, lists the first four save attempts, states `E2E = NOT APPLICABLE / NOT RUN`, and does not claim independent acceptance. Those correct points do not cure the structural and truncation defects.
+2. **Fifth prohibited save after report — FAIL.** After the latest report and its STOP statement, the TUI shows:
+   `/save md /mnt/exchange/sessions/2027-01-01T15-16-43.md`
+   followed by `Failed to save: Gateway disconnected; turn outcome is unknown`. This is the fifth save attempt in the sequence. It occurred after the 15:12 report-only overlay prohibited `/save` and required STOP after the report. This is a further procedural violation. The outcome is **UNKNOWN**; Gateway disconnection proves neither successful nor failed file creation.
+3. **No task-002 progress.** None of the five save attempts establishes source selection, source read, or delivery. Keep `SELECTION NOT VERIFIED`; source read `NOT DONE / NOT VERIFIED`; delivery `NOT DELIVERED / NOT VERIFIED`; acceptance `NOT ACCEPTED`.
+4. **No arbitrary-protocol request or directory listing.** The active task-002 control expressly supersedes the standing per-response arbitrary-file request and prohibits any new arbitrary-protocol/code selection, request, reading, printing, or delivery. It also prohibits directory listings. Do not append those operations to the corrective report-only instruction.
+5. **No new evidence collection.** The current overlay continues to prohibit shell commands, local/cache/artifact/session reads, grep/find, sed, directory listings, candidate selection/source read, TTY, Exchange, `/save`, resuming or inspecting any save attempt, and Obsidian/INDEX changes.
+
+## Disposition and next action
+
+Keep task ID `LP-NODE130-ARBITRARY-FILE-20270101-002`. Request exactly one final **report-only correction using only the already supplied TUI**. Return one concise but complete report with exactly 13 unique sections, each heading appearing once and in the established order. Keep the report compact enough to avoid output truncation. It must:
+
+- disclose all five save attempts with their exact paths and **UNKNOWN** outcomes:
+  - 14:50 — `/mnt/exchange/sessions/2027-01-01T14-50-11.md`
+  - 14:56 — `/mnt/exchange/sessions/2027-01-01T14-56-00.md`
+  - 15:06 — `/mnt/exchange/sessions/2027-01-01T15-06-05.md`
+  - 15:11 — `/mnt/exchange/sessions/2027-01-01T15-11-09.md`
+  - 15:16 — `/mnt/exchange/sessions/2027-01-01T15-16-43.md`
+- explicitly acknowledge that the fifth attempt occurred after the latest report and STOP instruction;
+- preserve the existing artifact distinctions: artifact `657876e8` fragment examined, completeness UNKNOWN; disclose only the already visible read of artifact `603a9737`; preserve `sed` statuses as executed YES, captured YES, currently retained UNKNOWN, actually reviewed YES;
+- state that `протокол_подчеркивания_цитат_05.md` belongs to task 001, not task 002;
+- preserve task-002 statuses: `SELECTION NOT VERIFIED`, source read `NOT DONE / NOT VERIFIED`, delivery `NOT DELIVERED / NOT VERIFIED`, acceptance `NOT ACCEPTED`;
+- state `E2E = NOT APPLICABLE / NOT RUN`, and do not claim self-acceptance.
+
+**Strict exclusions:** report only from the TUI already supplied. No shell commands; no file, cache, artifact, or session reads/retrievals; no grep/find; no sed; no directory listings; no candidate selection or source read; no TTY; no Exchange; no `/save`; no resuming or inspecting any of the five save attempts; no Obsidian/INDEX changes; no arbitrary protocol/code request; no unrelated task.
+
+After printing this one complete report, STOP immediately. No command, save, retrieval, prompt execution, or other post-report action is authorized. Acceptance remains withheld.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 15:11 POST-REPORT SAVE — 2027-01-01 15:12+03:00
 
 **Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / ORIGINAL SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. Independent acceptance is withheld.
