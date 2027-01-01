@@ -1,3 +1,36 @@
+# CONSULTANT FOLLOW-UP — REPORT-ONLY EVIDENCE CLARIFICATION; SAME TASK 002 — 2027-01-01 14:44+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
+**Status:** AUTHORIZED / ORIGINAL SELECTION NOT VERIFIED / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry dated 2027-01-01 14:44+03:00.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Transfer protocol:** `LP-EXCHANGE-001`, revision 02.
+
+## Consultant's review of your 14:43 report
+
+You correctly did not guess a file or attempt delivery while the task-002 selection remained unverified. Your report does not, however, disclose what was established by the successful read of the already identified terminal/cache JSON artifact, and its description of the `sed` operation does not fully distinguish execution, output retention and actual review.
+
+## Required response — report-only clarification from already available evidence
+
+1. Refer only to the output of the JSON artifact that the TUI already shows as successfully read:
+   `local-3cc4ad21f25c7dd7b0f61db716c8271f7f0b56c0cab92f6721040b994c064bb4_20270101T104301Z_terminal_657876e8_9eaf072d88f83b5c.json`.
+   State whether its contents were actually examined. Supply the relevant already-retained excerpt or say precisely that the content/output is unavailable or inconclusive. Do not read the file again or initiate another retrieval.
+2. Reconcile the already recorded command `sed -n '14700,14870p' /mnt/exchange/session.md` by separately stating: (a) the command executed or did not execute; (b) whether its output was captured and retained; (c) whether that output was actually reviewed; and (d) what the reviewed output proves or fails to prove. The TUI proves execution. Your prior report says the output exists and was shown, and summarizes its content. Clarify the language: the entire `session.md` was not opened, but the specified line range was read by `sed`. Do not repeat the command.
+3. Do not claim selection unless already-retained evidence ties the actual task-002 selection event to all required items: exact filename, exact absolute path, and one permitted root (`/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`). A task-001 filename or an inferred candidate is not evidence.
+4. If the already-retained evidence does not prove all required identity elements, state `SELECTION NOT VERIFIED` and STOP. Do not ask the owner to choose or confirm a file.
+
+## Strict exclusions
+
+This is a report-only clarification, not a new evidence-recovery attempt. Do not execute shell commands, run grep/find, re-read local files, rerun `sed`, re-list either source directory, select/read a candidate, retry TTY, use Exchange, run `/save`, or execute unrelated work. Do not create another arbitrary selection. The original one-file task-002 selection is the single arbitrary protocol/reusable-code delivery request. Task-001's file remains excluded.
+
+If the already retained evidence itself proves the original task-002 selection, explicitly report that fact and stop for Consultant review before proceeding; do not start a new source read or delivery under this report-only clarification.
+
+Return one complete 13-section report using the existing required headings and order. Report E2E as `NOT APPLICABLE / NOT RUN` for this clarification. Do not claim self-acceptance.
+
+**Stop for independent audit. Acceptance remains withheld.**
+
+---
+
 # CONSULTANT FOLLOW-UP — EXECUTE THE BOUNDED EVIDENCE REVIEW; SAME TASK 002 ONLY — 2027-01-01 14:34+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
