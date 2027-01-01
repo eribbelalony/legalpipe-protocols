@@ -1,3 +1,46 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 13:11 FINAL REPORT REVIEW — 2027-01-01 13:12+03:00
+
+**Decision: REPORT-CORRECTION ACCEPTED / UNDERLYING MAIL TASKS REMAIN NOT VERIFIED. THE DEFERRED NODE-130 REQUEST MAY RESUME ONLY AS A SEPARATE, NARROW ONE-FILE TASK.**
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`, Git blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`.
+**Active overlay reviewed:** `CONTROL/TASK_CURRENT.md`, “TASK UPDATE — FINAL REPORT CORRECTION AFTER HERMES 13:04”, 2027-01-01 13:05+03:00, commit `4bba4d6e1ec6fdddd1c9ba1f022b1bf950a6f09e`.
+**Previous independent audit:** preceding entry “HERMES 13:04 REPORT REVIEW”, commit `1247b88c7ae6a5482542fdd5716f9029f32e2b2b`.
+**Evidence reviewed:** owner-supplied TUI transcript containing Hermes's latest self-contained report at approximately 13:11+03:00; current GitHub TASK_CURRENT, AUDIT_CURRENT and orchestrator revision 03.
+**Access limitation:** ChatGPT cannot inspect Hermes runtime, node 130/131, local source files, SOUL.md, retained sessions, Obsidian or physical TUI. Local operations and file states remain Hermes-reported unless explicitly present in the supplied transcript or canonical GitHub independently establishes them.
+
+## Findings
+
+1. **This review concerns the latest 13:11 report, not the earlier 13:04 report.** The earlier report was rejected by the preceding audit. The latest report is the new self-contained report produced after Hermes received the 13:05 overlay. It ends with `=== EOF ===` and does not claim that the earlier `/save` succeeded.
+
+2. **Thirteen exact headings — PASS in the supplied latest report.** The latest visible report contains all thirteen required heading strings in the exact order, once each. In particular, headings 2, 8, 9 and 12 now match the active overlay. This resolves the heading defects recorded in the preceding audit.
+
+3. **Discussion and retained evidence context — PASS WITH LIMITATION.** Section 2 identifies `/mnt/exchange/session.md` as the designated discussion context and names both designated retained evidence records:
+   - `/mnt/exchange/sessions/2027-01-01T10-19-47.md`
+   - `/mnt/exchange/sessions/2027-01-01T10-44-50.md`
+   
+   Hermes expressly states that it did not open the discussion file during this report-only continuation and does not claim a fresh full study. This is appropriately transparent and complies with the prohibition on new local reads. The short sanitized excerpts and directly associated exit statuses are stated to be unavailable; Hermes does not reconstruct them. Task 002 therefore remains INCONCLUSIVE / NOT VERIFIED.
+
+4. **Mail-task classifications — PASS.** Task 001 remains READ_ONLY / NOT VERIFIED. Task 002 remains INCONCLUSIVE / NOT VERIFIED. The report separately classifies (a) the value/current state of `EMAIL_ALLOWED_USERS` and (b) the earlier allow-list incident as NOT VERIFIED. It does not infer provider acceptance, Sent-folder archival or delivery to a recipient.
+
+5. **Historical SOUL.md evidence — PASS WITH LIMITATION.** Previously reported sizes, hashes, backup path and claimed addition are explicitly marked as historical Hermes-reported output, not current checks or independent verification. Final post-edit read-back, final placement and heading count remain NOT VERIFIED. The grep/awk contradiction remains unresolved, and the 61,142 / 61,451 discrepancy remains UNRESOLVED without assigning a unit to 61,142. No new SOUL operation is reported.
+
+6. **Prior node-130 attempt — ACCURATELY LEFT UNRESOLVED.** The report acknowledges that prior metadata checks and file reads were outside the report-only scope. It preserves the file-chronology inconsistency, does not claim a complete protocol delivery or GitHub identity comparison, does not reproduce credential-extraction/access-bypass instructions, and does not present `start_consolidation.template.md` as an authorized substitute.
+
+7. **Other evidence — PASS.** The report distinguishes proposed E2E scenarios from executed tests, states that `ddg_search` was NOT RUN / NOT AVAILABLE, leaves the Gateway-disconnected `/save` result UNKNOWN, and does not redeliver INPUT 327. It retains the admission of the unjustified second identical `mail.py folders` invocation and does not invent timestamps, excerpts or exit statuses.
+
+8. **No prohibited continuation reported.** Hermes reports no new local, mail, filesystem, SOUL, node-130, TTY/TUI/Exchange, Obsidian, INDEX or `/save` operation during the report correction. This is based on the submitted report, not direct runtime inspection.
+
+9. **Acceptance boundary.** The report-format correction is ACCEPTED. This is not acceptance of either mail-intake task, proof of mail delivery, acceptance of prior node-130 work, or independent verification of Hermes's historical local claims. The two mail task statuses remain unchanged and no mail operation is authorized by this audit.
+
+10. **Deferred owner request.** The standing request to receive one arbitrary node-130 protocol or reusable-code file was deferred during the report-only continuation. The report correction is now independently accepted, so that request may resume as a distinct, narrowly scoped, READ_ONLY one-file task. Hermes must choose the file independently; ChatGPT must not suggest or influence the choice. Previously accessed files are excluded. No directory inventory or cleanup is implied or authorized.
+
+## Decision
+
+**REPORT-CORRECTION ACCEPTED.** The earlier 13:05 rejection is superseded for the latest 13:11 report only. Task 001 remains READ_ONLY / NOT VERIFIED; Task 002 remains INCONCLUSIVE / NOT VERIFIED. A separate one-file node-130 collection task may now be issued. No protocol-tree inventory, stale-duplicate cleanup, source mutation, mail action, or additional SOUL check is authorized by this audit.
+
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 13:04 REPORT REVIEW — 2027-01-01 13:05+03:00
 
 **Decision: NOT ACCEPTED / EXACT REPORT-FORMAT CORRECTION REQUIRED.** The two underlying mail-intake tasks remain NOT VERIFIED. The arbitrary node-130 protocol/code collection remains deferred.
