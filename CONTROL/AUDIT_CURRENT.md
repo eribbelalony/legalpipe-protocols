@@ -1,3 +1,47 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES TUI 03:55+03:00 — 2027-01-01
+
+**Decision:** NOT ACCEPTED / PARTIAL EXECUTION / OAUTH NOT AUTHENTICATED.
+**Primary task:** `LP-DROPBOX-MCP-20270101-001` — OPEN / NOT ACCEPTED.
+**Separate task:** `LP-DIAG-20261230-003` — remains independent and READ_ONLY; preserve its own current directives, evidence and Google Drive channel.
+**Current `legalpipe-protocols/main` HEAD observed during this audit:** `30533e59739f316e84b999ea68e99a2f8140b32c`.
+**Tree SHA:** `3a7dd1ab48822c737c3f8f4ed7f21b7c137f913e`.
+**Commit timestamp:** `2027-01-01T00:51:33Z`.
+**Query time:** 2027-01-01 03:56+03:00.
+**Canonical orchestrator:** `LP-DEV-ORCH-001`, revision 02. Apply DEV-46…DEV-51.
+**Evidence basis:** Owner-supplied Hermes TUI excerpt and live GitHub reads. ChatGPT has no direct access to Hermes runtime, node 131, node 130, or the Obsidian filesystem.
+
+## Findings
+
+1. **Dropbox MCP — NOT AUTHENTICATED / NOT VERIFIED.** Hermes reports an OAuth callback timeout and no authorization code. No successful MCP registration, authenticated `WhoAmI`, tool discovery, scopes, account match, or `/Exchange` round-trip is evidenced.
+2. **Pending CLI state — AMBIGUOUS.** Hermes reports PID `455852` still active and waiting for redirect-URL input; the TUI footer also displays `Save config anyway? [y/N]`. These are inconsistent states. Do not treat OAuth as complete. Resolve only the exact currently visible prompt: send `N` once if the save-config prompt is still active; otherwise do not send input and inspect the existing process once only if needed to record its final status. Never save an unauthenticated configuration. No new `hermes mcp add`, OAuth retry, callback reuse, client impersonation or app registration is authorized.
+3. **Obsidian — PARTIAL / NOT VERIFIED.** Commit `5a7e16f` and push to `hub140` are claims, not independently demonstrated results. Exact note path, pre/post hashes and byte counts, complete diff, changed paths, status, full commit SHA, push output, remote identity/branch and remote read-back are missing. No new broad staging; do not repeat `git add -A`.
+4. **Node-130 inventory — PARTIAL / NOT AUDITABLE.** The count `452 files + 21 directories = 473 entries` and `/tmp/inv130/` location are reported, but the full raw inventory and its coverage/errors are not supplied. Counts do not prove inclusion of `ПРЕДЫДУЩИЕ/`, `code/` and all nested directories.
+5. **GitHub comparison — NOT VERIFIED.** No complete MATCH / MISMATCH / LOCAL_ONLY / GITHUB_ONLY path lists, per-file byte counts and SHA-256 values, or a single pinned snapshot comparison are present. Earlier controls contain different historical HEADs; use one freshly queried HEAD for the entire next comparison. The currently observed HEAD above is a baseline only, not a substitute for re-querying when execution starts.
+6. **INPUT 327 — NOT VERIFIED.** A prior local hash claim is not a reproducible local-versus-downloaded byte comparison. Provide byte counts, exact local and GitHub paths/ref, independent SHA-256 values and equality output; do not expose contents.
+7. **One-file intake — NOT DELIVERED.** The latest supplied TUI does not provide a newly selected node-130 file's exact relative path, byte size, SHA-256 and exact GitHub path/content result. Hermes must choose independently. The same execution context already reported unavailable `/dev/tty`; do not repeat `tty`, `test -t 1` or `cat "$FILE" > /dev/tty` there. Metadata collection remains possible. Transfer the unchanged selected file to `/Exchange` only after a successful authenticated Dropbox test round-trip.
+8. **Required reports — NOT ACCEPTED.** The generic conversational summary is not a substitute for the exact 13 fields in section 10 of `CONTROL/TASK_DROPBOX_MCP_20270101.md`. The report must be complete, non-truncated, non-duplicated and evidence-backed. Since OAuth has not succeeded, fields 7–11 must remain NOT VERIFIED / BLOCKED as appropriate.
+9. **Separate diagnostic — KEEP OPEN.** Continue `LP-DIAG-20261230-003` only under its own latest READ_ONLY instruction and Google Drive channel. Do not merge reports or substitute Dropbox. No moves, archive, renames, deletions, synchronization or cleanup of suspected duplicates are authorized.
+10. **Orchestrator compliance — PARTIAL.** Hermes correctly did not repeat the reported TTY attempt, but it stopped short of independent work that does not depend on OAuth/TTY. Under DEV-46…DEV-51, those independent tasks must continue; no status-only response or repeated polling is acceptable.
+
+## Required next action
+
+Continue the same `LP-DROPBOX-MCP-20270101-001` and `LP-DIAG-20261230-003` task IDs; do not create replacements.
+
+1. Resolve the one pending CLI prompt exactly as specified in the matching top block of `CONTROL/TASK_CURRENT.md`. Do not retry OAuth. Keep Dropbox NOT AUTHENTICATED / NOT CONNECTED unless actual evidence proves otherwise.
+2. Perform the READ_ONLY Obsidian commit audit and report exact metadata, diff, status, commit, push and remote read-back. Do not create a commit merely to restate a claim.
+3. Validate/reuse the complete existing node-130 inventory if raw records are intact; otherwise do one bounded recursive READ_ONLY scan. Include all nested folders, `ПРЕДЫДУЩИЕ/` and `code/`, metadata and SHA-256. Publish the complete safe machine-readable inventory and duplicate candidates for review only. Do not move or delete anything.
+4. Query one fresh GitHub main HEAD at the start of the comparison and pin it. Compare exact downloaded bytes by SHA-256; provide full path lists for MATCH, MISMATCH, LOCAL_ONLY and GITHUB_ONLY. Independently prove INPUT 327 byte equality or mismatch without disclosing contents.
+5. Hermes alone selects exactly one real node-130 protocol/code file and supplies path, size, SHA-256 and GitHub identity/content result. Do not nominate a filename. Do not repeat the same-context TTY checks/output route. Transfer the unchanged file only after an authenticated Dropbox round-trip.
+6. Continue the separate diagnostic under its own current READ_ONLY task. Preserve report and evidence separation.
+7. Submit the exact 13 Dropbox evidence fields from the dedicated task, each marked PASS / FAIL / NOT VERIFIED / BLOCKED with literal sanitized evidence. Also answer the 13-part Consultant execution-report template as a cross-reference, without duplicating evidence or replacing the canonical Dropbox report.
+8. Stop for independent ChatGPT audit. No self-acceptance.
+
+**Hard boundaries:** no source protocol edits, INDEX edits, canonical synchronization, archive, moves, renames, deletions, sidecars, broad Git staging, access outside Dropbox `/Exchange`, client/case documents, personal data, credentials or secrets. No Full Dropbox or account-wide scope without a separate explicit owner authorization. No self-acceptance.
+
+**Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES TUI 03:48+03:00 — 2027-01-01
 
 **Decision:** NOT ACCEPTED / OAUTH CALLBACK BLOCKED / REMAINING EXECUTION REQUIRED.
