@@ -1,3 +1,41 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 14:25 TASK 002 SELECTION-RECOVERY REPORT — 2027-01-01 14:26+03:00
+
+**Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / INCOMPLETE / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. Independent acceptance is withheld.
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Controlling transfer protocol:** `LP-EXCHANGE-001`, revision 02.
+**Pinned repository snapshot reviewed:** `legalpipe-protocols/main` HEAD `236337428cbf657d9ff5f431d0ec34af565066a2`, commit timestamp `2027-01-01T11:20:00Z` (14:20+03:00). The recursive tree was readable and not truncated.
+**Evidence reviewed:** owner-supplied TUI transcript through Hermes's 14:25 report; current `CONTROL/TASK_CURRENT.md`; this audit file; orchestrator revision 03; Exchange revision 02.
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes local cache/session contents, or the physical TTY/TUI. Local reads, file identity, and terminal results remain Hermes-reported unless their actual output is included in the supplied evidence or later independently verified through Exchange.
+
+## Findings
+
+1. **Correction of the false selection — PASS.** Hermes withdrew the unsupported claim that `протокол_подчеркивания_цитат_05.md` belonged to task 002. The transcript does not prove that file was selected in task 002; it was associated with task 001. Hermes correctly changed the status to `SELECTION NOT VERIFIED` and did not silently choose another file.
+
+2. **Task identity and HOLD scope — PASS.** Task 002 remains separately authorized. Task 001's HOLD applies only to task 001 and must not stop task 002. The 14:18 continuation overlay remains controlling; no new owner confirmation is required for the already authorized Exchange fallback.
+
+3. **Session-history evidence — INCONSISTENT / NOT VERIFIED.** Hermes's report says that `/mnt/exchange/session.md` was not opened. The supplied TUI, however, visibly records execution of `sed -n '14700,14870p' /mnt/exchange/session.md` during the same recovery attempt. The actual command output is not visible in the supplied excerpt. Hermes must reconcile this by inspecting the already retained command result/session log, not by repeating broad searches or blindly rerunning the same command. The report must distinguish command execution from whether relevant output was actually reviewed.
+
+4. **Selection identity — NOT VERIFIED.** No auditable evidence currently links the task-002 selection event to one exact filename, absolute source path, and permitted source directory (`/srv/docs/LEGALPIPE/protocols/` or `/srv/docs/LEGALPIPE/protocols/code/`). A file mentioned in task 001, a later arbitrary candidate, or an inferred filename is not acceptable evidence.
+
+5. **Source read and safety screen — NOT DONE / NOT VERIFIED.** Since the task-002 file identity is not proven, no new source-file read or EX-03…EX-05 safety screen is evidenced. Do not read a guessed file. If identity is recovered, read only that file, as-is and read-only, then apply the safety screen before any transfer. If prohibited content is present, do not upload or reproduce it; report only the blocking category.
+
+6. **Delivery — NOT ATTEMPTED / NOT VERIFIED.** No complete TTY delivery or private Exchange upload is evidenced in this report. The task overlay already authorizes private Exchange under `eribbelalony/legalpipe-agent-bridge/Exchange/` when the direct controlling TTY is unavailable. The public `legalpipe-protocols` repository is not the Exchange destination. Do not repeat the failed TTY method without new diagnostic evidence. The task's recorded preflight does not establish a usable controlling TTY; use Exchange if the previous preflight shows no controlling terminal.
+
+7. **Post-report save — UNKNOWN; do not retry.** The 14:25 TUI reports a Gateway-disconnected `/save` whose outcome is unknown. Do not retry it or claim that the session was saved. The earlier saved 14:17 session file, if it was successfully created, may be inspected as retained evidence without creating another save.
+
+8. **No expansion of scope.** No second arbitrary file, new selection, directory-wide inventory, stale-duplicate cleanup, source mutation, public publication, Obsidian/INDEX update, node-131 work, or unrelated prompt is authorized by task 002. No protocol was edited in this task, so there is no present basis to start a stale-duplicate cleanup task.
+
+## Disposition and next action
+
+Continue the same task ID only for a bounded, evidence-recovery attempt: inspect the already saved 14:17 session record and the already identified terminal/cache artifacts; resolve the contradiction about the recorded `sed` command; and determine whether those retained records establish the original task-002 selection. Do not repeat broad grep, directory listing, or a previous failed command.
+
+- If retained evidence proves the original file's exact name, absolute path, and permitted source directory, continue with that same file only: read-only source read, EX-03…EX-05 safety screen, then the already authorized private Exchange fallback if direct TTY is not available. Report complete metadata and stop for independent read-back.
+- If retained evidence does not prove the selection, report `SELECTION NOT VERIFIED` and stop without guessing, selecting another file, or reading any candidate. No replacement selection is authorized.
+
+Acceptance remains withheld until the exact original selection is evidenced, the same file is safely delivered through an authorized channel, and the Consultant independently verifies the exact transfer and SHA-256. A Hermes report or local upload claim alone is not acceptance.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 14:17 TASK 002 HOLD MISAPPLICATION — 2027-01-01 14:18+03:00
 
 **Decision:** `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **AUTHORIZED / INCOMPLETE / NOT DELIVERED / NOT VERIFIED / NOT ACCEPTED**. No self-acceptance.
