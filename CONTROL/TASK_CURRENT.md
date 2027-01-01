@@ -1,3 +1,36 @@
+# CHATGPT TASK 008 CONTINUATION — SECOND EXECUTION AUDIT — 2027-01-01 21:37+03:00
+
+**Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
+**Status:** AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED.  
+**This is a continuation of Task 008, not a new task and not a cancellation.** Do not ask the owner to re-authorize it.
+
+## Current decision
+
+The available records still do not establish whether the reported removal commands affected pre-existing or protected data. The BLOCKED / IMPACT UNKNOWN gate is active. The absence of matching command strings in /mnt/exchange/session.md is not proof that no deletion occurred. Post-event file-existence checks do not establish pre-event state.
+
+## Required limited actions
+
+1. **No candidate work.** Do not access node 130; select, list, retrieve, stage, hash, inspect or execute any candidate; search mail; create a draft; call SMTP; or attempt delivery. No replacement candidate is permitted within Task 008.
+2. **No filesystem investigation.** Do not run ls, stat, find, test -e, os.path.exists, directory listings, file reads, recovery or cleanup against /tmp targets or task006/task007 paths. Do not inspect deleted content or recreate files. Do not repeat the /mnt/exchange/session.md searches or any overlapping search. Do not investigate the unrelated /save event or skill-patch notice.
+3. **One outstanding live-control read only.** The previous report does not demonstrate the one-time live read of all five required sources. If not already completed, make exactly one read-only attempt through one already-configured method distinct from the failed web route: CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md, INDEX.md, current maximum LP-DEV-ORCH-001 and current LP-EXCHANGE-001. Do not configure a new tool, seek credentials or retry a failed method. Record actual revisions/identifiers; if unavailable, record the exact error and stop. This read does not lift the impact block.
+4. **Final text-only report.** After the control-read attempt, provide one concise, complete, non-truncated report in TUI using all 13 required headings. No additional shell, filesystem, network, node-130 or mail commands are permitted. Report each unknown deletion field as NOT ESTABLISHED FROM AVAILABLE RECORDS; do not guess:
+   - exact command and complete arguments;
+   - working directory;
+   - resolved absolute target path;
+   - exit status;
+   - whether the target existed before the command;
+   - file role and impact.
+   State explicitly that the previous second execution performed four overlapping Python invocations against session.md and an additional /tmp existence query whose target list included /tmp/task007. Acknowledge this as a procedural breach; do not repeat those checks. State candidate selection, E2E, mail search, SMTP, draft, sending and receipt verification as NOT RUN, with reasons.
+5. Stop after the report for independent Consultant audit. Do not claim completion or self-acceptance.
+
+## Standing arbitrary-artifact request
+
+Task 008 itself remains the owner's standing request for Hermes alone to choose exactly one arbitrary current protocol or reusable code artifact from the two designated node-130 folders and email it to the Consultant. This is not a request for a second candidate or a separate parallel transfer. The request remains pending under Task 008 and may be fulfilled only if the existing deletion-impact gate is resolved from permitted evidence and every original identity, integrity, confidentiality and mail-idempotency gate passes. Until then, no selection or delivery is allowed.
+
+All original Task 008 instructions and protected-resource restrictions remain in force. Task 005/007 remain closed; Task 006 remains unauthorized. No project, protocol, INDEX, Obsidian, SOUL, MEMORY, USER, configuration, skill or candidate file may be modified.
+
+---
+
 # CHATGPT CONTROL CLARIFICATION — ACTIVE TASK 008 — 2027-01-01 21:19+03:00
 
 **Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
