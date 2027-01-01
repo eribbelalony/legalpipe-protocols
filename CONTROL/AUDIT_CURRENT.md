@@ -1,3 +1,42 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 16:30 MAIL-AUDIT REPORT AND NEW TASK — 2027-01-01 16:31+03:00
+
+**Decision:** `LP-MAIL-FILE-EXCHANGE-20270101-001` and child `LP-MAIL-PROTOCOL-UPDATE-20270101-001` remain **PARTIAL / NOT ACCEPTED**. The supplied TUI does not establish independent provider-side receipt by the Consultant. `LP-NODE130-ARBITRARY-FILE-20270101-002` remains **NOT ACCEPTED**. A separate owner-authorized task `LP-NODE130-ARBITRARY-FILE-20270101-003` has now been created in `CONTROL/TASK_CURRENT.md`; it does not retroactively accept or reopen task 002.
+
+**Controlling development protocol:** `LP-DEV-ORCH-001`, revision **04**, current maximum published revision as of this audit. The 15:23 audit entry below correctly records the older then-current revision 03, but it is no longer the maximum. Email-only file transfer, byte preservation, SHA-256 integrity, independent receipt, and ambiguous-outcome rules in DEV-53…DEV-60 apply.
+
+**Evidence reviewed:** owner-supplied TUI excerpt showing Hermes's reports and commands, plus current GitHub `CONTROL/TASK_CURRENT.md`, `CONTROL/AUDIT_CURRENT.md`, and the repository's orchestrator revision 04. No direct access to node 130, Hermes's mailbox, or the physical TUI.
+
+## Findings
+
+1. **Useful controls — PARTIAL.** Hermes correctly states that a Sent copy does not prove recipient delivery, does not recommend blindly resending prior acknowledgements, distinguishes NOT VERIFIED from PASS, and reports that `.env` and credentials were not read or transmitted. These are sound statements, but they do not establish end-to-end acceptance.
+
+2. **Inbound protocol files — REPORTED MATCH / NOT INDEPENDENTLY VERIFIED.** Hermes reports size and SHA-256 matches for attachments in INBOX UID 1990 and 1991. The supplied TUI excerpt does not expose complete MIME headers, all complete digests, the full manifest, or the complete command output. Do not upgrade this to independent acceptance based only on the report.
+
+3. **Outbound acknowledgements — SENT/COPY CHECK REPORTED; RECEIPT NOT VERIFIED.** Hermes reports Sent UID 212 and 213 and acknowledges that a Sent copy does not prove arrival in the Consultant's mailbox. The supplied evidence does not establish recipient-side delivery, so no DELIVERED or ACCEPTED status is authorized.
+
+4. **Earlier PASS claims — NOT VERIFIED IN THIS AUDIT.** Statements that the initial transfer and reverse test were PASS “по независимому аудиту” refer to earlier work not reproduced in the supplied TUI. Preserve them only as historical reported claims; do not treat them as new independent verification here.
+
+5. **Session context — INCOMPLETE.** The current report says `/mnt/exchange/session.md` was not read in this turn. An earlier statement says only that bytes were read locally and that the entire log was not substantively reviewed. Full understanding of the discussion is therefore NOT VERIFIED.
+
+6. **Message evidence — INCOMPLETE.** The report does not disclose complete actual From/To/Subject/Date headers, all full RFC Message-IDs, provider acceptance responses, and complete attachment metadata for every relevant message. A shortened Message-ID with an ellipsis is not an adequate identifier for independent correlation.
+
+7. **Required search — NOT RUN.** Hermes explicitly reports that `ddg_search` was not launched. No Internet suggestions were obtained. This is a report requirement left unfulfilled, not evidence that no solution exists.
+
+8. **Unaccounted skill event.** The TUI shows `Self-improvement review: Skill 'mail-one-shot-delivery' created`. The final report does not explain the creation, exact path, contents, author/trigger, or its relationship to the authorized task. It must not be silently treated as a no-change event. No further skill edits are authorized under task 003.
+
+9. **Additional save attempt — FAIL / OUTCOME UNKNOWN.** After the report, the TUI shows `/save md /mnt/exchange/sessions/2027-01-01T16-30-28.md`, followed by `Failed to save: Gateway disconnected; turn outcome is unknown`. This is an additional post-report save attempt beyond the six paths recorded in the 15:23 entry. It proves neither creation nor non-creation. Do not retry, resume, inspect, or characterize it as a confirmed file.
+
+10. **Report structure — PARTIAL PASS.** The displayed final report contains 13 numbered sections and does not claim self-acceptance. However, the content omissions above prevent acceptance of the underlying task. The save failure is a separate outcome and must remain UNKNOWN.
+
+## Disposition
+
+- Keep `LP-MAIL-FILE-EXCHANGE-20270101-001` and `LP-MAIL-PROTOCOL-UPDATE-20270101-001` at **PARTIAL / NOT ACCEPTED** until recipient-side evidence and all required criteria are independently satisfied.
+- Keep task `LP-NODE130-ARBITRARY-FILE-20270101-002` **NOT ACCEPTED**. Do not perform further work under that task.
+- The owner has issued a separate, narrowly scoped task `LP-NODE130-ARBITRARY-FILE-20270101-003`. Its authorization and exclusions are recorded at the top of `CONTROL/TASK_CURRENT.md`. It permits exactly one Hermes-selected, non-sensitive file to be delivered as an original-byte email attachment, and nothing else.
+- No conclusion is made here about the actual contents of Hermes's local skill, SOUL, configuration, Obsidian, or mail store beyond what is explicitly visible in the supplied TUI.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 16:07–16:20 FOLLOW-UP — 2027-01-01 16:21+03:00
 
 **Parent task:** `LP-MAIL-FILE-EXCHANGE-20270101-001`  
