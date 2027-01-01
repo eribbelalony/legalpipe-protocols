@@ -1,3 +1,48 @@
+# CHATGPT INDEPENDENT AUDIT — NODE130 SINGLE-FILE DELIVERY REVIEW — 2027-01-01 13:22+03:00
+
+**Decision: NOT ACCEPTED / ONE-FILE DELIVERY INCOMPLETE. Continue only the existing task ID `LP-NODE130-ARBITRARY-FILE-20270101-001` with the already selected file. Do not select a second file.**
+
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03, `protocols/protocol_legalpipe_development_orchestrator_03.md`, blob `b97e9b3ec45687f6b0176760fbc4a0cdb97d8601`.
+**Active task overlay:** `CONTROL/TASK_CURRENT.md`, “RESUME DEFERRED ARBITRARY NODE-130 FILE DELIVERY AFTER MAIL REPORT AUDIT”, dated 2027-01-01 13:12+03:00.
+**Pinned canonical snapshot independently checked:** `legalpipe-protocols/main` HEAD `d27dad6d7bbfc94933524cd492a643f1222bca54`; commit timestamp `2027-01-01T10:14:26Z` (13:14:26+03:00). Recursive tree SHA `6661cc168107da06f32e996455d7d91b42fea682`; `truncated=false`; 48 entries.
+**Evidence reviewed:** owner-supplied Hermes TUI transcript through approximately 13:21+03:00; GitHub task/audit controls; orchestrator revision 03; live commit and recursive tree fetched through the connected GitHub integration.
+**Access limitation:** ChatGPT cannot inspect node 130, Hermes runtime, local source bytes, physical TTY/TUI or local retained logs. Local file reads, local hashes and terminal state remain Hermes-reported unless fully evidenced in the supplied TUI transcript.
+
+## Findings
+
+1. **Task identity and scope — PASS.** The current task is `LP-NODE130-ARBITRARY-FILE-20270101-001`, exactly one previously unaccessed node-130 file, READ_ONLY. The task explicitly prohibits listings/inventory, second-candidate inspection, protocol changes, Obsidian/INDEX updates, mail work and duplicate cleanup.
+
+2. **Hermes's independent selection — PASS, provisionally.** The supplied transcript identifies the selected local path as `/srv/docs/LEGALPIPE/protocols/протокол_подчеркивания_цитат_05.md`. This name is not among the four files excluded by the current task. Selection is attributed to Hermes; ChatGPT did not choose or recommend it. This audit does not independently inspect node 130.
+
+3. **Local metadata and digest — NOT VERIFIED independently.** The transcript shows a `printf` of path, size 26,207 and SHA-256 `002296c8dcd1701f26a27acb4ca76dafb0eac1ebeb11b219709db3382fd76706`. Printing previously obtained constants is not a fresh measurement. The reported SSH read and hash remain Hermes-reported; they are not independently validated by ChatGPT.
+
+4. **Canonical GitHub identity — NOT YET PUBLISHED at the pinned HEAD.** The exact path checked was `protocols/протокол_подчеркивания_цитат_05.md`. It is absent from the complete recursive tree at HEAD `d27dad6d7bbfc94933524cd492a643f1222bca54`; a targeted file fetch at that exact ref also returned 404. Therefore the correct task status for this path is `NOT YET PUBLISHED`. Do not provide or invent a GitHub file URL. Hermes's raw.githubusercontent.com/Exa 403 and curl exit 7 are transport failures; neither was proof of absence. The absence is established here by the complete pinned tree and targeted 404.
+
+5. **Complete visible file delivery — FAIL.** The supplied transcript contains no complete unmodified body of the selected file in the required envelope. Hermes expressly states that the complete content was not transmitted and that the visible output is incomplete. Metadata, SHA-256, SSH exit 0, a report's `=== EOF ===`, or a truncated response do not substitute for the complete file body followed by its own final `=== EOF ===`.
+
+6. **TTY/TUI delivery — NOT VERIFIED.** The transcript shows a grouped `tty + 2 commands` invocation, but does not expose the preflight outputs or establish that both required terminal conditions were confirmed. It does not show the required `cat "$FILE" > /dev/tty` command or a successful direct terminal delivery. Do not repeat a preflight that has already been run, and do not retry a direct TTY command if it was already attempted. Use retained results to determine the permitted channel; otherwise use ordinary visible TUI response text.
+
+7. **GitHub retry discipline — PARTIAL.** Hermes attempted more than one retrieval route, but the failures were transport/access failures and the displayed report does not record a reliable pinned HEAD. ChatGPT has now independently established the pinned snapshot and absence. Further raw URL, proxy, curl, or alternate-fetch attempts for this same absent path are unnecessary and prohibited as blind retries under DEV-21/DEV-50.
+
+8. **Report honesty — PARTIAL PASS.** Hermes correctly corrected earlier contradictions, admitted that the content was not fully delivered, and did not claim a successful GitHub identity match. However, the task's actual deliverable remains missing.
+
+9. **No expansion of scope.** No directory inventory, second file selection, source mutation, cleanup, mail action, SOUL.md operation, INDEX update or Obsidian update is authorized. The two earlier mail-intake tasks retain their previous statuses: Task 001 READ_ONLY / NOT VERIFIED; Task 002 INCONCLUSIVE / NOT VERIFIED.
+
+## Required next action
+
+Continue the same task ID `LP-NODE130-ARBITRARY-FILE-20270101-001`, using only the already selected path `/srv/docs/LEGALPIPE/protocols/протокол_подчеркивания_цитат_05.md`.
+
+- Do not select, list, inspect or read a second file. Do not run `ls`, `find`, `tree`, globs, recursive scans, mail commands, SOUL checks, or any unrelated operation.
+- Perform only the remaining minimum work on this same file: complete the safety review, calculate/confirm the exact local byte count and SHA-256 from the actual file bytes (not by printing constants), and prepare the complete unmodified content for visible delivery.
+- Use the existing TTY preflight result if available. Do not repeat `tty` or `test -t 1` if already executed. If the retained preflight proves both conditions and the direct `cat "$FILE" > /dev/tty` has not already been attempted, use that command no more than once. If preflight did not prove the conditions, or its result cannot be established, use ordinary visible TUI response text. Never retry a failed direct TTY command.
+- Deliver the complete safe source content in consecutive numbered chunks if needed, in the exact task envelope. Use `NOT YET PUBLISHED` for the GitHub line; the pinned HEAD and path absence are already verified. Do not repeat any GitHub network request.
+- Make the delivered source text, chunk continuity, complete byte count, and final file-content marker `=== EOF ===` visible. Do not confuse the report's own EOF with the selected file's EOF.
+- Submit the completion report required by TASK_CURRENT and stop for independent audit.
+
+**Acceptance remains WITHHELD** until the complete safe file content is visible and all required metadata/channel fields are honestly reported. No second file is authorized.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 13:11 FINAL REPORT REVIEW — 2027-01-01 13:12+03:00
 
 **Decision: REPORT-CORRECTION ACCEPTED / UNDERLYING MAIL TASKS REMAIN NOT VERIFIED. THE DEFERRED NODE-130 REQUEST MAY RESUME ONLY AS A SEPARATE, NARROW ONE-FILE TASK.**
