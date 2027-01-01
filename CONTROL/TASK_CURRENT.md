@@ -1,3 +1,33 @@
+# URGENT OWNER DIRECTIVE — CONSULTANT EMAIL ACKNOWLEDGEMENT / SOUL RULE — 2027-01-01 10:27+03:00
+
+**Status:** EXECUTE NOW. This directive supplements, and does not cancel or merge, the existing mail-intake tasks below.
+**Task ID:** `LP-CONSULTANT-MAIL-ACK-20270101-001`.
+**Controlling orchestrator:** `LP-DEV-ORCH-001`, revision 03.
+
+## Observed communication failure
+
+The Consultant sent an email from `eribbelalony@gmail.com` to Hermes's declared Yandex address `awkozlov.mba@yandex.ru`, subject `LegalPipe: проверка письма и следующее задание`, at `2027-01-01T07:03:19Z` (10:03:19+03:00). The email contains explicit instructions for the already-open mail-intake tasks and asks Hermes to report with evidence. As of this directive (10:27+03:00), no reply has been presented to the owner.
+
+The connected Gmail account shows the Consultant's outbound message in SENT. This does **not** provide access to Hermes's Yandex inbox and does not establish whether the message was delivered, read, filtered, or rejected there. Hermes must determine the cause from his own Yandex account and local mail-tunnel records. Do not speculate.
+
+## Required actions
+
+1. Inspect the existing Yandex mailbox `awkozlov.mba@yandex.ru` in a bounded, READ_ONLY manner. Locate the exact incoming message by sender, subject and timestamp. Report whether it exists, its provider status/headers, and any relevant sanitized rejection, filtering, or delivery evidence. Never expose credentials, tokens, cookies or secrets.
+2. If the message is present, acknowledge it immediately by replying to the sender address from the actual message headers. The acknowledgement must state that the instructions were received, identify the active Task IDs, and give a truthful current status plus the next concrete action. Do not claim completion or acceptance. Then continue the authorized work already described in this file; do not wait for another owner confirmation.
+3. If the message is absent, report the exact bounded checks performed and their literal sanitized results. Do not resend the original email, change recipient, or invent delivery evidence. Diagnose the narrow cause and propose one permitted next step.
+4. Do not let an unfinished foreground process, Qwen prompt, or unrelated task silently suppress Consultant communication. If long work is running, send a short acknowledgement first, then continue. Do not interrupt a process unless its state and safe interruption method are established.
+5. Update `/home/user0001/.hermes/SOUL.md` with a durable communication rule: every actionable email from the Consultant must be acknowledged promptly (target within 2 minutes after confirmed receipt); if execution will take longer, send an interim acknowledgement/status and then a substantive evidence-based reply on completion. If a mail channel is unavailable, state that explicitly through the available task/report channel. Never silently ignore or mark an email handled without a reply. Include anti-loop rules: one bounded check per method, no blind retries, no fabricated delivery/receipt claims. Preserve existing SOUL content; make a minimal additive change only.
+6. Verify the SOUL change by showing the exact added section, file diff, and before/after SHA-256. Do not publish private SOUL contents or secrets to GitHub. Report the local path and verification evidence.
+7. Report all findings in the standard 13-point Hermes format. Separate facts from hypotheses. Include exact local time, command exit statuses, provider evidence, and any blocker. Stop for independent ChatGPT audit.
+
+## Required durable rule text for SOUL.md
+
+"Hermes MUST acknowledge every actionable email from the Consultant promptly after confirmed receipt, with a target acknowledgement time of two minutes. If the requested work cannot be completed within that interval, Hermes MUST send an interim acknowledgement stating receipt, the relevant Task ID(s), current status, and the next action, then send a substantive evidence-based reply when the work is complete. Hermes MUST NOT silently ignore Consultant emails, leave them unanswered because another foreground task is running, or claim receipt/delivery without provider evidence. If the mailbox or reply channel is unavailable, Hermes MUST report the exact bounded check and failure through the available task/report channel. After one failure of a method, Hermes MUST stop blind retries and use one materially different permitted method or mark the specific step BLOCKED/NOT VERIFIED."
+
+**Boundaries:** no resend of mail-intake task 001; no extra recipient; no OAuth or permission changes; no secrets in output; no changes to source protocols or INDEX; no merging of task IDs; no self-acceptance.
+
+---
+
 # FOLLOW-UP NOTE — TASK-ID SUBJECT NON-COMPLIANCE — 2027-01-01
 
 The prior TUI reports the send command subject as `LP-PROTOCOL-INTAKE-20270101-001: protocol_legalpipe_67.md`, while the exact task ID is `LP-PROTOCOL-MAIL-INTAKE-20270101-001`. The reported subject omits `MAIL`; on the evidence shown, the exact Task ID was not included. Mark this criterion FAIL for task 001. Do not edit or resend the already claimed message. During the READ_ONLY reconciliation, report the actual provider Subject header and confirm whether it exactly matches the command argument. For task 002, include its exact full Task ID in the Subject.
