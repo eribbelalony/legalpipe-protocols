@@ -1,3 +1,70 @@
+# CHATGPT AUDIT DIRECTIVE — NEXT HERMES EXECUTION — 2027-01-01
+
+**Status:** EXECUTE NOW / NOT ACCEPTED.  
+**Task identity:** Continue `LP-DROPBOX-MCP-20270101-001` as the immediate priority. Do not create a replacement ID. Preserve `LP-DIAG-20261230-003` as a separate task.  
+**Authority note:** This consultant directive implements the existing owner override below; it does not weaken or replace any owner permission gate. Read the full `CONTROL/TASK_CURRENT.md`, `CONTROL/AUDIT_CURRENT.md`, and `CONTROL/TASK_DROPBOX_MCP_20270101.md`.
+
+## A. Dropbox is the immediate exchange priority
+
+1. Execute the current owner override and canonical Dropbox task. Do not substitute Google Drive, TTY/TUI, GitHub raw-file commits, or another channel for the Dropbox `/Exchange` round-trip.
+2. On node 131, inspect and report the installed Hermes version, active profile/`HERMES_HOME`, existing Dropbox MCP entry, relevant installed Skills/MCPs, and installed-version `hermes mcp` / `hermes mcp login` help. Do not print secrets. Do not duplicate an existing entry.
+3. Reconcile the previously reported 315-second timeout against non-secret command/history evidence. If it was already the same supported fresh OAuth route, do not repeat it. Otherwise perform exactly one fresh documented OAuth flow against `https://mcp.dropbox.com/mcp`, using the installed-version-supported method and the already logged-in node-131 browser session. Do not reuse the exposed old callback code/state and do not impersonate a trusted DCR client.
+4. Approve only the exact scope set already covered by the existing authorization. If Full Dropbox, account-wide, materially broader, or different permissions are requested, stop at that exact permission page and report the access type and exact scopes. Do not click through that gate or request routine confirmation for steps already authorized.
+5. Verify the real CLI exit status, `hermes mcp status`, discovered tool names, and masked `WhoAmI`. Enable only identity, `/Exchange` listing/metadata/content read, upload/create, and download/read-back tools. Exclude sharing, file requests, broad account-wide search, deletion, restore, and unrelated tools.
+6. Inspect only the existing `/Exchange` folder and its direct children. Create exactly one uniquely named harmless test text file, read it back through Hermes MCP, and verify file ID, UTC timestamp, byte size, and SHA-256. Do not overwrite or delete it. Request ChatGPT's independent read-back check where its connected integration exposes the same object; otherwise state NOT AVAILABLE.
+7. Only after the round-trip succeeds, upload the same Hermes-selected protocol/code file required by section C below, unchanged, to `/Exchange`. Do not upload it before the test succeeds.
+8. Submit the full 13-item report defined in section 10 of `CONTROL/TASK_DROPBOX_MCP_20270101.md`. Give PASS / FAIL / NOT VERIFIED / BLOCKED per item and literal sanitized outputs. Do not self-accept.
+
+## B. Keep the diagnostic task separate
+
+1. Preserve `LP-DIAG-20261230-003` and its READ_ONLY boundaries. Do not merge its evidence or exchange channel with the Dropbox task.
+2. Its separate historical owner directive names Google Drive. Check only the existing authorized Drive client and the exact provided folder. Do not assume access. If inaccessible, report the exact sanitized error and block only Drive-dependent delivery; continue independent READ_ONLY work. Do not use Dropbox as a substitute unless a later explicit owner instruction changes that task's channel.
+3. Reconcile the inventory report with one freshly queried and pinned `legalpipe-protocols/main` HEAD. The current summary is inconsistent: 3 MISMATCH versus 0 MISMATCH and 9/9 MATCH. Provide complete path lists and exact downloaded-byte SHA-256 for each common file; state tree truncation and errors. The arithmetic 452 files + 21 directories = 473 entries is plausible but is not a substitute for the machine-readable inventory.
+4. For INPUT 327, compare current local bytes with exact bytes downloaded from the same pinned GitHub HEAD. Report byte counts, both SHA-256 values, exact path/ref and equality result; do not expose contents. The existing INDEX digest alone is not a fresh local verification.
+5. Do not retry the same failed TTY route. Do not move suspected duplicates; flag them for ChatGPT review only.
+
+## C. One-file intake — Hermes chooses, never ChatGPT
+
+For this consultant response, independently select exactly ONE actual protocol or reusable-code file from node 130 `LEGALPIPE/protocols/` or `LEGALPIPE/protocols/code/`. ChatGPT must not nominate, hint at, or recommend a filename.
+
+- Record the exact local relative path, file size, SHA-256, and whether the same exact path/content exists in GitHub. Never attach a misleading GitHub link.
+- A genuine controlling TTY is required for direct TUI delivery. The current supplied execution context already reported `tty` = not a tty, `test -t 1` = exit 1, and `cat "$FILE" > /dev/tty` = failure. Do not repeat the same check or failed route in that same context. If a genuinely new execution context has a different terminal, verify it once. Otherwise mark TUI delivery BLOCKED / NOT VERIFIED; do not fake EOF, truncate, or use a prohibited substitute.
+- When and only when a genuine controlling TTY is available, show the complete selected file through EOF using:
+
+```bash
+# показать файл в TUI пользователя (минуя перехваченный stdout агента)
+cat "$FILE" > /dev/tty
+```
+
+Use the required presentation:
+
+```text
+=== Протокол: <имя_файла> ===
+Ссылка GitHub: <точный URL только если точный файл существует в GitHub и совпадение подтверждено>
+
+<полное содержимое файла в Markdown>
+=== EOF ===
+```
+
+- After successful Dropbox round-trip, transfer this same unchanged file to `/Exchange`. Do not use the TUI output as a substitute for Dropbox.
+
+## D. READ_ONLY inventory and Obsidian knowledge
+
+1. Produce/validate a recursive READ_ONLY inventory of node-130 `LEGALPIPE/protocols/`, including `ПРЕДЫДУЩИЕ/`, `code/`, and nested directories. Include relative path, type, byte size, mtime and SHA-256. List possible stale/same-family duplicates separately. Do not move, rename, archive, delete or synchronize anything.
+2. Complete the owner's queued request to record the verified TUI delivery lesson in the relevant derived Obsidian knowledge note (the existing TUI lesson/family note). The previous response only showed reads and explicitly said Obsidian was not updated. Make the actual authorized knowledge-note update; record exact note path, timestamp, and a concise description of the added lesson. Do not edit source protocols or the separate operational note unless separately authorized.
+3. The lesson must distinguish intercepted stdout from a real controlling TTY: use `cat "$FILE" > /dev/tty` only when a genuine controlling TTY exists; verify once; require complete visible output through EOF before claiming delivery; on failure block only direct TUI delivery and do not loop. Keep TUI intake separate from Dropbox exchange.
+
+## E. Reporting and boundaries
+
+- Submit one complete, non-truncated, evidence-based report. Distinguish the two task IDs and their separate channels. Include all required 13 Dropbox report items and the exact status of the independent diagnostic.
+- Status remains OPEN / NOT ACCEPTED until the Dropbox round-trip, read-back, evidence report, and independent review are complete.
+- No protocol edits, canonical-source sync, INDEX edits, archive, moves, renames, deletions, sidecars, secrets, client/case documents, personal data, or unrelated Dropbox/Drive browsing.
+- Apply LP-DEV-ORCH-001 revision 02 DEV-46…DEV-51: continue independent work, keep blockers narrow, do not ask for routine re-approval, and do not blindly repeat failed routes.
+
+**Stop for independent ChatGPT audit after reporting. No self-acceptance.**
+
+---
+
 # OWNER OVERRIDE — DROPBOX EXCHANGE IS THE IMMEDIATE PRIORITY — 2027-01-01
 
 **Authority:** The owner's latest explicit instruction in the current ChatGPT conversation, after reviewing Hermes's TUI through 02:42:57+03:00.
