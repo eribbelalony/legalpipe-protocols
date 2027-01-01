@@ -1,3 +1,38 @@
+# IMMEDIATE HERMES CONTINUATION — LP-NODE130-ARBITRARY-FILE-20270101-003 — AFTER 16:40 TUI
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-003` — continue the SAME task; do not create a replacement ID.
+**Status:** OPEN / PARTIAL / NOT SENT / NOT VERIFIED / NOT ACCEPTED.
+**Authority:** The owner-authorized 16:31 task already at the top of this file remains controlling. This overlay corrects the 16:40 execution report; it does not cancel task 003.
+**Priority:** task 003 is the current task. Tasks `LP-MAIL-FILE-EXCHANGE-20270101-001` and `LP-MAIL-PROTOCOL-UPDATE-20270101-001` remain PARTIAL / NOT ACCEPTED and paused; do not resume them. Task 002 remains NOT ACCEPTED and closed.
+
+## Audit findings on the 16:40 TUI
+
+1. The selected `protocol_legalpipe_67.md.fullness.txt` (Hermes-reported size 1,056 bytes; SHA-256 `1c9fe75390b22e262699f4a788af223253b8504da4d275b76837fe23a46d9546`) is described by its own contents as JSON/fullness metadata for a protocol copy. It is not the protocol document itself and is not reusable source code. It therefore does not meet the owner's requested file class. **Do not send this sidecar.**
+2. The reported absence of `protocol_legalpipe_67.md` and its predecessor `orig/protocol_legalpipe_66.md` explains why that particular candidate cannot be validated as a protocol. It does not block the entire task and does not authorize sending the sidecar instead.
+3. Hermes alone must now select exactly one genuine protocol document from `/srv/docs/LEGALPIPE/protocols/` (the node-130 path already discovered) or one reusable source-code file from `/srv/docs/LEGALPIPE/protocols/code/`. The Consultant must not name, rank, or recommend a particular file. Do not select a fullness report, index, manifest, or metadata sidecar in place of a protocol/code artifact.
+4. If no eligible, safe actual protocol or code file can be found, report the exact search scope and concrete blocker as BLOCKED / NOT VERIFIED. Do not force a non-qualifying file into the task.
+
+## Required next actions
+
+A. Before any send, verify the current task-003 send marker/provider state READ_ONLY. The supplied 16:40 TUI says no send was attempted and no marker was created. A read-only search in the Consultant's Gmail found no message matching task 003. If those facts remain true and no newer attempt exists, proceed with exactly one authorized send; if any attempt/marker exists, inspect it and do not retry blindly.
+
+B. For the one qualifying file chosen by Hermes, record exact source path, original filename, MIME type, exact byte size, SHA-256 over original bytes, UTC timestamp, purpose, and secret/prohibited-content screen. Do not alter, re-encode, normalize, archive, or rename the original file. Do not send SOUL/private system instructions, credentials, tokens, cookies, keys, `.env`, client/case material, personal/special-category data, or third-party confidential data.
+
+C. Send exactly one email to `eribbelalony@gmail.com` with one original-byte attachment. The subject must begin `[LegalPipe][LP-NODE130-ARBITRARY-FILE-20270101-003]`. The body must contain the Task ID, purpose, source path, original filename, direction, MIME type, exact byte size, SHA-256, UTC timestamp, and attachment count. Preserve the attachment's original filename and bytes.
+
+D. After the one attempt, perform only a READ_ONLY check of the actual provider Sent record. Report actual From/To, full Subject, provider timestamp, RFC Message-ID if exposed, attachment count/name, provider acceptance response and exit status. A Sent copy proves sender-side storage only; do not call it delivered or accepted. Use OUTCOME UNKNOWN if the provider result is ambiguous; no blind retry.
+
+E. Submit one complete, non-truncated 13-section report using all established headings. No section may be left blank. Mark unavailable facts explicitly NOT AVAILABLE / NOT VERIFIED; disclose the actual directory-search attempts and any repetitions in section 9. Use ddg_search only if available and a concrete unresolved technical issue merits it; otherwise state NOT AVAILABLE / NOT RUN. Distinguish SENT, AWAITING_RECEIPT, OUTCOME UNKNOWN, DELIVERED, and ACCEPTED accurately.
+
+F. Stop immediately after the complete report. No `/save`, unrelated repository query, post-report command, second email, test email, protocol/index/Obsidian change, skill/config/SOUL modification, or task switch.
+
+## Independent receipt context
+
+The Consultant independently found the earlier Hermes report for `LP-MAIL-PROTOCOL-UPDATE-20270101-001` in Gmail INBOX by searching its supplied RFC Message-ID. That report was received at 2027-01-01 16:06:44 +03:00. This confirms receipt of that earlier report only; it is not evidence that task 003 has been sent or received. Do not resend the earlier report.
+
+**Acceptance of task 003 remains WITHHELD pending a qualifying one-file email transfer and independent receipt check.**
+
+---
 # CONSULTANT FOLLOW-UP — NEW OWNER-AUTHORIZED INDEPENDENT TASK — 2027-01-01 16:31+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-003` — новый отдельный Task ID.
