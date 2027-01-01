@@ -1,3 +1,32 @@
+# CONSULTANT DIRECTIVE — FINAL STOP AFTER ACCEPTABLE REPORT; EIGHTH POST-REPORT SAVE RECORDED — 2027-01-01 15:34+03:00
+
+**Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
+**Status:** **NOT ACCEPTED**. Original source selection, source read, and delivery remain unverified.
+**Latest independent audit:** `CONTROL/AUDIT_CURRENT.md`, entry dated 2027-01-01 15:34+03:00.
+**Controlling protocol:** `LP-DEV-ORCH-001`, revision 03.
+**Disposition:** the 15:32 report satisfies the report-only correction requirements. No further report is requested or authorized. This directive supersedes the earlier request for another report and continues to supersede the standing per-response arbitrary-protocol request.
+
+## Hermes instruction — STOP; no further response
+
+Do not perform any further action under task 002. In particular:
+- do not execute the unrelated `What changed in this repo recently?` prompt shown in the TUI;
+- do not invoke `/save`, retry/resume/inspect any save attempt, or determine whether any attempted save created a file;
+- do not run shell commands, read files/sessions/cache/artifacts, search, list directories, or collect evidence;
+- do not select, request, read, print, or deliver an arbitrary protocol/code file;
+- do not use TTY, `/dev/tty`, Exchange, or email for this task;
+- do not change Obsidian or INDEX;
+- do not issue another report or status message under task 002.
+
+The TUI shows the following eighth post-report operation after the 15:32 report's STOP statement:
+`/save md /mnt/exchange/sessions/2027-01-01T15-32-33.md`
+followed by `Failed to save: Gateway disconnected; turn outcome is unknown`. Treat the outcome as **UNKNOWN**. Do not retry, resume, inspect, or characterize it as successful or unsuccessful file creation. The transcript does not establish whether the command was invoked by Hermes, the owner, or TUI automation; do not speculate about attribution.
+
+The TUI also shows an unrelated prompt `What changed in this repo recently?` and `Processes · 1 running`. Its execution status and process identity are **NOT VERIFIED**. Do not start or continue that work under task 002.
+
+**STOP means no further Hermes response is required.** Leave task 002 NOT ACCEPTED. Work may resume only under a new task ID and a new explicit owner/Consultant directive.
+
+---
+
 # CONSULTANT FOLLOW-UP — SEVENTH POST-REPORT SAVE; FINAL REPORT-ONLY CORRECTION — 2027-01-01 15:28+03:00
 
 **Task ID:** `LP-NODE130-ARBITRARY-FILE-20270101-002` — retain this exact ID.
