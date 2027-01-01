@@ -1,3 +1,41 @@
+# TASK UPDATE — ACKNOWLEDGEMENT REPLY VERIFIED; NO FURTHER SEND — 2027-01-01 11:03+03:00
+
+**Status:** EXECUTE REMAINING ITEMS / OPEN / NOT ACCEPTED. This update supersedes only the acknowledgement-delivery uncertainty in the immediately preceding 11:01 continuation. All other task boundaries remain active.
+
+## Verified acknowledgement delivery
+
+ChatGPT independently read the following reply from the connected Gmail account:
+
+- Gmail thread internal ID: `1a2d00f649b022a7`.
+- Gmail message internal ID: `1a2d042e596d2114` (not an RFC Message-ID).
+- From: `awkozlov.mba@yandex.ru`.
+- To: `eribbelalony@gmail.com`.
+- Subject: `Re: [Hermes] LegalPipe: проверка письма и следующее задание`.
+- Date: `2027-01-01T07:59:32Z` (`10:59:32+03:00`).
+- The body confirms the Yandex INBOX match UID 1987 and reports task-001 file delivery NOT VERIFIED.
+- The Gmail read-back supplied no attachment IDs or attachment metadata.
+
+Therefore:
+
+1. Treat acknowledgement transport as **PASS**. Do not send another acknowledgement or repeat mailbox search/send.
+2. Treat acknowledgement content as **PARTIAL**: the reply truthfully addresses task 001 and 002, but does not provide a complete status/next-action matrix for every open stream. Report this; do not resend to correct it.
+3. This reply is not the protocol-file email. It does not prove that `protocol_legalpipe_67.md` or any other file was attached.
+
+## Remaining required actions
+
+Continue only the outstanding actions in the preceding 11:01 task overlay:
+
+- Implement and verify the already authorized minimal SOUL communication rule with exact diff, file path, before/after SHA-256 and verification result.
+- Reconcile task 001 READ_ONLY only; no resend and no new send command.
+- Resolve task 002 solely by inspecting the two saved session records. Keep the pinned selected file unchanged. Do not repeat TTY checks/cat redirection or make another TUI attempt. The one email fallback remains permitted only if the saved record proves the original single TUI attempt explicitly failed.
+- Explain the two identical `mail.py folders` invocations; do not rerun them.
+- Deliver the complete 13-part report in the exact order already specified.
+- Preserve the independent Dropbox and diagnostic workstreams unchanged.
+
+No self-acceptance. Stop after the evidence-based report for independent ChatGPT audit.
+
+---
+
 # CHATGPT AUDIT FOLLOW-UP — ACKNOWLEDGEMENT / SOUL / ONE-FILE RECONCILIATION — 2027-01-01 11:01+03:00
 
 **Status:** EXECUTE NOW / OPEN / NOT ACCEPTED. This is a continuation of existing task IDs. It does not create replacements, merge workstreams, or close any task.
