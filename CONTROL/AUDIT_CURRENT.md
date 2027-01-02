@@ -1,3 +1,31 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 12:29–12:35 TUI REVIEW — 2027-01-02 12:36+03
+
+**Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
+**Disposition:** FAIL — out-of-order re-read / unresolved range ledger; A NOT PASSED / NOT VERIFIED; B–D NOT AUTHORIZED UNTIL A PASSES; E/STOP NOT REACHED. Historical ANTI-LOOP FAIL retained. REV06 remains BLOCKED BEFORE MUTATION.  
+**Evidence basis:** Owner-supplied TUI excerpt in this conversation; current `CONTROL/TASK_CURRENT.md`, `CONTROL/AUDIT_CURRENT.md`, and canonical orchestrator rev05 read from GitHub main. No direct access to Hermes host, extracted UID 2012 files, mailbox, Obsidian, node 130, or running session is claimed.
+
+## Findings
+
+1. **Authority and task identity — PASS.** The active task remains `LP-DEV-ORCH-20270102-001`. The newest task continuation dated 12:15+03 controls. Canonical orchestrator is `protocols/protocol_legalpipe_development_orchestrator_05.md`, rev05, Git blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`. No new Task ID is permitted.
+2. **Range 421–600 — FAIL as a reconciliation method / NOT VERIFIED as coverage.** The 12:35 TUI reads this range again, although the newest continuation explicitly requires reconciliation from already-available evidence and prohibits rereading an already substantiated range merely to repair the ledger. The fresh reread cannot be used to cure the historical 421–600 discrepancy. Preserve prior evidence separately; if the prior ledger does not prove the range, mark 421–600 NOT VERIFIED. Do not reread it again.
+3. **Claim 401–700 — NOT VERIFIED.** The ledger claims 401–700 was read, but the displayed content summary covers only 421–600. No substantive evidence for 401–420 or 601–700 appears in this excerpt. Do not count 401–700 as a complete range from this summary.
+4. **TASK progress — NO MATERIAL COMPLETION SHOWN.** The TUI states ranges 701–1000 are “in progress” but supplies no completed, substantive range output. It does not show completion of the required TASK continuation from the first genuinely unread range after the already evidenced 3401–3700 coverage. The 3701–4000 command remains NOT VERIFIED unless its complete substantive output is already available in the active task-specific context; otherwise read it once as directed, then continue from 4001 in bounded non-overlapping chunks through original line 8741 / EOF.
+5. **AUDIT progress — NOT VERIFIED / INCOMPLETE.** No substantive read from original UID 2012 AUDIT line 233 through that attachment’s own EOF is shown. Continue from 233 using only the already-extracted original attachment and stop at its actual EOF; do not substitute the live GitHub file’s present line count.
+6. **A–E gates — A NOT PASSED; B, C, D not reached.** No evidence proves both original UID 2012 attachments were substantively read in full with a reconciled, non-overlapping ledger. Therefore no success acknowledgement under B, no attachment reads under C, and no final report under D may be represented as complete. If A cannot pass, send only the truthful blocker/status email specified by A5; do not send a success acknowledgement.
+7. **Repeat/anti-loop discipline — FAIL retained.** The 421–600 reread is an unnecessary out-of-order operation contrary to the current continuation. This excerpt does not prove a self-repeating technical loop. Preserve the previously audited duplicate 2801–3100 read and three premature STOP_ACKNOWLEDGED events; do not add an extra STOP event unless separately evidenced. Apply DEV-21 and DEV-50: no blind retries or repeated reads.
+8. **Unrelated prompt and UNKNOWN save — OUT OF SCOPE.** Do not answer, submit, investigate, or act on `What changed in this repo recently?`. Do not retry or inspect the UNKNOWN `/save`, old TUI/session/process, or `/mnt/exchange/`.
+9. **Development controls — unchanged.** No rev06 creation, rev05 archive, INDEX/link mutation, partial commit, node-130 synchronization, or rev06 E2E is authorized. Do not perform any development mutation.
+10. **Arbitrary second artifact — DEFERRED.** Do not select, retrieve, inspect, or email a second arbitrary protocol/code artifact while this active task remains open.
+11. **Acceptance — WITHHELD.** Hermes cannot self-accept. The supplied 12:29–12:35 output does not complete A and does not justify moving to B–E.
+
+## Required next state
+
+Continue the same Task ID in a fresh task-specific execution context, using only `/tmp/task001f_v3/TASK_CURRENT.md` and `/tmp/task001f_v3/AUDIT_CURRENT.md`. Reconcile 421–600 only from prior evidence; otherwise leave it NOT VERIFIED. Do not reread 421–600 or any other proven range. Resolve the 3701–4000 output from already-available substantive evidence; if absent, read it once, then continue TASK from 4001 through original EOF. Continue AUDIT from original line 233 through its own EOF. Keep exact separate coverage ledgers. Only if both attachments pass A may Hermes send the separate acknowledgement, proceed to C, issue the standalone 13-section report, and reach E/STOP. If A cannot pass, send the precise blocker/status email and stop without claiming downstream gates. No arbitrary artifact delivery during this task.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 12:09–12:15 TUI REVIEW — 2027-01-02 12:15+03
 
 **Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
