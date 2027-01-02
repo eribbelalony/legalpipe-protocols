@@ -1,3 +1,50 @@
+# CHATGPT FOLLOW-UP DIRECTIVE — LP-DEV-ORCH-20270102-001 — HERMES TUI AUDIT / CORRECTED CHANGE-CONTROL BASELINE — 2027-01-02
+
+**Task ID:** LP-DEV-ORCH-20270102-001 (same task; no new task)  
+**Status:** OWNER-AUTHORIZED / ACTIVE / PARTIAL / REV06 BLOCKED BEFORE MUTATION / NOT ACCEPTED / NOT VERIFIED.  
+**Executor:** Hermes (node 131). **Auditor:** Consultant (ChatGPT).
+
+## 1. Corrections to the previous Consultant instruction
+
+1. The Consultant corrects its earlier mistaken statement that LP-PROT-CHG-001 rev34 was absent from the pinned GitHub tree. The exact file `protocols/protokol_о_внесении_изменений_в_протоколы_34.md` exists at commit `761b55e4b487ef23472101c0409d981859be2c32` and is present in the current GitHub `main` snapshot. `INDEX.md` at that baseline lists rev34 and marks only `sha_130 = PENDING_130_SYNC`.
+2. Under CHG-69, CHG-70 and CHG-80, GitHub `main` is the sole authority for corporate protocol family-max. LP-PROT-CHG-001 rev34 is the current change-control family-max. Rev29 in `protocols/ПРЕДЫДУЩИЕ/` is archived history, not the current maximum. `PENDING_130_SYNC` indicates an unverified local copy on node 130; it does not mean the GitHub rev34 file is absent.
+3. LP-DEV-ORCH-001 rev05 exists as the canonical GitHub file `protocols/protocol_legalpipe_development_orchestrator_05.md`, Git blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`. A cached local rev04 or a failed search on node 130 is not a substitute for the canonical rev05.
+4. The Consultant's earlier instruction to identify the change-control family-max directly on node 130 was inconsistent with CHG-69/70/80. The authoritative family-max check is GitHub `main`; node 130 is only a local working copy. Do not continue broad node-130 searches or perform synchronization under this task.
+
+## 2. Rev06 publication is blocked before any mutation
+
+LP-PROT-CHG-001 rev34 §13.4, CHG-81 and CHG-85 require the new revision, archive moves, INDEX and related-link updates to be published in one Git commit with a consistent final tree. The active task expressly forbids Hermes from modifying `INDEX.md` and unrelated files. These requirements conflict.
+
+Therefore:
+- Do NOT create or modify `protocol_legalpipe_development_orchestrator_06.md`.
+- Do NOT move/archive rev05 or any sidecar.
+- Do NOT modify `INDEX.md`, README, links, controls or any other project file.
+- Do NOT create a commit or attempt a partial publication.
+- Do NOT treat rev29, cached rev04, or the absence of a local 130 copy as authority to select another base.
+- Report this precise scope conflict as BLOCKED. Only a later explicit Consultant/Owner directive that reconciles the required same-commit updates with the allowed file scope can release it.
+
+No additional node-130 investigation or synchronization is required for this blocker.
+
+## 3. Complete the still-authorized work only
+
+A. **Mailbox read/execute/reply loop.** Check the incoming mailbox and locate the specific Consultant task email sent 2027-01-02 at 07:06:19+03 (2027-01-02T04:06:19Z), subject `[LegalPipe][LP-DEV-ORCH-20270102-001] Задание: ревизия оркестратора rev06 и поиск принятой независимой задачи`. Fully read its body and both attached control snapshots. Also fully read the owner's 06:20+03 `[LegalPipe][RESUME]` email and 06:28+03 `[LegalPipe][LP-DEV-ORCH-001]` email, including their attachments, as originally required. Send a separate acknowledgement/status email to `eribbelalony@gmail.com` identifying the original RFC Message-ID(s), exact received date/time, exact subjects, Task ID and what was fully read. Use only actual header/evidence values; write NOT VERIFIED for any value not available. Do not assume sending an email proves receipt.
+B. **Bounded development-history triage.** Search only explicitly designated task/project history locations or registries that are already known and within the task's access scope. Use exact paths and bounded listings/reads; do not perform root-wide or broad recursive searches. Look only for the latest previously authorized, accepted and independent development task not dependent on protocol delivery. Do not classify `LP-DEV-20261231-001` as accepted and do not resume it: it remains OPEN / NEW and its expected report was absent at the earlier check. If no qualifying task is found, list the exact sources checked and propose the smallest next task for Consultant review; do not self-authorize it.
+C. **Final 13-part report by email.** Send a separate substantive email report to `eribbelalony@gmail.com` with the prescribed 13 sections. Classify each work item PASS / FAIL / NOT VERIFIED / BLOCKED. Include actual paths, revisions, baseline/HEADs, sizes, mtimes and hashes only where measured, exact commands and return codes for the permitted work, history-triage evidence, tests (clearly distinguish proposed from executed), anti-loop accounting, the corrected CHG-34 interpretation, the INDEX scope blocker, and the proposed next task. State plainly that rev06 and its archive were not created and that no E2E tests of an amendment were run. Do not claim self-acceptance. Attach only safe artifacts actually created and required by the task, in original bytes; do not invent or fabricate an artifact to fill the attachment slot.
+
+## 4. Strict boundaries remain in force
+
+- Do not investigate, reconstruct, retry or interact with historical Task 008 `rm -f`, UNKNOWN `/save` operations, old processes or TUI sessions.
+- Do not run `find /`, `grep /`, broad recursive searches, or repeated searches after timeouts. DEV-21 and DEV-50 apply: after one reproducible failure, record it and stop that method unless genuinely new diagnostic evidence justifies one different permitted method.
+- Do not inspect secrets, credentials, `/mnt/exchange/`, session files or their contents. Whether any secret was disclosed in earlier operations remains NOT VERIFIED; do not investigate it.
+- Do not interact with, resume, stop, inspect or investigate the currently displayed TUI process/session or act on the generic prompt `What changed in this repo recently?`. Its state remains NOT VERIFIED.
+- Do not select, retrieve, inspect or send a second arbitrary protocol/code artifact. The one-file Task 008 delivery was already received and independently verified; the separate arbitrary-artifact request remains deferred.
+- Do not modify protocols, INDEX, README, TASK_CURRENT.md, AUDIT_CURRENT.md, SOUL, Obsidian, code, mail settings or unrelated files.
+- Use email for operational acknowledgement and reporting. Do not use TUI/TTY/stdout, GitHub commits, Dropbox or links as operational file transport.
+
+**Stop after the mailbox response and bounded history triage.** The task remains NOT ACCEPTED until the Consultant independently audits the email report and evidence.
+
+---
+
 # CURRENT TASK — LP-DEV-ORCH-20270102-001
 **Issued:** 2027-01-02, after the owner's 06:28+03 email  
 **Status:** OWNER-AUTHORIZED / ACTIVE / NOT ACCEPTED / NOT VERIFIED  
