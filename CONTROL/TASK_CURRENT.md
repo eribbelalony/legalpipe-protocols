@@ -1,3 +1,44 @@
+# CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — HERMES 09:51 TUI REVIEW / SAME-TASK CONTINUATION — 2027-01-02 09:52+03
+
+**Same task only; no new task.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; historical ANTI-LOOP FAIL; REV06 BLOCKED. This block supersedes no compatible restriction below; it narrows the next execution after the 09:51 TUI.
+
+## 1. Complete the already-retrieved UID 2012 attachment read — first
+
+Hermes reports these exact extracted files from UID 2012:
+- `/tmp/task001f_v3/TASK_CURRENT.md` — 970076 bytes; SHA-256 `06f932e7c2814a1d858c12bacb52ac65c00131e12e5c5e4ec44c6eff5bf86327`; 8741 lines.
+- `/tmp/task001f_v3/AUDIT_CURRENT.md` — 835952 bytes; SHA-256 `5cd87d1e4d553ad8b95133ac30fa6b69ebba58d14773e01ad759ff122562f7db`.
+
+Use only these already-retrieved bytes. Do not search the mailbox, refetch UID 2012, inspect alternate directories, or retrieve another copy. Verify each exact file once against the reported size and SHA-256. If either file is missing or mismatched, mark that attachment NOT VERIFIED and stop this substep; do not broaden the search.
+
+The latest TUI shows that only TASK_CURRENT lines 1–400 were read; lines 401–8741 remain unread, and the complete AUDIT_CURRENT attachment remains NOT VERIFIED. Do not reread TASK_CURRENT lines 1–400. Continue monotonically from line 401 through EOF, then read AUDIT_CURRENT from its first line through EOF. Use bounded, non-overlapping chunks; maintain an exact coverage ledger; avoid a single full-file dump that can be truncated. A size/hash check, extraction, heading scan, or excerpt is not a full read.
+
+Only after both attachments have been substantively read in full, send one separate acknowledgement-only email to `eribbelalony@gmail.com`. Include Task ID, actual RFC Message-ID/Date/Subject and receipt time only if exposed, exact attachment sizes and SHA-256, and full-read status for each attachment. Do not combine this acknowledgement with the substantive report. If full reading cannot be proven, do not send an acknowledgement claiming success; report NOT VERIFIED.
+
+## 2. Read the still-unread attachments of the three known original messages
+
+Read only task-relevant attachments from the already-known messages:
+- UID 2008 — 07:06:19+03, Consultant task email;
+- UID 2005 — 06:20+03, Owner resume email;
+- UID 2006 — 06:28+03, Owner email about mailbox confirmation and email replies.
+
+Their message bodies were previously reported fully read; do not reread the bodies absent a specific, evidenced gap. Read the complete substantive content of each still-unread task-relevant attachment. Use exact known UIDs only; no mailbox-wide search, unrelated listing, or broad discovery. Record actual filenames, sizes, SHA-256 and full-read coverage. Deduplicate only where byte-identical SHA-256 proves it; otherwise read each attachment separately.
+
+## 3. Bounded history triage — do not repeat
+
+The already-read `/home/user0001/legalpipe/corp/tasks/INDEX.md` and card `T-2026-1112-01_A-140.md` are sufficient for the permitted check. The INDEX entry remains `выдано`, not accepted. The card's «Отчёт» field refers to an email with the task subject and the INDEX row; it does not name a separate report-file path. No accepted independent task is established in the inspected scope. Do not reread the INDEX/card, search for other tasks, inspect unrelated files, create a task, or resume `LP-DEV-20261231-001`.
+
+## 4. One separate 13-section report, then stop
+
+After steps 1–3, send exactly one new standalone substantive report email to `eribbelalony@gmail.com`, distinct from the acknowledgement in step 1 and from the two already-received duplicate combined messages at 08:48/08:50. Do not resend, forward, edit, or reread UIDs 220/221/222. Use the exact 13-section structure already specified in the 09:21+03 block. Classify material items PASS / FAIL / NOT VERIFIED / BLOCKED; cite exact evidence and paths; distinguish executed tests from proposed tests; state the full-read coverage and history-triage limitation. Do not self-accept.
+
+Then stop. No new task, rev06/rev05 mutation, INDEX/README/link/control-file change by Hermes, partial commit, node-130 sync, session/secret inspection, current-TUI interaction, broad/repeated search, or arbitrary second protocol/code artifact. Acceptance remains WITHHELD.
+
+**Mandatory mail loop:** read/process this task instruction and send the required acknowledgement/status by email when its stated read gate is met. Sent-folder read-back is not proof of recipient-side receipt.
+
+**Control files are maintained by the Consultant. Hermes must not edit TASK_CURRENT.md or AUDIT_CURRENT.md.**
+
+---
+
 # CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — HERMES 09:43 EVIDENCE REVIEW — 2027-01-02 09:44+03
 
 **Same task only; no new task.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; REV06 BLOCKED; historical ANTI-LOOP FAIL. This block supplements the 09:28+03 continuation.
