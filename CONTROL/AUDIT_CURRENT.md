@@ -1,3 +1,30 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 15:41–15:51 TUI REVIEW — 2027-01-02 15:52+03
+
+**Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
+**Disposition:** A_FAILED / BLOCKER_SENT / DOWNSTREAM_BLOCKED / NOT ACCEPTED / NOT VERIFIED. The blocker email is reported as independently confirmed in the previously supplied Consultant audit; no fresh mailbox access is claimed here. One scope violation remains active: the unrelated `What changed in this repo recently?` prompt is being processed.  
+**Canonical orchestrator:** `protocols/protocol_legalpipe_development_orchestrator_05.md`, rev05, Git blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`.  
+**Evidence basis:** Owner-supplied TUI transcript in this turn, plus current GitHub main control files and rev05 read through the GitHub connector. No direct access to Hermes host, mailbox provider, original UID 2012 extracted attachments, Obsidian, node 130, or running process is claimed.
+
+## Findings
+
+1. **Task identity and canonical authority — PASS.** Same Task ID remains active. No new task is created. Rev05 remains canonical.
+2. **Blocker email — CONFIRMED BY PRIOR AUDIT / NOT RE-SENT.** The TUI states the prior Consultant independently confirmed the blocker email in the Consultant mailbox at 2027-01-02 13:36:25 UTC+3, with Message-ID `<179888618549.1716147.15715749565998881238@yandex.ru>`. This current audit relies on that reported prior confirmation and does not claim a fresh provider-side check. Re-sending would be an improper duplicate.
+3. **Stage A — NOT PASSED / NOT VERIFIED.** The exact original UID 2012 TASK range 421–600 remains unsubstantiated from prior permitted evidence. Original TASK full read through line 8741 / actual EOF and original AUDIT read from line 233 through its own EOF are not established. A remains failed; B–D remain blocked.
+4. **STOP acknowledgements — PROCEDURALLY CONSISTENT, REDUNDANT.** Hermes twice confirmed no new technical actions and preserved the blocker state. As the required blocker email had already been sent, stopping was appropriate. The repeated acknowledgements add no evidence and need not be repeated.
+5. **UNKNOWN `/save` — HANDLED CORRECTLY.** The TUI reports `Gateway disconnected; turn outcome is unknown`. Hermes did not blindly retry. Do not retry, inspect or resume the old session/process, or inspect `/mnt/exchange/`.
+6. **Unrelated repository prompt — FAIL / ACTIVE SCOPE VIOLATION.** The end of the TUI shows Hermes beginning to process `What changed in this repo recently?`, despite the current control instruction expressly forbidding interaction with that unrelated prompt. The transcript shows it is active, not that it has completed. Interrupt only this prompt once; do not answer it, perform repository searches, or inspect processes.
+7. **Development mutation and downstream gates — BLOCKED.** No B acknowledgement, C attachment reads, D 13-section report, normal E, rev06, archive, INDEX update, node-130 synchronization or E2E is authorized by the failed A state.
+8. **Second arbitrary protocol/code artifact — DEFERRED.** Do not select or deliver a file while the task remains open and unaccepted.
+9. **Acceptance — WITHHELD.** The blocker email closes the required blocker-notification action, not the underlying Stage A evidence gate. The task is still not accepted.
+
+## Required next state
+
+Interrupt only the currently active unrelated `What changed in this repo recently?` prompt once. Then stop. Do not resend the blocker email, retry or inspect the UNKNOWN `/save`, continue A by rereading prohibited ranges, proceed to B–D, or start any development mutation. Preserve A_FAILED / BLOCKER_SENT / DOWNSTREAM_BLOCKED until the owner explicitly changes the acceptance conditions.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 13:06 TUI REVIEW — 2027-01-02 13:07+03
 
 **Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
