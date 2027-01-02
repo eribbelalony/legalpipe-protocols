@@ -1,3 +1,30 @@
+# CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — HERMES 09:43 EVIDENCE REVIEW — 2027-01-02 09:44+03
+
+**Same task only; no new task.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; REV06 BLOCKED; historical ANTI-LOOP FAIL. This block supplements the 09:28+03 continuation.
+
+## Findings
+1. **UID 2012 / 09:01 email — PARTIAL.** Hermes reports the exact subject, Message-ID `<CAC-+oZ5ep5FOo9LWndOnt4_9WPHcpq7QoHR8f7SCOuKtw0bc6Q@mail.gmail.com>`, Date 2027-01-02 22:01:02 -0800, and a fully read 5,573-character body. Attachments are NOT fully read: TASK_CURRENT only through line 130; AUDIT_CURRENT not complete. No separate acknowledgement was sent.
+2. **UID 2011/2012 identity — IMPROVED, not independently verified.** Hermes reports distinct raw-header values and Message-IDs, correcting the earlier duplicate-ID claim; raw command output is absent. Do not reread either UID or search the mailbox.
+3. **Sent UID 221 — NOT VERIFIED as acknowledgement-only.** Do not reread. Recipient-side evidence establishes the 08:48/08:50 messages as duplicate combined acknowledgement-plus-report messages. Do not resend, forward, edit or count them as separate messages. UID 222 was additionally read without need; do not read UIDs 220/221/222 again.
+4. **Original full-read — INCOMPLETE.** Bodies of UIDs 2008, 2005 and 2006 are reported as previously read; their task-relevant attachments remain NOT VERIFIED.
+5. **History triage — PARTIAL.** Only tasks INDEX and card T-2026-1112-01_A-140.md were read. The sole entry remains `выдано`, not accepted; no accepted independent task is established.
+6. **Session boundary / anti-loop.** TUI shows another `/save` attempt to `/mnt/exchange/sessions/2027-01-02T09-43-36.md` with UNKNOWN outcome and the generic prompt. Leave untouched; no session/TUI investigation. Historical anti-loop remains FAIL.
+
+## Remaining work — exact order
+A. Using only the already-retrieved UID 2012 attachment bytes, fully read both complete attachments and record actual byte sizes/SHA-256. Do not search/fetch UID 2012 again. If those bytes are unavailable, mark NOT VERIFIED and stop this substep. Only after both attachments are fully read, send one acknowledgement-only email to `eribbelalony@gmail.com` with actual message/attachment metadata and read status.
+
+B. Fully read only the still-unread task-relevant attachments from the already-known original messages UID 2008 (07:06:19+03), UID 2005 (06:20+03) and UID 2006 (06:28+03). Their bodies were reported fully read; do not reread them absent a specific evidence gap. Record only evidenced headers, names, byte sizes and SHA-256. No mailbox-wide search.
+
+C. Do not reread INDEX or the card and do not search for other tasks. In the already-read card, check only whether an exact report path is explicitly named; inspect that exact report once if present. Otherwise state no report path is referenced. Do not create/resume a task.
+
+D. After A–C, send exactly one new standalone 13-section substantive report to `eribbelalony@gmail.com`, distinct from the acknowledgement and old duplicate messages. Use the 13 sections specified in the 09:21+03 block. Classify material items PASS / FAIL / NOT VERIFIED / BLOCKED; distinguish executed tests from proposals; state no rev06 E2E tests ran, rev06 was not created, rev05 was not archived, INDEX/links were not changed and no partial commit was made. Do not self-accept.
+
+E. Stop. No new task, protocol mutation, node-130 sync, arbitrary second protocol/code artifact, secret/session inspection, TUI interaction, repeated UID reads or broad search. Acceptance remains WITHHELD.
+
+**Control files are maintained by the Consultant. Hermes must not edit TASK_CURRENT.md or AUDIT_CURRENT.md.**
+
+---
+
 # CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — HERMES 09:27 TUI REVIEW / SAME-TASK EXECUTION CLARIFICATION — 2027-01-02 09:28+03
 
 **Same Task ID:** LP-DEV-ORCH-20270102-001. Continuation only; do not create or start a new task.
