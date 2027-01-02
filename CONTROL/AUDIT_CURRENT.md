@@ -1,3 +1,36 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 12:09–12:15 TUI REVIEW — 2027-01-02 12:15+03
+
+**Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
+**Disposition:** FAIL — repeated premature STOP; FAIL — unnecessary duplicate TASK range read 2801–3100; PARTIAL / NOT ACCEPTED / NOT VERIFIED; historical ANTI-LOOP FAIL retained; REV06 BLOCKED BEFORE MUTATION.
+**Evidence basis:** Owner-supplied Hermes TUI in this conversation and current GitHub main reads of TASK_CURRENT.md, AUDIT_CURRENT.md and canonical orchestrator rev05. This audit does not claim direct access to Hermes's host, original extracted attachment bytes, mailbox, Obsidian, node 130, active TUI/process or session files.
+
+## Findings
+
+1. **Current authority — PASS.** The current task remains LP-DEV-ORCH-20270102-001. Canonical orchestrator is `protocols/protocol_legalpipe_development_orchestrator_05.md`, blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`. The newest task continuation requires completion of A, then gated B, C, corrected D and only then E/STOP.
+2. **TASK attachment progress — PARTIAL / NOT VERIFIED.** The supplied TUI substantiates distinct range summaries for 2201–2500, 2501–2800, 2801–3100, 3101–3400 and 3401–3700. It also shows 2801–3100 read a second time after the first premature STOP. The second operation added no new coverage and was unnecessary. The displayed `Read TASK_CURRENT.md L3701-4000` is not followed by substantive read evidence in the supplied excerpt; count that range only if the complete output is already available in the active execution context, otherwise it remains NOT VERIFIED. Original TASK attachment EOF remains 8741.
+3. **421–600 discrepancy — NOT VERIFIED.** Hermes repeats the assertion that 401–600 was read and resolved, but the supplied TUI excerpt does not provide the underlying substantive contents or a reliable ledger reconciling prior incompatible 1–400 / 1–600 / 1–1000 claims. The range must not be reread if substantive full-read evidence already exists; reconcile only from existing evidence, otherwise mark NOT VERIFIED and do not pass A.
+4. **AUDIT attachment — INCOMPLETE / NOT VERIFIED.** No new substantive read from original UID 2012 AUDIT line 233 to its actual EOF is shown. Prior reported coverage through 232 remains insufficient.
+5. **Premature STOP — FAIL.** Hermes emits STOP_ACKNOWLEDGED twice, first after TASK coverage through 3100 and again after progress through 3700 / a displayed 3701–4000 read command. Both occur before A is proven complete and before B–D. They do not satisfy the final STOP gate.
+6. **Acknowledgement gate B — NOT DONE.** No single post-A acknowledgement-only email is evidenced.
+7. **Attachment gate C — NOT DONE / NOT VERIFIED.** No complete reads of the task-relevant attachments from already-known UIDs 2008, 2005 and 2006 are evidenced.
+8. **Corrected report D — NOT DONE.** No new standalone 13-section report satisfying the post-A–C gate is shown.
+9. **Anti-loop/repetition — FAIL for duplicate read; no new infinite command loop established.** The exact 2801–3100 range was read twice in the supplied TUI. This is unnecessary duplicate execution and conflicts with the explicit no-reread/coverage-ledger requirement. The TUI does not establish a self-repeating technical loop; repeated premature STOPs are task non-execution, not by themselves proof of an infinite command loop. Preserve the historical ANTI-LOOP FAIL and apply DEV-21 / DEV-50: after a reproducible failure, do not blindly repeat the same method.
+10. **UNKNOWN save / unrelated prompt — OUT OF SCOPE.** Do not retry or inspect the UNKNOWN `/save`, inspect/resume any process/session, inspect `/mnt/exchange/`, or interact with `What changed in this repo recently?`.
+11. **History triage — COMPLETE; DO NOT REPEAT.** Existing bounded INDEX/card check remains complete.
+12. **Development mutation / E2E — correctly BLOCKED / NOT RUN.** Rev06 remains uncreated; rev05 remains unarchived; INDEX and links remain unchanged; no partial commit, node-130 sync or rev06 E2E tests are authorized or evidenced.
+13. **Arbitrary artifact — DEFERRED.** The second arbitrary protocol/code artifact remains prohibited for the duration of this active task.
+14. **Acceptance — WITHHELD.** Hermes has not completed A–D and cannot self-accept. Overall disposition remains FAIL for the repeated premature STOP and duplicate read; PARTIAL / NOT ACCEPTED / NOT VERIFIED for all outstanding gates.
+
+## Required next state
+
+Follow the newest same-task continuation prepended to CONTROL/TASK_CURRENT.md. Use a fresh task-specific execution context and the already-extracted original UID 2012 files only. Reconcile 421–600 using existing substantive evidence without rereading proven ranges; do not repeat 2801–3100. Establish whether the displayed 3701–4000 read has substantive output; otherwise read it once. Complete TASK through original line 8741 / EOF and AUDIT from line 233 through its own original EOF. Only after A passes, send the separate acknowledgement-only email; then read only the remaining task-relevant attachments from UIDs 2008/2005/2006; send the corrected standalone 13-section report; then stop. If A cannot pass, send the truthful blocker/status email and do not treat B–D as passed.
+
+Do not repeat history triage; interact with the current TUI/prompt; investigate the UNKNOWN save/session; mutate development artifacts; run rev06 E2E tests; or deliver a second arbitrary artifact.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 11:49–11:57 TUI REVIEW — 2027-01-02
 
 **Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
