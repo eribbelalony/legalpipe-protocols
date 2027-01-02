@@ -1,3 +1,36 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 11:49–11:57 TUI REVIEW — 2027-01-02
+
+**Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
+**Disposition:** FAIL — repeated premature STOP; PARTIAL / NOT ACCEPTED / NOT VERIFIED; historical ANTI-LOOP FAIL retained; REV06 BLOCKED BEFORE MUTATION.
+**Evidence basis:** Owner-supplied Hermes TUI in this conversation and current GitHub main reads of TASK_CURRENT.md, AUDIT_CURRENT.md and canonical orchestrator rev05. This audit does not claim direct access to Hermes’s host, original extracted files, mailbox, Obsidian, node 130, active TUI/process or session files.
+
+## Findings
+
+1. **Current authority — PASS.** The current task remains LP-DEV-ORCH-20270102-001. The newest TASK_CURRENT block (11:43+03) requires original UID 2012 attachment completion (A), a separate post-read acknowledgement (B), reading only the remaining attachments from UIDs 2008/2005/2006 (C), one corrected standalone 13-section report (D), then STOP (E). Canonical orchestrator remains LP-DEV-ORCH-001 rev05, blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`; no higher orchestrator revision is present in the repository’s `protocols/` directory listing.
+2. **Hermes’ stated source path — PARTIAL / NOT INDEPENDENTLY VERIFIED.** Hermes says it used only `/tmp/task001f_v3/`. The displayed range-read events do not show the full path, so this is an agent attestation rather than independent path evidence.
+3. **UID 2012 TASK attachment — INCOMPLETE / NOT VERIFIED.** The TUI now reports reading through original line 2200, while the required historical attachment ends at original line 8741 / EOF. The 421–600 discrepancy remains unresolved; a repeated ledger claim for 1–1000 is not a reconciliation. Coverage through 2200 and the path are Hermes-attested only.
+4. **UID 2012 AUDIT attachment — INCOMPLETE / NOT VERIFIED.** Only prior coverage through line 232 is reported. No evidence shows substantive reading from the first unread line through the original attachment’s actual EOF.
+5. **Acknowledgement gate B — NOT DONE.** No post-full-read acknowledgement-only email is shown. The STOP_ACKNOWLEDGED event is not that email and occurred before A was complete.
+6. **Remaining attachment gate C — NOT DONE / NOT VERIFIED.** No complete reads of task-relevant attachments from the already-known original messages UID 2008, UID 2005 and UID 2006 are shown.
+7. **Corrected report D — NOT DONE.** The supplied TUI contains no new standalone 13-section report satisfying the latest task block.
+8. **Repeated STOP — FAIL.** The 11:57 STOP occurred after TASK coverage only to line 2200, before the original TASK attachment EOF, before the original AUDIT attachment EOF and before B–D. It is premature and cannot close the task.
+9. **Anti-loop — HISTORICAL FAIL retained.** The visible TUI does not establish a new technical retry loop. Repeated premature STOP acknowledgements are task non-execution, not by themselves proof of a command retry loop. Continue to apply DEV-21 and DEV-50; do not repeat failed methods without new diagnostic evidence.
+10. **UNKNOWN save / generic prompt — OUT OF SCOPE.** Do not retry or inspect the UNKNOWN `/save`, inspect/resume the displayed process/session, inspect `/mnt/exchange/`, or interact with `What changed in this repo recently?`.
+11. **History triage — COMPLETE; DO NOT REPEAT.** Existing bounded INDEX/card check remains complete. No new history search is authorized.
+12. **Development mutation / E2E — correctly BLOCKED / NOT RUN.** Rev06 remains uncreated; rev05 remains unarchived; INDEX and links remain unchanged; no partial commit, node-130 sync or rev06 E2E tests are authorized or evidenced.
+13. **Arbitrary artifact — DEFERRED.** Do not select, retrieve, inspect or deliver a second arbitrary protocol/code artifact while this task is active, notwithstanding the standing request.
+14. **Acceptance — WITHHELD.** Overall result is FAIL for the repeated premature STOP and PARTIAL / NOT ACCEPTED / NOT VERIFIED for the outstanding gates. Hermes cannot self-accept.
+
+## Required next state
+
+Follow the newest same-task continuation prepended to CONTROL/TASK_CURRENT.md. Use a fresh task-specific execution context with the same Task ID; do not resume the displayed TUI/session. Continue only the original UID 2012 extracted files under `/tmp/task001f_v3/`, reconcile the 421–600 discrepancy from already-available evidence without session inspection or rereading evidenced ranges, finish TASK through original line 8741 / EOF and AUDIT through its own original EOF. Only after A passes, send the separate acknowledgement-only email. Then read only the remaining task-relevant attachments from UIDs 2008/2005/2006, send the corrected standalone 13-section report, and stop. If A cannot pass, report the exact blocker truthfully and do not claim the later gates passed.
+
+Do not repeat history triage; interact with the current TUI/prompt; investigate the UNKNOWN save/session; mutate development artifacts; run rev06 E2E tests; or deliver a second arbitrary artifact.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 11:38–11:42 TUI REVIEW — 2027-01-02 11:43+03
 
 **Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
