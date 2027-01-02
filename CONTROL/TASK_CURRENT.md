@@ -9,7 +9,7 @@
 2. **TASK attachment progress — PARTIAL / NOT VERIFIED.** The supplied TUI gives substantive read summaries for 2201–2500, 2501–2800, 2801–3100, 3101–3400 and 3401–3700. It then displays a second read of 2801–3100, although that range had already been read in this same TUI. Count the range once only; the second read is an unnecessary duplicate and must not be repeated. The final displayed command `Read TASK_CURRENT.md L3701-4000` is not followed by a substantive read summary in the supplied excerpt; treat 3701–4000 as NOT VERIFIED unless the complete substantive output is already available in the active execution context without inspecting/resuming the old session or TUI. Original TASK attachment EOF remains line 8741.
 3. **421–600 discrepancy — NOT VERIFIED.** The opening ledger again asserts that 401–600 was read and reconciled, but the supplied excerpt does not display the substantive 401–600 contents or evidence sufficient to resolve the earlier conflicting 1–400 / 1–600 / 1–1000 coverage claims. Resolve only from already-available evidence. Do not reread an already substantiated range merely to repair the ledger. If the discrepancy cannot be reconciled, A fails and the exact segment remains NOT VERIFIED.
 4. **AUDIT attachment — INCOMPLETE / NOT VERIFIED.** The TUI supplies no new substantive read from the first unread original UID 2012 AUDIT attachment line. The previously reported 1–232 coverage does not establish reading from line 233 through that attachment's actual EOF.
-5. **Repeated STOP — FAIL.** The two STOP_ACKNOWLEDGED events occur before completion of A and before B–D. Neither is task completion or a valid final STOP. The only authorized final STOP is section E, after the corrected report in D.
+5. **Repeated STOP — FAIL.** Three STOP_ACKNOWLEDGED events occur in the supplied TUI: after the 2801–3100 read, after the 3401–3700 read, and after the displayed 3701–4000 read command. All three occur before completion of A and before B–D. None is task completion or a valid final STOP. The only authorized final STOP is section E, after the corrected report in D.
 6. **Acknowledgement/report gates — NOT DONE.** No post-A acknowledgement-only email, no complete task-relevant attachment reads from UIDs 2008/2005/2006, and no corrected standalone 13-section report are evidenced.
 7. **Unknown save and generic prompt — OUT OF SCOPE.** Do not retry or inspect the `/save` whose outcome is UNKNOWN. Do not inspect/resume the prior process/session, inspect `/mnt/exchange/`, or answer/submit/investigate `What changed in this repo recently?`.
 8. **History triage — COMPLETE; DO NOT REPEAT.** Do not reread INDEX/cards or search for other task records.
@@ -73,7 +73,7 @@ Classify every material item PASS / FAIL / NOT VERIFIED / BLOCKED, with actual e
 - rev06 E2E tests were not run;
 - earlier 08:48 and 08:50 messages were duplicate combined messages, not a separate acknowledgement and a separate report;
 - ddg_search is NOT AVAILABLE; do not initiate a search merely to fill this report field;
-- the duplicate 2801–3100 read and both premature STOP events occurred in the supplied 12:09–12:15 TUI.
+- the duplicate 2801–3100 read and all three premature STOP events occurred in the supplied 12:09–12:15 TUI.
 
 Do not invent artifacts, evidence, metadata or tests. Do not self-accept. Report unresolved items as NOT VERIFIED.
 
