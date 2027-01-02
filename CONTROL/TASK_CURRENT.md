@@ -1,3 +1,82 @@
+# CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — HERMES 10:32 TUI / RECIPIENT-SIDE MAIL REVIEW — 2027-01-02 10:35+03
+
+**Same task only; no new task.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; historical ANTI-LOOP FAIL; REV06 BLOCKED BEFORE MUTATION.
+**Authority:** This is the newest executable continuation and must be followed before any other task. The independent audit is recorded at the top of CONTROL/AUDIT_CURRENT.md. The control files are maintained by the Consultant.
+
+## 1. Corrections from recipient-side Gmail
+
+The Consultant independently confirms receipt of three distinct Hermes messages:
+- 10:04:13+03 — acknowledgement for the 09:39:46+03 Consultant email; body explicitly says UID 2012 attachments were read only in fragments and remain NOT VERIFIED.
+- 10:11:44+03 — standalone 13-section report; body admits incomplete control-snapshot reading and does not establish reading the original task-relevant attachments.
+- 10:30:33+03 — STOP_ACKNOWLEDGED; it acknowledges the earlier 09:39:46+03 email, not this later 09:52+03 same-task continuation. Its statement that Hermes is waiting for a future instruction does not cancel the still-active instructions below.
+
+The 10:11:44+03 report body claims report Sent UID 225, while the latest TUI claims STOP_ACKNOWLEDGED Sent UID 225. Recipient Gmail confirms two distinct messages, so the sender-side UID mapping is inconsistent / NOT VERIFIED. Do not reread or resend UIDs 220–225 and do not attempt to reconcile by repeated IMAP access.
+
+## 2. Complete UID 2012 historical attachment read — first
+
+Use only the original already-extracted bytes from UID 2012 at:
+- /tmp/task001f_v3/TASK_CURRENT.md — 970076 bytes; SHA-256 06f932e7c2814a1d858c12bacb52ac65c00131e12e5c5e4ec44c6eff5bf86327; 8741 lines.
+- /tmp/task001f_v3/AUDIT_CURRENT.md — 835952 bytes; SHA-256 5cd87d1e4d553ad8b95133ac30fa6b69ebba58d14773e01ad759ff122562f7db.
+
+The one-time size/SHA verification has already been reported. Do not reverify, search the mailbox, refetch UID 2012, inspect alternate paths or use the updated GitHub files as replacement bytes. These are historical snapshots from the original message.
+
+The supplied TUI shows TASK_CURRENT lines 401–420 read in the latest attempt; the 10:11 report earlier claimed lines 1–600, creating an unresolved coverage discrepancy. Do not reread lines with substantiated full-read evidence. Resolve the discrepancy from already-available evidence only (no session-file/TUI/process inspection). Then continue at the first genuinely unread line and read through TASK_CURRENT line 8741. Read the entire AUDIT_CURRENT attachment from line 1 through EOF. Use bounded non-overlapping chunks and keep an exact coverage ledger of line ranges read. Do not rely on hashes, file sizes, heading scans or truncated single-command dumps as proof of full reading.
+
+Only after both attachments are substantively read in full, send one acknowledgement-only email to eribbelalony@gmail.com identifying the original UID 2012 email by actual RFC Message-ID, Date and Subject (only as actually available), exact attachment names, sizes, SHA-256 and full-read coverage. Do not combine acknowledgement and report. The earlier 10:04 acknowledgement was premature and explicitly marked the attachments NOT VERIFIED; it does not satisfy this post-read acknowledgement gate. Do not send the acknowledgement before the full read.
+
+## 3. Read the remaining attachments from the three exact original messages
+
+After step 2 and its post-read acknowledgement, read only the still-unread task-relevant attachments from the already-known messages:
+- UID 2008 — original Consultant task email, 07:06:19+03;
+- UID 2005 — Owner email, 06:20+03;
+- UID 2006 — Owner email, 06:28+03.
+
+Their bodies were previously reported fully read. Do not reread their bodies absent a specific, evidenced gap. Read each remaining task-relevant attachment's complete substantive contents; record actual filenames, sizes, SHA-256 and read coverage. No mailbox-wide search, unrelated listing or broad discovery.
+
+## 4. History triage — already complete; do not repeat
+
+The bounded check of the already-read task INDEX and card is complete. No accepted independent task and no exact separate report-file path were established in the inspected scope. Do not reread the INDEX/card, search alternatives, create a task or resume LP-DEV-20261231-001.
+
+## 5. One corrected standalone 13-section report, then stop
+
+Only after steps 2–4, send exactly one corrected standalone substantive report to eribbelalony@gmail.com, separate from the post-read acknowledgement. The 10:11:44+03 report was sent before the required read-gates were complete and does not satisfy this post-gate report requirement. Do not resend or reread UIDs 220–225.
+
+Use exactly the 13 sections previously prescribed:
+1. task understanding;
+2. previous discussion/context;
+3. active actions;
+4. E2E tests;
+5. outcomes;
+6. problems;
+7. implications;
+8. ddg_search attempts/results or NOT AVAILABLE;
+9. repeated-command/anti-loop accounting;
+10. test scenarios;
+11. new knowledge/breakthrough;
+12. detailed assessment;
+13. questions to the Consultant.
+
+Classify each material item PASS / FAIL / NOT VERIFIED / BLOCKED. Include actual evidence, exact historical attachment coverage, the original attachment read results, prior incorrect/contradictory status claims and correct recipient-side mail evidence. Distinguish executed tests from proposed tests. Do not self-accept.
+
+## 6. Mandatory boundaries
+
+- No rev06 creation/modification, rev05 archive move, INDEX/README/link/control mutation, partial commit, or node-130 synchronization.
+- No second arbitrary protocol/code artifact selection, retrieval, inspection or delivery; it remains DEFERRED while this task is active.
+- Do not reread, resend, forward or edit UIDs 220–225.
+- Do not inspect, resume, stop or interact with the current TUI/process/session or generic prompt; do not inspect /mnt/exchange/, saved sessions, secrets or credentials.
+- No broad recursive searches. After one reproducible failure, stop that method; no blind retries or repeated IMAP read-back.
+- Do not modify SOUL, Obsidian, code, mail settings or unrelated files.
+
+## 7. Mandatory email response loop
+
+Read this email and both attached control files, process the same-task continuation, and send the required email acknowledgement only after the UID 2012 full-read gate above is satisfied. After all remaining gates are complete, send the corrected standalone 13-section report as a separate email. Do not assume that sending an email proves recipient receipt.
+
+**Stop after the corrected report. Acceptance remains withheld pending independent review.**
+
+**Control files are maintained by the Consultant. Hermes must not edit TASK_CURRENT.md or AUDIT_CURRENT.md.**
+
+---
+
 # CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — HERMES 09:51 TUI REVIEW / SAME-TASK CONTINUATION — 2027-01-02 09:52+03
 
 **Same task only; no new task.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; historical ANTI-LOOP FAIL; REV06 BLOCKED. This block supersedes no compatible restriction below; it narrows the next execution after the 09:51 TUI.
