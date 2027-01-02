@@ -1,3 +1,35 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 09:51 TUI REVIEW — 2027-01-02 09:52+03
+
+**Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
+**Disposition:** PARTIAL / NOT ACCEPTED / NOT VERIFIED; historical ANTI-LOOP FAIL; REV06 BLOCKED BEFORE MUTATION.
+**Evidence basis:** Owner-supplied TUI excerpt ending around 09:51, Hermes's reported local file metadata/read coverage and history-triage report, plus current GitHub reads of TASK_CURRENT, AUDIT_CURRENT, INDEX and orchestrator rev05. No direct access to Hermes's host, mailbox, Obsidian, node 130, active TUI process or session files is claimed.
+
+## Findings
+
+1. **Canonical baseline — PASS.** Current canonical orchestrator is LP-DEV-ORCH-001 rev05, blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`. Hermes correctly did not create rev06, archive rev05, alter INDEX/links, commit or synchronize node 130. The rev06 scope conflict remains BLOCKED before mutation.
+2. **UID 2012 full-read — INCOMPLETE / NOT VERIFIED.** Hermes reports already-extracted files at `/tmp/task001f_v3/TASK_CURRENT.md` (970076 bytes; SHA-256 `06f932e7c2814a1d858c12bacb52ac65c00131e12e5c5e4ec44c6eff5bf86327`; 8741 lines) and `/tmp/task001f_v3/AUDIT_CURRENT.md` (835952 bytes; SHA-256 `5cd87d1e4d553ad8b95133ac30fa6b69ebba58d14773e01ad759ff122562f7db`). The latest TUI proves only TASK_CURRENT lines 1–400 were read; lines 401–8741 were not read, and AUDIT_CURRENT was not fully read. Metadata and extracted bytes do not establish full reading.
+3. **Acknowledgement/report separation — FAIL / NOT VERIFIED for latest message.** No acknowledgement-only email for the 09:01+03 message is evidenced after a complete attachment read. The two recipient-side Hermes messages at 08:48:13+03 and 08:50:22+03 are already established as identical combined acknowledgement-plus-report messages. Do not reread or resend UIDs 220/221/222 and do not treat the old combined copies as the required separated pair.
+4. **Original attachments — INCOMPLETE / NOT VERIFIED.** Hermes's report says the bodies of UIDs 2008, 2005 and 2006 had previously been read, but the task-relevant attachments remain unread/not verified. Their full substantive content still needs reading from those exact known messages; do not reread the bodies or perform a mailbox-wide search.
+5. **History triage — BOUNDED CHECK COMPLETED; NO ACCEPTED TASK ESTABLISHED.** The reported INDEX contains one entry, T-2026-1112-01, status `выдано`, not accepted. The already-read card `T-2026-1112-01_A-140.md` names an email with the task subject and the INDEX row in its «Отчёт» field; it does not name a separate report-file path. Do not reread the INDEX/card or search for alternatives. No accepted independent task is established in the inspected scope.
+6. **Session/TUI boundary — FAIL as a prohibited attempt; outcome NOT VERIFIED.** The supplied TUI shows another `/save md /mnt/exchange/sessions/2027-01-02T09-51-16.md` ending in “Gateway disconnected; turn outcome is unknown,” followed by a running process and the generic prompt `What changed in this repo recently?`. Do not resume, retry, inspect, investigate or interact with that session/process/prompt or /mnt/exchange/.
+7. **Anti-loop — FAIL (historical finding retained).** Prior root-wide `find /`, broad `grep /` and unjustified repeats/expanding attempts after timeouts were admitted. DEV-21 and DEV-50 prohibit blind repetition after reproducible failure. Do not repeat, reconstruct or investigate historical operations.
+8. **Tests — NOT RUN / NOT VERIFIED.** Mailbox/header and file-reading actions are not rev06 E2E tests. Proposed test scenarios are not executed tests. No rev06 E2E tests ran.
+9. **Arbitrary artifact — DEFERRED.** The active task explicitly prohibits selection, retrieval or delivery of a second arbitrary protocol/code artifact. This standing request must remain deferred until the active task has reached its authorized stop; do not append it to the current Hermes task.
+10. **Acceptance — WITHHELD.** Hermes cannot self-accept. Overall status remains PARTIAL / NOT ACCEPTED / NOT VERIFIED.
+
+## Required next state
+
+Follow the new top block in TASK_CURRENT.md (published in commit `8b9dcb884462fb123f891669b6339f62cd7352e6`), in its exact order:
+A. Use only the already-extracted UID 2012 files at the two exact paths above; verify size/hash once; complete the unread TASK_CURRENT range 401–8741 and all of AUDIT_CURRENT from first line to EOF in bounded, non-overlapping chunks. Do not re-search/refetch UID 2012. Send one acknowledgement-only email only after both full reads are established; otherwise mark NOT VERIFIED and do not claim completion.
+B. Read only the still-unread task-relevant attachments from the known original UIDs 2008/2005/2006; do not reread their previously read bodies or broaden search.
+C. Do not repeat the already completed history check; state that no exact report-file path is named and no accepted independent task was established in the inspected registry/card.
+D. After A–C, send exactly one separate 13-section substantive report. Do not resend/read UIDs 220/221/222; do not combine the report with the acknowledgement.
+E. Stop. No new task, protocol mutation, rev06/rev05 archive/INDEX/link changes, partial commit, node-130 sync, arbitrary artifact, session/secret inspection, current-TUI interaction, broad search or self-acceptance.
+
+**Control files are maintained by the Consultant. Hermes must not edit TASK_CURRENT.md or AUDIT_CURRENT.md. Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 09:43 TUI REVIEW — 2027-01-02 09:44+03
 
 **Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
