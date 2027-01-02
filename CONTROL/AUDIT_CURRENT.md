@@ -1,3 +1,37 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 08:41 TUI REVIEW / EXECUTION-CONTEXT CORRECTION — 2027-01-02 08:42+03
+
+**Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; no new task).
+**Disposition:** PARTIAL / REV06 BLOCKED BEFORE MUTATION / ANTI-LOOP FAIL / NOT ACCEPTED / NOT VERIFIED.
+**Evidence basis:** Owner-supplied TUI excerpt in the current conversation and current GitHub main versions of CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md and LP-DEV-ORCH-001 rev05. This audit does not claim direct access to Hermes's host, process/session, local filesystem, Yandex mailbox or node 130.
+
+## Findings
+
+1. **Rev06 stop — PASS.** Hermes has not created rev06, archived rev05, modified INDEX, or committed a partial change. This remains correct: LP-PROT-CHG-001 rev34 §13.4, CHG-81 and CHG-85 require one consistent commit including revision, archive, INDEX and related links, while the active task expressly forbids those out-of-scope changes.
+2. **Task/context identification — FAIL / materially confused.** The TUI's “what is addressed to me” section revives Task 008 steps (the already completed one-file delivery, UID 2007 acknowledgement and its file hash) alongside the still-open reporting requirement. The live 08:34+03 follow-up in TASK_CURRENT.md is the executable same-task continuation and supersedes older conflicting wording. Task 008's one-file delivery remains RECEIVED_AND_VERIFIED; do not repeat it or deliver a second arbitrary artifact.
+3. **Latest task email and acknowledgement — NOT VERIFIED.** Hermes reports that the expected follow-up email around 08:37+03 was not found in the checked inbox. The TUI gives no recipient-side evidence or separate acknowledgement for that exact follow-up. The 08:34 directive's A-gate therefore remains open; do not infer receipt from a displayed TUI instruction or an older UID 2009 message.
+4. **Control snapshots — NOT VERIFIED as fully read.** Hermes reports extracting the TASK_CURRENT.md and AUDIT_CURRENT.md attachments from older UID 2009 and computing sizes/hashes. Extraction and digest checks do not prove full substantive reading. The prior 08:33 report explicitly left full reading unverified; the 08:41 excerpt does not provide complete full-read proof for the current follow-up snapshots.
+5. **Original emails — NOT VERIFIED.** The TUI's UID 2005 discussion is truncated and does not establish full reading of all three required messages (original Consultant 07:06:19+03; owner 06:20+03; owner 06:28+03) and every task-relevant attachment, with actual RFC headers and full-read evidence.
+6. **Separate email structure — FAIL / still outstanding.** The already-sent UID 220 message combined acknowledgement/status and the 13-part report. It is already in Sent; do not resend it. It does not satisfy the required separate-message structure and no distinct standalone substantive 13-part report after the 08:34 follow-up is evidenced. Sender-side Sent read-back is not recipient-side receipt proof.
+7. **Bounded history triage — NOT VERIFIED / incomplete.** Reading or listing the known INDEX file alone does not establish review of eligible entries and the exact records/reports referenced by them. No qualifying accepted independent task is established. LP-DEV-20261231-001 remains OPEN / NEW and must not be resumed.
+8. **Prohibited proposed INDEX mutation — STOP.** The TUI proposes task_card.py new to create a task card in INDEX.md. This is expressly prohibited by the active task. Do not execute it, create a card, alter INDEX or make a partial commit. The suggestion is not an authorized next step.
+9. **Anti-loop — FAIL.** The earlier supplied TUI includes root-wide find /, recursive grep and repeated/expanding searches after long timeouts. Hermes acknowledged unjustified repetition. No repeat, reconstruction or forensic review is authorized.
+10. **Tests — NOT DONE / correctly blocked where amendment-dependent.** No rev06 amendment E2E tests were run. Proposed scenarios are not executed tests. Mail-test PASS claims remain Hermes-reported unless reproducible command/result evidence is supplied.
+11. **Secrets, historical Task 008 and TUI tail — NOT VERIFIED / out of scope.** No secret contents are established. Do not inspect secrets, credentials, historical rm -f, UNKNOWN /save, old process/session state, /mnt/exchange/, or the generic repository prompt.
+12. **Arbitrary artifact — DEFERRED.** Do not ask Hermes to select, retrieve, inspect or deliver a second arbitrary protocol/code artifact. The active task explicitly withholds that standing request.
+
+## Required next state
+
+Continue only LP-DEV-ORCH-20270102-001 and follow the live 08:34+03 TASK_CURRENT directive in order:
+A. Locate and fully read the exact task-bearing follow-up email and both attached control snapshots; send a separate acknowledgement/status email with actual RFC Message-ID, Date, exact subject, receipt time (if evidenced), and precise read status. If it is not present after one bounded mailbox check, report NOT VERIFIED; do not broaden or repeat searches.
+B. Fully read the original 07:06:19+03 Consultant email and owner emails 06:20+03 and 06:28+03, including all task-relevant attachments. Record actual headers, sizes and hashes only when evidenced.
+C. Perform exactly one bounded history triage using only /home/user0001/legalpipe/corp/tasks/INDEX.md and the exact task/report paths it references. Do not use find/grep, scan unrelated directories, or search node 130. Do not resume LP-DEV-20261231-001. If the registry cannot prove a qualifying accepted independent task, stop and report the exact entries/paths checked and limitation; do not create a task card.
+D. After B and C, send one standalone substantive 13-part report email, distinct from the already-sent combined UID 220 message and distinct from the acknowledgement in A. Do not resend UID 220.
+E. Stop. Do not self-accept or create another task.
+
+Acceptance remains withheld pending the Consultant's independent review of the separate report and supporting evidence.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 08:33 TUI REVIEW / SEPARATE-EMAIL AND BOUNDED-TRIAGE CORRECTION — 2027-01-02 08:34+03
 
 **Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; no new task).
