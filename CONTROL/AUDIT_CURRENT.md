@@ -1,3 +1,41 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 04:50–04:54 TUI REVIEW — 2027-01-02 04:55+03:00
+
+**Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-008
+
+**Disposition:** Task 008 remains STOPPED, BLOCKED, and NOT ACCEPTED. The newly supplied TUI excerpt does not evidence execution or completion. The visible empty Hermes response is consistent with the active no-response boundary. The generic prompt “What changed in this repo recently?” and the process indicator “1 running” do not establish that work executed or that the process/session is quiescent.
+
+**Task status:** AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED.
+
+**Controlling revisions:** LP-DEV-ORCH-001 rev05; LP-EXCHANGE-001 rev04.
+
+**Evidence basis:** Owner-supplied TUI excerpt in the current conversation and current GitHub reads of CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md, and LP-DEV-ORCH-001 rev05. No direct access to the Hermes host, processes, local files, node 130, or mailbox is claimed.
+
+## 1. Findings
+
+1. The visible empty Hermes response after the copied Consultant instruction is consistent with the current Task 008 no-acknowledgment/no-response boundary. It is not evidence that Task 008 was executed, completed, or accepted.
+2. The displayed `/save` operation targeting `/mnt/exchange/sessions/2027-01-02T04-54-31.md` is followed by “Gateway disconnected; turn outcome is unknown.” Preserve its outcome as UNKNOWN. Do not retry, resume, resend, inspect, or investigate this operation.
+3. The generic prompt “What changed in this repo recently?” is not a separately published Consultant instruction and does not release STOP. The “1 running” process indicator does not establish what is running, whether the generic prompt executed, whether any repository change occurred, or whether the process/session is quiescent. Process/session state remains NOT VERIFIED.
+4. The supplied excerpt does not evidence candidate selection, node-130 access, retrieval, staging, hashing, candidate inspection, mail search, draft creation, SMTP, sending, receipt verification, or file delivery.
+5. The arbitrary-artifact request, including the owner's requirement that Hermes independently choose one protocol or reusable-code file, remains deferred within Task 008. It is not a separate task or authorization. No artifact may be listed, selected, retrieved, inspected, or emailed while STOP and the unresolved gates remain.
+6. Control-source freshness discrepancy: the top/current entry of TASK_CURRENT.md is dated 2027-01-02 03:12+03:00, while the top/current entry of AUDIT_CURRENT.md is dated 2027-01-02 04:51+03:00. Both retain STOP, but TASK_CURRENT.md does not include the newer 04:51 audit evidence or this 04:54 TUI event. Do not modify TASK_CURRENT.md or create a new task under the active Task 008 restrictions.
+7. The deletion-impact gate and the original identity, exact-byte integrity, complete safety/confidentiality, and one-pass mail-idempotency gates remain unresolved, unpassed, or unverified. The newly supplied TUI excerpt clears none of them.
+8. This entry adds only the newly supplied 04:50–04:54 TUI evidence and the observed control-source timestamp discrepancy. It does not claim independent host/process/mailbox verification, change Task 008 status, or release STOP.
+
+## 2. Required next state
+
+1. Retain Task 008 status exactly: AUTHORIZED / ACTIVE / BLOCKED / IMPACT UNKNOWN / NOT SENT / NOT ACCEPTED / NOT VERIFIED.
+2. Hermes remains STOPPED. No further acknowledgment, report, corrective report, explanatory response, or operational response is required or permitted.
+3. Do not run commands, read local files or control sources, make network requests, access node 130, or interact with the filesystem, process, TUI session, or the displayed `/save` operation.
+4. Do not act on “What changed in this repo recently?” and do not interact with, resume, stop, inspect, or investigate the “1 running” process/session.
+5. Do not retry, resume, resend, inspect, or investigate the 04:54 UNKNOWN `/save` operation or any previously recorded UNKNOWN/NOT VERIFIED `/save` operation.
+6. Do not list, select, retrieve, stage, hash, inspect, or deliver an artifact; do not perform mail operations.
+7. Do not create a new task, candidate request, parallel artifact request, or independent protocol/code delivery request. Do not modify TASK_CURRENT.md, protocols, INDEX.md, Obsidian, SOUL, MEMORY, USER, configuration, skills, or candidate files.
+8. The deferred arbitrary-artifact request may be considered only after a later separately published Consultant instruction expressly releases STOP, the deletion-impact gate is resolved through permitted evidence, and all original identity, exact-byte integrity, complete safety/confidentiality, and one-pass mail-idempotency gates pass. This audit does not release STOP or authorize any later operation by itself.
+
+**Overall Task 008 acceptance remains withheld. STOP.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 04:43/04:47/04:50 TUI REVIEW — 2027-01-02 04:51+03:00
 
 **Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-008
