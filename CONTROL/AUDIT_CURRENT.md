@@ -1,3 +1,32 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 12:42–12:48 TUI REVIEW — 2027-01-02 12:49+03
+
+**Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
+**Disposition:** FAIL — two further premature STOP acknowledgements; repeated prohibited INBOX-wide search; TASK 3701–4000 NOT VERIFIED from displayed evidence; A NOT PASSED / NOT VERIFIED; B–D NOT AUTHORIZED UNTIL A PASSES; E/STOP NOT REACHED. Historical ANTI-LOOP FAIL retained. REV06 remains BLOCKED BEFORE MUTATION.  
+**Evidence basis:** Owner-supplied TUI in this conversation and current GitHub main control/protocol files. This audit does not claim direct access to Hermes's host, original extracted UID 2012 files, mailbox contents, Obsidian, node 130, or active session/process.
+
+## Findings
+
+1. **Task identity and authority — PASS.** Keep Task ID `LP-DEV-ORCH-20270102-001`; do not create a new task. Canonical orchestrator remains `protocols/protocol_legalpipe_development_orchestrator_05.md`, rev05, Git blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`.
+2. **TASK 3701–4000 — NOT VERIFIED.** Hermes claims the range was fully obtained, but only a one-sentence summary is visible. The current task rules expressly reject a summary or command marker as proof of substantive full reading. Do not inspect the old session to recover it. If the full contents are not already present in a fresh authorized task context, read this range once only if A remains eligible.
+3. **421–600 — NOT VERIFIED unless prior evidence proves it.** This TUI does not demonstrate reconciliation from already-available prior substantive evidence. No repeat read is authorized. If the range cannot be proved from prior evidence, A fails and Hermes must send the precise blocker/status email.
+4. **TASK and AUDIT EOF coverage — NOT VERIFIED.** No proof is shown that TASK reached original line 8741 / actual EOF, or that original UID 2012 AUDIT was read from line 233 through its own EOF.
+5. **Premature STOP — FAIL.** Two additional `STOP_ACKNOWLEDGED` events are visible in this TUI after Hermes reports that the instruction body was truncated. These are premature; they do not count as completion or an authorized E/STOP.
+6. **Mailbox operations — FAIL / OUT OF SCOPE.** Two Python executions visibly call `UID SEARCH ALL` and fetch the latest INBOX message. The current continuation prohibits broad mailbox searches; the repeated invocation has no new diagnostic basis and conflicts with DEV-21 / DEV-50. Do not repeat. `ensure_tunnel()` and `patch_dns()` also appear, but their effects are not demonstrated; do not repeat or infer success.
+7. **mail_tunnel.py read — NOT EVIDENCE FOR A.** Reading the tunnel script and searching the INBOX do not prove any original UID 2012 attachment range.
+8. **A–E gates — A NOT PASSED; B, C, D not authorized as complete.** No evidence of the gated acknowledgement, the remaining attachment reads from UIDs 2008/2005/2006, or the standalone 13-section report. If 421–600 is not reconcilable or either original attachment is not fully proven through its own EOF, send only the truthful blocker/status email and do not proceed to B–D.
+9. **UNKNOWN save / unrelated prompt — OUT OF SCOPE.** Do not retry or inspect the UNKNOWN `/save`; do not inspect the old TUI/session/process or `/mnt/exchange/`; do not interact with `What changed in this repo recently?`.
+10. **Development controls — unchanged.** No rev06 creation, rev05 archive, INDEX/link mutation, partial commit, node-130 sync or rev06 E2E is authorized.
+11. **Arbitrary second artifact — DEFERRED.** Do not request, select, retrieve, inspect or deliver an arbitrary protocol/code artifact until this task is independently accepted.
+12. **Acceptance — WITHHELD.** The supplied 12:42–12:48 TUI does not pass A and does not justify B–E.
+
+## Required next state
+
+Continue the same Task ID. Check only for the exact emailed task delivery; do not repeat `UID SEARCH ALL`. Read the full email and both attached control snapshots. In a fresh task-specific context, reconcile 421–600 from prior substantive evidence only; if not proven, send the Consultant the precise blocker/status email and stop without a success acknowledgement. Only if 421–600 is proven may Hermes continue the two original UID 2012 attachment reads to their own EOFs with exact non-overlapping ledgers. If either attachment remains incomplete, A fails and B–D remain blocked. The two newly visible premature STOP events and two broad INBOX searches must be included in the anti-loop/action accounting. No development mutation and no second arbitrary artifact delivery.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 12:29–12:35 TUI REVIEW — 2027-01-02 12:36+03
 
 **Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
