@@ -1,3 +1,34 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 13:06 TUI REVIEW — 2027-01-02 13:07+03
+
+**Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
+**Disposition:** A NOT PASSED / NOT VERIFIED; required blocker email not yet evidenced; B–D remain blocked; normal E/STOP not reached. New repeat of prohibited mail-tunnel setup is FAIL. REV06 remains BLOCKED BEFORE MUTATION.  
+**Evidence basis:** Owner-supplied Hermes TUI in this conversation and current GitHub main control files / canonical orchestrator rev05. This audit does not claim direct access to Hermes's host, original extracted UID 2012 bytes, mailbox provider, Obsidian, node 130, or active session/process.
+
+## Findings
+
+1. **Canonical authority — PASS.** The canonical orchestrator remains `protocols/protocol_legalpipe_development_orchestrator_05.md`, rev05, Git blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`. The current task and audit retain Task ID `LP-DEV-ORCH-20270102-001`; no new Task ID is authorized.
+2. **UID 2026/2027 package — Hermes-reported receipt PASS only.** Hermes reports exact UID fetches, full message-body reads, extraction of TASK_CURRENT.md (1,054,284 bytes; SHA-256 `b53ffbcb51bcbfe6eb5694b6aec39fffbfd1c52bc4d6b7b5c1c3e86acceb5560`) and AUDIT_CURRENT.md (905,295 bytes; SHA-256 `e356fff1f503c64252e0942cd3702f5ba63e27f44fb847fed6453a2d82335103`), plus an outbound RECEIVED_AND_VERIFIED acknowledgement. These are Hermes-reported facts; the read-back of Sent UID 227 is explicitly absent. This package receipt is not original Task A acceptance.
+3. **Original UID 2012 TASK range 421–600 — NOT VERIFIED.** Hermes explicitly acknowledges this unresolved gap. The latest TUI does not provide complete prior substantive evidence capable of reconciling the range. The governing continuation prohibits rereading it to repair the ledger. A therefore cannot pass on the displayed evidence.
+4. **Original UID 2012 EOF coverage — NOT VERIFIED.** The TUI does not prove original TASK coverage through line 8741 / actual EOF or original AUDIT coverage from line 233 through its own EOF. A command marker, byte count, hash, summary, cache path, or current snapshot cannot substitute for substantive full-read evidence.
+5. **Wrong-source continuation — FAIL if used as A progress.** Hermes proposes reading current TASK_CURRENT attached to UID 2026 from line 121 to EOF. That is not the original UID 2012 file and cannot close the 421–600 gap or the original EOF gates. Current control snapshots and historical UID 2012 attachments require distinct ledgers.
+6. **Blocker email — NOT DONE / REQUIRED.** Current TASK_CURRENT explicitly requires a truthful blocker/status email if 421–600 cannot be reconciled from prior evidence. The TUI asks the Consultant whether to continue or stop instead of carrying out this prescribed action. DEV-47 / DEV-51 prohibit requesting another confirmation for an already-issued instruction.
+7. **Mail tunnel setup — FAIL.** The TUI visibly repeats `patch_dns()` in multiple commands, including after earlier instructions prohibited repeating `ensure_tunnel()/patch_dns()`. This violates the no-blind-repeat discipline in DEV-21 / DEV-50. Do not repeat either operation.
+8. **Mailbox discovery — no broad search evidenced in this excerpt.** The visible mailbox commands target known UIDs; no `UID SEARCH ALL` appears here. Preserve narrow UID-based scope and do not expand discovery.
+9. **Outbound package acknowledgement — SENT as Hermes-reported / read-back NOT VERIFIED.** The TUI reports SMTP send and Sent UID 227 / APPENDUID, followed by a NameError at logout. That subsequent error does not by itself negate the reported send. Do not resend; do not claim recipient-side read-back without evidence.
+10. **Unknown save and unrelated prompt — OUT OF SCOPE.** Do not retry or inspect the UNKNOWN `/save`, old TUI/session/process, `/mnt/exchange/`, or the unrelated `What changed in this repo recently?` prompt.
+11. **C–D gates — BLOCKED.** No original UID 2008/2005/2006 attachment reads or corrected 13-section report may proceed while A has failed.
+12. **Development controls — unchanged.** No rev06 creation, rev05 archive, INDEX/link mutation, partial commit, node-130 synchronization or rev06 E2E is authorized.
+13. **Second arbitrary artifact — DEFERRED.** The active task remains open and unaccepted; no arbitrary protocol/code artifact is to be selected or delivered.
+14. **Acceptance — WITHHELD.** Hermes cannot self-accept. The required next event is the truthful A-blocker email, not an additional approval request or success acknowledgement.
+
+## Required next state
+
+Continue the same Task ID. Do not repeat `ensure_tunnel()/patch_dns()`, run a broad mailbox search, inspect the old session, or use UID 2026/2027 snapshots to repair UID 2012 evidence. Since Hermes already reports original range 421–600 as NOT VERIFIED, send exactly one truthful blocker/status email to the Consultant and stop at the A-failed boundary. Do not send the original A success acknowledgement, proceed to C–D, label E complete, mutate development artifacts, or deliver the second arbitrary artifact.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 12:42–12:48 TUI REVIEW — 2027-01-02 12:49+03
 
 **Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
