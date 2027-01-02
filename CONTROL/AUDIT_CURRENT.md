@@ -1,3 +1,29 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 09:43 TUI REVIEW — 2027-01-02 09:44+03
+
+**Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
+**Disposition:** PARTIAL / NOT ACCEPTED / NOT VERIFIED; historical ANTI-LOOP FAIL; REV06 BLOCKED BEFORE MUTATION.
+**Evidence:** Owner-supplied TUI and Hermes's 09:43 report; current GitHub main reads of TASK_CURRENT, AUDIT_CURRENT, INDEX, orchestrator rev05 and change-control rev34. No direct host/mailbox/Obsidian/node-130/TUI access is claimed.
+
+## Findings
+1. **Control baseline — PASS.** Current task/audit top blocks are dated 09:28+03. INDEX lists LP-DEV-ORCH-001 rev05 and LP-PROT-CHG rev34. Orchestrator rev05 is canonical. DEV-21 and DEV-50 prohibit blind repeats after reproducible failures.
+2. **09:01 email — PARTIAL / NOT VERIFIED.** Hermes identifies UID 2012 with the exact subject and reports its full 5,573-character body. The two attachments are not fully read (TASK only lines 1–130; AUDIT incomplete); no separate acknowledgement is evidenced. Do not repeat this bounded UID check.
+3. **UID 2011/2012 — IMPROVED, NOT INDEPENDENTLY VERIFIED.** Hermes now lists distinct Message-IDs, Dates and Subjects, correcting the earlier duplicate-ID claim. Raw command output is not displayed. Preserve the values as Hermes-reported; do not reread either UID.
+4. **Acknowledgement/report separation — FAIL.** Recipient-side evidence establishes the 08:48 and 08:50 messages as identical combined acknowledgement-plus-report messages. No acknowledgement-only email for the 09:01 email and no new standalone report are evidenced. Do not reread UID 221 or resend/edit UIDs 220/221/222. UID 222 was read again without need; no further reads.
+5. **Original full-read — INCOMPLETE / NOT VERIFIED.** Bodies of UIDs 2008, 2005 and 2006 are reported as previously read; task-relevant attachments are not.
+6. **History triage — PARTIAL.** One INDEX entry T-2026-1112-01 and its card are reported read; status `выдано`, not accepted. No qualifying accepted independent task is established. Resolve only whether that already-read card names an exact report path; no discovery.
+7. **Session/TUI boundary — POTENTIAL SCOPE BREACH / NOT VERIFIED.** TUI shows another `/save` attempt to `/mnt/exchange/sessions/2027-01-02T09-43-36.md` with UNKNOWN outcome and the generic prompt. Do not investigate, resume, retry or interact; do not infer save success or prompt submission.
+8. **Tests — NOT RUN / NOT VERIFIED.** The shown commands are mailbox/header operations, not protocol E2E tests. No rev06 E2E tests ran.
+9. **Rev06 stop — CORRECT.** No rev06, archive move, INDEX/link update, partial commit or node-130 sync is authorized. Change remains BLOCKED before mutation.
+10. **Arbitrary artifact — DEFERRED.** Do not select or deliver a second arbitrary protocol/code artifact during this active task.
+11. **Acceptance — WITHHELD.** Hermes cannot self-accept.
+
+## Required next state
+Follow the new top block in TASK_CURRENT.md: finish reading the already-retrieved UID 2012 attachment bytes (no mailbox re-search), then send one acknowledgement-only email; read the still-unread attachments of exact UIDs 2008/2005/2006; check only the already-read task card for an explicit report path; then send one new standalone 13-section report. No repeated UIDs, old-message resends, new task, broad search, protocol mutation, node-130 sync, session/secret inspection, TUI interaction or arbitrary artifact delivery.
+
+**Control files are maintained by the Consultant. Hermes must not edit TASK_CURRENT.md or AUDIT_CURRENT.md. Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 09:27 TUI FOLLOW-UP REVIEW — 2027-01-02 09:28+03
 
 **Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
