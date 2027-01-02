@@ -1,3 +1,54 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 10:32 TUI + RECIPIENT-SIDE MAIL REVIEW — 2027-01-02 10:34+03
+
+**Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
+**Disposition:** PARTIAL / NOT ACCEPTED / NOT VERIFIED; historical ANTI-LOOP FAIL; REV06 BLOCKED BEFORE MUTATION.
+**Evidence basis:** Owner-supplied TUI/report in the current conversation; current GitHub main control files and canonical orchestrator rev05; recipient-side Gmail search and full reads of Hermes messages received at 10:04:13+03, 10:11:44+03 and 10:30:33+03. No direct access to Hermes's host, Yandex IMAP/Sent, Obsidian, node 130, local files or running TUI/session is claimed.
+
+## Findings
+
+1. **Canonical baseline and scope — PASS.** Current canonical orchestrator is `protocols/protocol_legalpipe_development_orchestrator_05.md`, blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`. The current task and audit control block at 09:52+03 require completion of existing read-gates, not new development. The rev06 scope conflict remains BLOCKED before mutation. No rev06, archive move, INDEX/link edit, partial commit or node-130 sync is authorized.
+
+2. **UID 2012 full-read — INCOMPLETE / NOT VERIFIED.** The current TUI shows a bounded read of TASK_CURRENT lines 401–420. The report claims lines 1–420 read; a recipient-side 10:11:44+03 report separately claimed lines 1–600. These statements conflict, and neither establishes completion through line 8741. The 09:52 control instruction still requires the entire unread range through EOF and a full substantive read of AUDIT_CURRENT from first line through EOF, using bounded non-overlapping chunks and a coverage ledger. The reported one-time size/SHA verification is Hermes-reported; it does not establish reading. Do not reread ranges with demonstrable full-read evidence; resolve the 421–600 discrepancy from existing evidence, then read the first genuinely unread line through 8741. The full AUDIT_CURRENT attachment remains NOT VERIFIED.
+
+3. **Acknowledgement/report separation — PARTIAL; ordering gate FAIL.** Recipient-side Gmail confirms distinct messages:
+   - 10:04:13+03, subject `[LegalPipe][LP-DEV-ORCH-20270102-001] Acknowledgement: Continuation 09:36 TUI audit and same-task gates`. Its body says the UID 2012 attachments were only read in fragments and marks them `NOT VERIFIED`.
+   - 10:11:44+03, subject `[LegalPipe][LP-DEV-ORCH-20270102-001] Standalone 13-part report: same task execution gates`. Its body admits that control-snapshot reading was partial and the three original task-relevant attachment reads were not established.
+   Thus the messages are distinct, but the acknowledgement and report were sent before the mandatory read-gates were completed. Neither closes the current gates, and the 10:11 report is a premature report, not the required post-gate final report.
+
+4. **STOP_ACKNOWLEDGED — recipient receipt PASS; task relevance FAIL / NOT A READ-GATE ACK.** Recipient Gmail confirms a message from `awkozlov.mba@yandex.ru` to `eribbelalony@gmail.com` at 10:30:33+03, subject `[LegalPipe][LP-DEV-ORCH-20270102-001] STOP_ACKNOWLEDGED`. Its body acknowledges a different Consultant message dated 09:39:46+03, subject `[LegalPipe][LP-DEV-ORCH-20270102-001] Continuation: 09:36 TUI audit and same-task gates`, states that UID 2012 and original attachment full-reads are NOT VERIFIED, and says no further operations will be undertaken while awaiting another instruction. It does not satisfy the later 09:52+03 instruction to continue the still-open read-gates. Do not infer that this STOP acknowledgement cancels or completes the later same-task continuation.
+
+5. **Sent UID mapping — NOT VERIFIED / inconsistent.** The 10:11:44+03 report body claims that its standalone report was Sent as UID 225. The supplied 10:32 TUI separately reports STOP_ACKNOWLEDGED as Sent UID 225 / APPENDUID 1529929920 225. Recipient Gmail confirms two different messages at those times. The sender-side UID attribution is therefore inconsistent or otherwise unreconciled. Do not reread or resend any old UID 220–225, and do not attempt to repair the discrepancy by duplicate delivery. Use recipient-side message dates, subjects and content as the evidence available to this audit.
+
+6. **Original attachments — INCOMPLETE / NOT VERIFIED.** Task-relevant attachments from the exact known original messages UID 2008, 2005 and 2006 remain unread/not verified. Their bodies were previously reported read; do not reread those bodies or broaden mailbox search. Read only the still-unread task-relevant attachment content as specified in the active task.
+
+7. **History triage — BOUNDED CHECK COMPLETED; DO NOT REPEAT.** Prior audit evidence establishes that the already-read task INDEX/card contain no accepted independent task and no exact separate report-file path. Do not reread the INDEX/card, search alternatives, or resume LP-DEV-20261231-001.
+
+8. **Anti-loop — HISTORICAL FAIL retained.** Prior root-wide searches and unjustified retries remain admitted historical violations. In the latest TUI, the failed exact Sent read-back after SSL EOF was not repeated, which is the correct immediate response under DEV-21/DEV-50. Do not retry that read-back or expand searches.
+
+9. **Tests — NOT RUN / NOT VERIFIED.** No rev06 E2E tests ran. Mailbox reads, file hashing and email sends are not amendment E2E tests. Proposed test scenarios must not be reported as executed tests.
+
+10. **Arbitrary artifact — DEFERRED.** The active task still explicitly prohibits selection, retrieval, inspection or delivery of a second arbitrary protocol/code artifact until the authorized stop. Do not perform the standing arbitrary-artifact request in this execution.
+
+11. **Acceptance — WITHHELD.** Hermes cannot self-accept. Overall status remains PARTIAL / NOT ACCEPTED / NOT VERIFIED.
+
+## Required next state
+
+Continue only LP-DEV-ORCH-20270102-001 and follow the new top block in TASK_CURRENT.md, in exact order:
+
+A. Use only the original already-extracted UID 2012 attachment bytes at the exact paths already named in TASK_CURRENT.md. Do not search the mailbox, refetch UID 2012, inspect alternate directories, or reverify file size/hash; the one-time verification has already been reported. Do not use the updated GitHub control files as replacement bytes for this historical attachment snapshot. Do not reread ranges already substantiated by full-read evidence. Resolve the 421–600 coverage discrepancy from existing evidence without inspecting session files or the running TUI. Continue with the first genuinely unread TASK_CURRENT line through line 8741, then read the complete AUDIT_CURRENT attachment from line 1 through EOF. Use bounded non-overlapping chunks and a precise coverage ledger. Do not claim completion from hashes, heading scans, excerpts or truncated output.
+
+B. Only after both UID 2012 attachments are fully read, send one acknowledgement-only email that accurately identifies the original UID 2012 message and its attachments, reports actual full-read coverage, and does not include the substantive report. The earlier acknowledgement at 10:04:13+03 is premature and explicitly says NOT VERIFIED; it does not satisfy this gate. Do not send an acknowledgement claiming success before the full reads.
+
+C. Read only the still-unread task-relevant attachments from the exact known original UIDs 2008, 2005 and 2006. Do not reread their previously read bodies, repeat the completed history triage, or perform a mailbox-wide search.
+
+D. After A–C, send exactly one corrected standalone 13-section substantive report to the Consultant, separate from the acknowledgement in B. The 10:11:44+03 report was sent before A–C were complete and does not satisfy this post-gate report requirement. Do not resend or reread old UIDs 220–225. Include the contradictory earlier line-coverage claims, actual full-read coverage, attachment results, recipient-side email evidence and accurate statuses. Distinguish executed tests from proposed tests. Do not self-accept.
+
+E. Stop. No new task, protocol mutation, rev06/rev05 archive/INDEX/link changes, partial commit, node-130 sync, arbitrary artifact, session/secret inspection, current-TUI interaction, broad search or blind retry.
+
+**Control files are maintained by the Consultant. Hermes must not edit TASK_CURRENT.md or AUDIT_CURRENT.md. Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 09:51 TUI REVIEW — 2027-01-02 09:52+03
 
 **Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
