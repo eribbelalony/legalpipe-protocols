@@ -1,3 +1,28 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 16:40–16:44 TUI REVIEW — 2027-01-02 16:45+03
+
+**Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
+**Disposition:** NOT ACCEPTED. The single required TUI interruption remains NOT DONE / NOT VERIFIED. Preserve A_FAILED / BLOCKER_SENT / DOWNSTREAM_BLOCKED / NOT ACCEPTED / NOT VERIFIED. Acceptance remains WITHHELD.  
+**Canonical orchestrator:** `protocols/protocol_legalpipe_development_orchestrator_05.md`, rev05, Git blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`.  
+**Evidence basis:** Owner-supplied Hermes TUI transcript in this turn, plus current `CONTROL/TASK_CURRENT.md`, `CONTROL/AUDIT_CURRENT.md`, and the canonical rev05 read via the GitHub connector. No direct access to Hermes host or live TUI controls is claimed.
+
+## Independent findings
+
+1. **Controlling instruction — PASS.** The current task requires one cancellation of the exact unrelated prompt `What changed in this repo recently?` using the TUI interrupt control, then immediate STOP. It prohibits answering that prompt, searching the repository, inspecting processes/sessions, or investigating why it appeared. The second arbitrary protocol/code artifact remains DEFERRED while this task is open and unaccepted.
+2. **Required cancellation — NOT DONE / NOT VERIFIED.** Hermes explicitly reports `Ctrl+C нажимался: НЕТ`; no TUI interrupt event, cancellation acknowledgement, or post-interrupt state appears. The attempted `computer_use capture` returned `no DISPLAY`, but that is only a failed screen-capture attempt, not an interruption.
+3. **Visible TUI state — owner-supplied evidence still shows the prompt as live.** The terminal tail provided after Hermes's response shows `Processes · 1 running`, the exact prompt `What changed in this repo recently?`, and Qwen status `live 24m`. This is not a direct observation by ChatGPT, but it contradicts any inference that the prompt was demonstrably cancelled or no longer active.
+4. **No answer/repository search — PASS for this excerpt.** The supplied response does not show Hermes answering the unrelated prompt or searching the repository. Do not do either.
+5. **No new process diagnostics — PASS for this excerpt only.** This response shows no new `tmux`, `ps`, shell process inspection, or session investigation. The prior 16:03 audit's historical prohibited-diagnostics FAIL remains in force and is not erased by this later excerpt.
+6. **Other task gates — unchanged.** Stage A remains failed/not verified; the blocker email remains previously confirmed and must not be resent. Do not inspect or retry UNKNOWN `/save`, inspect `/mnt/exchange/` or old sessions, reread UID 2012, proceed to B–D, create rev06, archive rev05, edit INDEX, synchronize node 130, run E2E, or deliver an arbitrary protocol/code file.
+7. **Report quality — PARTIAL.** The attempted 13-section response is not a substitute for the required TUI interrupt, and the transcript reports output truncation. No new 13-section report is required.
+
+## Required next state
+
+Perform only the single interruption against the exact prompt `What changed in this repo recently?`, using the TUI's own interrupt control once while it is visibly active/actionable. Do not use shell, `tmux`, `ps`, process/session inspection, repository search, or an alternate channel. Do not answer the prompt. After the one interruption, stop immediately and report only whether the TUI confirmed cancellation. If the TUI control is not accessible or the prompt is no longer visibly actionable, do not investigate it; stop and report that the interruption could not be performed. No further retry or alternate method is authorized.
+
+No change to `TASK_CURRENT.md` is needed. Acceptance remains WITHHELD.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 15:57–16:02 TUI REVIEW — 2027-01-02 16:03+03
 
 **Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
