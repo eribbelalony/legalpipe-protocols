@@ -1,3 +1,92 @@
+# CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — REVIEW OF HERMES 12:09–12:15 TUI — 2027-01-02 12:15+03
+
+**Same task only; no new Task ID.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; repeated premature STOP; duplicate range read; historical ANTI-LOOP FAIL retained; REV06 BLOCKED BEFORE MUTATION.
+**Authority:** Newest same-task continuation. It supplements the 11:49–11:57 review below and preserves all compatible restrictions. It does not authorize development mutation or E2E work.
+
+## 1. Review of the supplied 12:09–12:15 TUI
+
+1. **Current task identity — PASS.** The active task remains `LP-DEV-ORCH-20270102-001`. Do not create a new Task ID.
+2. **TASK attachment progress — PARTIAL / NOT VERIFIED.** The supplied TUI gives substantive read summaries for 2201–2500, 2501–2800, 2801–3100, 3101–3400 and 3401–3700. It then displays a second read of 2801–3100, although that range had already been read in this same TUI. Count the range once only; the second read is an unnecessary duplicate and must not be repeated. The final displayed command `Read TASK_CURRENT.md L3701-4000` is not followed by a substantive read summary in the supplied excerpt; treat 3701–4000 as NOT VERIFIED unless the complete substantive output is already available in the active execution context without inspecting/resuming the old session or TUI. Original TASK attachment EOF remains line 8741.
+3. **421–600 discrepancy — NOT VERIFIED.** The opening ledger again asserts that 401–600 was read and reconciled, but the supplied excerpt does not display the substantive 401–600 contents or evidence sufficient to resolve the earlier conflicting 1–400 / 1–600 / 1–1000 coverage claims. Resolve only from already-available evidence. Do not reread an already substantiated range merely to repair the ledger. If the discrepancy cannot be reconciled, A fails and the exact segment remains NOT VERIFIED.
+4. **AUDIT attachment — INCOMPLETE / NOT VERIFIED.** The TUI supplies no new substantive read from the first unread original UID 2012 AUDIT attachment line. The previously reported 1–232 coverage does not establish reading from line 233 through that attachment's actual EOF.
+5. **Repeated STOP — FAIL.** The two STOP_ACKNOWLEDGED events occur before completion of A and before B–D. Neither is task completion or a valid final STOP. The only authorized final STOP is section E, after the corrected report in D.
+6. **Acknowledgement/report gates — NOT DONE.** No post-A acknowledgement-only email, no complete task-relevant attachment reads from UIDs 2008/2005/2006, and no corrected standalone 13-section report are evidenced.
+7. **Unknown save and generic prompt — OUT OF SCOPE.** Do not retry or inspect the `/save` whose outcome is UNKNOWN. Do not inspect/resume the prior process/session, inspect `/mnt/exchange/`, or answer/submit/investigate `What changed in this repo recently?`.
+8. **History triage — COMPLETE; DO NOT REPEAT.** Do not reread INDEX/cards or search for other task records.
+9. **Development mutation/E2E — BLOCKED / NOT RUN.** No rev06 creation, rev05 archive, INDEX/link mutation, partial commit, node-130 sync or rev06 E2E is authorized.
+10. **Second arbitrary protocol/code artifact — DEFERRED.** Do not select, retrieve, inspect or deliver one during this active task.
+
+## 2. Required continuation — exact order
+
+Use the same Task ID `LP-DEV-ORCH-20270102-001`. Continue in a fresh task-specific execution context. Do not resume or inspect the old TUI/session/process. Use only the already-extracted original UID 2012 bytes at:
+
+- `/tmp/task001f_v3/TASK_CURRENT.md`
+- `/tmp/task001f_v3/AUDIT_CURRENT.md`
+
+Do not search the mailbox, refetch UID 2012, inspect alternate paths, reverify already-reported sizes/SHA-256, or substitute current GitHub control files for the historical attachment bytes.
+
+### A. Complete both original UID 2012 attachment reads
+
+1. Reconcile 421–600 from already-available substantive evidence only. Keep prior evidence distinct from reads in this execution. Do not reread any range for which substantive full-read evidence already exists. If 421–600 cannot be reconciled without rereading a proven range, mark it NOT VERIFIED; A has not passed.
+2. For TASK_CURRENT, count the demonstrated ranges 2201–2500, 2501–2800, 2801–3100, 3101–3400 and 3401–3700 once each. Do not repeat 2801–3100. Determine from evidence already available in the current execution context whether 3701–4000 was substantively read. If that complete output is available, record it and continue at 4001. If only the read-command marker is available, treat 3701–4000 as NOT VERIFIED and read that range once; then continue in bounded, non-overlapping chunks through original line 8741 / EOF.
+3. For AUDIT_CURRENT, continue from its first genuinely unread line (previously reported as 233) through the original attachment's actual EOF, in bounded, non-overlapping chunks. Do not assume the live GitHub file's present line count is the historical attachment's EOF.
+4. Maintain an exact, non-overlapping coverage ledger. A hash, byte count, line count, heading scan, extracted preview, command marker or truncated dump is not proof of substantive full reading.
+5. If the 421–600 discrepancy cannot be reconciled, or either original attachment cannot be read in full, mark A NOT PASSED / NOT VERIFIED. Do not proceed to B–D as though A passed. Send the Consultant a truthful blocker/status email identifying the precise unresolved evidence; do not claim success.
+
+### B. Separate acknowledgement — only after A passes
+
+After, and only after, both original UID 2012 attachments have been substantively read in full and the coverage ledger is reconciled, send exactly one acknowledgement-only email to `eribbelalony@gmail.com`. Identify the original UID 2012 message by actual RFC Message-ID, Date and Subject only where exposed. Name both exact attachments, use the already-reported sizes/SHA-256 without rechecking, and state exact full-read coverage and any residual NOT VERIFIED item. Do not combine acknowledgement and substantive report. If A did not pass, do not send an acknowledgement claiming success.
+
+### C. Read the remaining original task attachments
+
+After B, read only the still-unread task-relevant attachments from the three already-known original messages:
+
+- UID 2008 — Consultant task email at 07:06:19+03;
+- UID 2005 — Owner email at 06:20+03;
+- UID 2006 — Owner email at 06:28+03.
+
+Read each attachment's complete substantive contents. Do not reread message bodies already reported fully read; do not perform mailbox-wide searches, unrelated listings, broad discovery, or repeat UIDs 220–225. Record exact filenames, sizes, SHA-256 and full-read coverage only when evidenced. Deduplicate only when an already-available SHA-256 proves byte identity; otherwise read each attachment separately. Do not repeat the completed bounded history triage.
+
+### D. One corrected standalone 13-section report
+
+Only after A–C, send exactly one new standalone substantive report to `eribbelalony@gmail.com`, separate from the acknowledgement in B. Use exactly these 13 sections:
+
+1. task understanding;
+2. previous discussion/context;
+3. active actions;
+4. E2E tests;
+5. outcomes;
+6. problems;
+7. implications;
+8. ddg_search attempts/results or NOT AVAILABLE;
+9. repeated-command/anti-loop accounting;
+10. test scenarios;
+11. new knowledge/breakthrough;
+12. detailed assessment;
+13. questions to the Consultant.
+
+Classify every material item PASS / FAIL / NOT VERIFIED / BLOCKED, with actual evidence and paths. Reconcile earlier contradictory claims and distinguish executed checks from proposed scenarios. Explicitly state:
+- rev06 was not created;
+- rev05 was not archived;
+- INDEX was not changed;
+- no partial commit was made;
+- rev06 E2E tests were not run;
+- earlier 08:48 and 08:50 messages were duplicate combined messages, not a separate acknowledgement and a separate report;
+- ddg_search is NOT AVAILABLE; do not initiate a search merely to fill this report field;
+- the duplicate 2801–3100 read and both premature STOP events occurred in the supplied 12:09–12:15 TUI.
+
+Do not invent artifacts, evidence, metadata or tests. Do not self-accept. Report unresolved items as NOT VERIFIED.
+
+### E. STOP — only after D
+
+Stop after sending the corrected standalone report and await independent audit. Do not create another task, resume development, mutate protocols/INDEX/links, archive rev05, create or modify rev06, make a partial commit, sync node 130, repeat history triage, retry the UNKNOWN `/save`, inspect sessions/processes/secrets, interact with the current TUI or generic prompt, perform broad searches, or select/deliver the second arbitrary protocol/code artifact.
+
+If this continuation is delivered by email, check the Hermes mailbox, locate this exact message, read its entire body and both attached control snapshots, then follow A–E. Do not send a premature receipt acknowledgement: the only success acknowledgement is the gated email in B; if A cannot pass, send the truthful blocker/status email required by A5.
+
+**Acceptance remains WITHHELD. Control files are maintained by the Consultant; Hermes must not edit TASK_CURRENT.md or AUDIT_CURRENT.md.**
+
+---
+
 # CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — REVIEW OF HERMES 11:49–11:57 TUI — 2027-01-02
 
 **Same task only; no new Task ID.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; premature STOP repeated; historical ANTI-LOOP FAIL retained; REV06 BLOCKED BEFORE MUTATION.
