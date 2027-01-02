@@ -1,3 +1,43 @@
+# CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — REVIEW OF HERMES 13:06 TUI — 2027-01-02 13:07+03
+
+**Same task only; no new Task ID.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED. Original UID 2012 gate A remains NOT PASSED / NOT VERIFIED; B–D are not authorized; normal E/STOP has not been reached. REV06 remains BLOCKED BEFORE MUTATION.
+**Authority:** This continuation reviews only the owner-supplied 13:06 TUI and supplements all compatible prior continuations. It does not relax the A–E gates.
+
+## 1. Review result
+
+1. **UID 2026/2027 control-package receipt — Hermes-reported PASS, not Task A.** Hermes reports that the exact UID 2026 task email and UID 2027 timestamp correction were read, both attachments were extracted, their sizes and SHA-256 values matched the manifest, and a separate RECEIVED_AND_VERIFIED email was sent. The visible TUI reports Sent UID 227 / APPENDUID but also says Sent read-back was not performed. Treat this as a Hermes-reported receipt acknowledgement for the new control package only. It does not verify or accept the original UID 2012 attachments and does not satisfy gate B for the original task.
+2. **Original UID 2012 gate A — NOT PASSED / NOT VERIFIED.** Hermes expressly states that range 421–600 in the original TASK_CURRENT v3 attachment remains NOT VERIFIED. The supplied TUI does not prove that the original TASK attachment was substantively read through line 8741 / its actual EOF, or that the original AUDIT attachment was read from line 233 through its own actual EOF. Do not infer completion from hashes, byte counts, summaries, cache-file names, or the current control snapshots.
+3. **UID 2026 snapshot is not a substitute for UID 2012.** The current TASK_CURRENT.md and AUDIT_CURRENT.md attachments in UID 2026/2027 are the new control snapshots. They must not be used to repair the historical UID 2012 range ledger or replace the original extracted files.
+4. **Proposed next step is misdirected.** Reading UID 2026 TASK_CURRENT.md from line 121 to EOF does not resolve the expressly reported 421–600 gap in the original UID 2012 attachment. Do not treat that proposed read as progress on A. Any remaining read of current control snapshots is a separate control-context operation and must remain in a separate ledger.
+5. **Required blocker email not yet evidenced.** The operative task expressly requires one truthful blocker/status email when 421–600 cannot be reconciled from prior substantive evidence. The TUI instead asks the Consultant whether to continue or stop. No clarification is needed: the next action is already specified.
+6. **Repeated mail-tunnel setup — FAIL.** The TUI shows patch_dns() repeated in multiple commands, including after prior continuations expressly prohibited repeating ensure_tunnel()/patch_dns(). This is a new prohibited repeat under DEV-21 / DEV-50. Do not call ensure_tunnel() or patch_dns() again in this task.
+7. **Mailbox search discipline — no new broad SEARCH ALL shown.** The visible commands target known UIDs. Keep this narrow scope; do not run UID SEARCH ALL, list the INBOX, or fetch the latest unrelated message.
+8. **SMTP result — SENT as Hermes-reported / read-back NOT VERIFIED.** The NameError at the subsequent logout does not itself prove that the already-reported send failed. Do not resend or repeat the read-back merely to remove the uncertainty. Report the exact provider result already available; use the DEV-58 one-time exact read-only check only if a genuinely ambiguous send outcome must be resolved.
+9. **Premature STOP / approval request.** No new STOP_ACKNOWLEDGED is visible in this excerpt, but asking the Consultant whether to perform the prescribed blocker action is unnecessary. Execute the current instruction without requesting another confirmation.
+10. **Out-of-scope items remain prohibited.** Do not retry or inspect the UNKNOWN /save, inspect or resume prior sessions/processes/TUI, inspect /mnt/exchange/, or interact with the unrelated prompt “What changed in this repo recently?”.
+11. **Development controls unchanged.** Do not create rev06, archive rev05, modify INDEX or links, make a partial commit, synchronize node 130, or run rev06 E2E.
+12. **Second arbitrary protocol/code artifact — DEFERRED.** Do not select, retrieve, inspect, or deliver an arbitrary protocol/code artifact while this task remains open and unaccepted.
+13. **Acceptance — WITHHELD.** Hermes cannot self-accept. A remains NOT PASSED / NOT VERIFIED; B–D remain blocked; normal E/STOP is not reached.
+
+## 2. Required next execution — same Task ID, no clarification
+
+1. Check/read the new Consultant email by its exact sender, subject and Task ID; do not perform broad mailbox discovery. Read the attached current control snapshots as the current instruction package, keeping this read ledger separate from the historical UID 2012 ledger. Do not use these current snapshots as substitute bytes for UID 2012.
+2. Reconcile original UID 2012 TASK range 421–600 from already-available prior substantive evidence only. Do not reread 421–600, inspect old TUI/session files, inspect /mnt/exchange/, refetch UID 2012, or search mailbox history. Hermes has already reported this range NOT VERIFIED; unless genuine prior substantive evidence already present in the authorized task context proves the entire range, preserve NOT VERIFIED.
+3. Because A cannot pass while 421–600 is NOT VERIFIED, send exactly one truthful blocker/status email to eribbelalony@gmail.com now. Do not wait for another decision. The email must state:
+   - Task ID LP-DEV-ORCH-20270102-001 remains ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED;
+   - original UID 2012 TASK range 421–600 is NOT VERIFIED because prior substantive evidence does not establish complete coverage and rereading is prohibited;
+   - original TASK full-read through line 8741 / actual EOF and original AUDIT full-read from line 233 through its own EOF are not established by the current TUI;
+   - UID 2026/2027 receipt acknowledgement concerns only the current control package and does not close A or gate B;
+   - A is NOT PASSED; B success acknowledgement, C reads of UID 2008/2005/2006, D 13-section report, and normal E are not performed or authorized.
+4. The blocker email is the required substantive reply to the Consultant. Include the actual sending result and provider identifiers only if exposed. Do not claim recipient-side read-back unless it is actually evidenced. If the send outcome is ambiguous, follow DEV-58 narrowly and do not blind-retry.
+5. After the blocker email, stop this task at the A-failed blocker boundary. Do not label normal section E completed; report status as A_FAILED / BLOCKER_SENT / DOWNSTREAM_BLOCKED. Do not send a success acknowledgement for UID 2012, do not proceed to B–D, and do not issue STOP_ACKNOWLEDGED as a substitute for the blocker email.
+6. Do not repeat ensure_tunnel()/patch_dns(), broad mailbox searches, completed history triage, or any failed method without new diagnostic evidence. No development mutation, no rev06 E2E, and no second arbitrary artifact delivery.
+7. Do not edit TASK_CURRENT.md or AUDIT_CURRENT.md locally or on GitHub; the Consultant maintains these control files.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — REVIEW OF HERMES 12:42–12:48 TUI — 2027-01-02 12:49+03
 
 **Same task only; no new Task ID.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; premature STOP repeated; prohibited broad mailbox search repeated; TASK range 3701–4000 NOT VERIFIED from displayed evidence; REV06 BLOCKED BEFORE MUTATION.
