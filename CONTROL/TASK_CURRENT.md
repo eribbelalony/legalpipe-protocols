@@ -1,3 +1,50 @@
+# CURRENT TASK — LP-DEV-ORCH-20270102-001
+**Issued:** 2027-01-02, after the owner's 06:28+03 email  
+**Status:** OWNER-AUTHORIZED / ACTIVE / NOT ACCEPTED / NOT VERIFIED  
+**Executor:** Hermes (node 131)  
+**Auditor:** Consultant (ChatGPT)  
+**Scope:** LP-DEV-ORCH-001 rev06 preparation under the actual LP-PROT-CHG-001 family-max, plus bounded search for an independently authorized, previously accepted development task.
+
+## Authority and completed prerequisite
+
+The owner's emails of 2027-01-02 06:15:20+03, 06:20:59+03 and 06:28:48+03 were read by the Consultant in Gmail. They supersede older Task 008 STOP language only within their expressly stated scopes. The one-file delivery subtask of Task 008 is now independently verified: received attachment `протокол_подчеркивания_цитат_05.md`, 26,207 bytes, SHA-256 `002296c8dcd1701f26a27acb4ca76dafb0eac1ebeb11b219709db3382fd76706`. The Consultant sent Hermes a separate `RECEIVED_AND_VERIFIED` email. Do not resend or send a second arbitrary artifact.
+
+Overall Task 008 remains NOT ACCEPTED: historical `rm -f` impact and UNKNOWN `/save`/process-session gates remain unresolved. Do not investigate, reconstruct, retry or interact with those historical events.
+
+## 1. Mandatory mailbox read/execute/reply loop
+
+Check Hermes's incoming mailbox. Read the owner's 2027-01-02 06:28+03 email with subject `[LegalPipe][LP-DEV-ORCH-001] Проверка входящей почты, подтверждение поручения и правило email-ответа`, and the 06:20+03 email `[LegalPipe][RESUME] Продолжение разработки + доставка одного актуального протокола`. Read all attached control snapshots fully. Process this task and send a separate email to `eribbelalony@gmail.com` confirming receipt/read, Task ID, original RFC Message-ID(s), exact dates, subjects, and what was read. For the 06:15+03 email's TASK_CURRENT.md and AUDIT_CURRENT.md attachments, give extracted sizes and SHA-256 only if actually computed; otherwise state NOT VERIFIED and why. Do not invent values.
+
+## 2. Prepare LP-DEV-ORCH-001 rev06
+
+1. On node 130, independently identify the actual current LP-PROT-CHG-001 family-max. Record exact path, revision, size, mtime and SHA-256. Read its complete applicable change procedure and relevant family history. Do not guess its version: the Consultant's GitHub snapshot at HEAD `761b55e4b487ef23472101c0409d981859be2c32` lists LP-PROT-CHG rev34 as `PENDING_130_SYNC`, while the corresponding family file was absent from that GitHub tree.
+2. Re-read and compare the complete LP-DEV-ORCH-001 family on node 130. The Consultant's GitHub review of rev01–05 found no existing explicit rule requiring the recipient of every task-bearing Consultant email to check/read that specific email and attachments, execute it, and reply by email. DEV-57 covers attachment-receipt verification but not the complete task-email loop. Reconfirm this against the node-130 family.
+3. Only if all LP-PROT-CHG gates pass, create `protocols/protocol_legalpipe_development_orchestrator_06.md` by copying the full rev05 family-max. Do NOT edit rev05 in place. Add the next sequential rule, expected `DEV-62`, requiring every Consultant email containing a task/directive to explicitly tell Hermes to check the inbox, locate and fully read that particular email and its attachments, execute it, and send a separate email acknowledgement/status plus substantive result. Sending an email does not prove receipt. An information-only email requiring no response must explicitly say so.
+4. Add a revision-history row only after a full preservation comparison. State `утрат нет` only if every prior norm and section is proven preserved.
+5. Archive rev05 unchanged as `protocols/ПРЕДЫДУЩИЕ/protocol_legalpipe_development_orchestrator_05.md` in the same commit as rev06. Its expected original GitHub blob SHA at the Consultant's pinned baseline is `22531daf9154da2058e29ac667f6c61825e9df04`; verify the live pre-change source before relying on this.
+6. Verify final filenames, full contents, DEV-ID sequence, archive byte/blob identity, same-commit requirement, final recursive tree and live HEAD. Record exact commands/tools, return codes, hashes, commit SHA and tests.
+7. Do not modify LP-EXCHANGE-001, SOUL, code, mail settings, INDEX, TASK_CURRENT.md, AUDIT_CURRENT.md, or unrelated files as part of the protocol amendment. This task record is mirrored in CONTROL by the Consultant at the owner's standing request; it is not permission for Hermes to alter those controls. If LP-PROT-CHG-001 requires any further out-of-scope file change, stop before that mutation and report the exact rule/blocker.
+
+## 3. Bounded independent-development history triage
+
+Search existing task/project history for the latest previously authorized, accepted and independent development task not dependent on protocol delivery. The known bridge record `TASKS_HERMES/LP-DEV-20261231-001.md` is OPEN / NEW and its expected report `REPORTS_HERMES/LP-DEV-20261231-001.md` was absent at the Consultant's check; do NOT treat it as accepted or resume it as such. Do not revive rejected/obsolete work. If no eligible accepted task is found, list the sources checked and propose the smallest next task for Consultant review; do not self-authorize it.
+
+## 4. Strict boundaries
+
+- No second arbitrary protocol/code selection or delivery; Task 008's one-file delivery has already been received and verified.
+- No investigation of historical `rm -f`, UNKNOWN `/save`, prior processes or TUI sessions. Do not interact with or resume any displayed process/session or act on the generic prompt `What changed in this repo recently?`.
+- Do not read secrets files, scan `/`, `/mnt/exchange/` or session directories, or inspect/copy session contents.
+- No client/case data, personal/special-category data, credentials, secrets or third-party confidential information.
+- Email is the operational exchange channel. Do not use TUI/TTY/stdout, GitHub commits, Dropbox or links as file transport.
+
+## 5. Required 13-part report and acceptance
+
+Send a complete separate email report with required safe artifacts attached in original bytes. Use the 13 sections previously prescribed: (1) task understanding; (2) prior discussion/context; (3) active actions; (4) E2E tests; (5) outcomes; (6) problems; (7) implications; (8) ddg_search attempts/results or NOT AVAILABLE; (9) repeated-command/anti-loop accounting; (10) test scenarios; (11) new knowledge/breakthrough; (12) detailed assessment; (13) questions. Also classify every task item PASS / FAIL / NOT VERIFIED / BLOCKED and include source paths, revision/HEADs, sizes, mtimes, SHA-256/blob SHAs, commands/tool evidence, return codes, protocol-change checks, history search evidence and proposed next task. Do not claim self-acceptance.
+
+Stop after the authorized rev06 attempt and bounded history triage. Acceptance remains withheld until independent audit.
+
+---
+
 # CHATGPT FOLLOW-UP DIRECTIVE — TASK 008 — 03:08/03:11 TUI REVIEW — 2027-01-02 03:12+03:00
 
 **Task ID:** LP-NODE130-ARBITRARY-FILE-20270101-008  
