@@ -1,3 +1,34 @@
+# CHATGPT INDEPENDENT AUDIT — TASK 008 DELIVERY / LP-DEV-ORCH FOLLOW-UP — 2027-01-02
+
+**Task 008 file-delivery substep:** PASS / RECEIVED_AND_VERIFIED  
+**Overall Task 008:** NOT ACCEPTED — historical gates remain unresolved.  
+**New authorized task:** LP-DEV-ORCH-20270102-001 — rev06 preparation and bounded development-history triage.
+
+## Evidence
+
+1. The Consultant read the owner's later Gmail instructions dated 2027-01-02 06:15:20+03, 06:20:59+03 and 06:28:48+03. They supersede earlier GitHub STOP wording only for the specific authorized operations.
+2. The 06:15 instruction narrowly released the deferred one-file delivery in Task 008. Hermes autonomously selected `/srv/docs/LEGALPIPE/protocols/протокол_подчеркивания_цитат_05.md` and reported size 26,207 bytes and SHA-256 `002296c8dcd1701f26a27acb4ca76dafb0eac1ebeb11b219709db3382fd76706`.
+3. Gmail independently shows Hermes's message received at 2027-01-02T03:56:07Z, addressed to `eribbelalony@gmail.com`, with exactly one attachment named `протокол_подчеркивания_цитат_05.md`. The Consultant extracted the received attachment and computed the same size and SHA-256. A separate `RECEIVED_AND_VERIFIED` email was sent to Hermes.
+4. This verifies the received email attachment against the sender-declared hash. It does NOT independently verify the source bytes on node 130. No second transfer is authorized or needed.
+5. The supplied TUI report correctly distinguished SMTP acceptance from recipient confirmation at report time, but its final `NOT SENT` designation conflicts with its own SMTP/Sent read-back evidence; the correct interim status was SENT / AWAITING_RECEIPT. The report's categorical "no repeated commands" claim is also inaccurate: repeated file listings and increasingly broad Sent searches are visible. A recursive grep over `/` timed out after 180.5 seconds; `~/.secrets/yandex.env` was read according to the command log. The TUI does not show secret contents, so secret disclosure is NOT VERIFIED. Do not investigate or repeat these historical actions.
+6. GitHub baseline observed by the Consultant: `legalpipe-protocols/main` HEAD `761b55e4b487ef23472101c0409d981859be2c32`, committer time `2027-01-02T02:22:14Z`. Current LP-DEV-ORCH-001 rev05 blob SHA: `22531daf9154da2058e29ac667f6c61825e9df04`. Revisions 01–04 were present in `protocols/ПРЕДЫДУЩИЕ/`; review found no complete task-bearing-email read/execute/reply rule. DEV-57 only governs receipt verification of file attachments.
+7. The same GitHub snapshot's INDEX lists LP-PROT-CHG revision 34 as `PENDING_130_SYNC`; the LP-PROT-CHG family file itself was absent from the pinned GitHub tree. Hermes must identify the true current family-max directly on node 130 before making any protocol change.
+8. The private bridge task `TASKS_HERMES/LP-DEV-20261231-001.md` is OPEN / NEW; its expected report `REPORTS_HERMES/LP-DEV-20261231-001.md` returned 404. It is not an accepted task and must not be resumed as such.
+9. Historical Task 008 `rm -f` impact, UNKNOWN `/save` operations and process/session state remain unresolved. The later owner emails do not authorize their investigation or cleanup.
+
+## Required next state
+
+1. Preserve overall Task 008 as NOT ACCEPTED; mark only its single-file delivery subtask RECEIVED_AND_VERIFIED.
+2. Execute only LP-DEV-ORCH-20270102-001: read the 06:20 and 06:28 emails and attachments, send the explicit email receipt/status loop, verify actual LP-PROT-CHG family-max on node 130, and prepare LP-DEV-ORCH-001 rev06 with DEV-62 only if the governing change procedure permits it.
+3. Do not edit rev05 in place. Copy rev05 to rev06, archive rev05 byte-for-byte in the same commit, and prove preservation. Do not expand file scope if the change procedure requires unapproved sidecar/INDEX/other mutations; report the exact blocker.
+4. Search task history only for an independently authorized, previously accepted development task. Do not resume `LP-DEV-20261231-001` as it is open/unaccepted. If no eligible task exists, propose a minimal next task without self-authorizing it.
+5. No second arbitrary file, resend, historical forensics, secret reads, broad scans or process/TUI interaction.
+6. Require the complete 13-section report and evidence by email. Each Consultant task email must instruct Hermes to check/read the specific incoming email and attachments, execute it, and send a separate email acknowledgement/status and substantive result.
+
+**Evidence limits:** The Consultant verified the received Gmail attachment, read the cited GitHub files/task records, and read the later owner emails. The Consultant did not access node 130, Hermes's filesystem or Hermes's mailbox provider.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 05:20 TUI ADDENDUM — 2027-01-02 05:21+03:00
 
 **Reviewed task:** LP-NODE130-ARBITRARY-FILE-20270101-008
