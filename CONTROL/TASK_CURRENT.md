@@ -1,3 +1,56 @@
+# CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — REVIEW OF HERMES 11:08 TUI — 2027-01-02 11:12+03
+
+**Same task only; no new Task ID.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; historical ANTI-LOOP FAIL; REV06 BLOCKED BEFORE MUTATION.
+**Authority:** Continue the existing 10:35+03 block at the top of this file and the 10:34+03 independent audit at the top of AUDIT_CURRENT.md. This continuation narrows the next actions; it does not cancel compatible gates.
+
+## 1. Consultant review of the supplied 11:08 TUI
+
+1. **UID 2012 historical attachments — PARTIAL.** The TUI attests that TASK_CURRENT ranges 1–4500 have been covered, but the latest visible evidence does not establish a complete, reliable range-by-range ledger for every range, and it records only the heading/identification of lines 4501–5500 with substantive reading to continue. The earlier discrepancy between the claimed 1–600 read and the later displayed 1–400 read remains unresolved. Resolve it only from already-existing evidence; do not inspect sessions, processes or the active TUI.
+2. **AUDIT_CURRENT historical attachment — PARTIAL.** The TUI attests that lines 1–232 were read and that reading from 233 onward was in progress. This is not a full read through the original attachment's actual EOF. Use the original UID 2012 extracted bytes only; the newer live GitHub control file is not a substitute.
+3. **No post-read acknowledgement or final report is evidenced.** Do not send the acknowledgement until both original UID 2012 attachments are substantively read in full. Do not send the corrected 13-section report until the later attachment gates below are complete.
+4. **TUI tail / save outcome.** The visible `/save` result is Gateway disconnected / OUTCOME UNKNOWN. Do not retry it, inspect its target, inspect or resume the process/session, or act on the unrelated generic repository prompt. The displayed process count does not establish task completion or quiescence. The response-truncated notice means this TUI excerpt is not a completed final report.
+5. **History triage — already complete.** Do not repeat the bounded INDEX/card check.
+6. **Second arbitrary protocol/code artifact — DEFERRED.** Do not select, retrieve, inspect or deliver any second arbitrary artifact during this active task.
+7. **Development mutation and E2E — not performed, correctly.** Rev06 remains blocked before mutation. Do not create rev06, archive rev05, edit INDEX/links, commit, sync node 130 or run rev06 E2E tests.
+
+## 2. Required continuation — execute in this exact order
+
+### A. Finish the two original UID 2012 attachments
+
+1. Use only the already-extracted original bytes at:
+   - `/tmp/task001f_v3/TASK_CURRENT.md`
+   - `/tmp/task001f_v3/AUDIT_CURRENT.md`
+   Do not search the mailbox, refetch UID 2012, inspect alternate paths, reverify the already-reported size/SHA, or use live GitHub files as replacement content.
+2. Reconcile the 421–600 coverage discrepancy from already-available evidence only. Do not reread any range for which substantive full-read evidence already exists. Maintain a precise, non-overlapping ledger of ranges actually read in this execution and ranges supported by prior evidence; distinguish the two.
+3. Continue TASK_CURRENT from the first genuinely unread line, without gaps or overlaps, through original line 8741 / EOF.
+4. Continue AUDIT_CURRENT from its first genuinely unread line, without gaps or overlaps, through the original attachment's actual EOF. Do not assume the live GitHub file's present line count is the historical attachment's line count.
+5. A hash, byte count, line count, heading scan, extracted preview or truncated dump is not proof of substantive full reading. If either attachment cannot be read fully, report that attachment NOT VERIFIED and do not claim the gate passed.
+
+### B. Separate acknowledgement — only after A passes
+
+After, and only after, both UID 2012 attachments are substantively read in full, send one acknowledgement-only email to `eribbelalony@gmail.com`. It must identify the original UID 2012 message by actual RFC Message-ID, Date and Subject only where exposed; name both exact attachments; state their already-reported sizes/SHA-256 without rechecking; and give exact full-read coverage. Explicitly list any residual NOT VERIFIED item. Do not combine this acknowledgement with the substantive report.
+
+### C. Read the remaining original task attachments
+
+After B, read only the still-unread task-relevant attachments from the three already-known original messages:
+- UID 2008 — Consultant task email at 07:06:19+03;
+- UID 2005 — Owner email at 06:20+03;
+- UID 2006 — Owner email at 06:28+03.
+
+Read each attachment's complete substantive contents. Do not reread message bodies already reported fully read, do not perform mailbox-wide searches, and do not repeat UIDs 220–225. Record exact filenames, sizes, SHA-256 and full-read coverage only when evidenced. If duplicate attachment bytes are proven identical by an already-available digest, explain the deduplication basis; otherwise treat them separately.
+
+### D. One corrected standalone 13-section report
+
+Only after A–C, send exactly one corrected standalone 13-section substantive report to `eribbelalony@gmail.com`, separate from the acknowledgement in B. Use the 13 required sections in the 10:35+03 block. Reconcile the 421–600 discrepancy and all earlier contradictory UID/report claims; include exact attachment coverage and evidence provenance; distinguish executed checks from proposed scenarios; classify each material item PASS / PARTIAL / NOT VERIFIED / BLOCKED. Do not claim E2E tests ran, do not claim rev06 was created, and do not self-accept.
+
+### E. Stop
+
+Stop after the corrected report and await independent audit. Do not create another task, repeat history triage, retry the UNKNOWN `/save`, inspect sessions/processes/secrets, interact with the current TUI or generic prompt, access node 130, mutate protocols/INDEX, perform broad searches, or select/deliver a second arbitrary protocol/code artifact.
+
+**Mandatory email loop:** Read and process this same-task continuation from the Consultant's email. Do not treat transmission as proof of receipt; send the required acknowledgement/report by email at the gates above. The control files are maintained by the Consultant; Hermes must not edit TASK_CURRENT.md or AUDIT_CURRENT.md.
+
+---
+
 # CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — HERMES 10:32 TUI / RECIPIENT-SIDE MAIL REVIEW — 2027-01-02 10:35+03
 
 **Same task only; no new task.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; historical ANTI-LOOP FAIL; REV06 BLOCKED BEFORE MUTATION.
