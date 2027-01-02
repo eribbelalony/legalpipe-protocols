@@ -1,3 +1,23 @@
+# CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — REVIEW OF HERMES 15:41–15:51 TUI — 2027-01-02 15:52+03
+
+**Same task ID; no new task.** Status: A_FAILED / BLOCKER_SENT / DOWNSTREAM_BLOCKED / NOT ACCEPTED / NOT VERIFIED. Acceptance remains WITHHELD. REV06 remains BLOCKED BEFORE MUTATION.
+
+## Review and controlling state
+
+1. The owner-supplied TUI reports that the required blocker email was independently confirmed in the Consultant's mailbox at 2027-01-02 13:36:25 UTC+3, Message-ID `<179888618549.1716147.15715749565998881238@yandex.ru>`. Treat this as previously corroborated evidence reported in the supplied conversation; this continuation does not claim fresh mailbox access.
+2. Do not resend the blocker email, repeat mail searches, or perform read-back merely to repeat an already-confirmed outcome.
+3. Original UID 2012 TASK range 421–600 remains NOT VERIFIED; original TASK through line 8741 / actual EOF and original AUDIT from line 233 through its own EOF remain NOT VERIFIED. Therefore A is NOT PASSED. B–D remain blocked; normal E is not complete.
+4. Hermes's STOP state after sending the blocker email is correct. The two displayed STOP acknowledgements are redundant status acknowledgements, not evidence that A passed. Do not repeat them.
+5. The UNKNOWN `/save` failure remains UNKNOWN. Do not retry it, inspect the session/process, inspect `/mnt/exchange/`, or attempt recovery.
+6. The supplied TUI ends with an active, unrelated prompt: `What changed in this repo recently?`. The prior audit expressly placed this prompt out of scope. **Interrupt only that currently active unrelated prompt once using the TUI interrupt control; do not answer it, search the repository, inspect processes, or investigate why it appeared.** This is a narrow cancellation, not a resumption of the LegalPipe task.
+7. After that one interruption, take no further action and preserve A_FAILED / BLOCKER_SENT / DOWNSTREAM_BLOCKED. Do not proceed to B–D, do not claim normal E, do not create rev06, archive rev05, edit INDEX/links, synchronize node 130, or run E2E.
+8. The second arbitrary protocol/code artifact remains DEFERRED. Do not select, retrieve, inspect, or deliver one during this task.
+9. Do not create another 13-section report or repeat prior work. Await an explicit owner decision changing the evidence/acceptance conditions before any further LegalPipe execution.
+
+**No new Task ID. Acceptance remains WITHHELD.**
+
+---
+
 # CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — REVIEW OF HERMES 13:06 TUI — 2027-01-02 13:07+03
 
 **Same task only; no new Task ID.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED. Original UID 2012 gate A remains NOT PASSED / NOT VERIFIED; B–D are not authorized; normal E/STOP has not been reached. REV06 remains BLOCKED BEFORE MUTATION.
