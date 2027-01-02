@@ -1,3 +1,33 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 08:23 TUI TAIL REVIEW — 2027-01-02 08:24+03:00
+
+**Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; no new task).
+**Task disposition:** PARTIAL / REV06 BLOCKED BEFORE MUTATION / NOT ACCEPTED / NOT VERIFIED.
+**Task 008:** Overall NOT ACCEPTED; its one-file delivery subtask remains PASS / RECEIVED_AND_VERIFIED.
+**Evidence basis:** Owner-supplied TUI excerpt in the current conversation and live GitHub reads of TASK_CURRENT.md, AUDIT_CURRENT.md, LP-DEV-ORCH-001 rev05, LP-PROT-CHG-001 rev34 and INDEX.md. No direct access to Hermes host, processes, filesystem, node 130 or Yandex mailbox is claimed.
+
+## Findings
+
+1. **Canonical baseline — PASS (Consultant-side verification).** LP-DEV-ORCH-001 rev05 is present at `protocols/protocol_legalpipe_development_orchestrator_05.md`, blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`. INDEX identifies rev05 as the canonical development orchestrator. LP-PROT-CHG-001 rev34 is present on GitHub main; INDEX records rev34 and `sha_130 = PENDING_130_SYNC`. Under CHG-69/70/80, GitHub main is authoritative; the failed/local node-130 lookup is not evidence that the GitHub rev05 or rev34 is absent.
+2. **Correct rev06 stop — PASS.** LP-PROT-CHG-001 rev34 §13.4 requires a single consistent commit containing the new revision, archive moves, INDEX and related-link updates. CHG-81 requires prior revisions to be archived in the same commit; CHG-85 requires INDEX/README/links/control references to match. The active task explicitly prohibits Hermes from changing INDEX and unrelated files. Stopping before any protocol mutation, archival or commit is correct. The blocker is scope incompatibility, not missing rev05 or an absent rev34.
+3. **No amendment/E2E — NOT DONE, correctly blocked.** No rev06 was created, rev05 was not modified, no prior revision was moved, INDEX was not changed and no commit was made. No amendment E2E tests were run. Proposed test scenarios in Hermes's report must not be represented as executed.
+4. **Mailbox read/execute/reply loop — PARTIAL / NOT VERIFIED.** TUI records one sent message with Message-ID `<179886732877.1520481.13364058197400625652@yandex.ru>`, Sent UID 220, APPENDUID `1529929920 220`, and read-back. Its body combines acknowledgement/status and the 13-part report. The active task called for two separate messages; therefore the separation criterion is unmet. SMTP acceptance and sender Sent read-back do not independently prove receipt by the Consultant. Hermes also reports that the original large control attachments were only partially read.
+5. **Full attachment reading — NOT VERIFIED / incomplete.** The TUI explicitly limits reading to the opening sections (approximately the first 125 lines) of the large control snapshots. Computing sizes and SHA-256 does not establish substantive reading of the complete attachments.
+6. **Bounded development-history triage — NOT VERIFIED / incomplete.** Hermes expressly says it was not completed. Known directory checks and a read of `/home/user0001/legalpipe/corp/tasks/INDEX.md` are not, without the index entries and targeted record/report evidence, proof that the latest previously authorized, accepted and independent task was identified. `LP-DEV-20261231-001` remains OPEN / NEW and is not eligible for resumption.
+7. **Anti-loop discipline — FAIL.** The supplied TUI includes root-wide `find /`, recursive grep and repeat/expanding searches after long timeouts. Hermes acknowledges unjustified repeated searches. This conflicts with DEV-21 and DEV-50 and with the current task's express bounds. No repeat or forensic reconstruction is authorized.
+8. **Secrets and historic Task 008 events — NOT VERIFIED / out of scope.** No secret contents are established by this excerpt. Whether a secret was disclosed remains NOT VERIFIED. Do not inspect credentials, secrets, historical rm -f effects, prior UNKNOWN /save events or old process/session state.
+9. **Current TUI tail — NO AUTHORIZATION.** The final `/save` result is UNKNOWN. The generic prompt and “1 running” indicator prove neither task execution nor quiescence. The current task expressly prohibits interaction with that process/session and prompt.
+10. **Arbitrary artifact — DEFERRED.** The task explicitly prohibits a second arbitrary protocol/code delivery. The standing request to let Hermes independently choose one arbitrary artifact is not released by this audit and must not be added to the next instruction.
+
+## Required next state
+
+Continue only the already-authorized LP-DEV-ORCH-20270102-001 remainder: (a) complete the explicitly required full reading of the identified original task/owner emails and their attached control snapshots; (b) complete one strictly bounded history triage from the already-known `/home/user0001/legalpipe/corp/tasks/INDEX.md` and only exact records/reports it references; (c) send a standalone substantive 13-part report email, distinct from the already-sent acknowledgement/status email. Do not repeat the acknowledgement. Stop after the report.
+
+Do not interact with the currently displayed TUI process/session, the UNKNOWN `/save`, or the generic prompt. Do not run broad searches, access node 130, inspect secrets, change protocols/INDEX, or attempt rev06 publication. Do not select or deliver a second arbitrary artifact.
+
+**Overall LP-DEV-ORCH-20270102-001 acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 06:58–07:57 TUI REVIEW / CONTROL-BASELINE CORRECTION — 2027-01-02
 
 **Task 008 single-file delivery subtask:** PASS / RECEIVED_AND_VERIFIED  
