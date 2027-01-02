@@ -1,3 +1,33 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 11:08 TUI REVIEW — 2027-01-02 11:12+03
+
+**Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
+**Disposition:** PARTIAL / NOT ACCEPTED / NOT VERIFIED; historical ANTI-LOOP FAIL; REV06 BLOCKED BEFORE MUTATION.
+**Evidence basis:** Owner-supplied Hermes TUI in the current conversation and current GitHub main control-file/orchestrator reads. This audit does not claim direct access to Hermes's host, original extracted files, Yandex mailbox, Obsidian, node 130 or running TUI/session.
+
+## Findings
+
+1. **Correct task context.** The current operative task is LP-DEV-ORCH-20270102-001, not the older LP-MAIL-PROTOCOL-UPDATE-20270101-001 references quoted inside the historical control snapshot. The canonical orchestrator is LP-DEV-ORCH-001 rev05; blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`.
+2. **UID 2012 TASK attachment — PARTIAL / Hermes-attested.** The latest TUI reports coverage through line 4500, but the earlier 1–600 versus 1–400 inconsistency is unresolved. The latest excerpt identifies lines 4501–5500 but says substantive reading continues in the next step. No full read through line 8741 / EOF is yet evidenced.
+3. **UID 2012 AUDIT attachment — PARTIAL / Hermes-attested.** Lines 1–232 are reported read; reading from line 233 onward was still in progress. Full substantive reading through the original attachment's EOF is not established.
+4. **Method discipline — PARTIAL PASS.** Hermes is using bounded ranges and preserving coverage summaries, and the excerpt says not to reread demonstrated ranges or repeat historical mailbox operations. The exact full-read coverage is not yet demonstrated; range summaries remain Hermes-attested until the original attachments are fully read and logged.
+5. **Acknowledgement/report gates — NOT YET SATISFIED.** No post-full-read acknowledgement or corrected standalone 13-section report is shown. Withholding them until their respective read gates pass is correct.
+6. **Original UIDs 2008/2005/2006 attachments — OUTSTANDING.** These task-relevant attachments remain to be read after the UID 2012 full-read and acknowledgement gate. Their already-read message bodies must not be reread.
+7. **History triage — COMPLETE; DO NOT REPEAT.** The prior bounded INDEX/card review found no accepted independent task and no exact separate report-file path in the inspected record.
+8. **Anti-loop — HISTORICAL FAIL retained.** No new broad search or unjustified repeated mailbox read is evidenced in this excerpt. Do not repeat the historical root-wide searches or any failed method without new diagnostic evidence.
+9. **UNKNOWN save / active TUI — OUT OF SCOPE.** The `/save` result is Gateway disconnected / OUTCOME UNKNOWN. Do not retry or inspect it. Do not resume, stop, inspect or interact with the displayed process/session or generic repository prompt.
+10. **Arbitrary artifact — DEFERRED.** The active task prohibits a second arbitrary protocol/code selection, retrieval, inspection or delivery. The standing request remains deferred until the task reaches its specified stop condition.
+11. **Rev06 / E2E — BLOCKED / NOT RUN.** No rev06 mutation, archive, INDEX update, commit, node-130 sync or rev06 E2E test is authorized or evidenced.
+12. **Report integrity — NOT VERIFIED.** The supplied TUI ends in a response-truncated notice and is not the final 13-section report.
+13. **Acceptance — WITHHELD.** Hermes must complete the read gates and separate email loop, then stop for independent audit.
+
+## Required next state
+
+Follow the new same-task continuation prepended to CONTROL/TASK_CURRENT.md. The sequence is: finish UID 2012 TASK and AUDIT original attachments from the first genuinely unread line through each original EOF; send the acknowledgement-only email only after both full reads; read only task-relevant attachments from UIDs 2008, 2005 and 2006; send one distinct corrected 13-section report; stop. Preserve all exclusions and do not self-accept.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 10:32 TUI + RECIPIENT-SIDE MAIL REVIEW — 2027-01-02 10:34+03
 
 **Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
