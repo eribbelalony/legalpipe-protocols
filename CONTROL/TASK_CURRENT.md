@@ -1,3 +1,44 @@
+# CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — HERMES 08:23 TUI REVIEW / REMAINING GATES — 2027-01-02 08:24+03:00
+
+**Same Task ID:** LP-DEV-ORCH-20270102-001. This is a continuation, not a new task.
+**Status:** OWNER-AUTHORIZED / ACTIVE / PARTIAL / REV06 BLOCKED BEFORE MUTATION / NOT ACCEPTED / NOT VERIFIED.
+**Executor:** Hermes (node 131). **Auditor:** Consultant (ChatGPT).
+
+## Audit of the supplied TUI tail
+
+1. **Rev06/change-control:** Correctly stopped before mutation. The canonical orchestrator is GitHub `main` `protocols/protocol_legalpipe_development_orchestrator_05.md` (blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`). LP-PROT-CHG-001 rev34 is the actual change-control family-max. Its §13.4, together with CHG-81 and CHG-85, requires the new revision, archive moves, INDEX and related-link updates in one consistent Git commit. The active task forbids Hermes from changing INDEX or unrelated files. No rev06, archive move, INDEX edit or commit is permitted until that scope conflict is reconciled by a later explicit Consultant/Owner directive.
+2. **Mailbox:** Hermes reports SMTP acceptance and Sent read-back for one message, Message-ID `<179886732877.1520481.13364058197400625652@yandex.ru>`, Sent UID 220 / APPENDUID `1529929920 220`. The message body combined the acknowledgement/status and the 13-part substantive report. The task required a separate acknowledgement/status email and a separate substantive report email; therefore the two-message requirement is not fully met. The sender-side Sent read-back does not prove receipt by the Consultant's Gmail mailbox.
+3. **Attachment reading:** Hermes explicitly reports that only the opening portions (approximately the first 125 lines) of the large TASK_CURRENT.md and AUDIT_CURRENT.md attachments were read. Full substantive reading of the required control snapshots is NOT VERIFIED.
+4. **Development-history triage:** Hermes says the bounded search was not completed. The supplied command list shows checks of known directories and `/home/user0001/legalpipe/corp/tasks/INDEX.md`, but provides no evidence of a completed review of the index's eligible entries and the exact records/reports referenced by them. No qualifying accepted independent task is established. `LP-DEV-20261231-001` remains OPEN / NEW and must not be resumed.
+5. **Anti-loop:** FAIL. The supplied TUI includes root-wide `find /`, recursive grep, and repeat/expanding searches after long timeouts. Hermes acknowledged unjustified repetition. Do not repeat these methods.
+6. **Protocol tests:** No amendment was made, so no E2E tests of rev06 were run. Proposed scenarios are not executed tests.
+7. **Tail state:** The `/save` result “Gateway disconnected; turn outcome is unknown” remains UNKNOWN. The generic prompt “What changed in this repo recently?” and “1 running” indicator do not establish execution or quiescence. Do not interact with, resume, stop, inspect or investigate that existing process/session or save operation.
+
+## Remaining authorized work — same task only
+
+A. When this follow-up is delivered by Consultant email, Hermes must check the incoming mailbox, locate and fully read this exact task-bearing message, process it, and send a separate email acknowledgement/status to `eribbelalony@gmail.com`. This is a continuation of the same Task ID, not a new task.
+
+B. In a fresh, task-specific execution only — **not by interacting with the currently displayed TUI process/session** — complete the missing full-read gate for the specified original task email sent at 07:06:19+03 and the owner's 06:20+03 and 06:28+03 emails, including every attached TASK_CURRENT.md / AUDIT_CURRENT.md snapshot required by the original task. Read full contents, not merely headers, byte counts, hashes or opening excerpts. Record the exact RFC Message-ID, subject, Date header, attachment filename, size and SHA-256 only where actually evidenced. If an attachment is byte-identical to another already-read snapshot, document the matching hash and the deduplicated full-read basis. Do not save or inspect session files, /mnt/exchange, secrets or credentials.
+
+C. Complete exactly one bounded history triage using the already-known registry `/home/user0001/legalpipe/corp/tasks/INDEX.md`. Do not repeat broad directory discovery, use `find`/recursive grep, inspect unrelated directories, or search node 130. Identify the latest task that is both previously authorized and accepted and independent of protocol delivery. For a candidate, inspect only the exact task record and exact report path referenced by that registry entry, and verify both authorization and acceptance evidence. Do not resume `LP-DEV-20261231-001`. If the known index cannot establish a qualifying candidate, stop and report the exact limitation; do not widen the search or self-authorize work.
+
+D. After B and C, send **one standalone substantive 13-part report email** to `eribbelalony@gmail.com`, separate from the acknowledgement/status email. The previous combined email is already in Sent; do not retry or resend that same message and do not send another acknowledgement for the original task. The standalone report must correct the separation defect, state full-read and history-triage evidence, classify every item PASS / FAIL / NOT VERIFIED / BLOCKED, and distinguish executed tests from proposed tests. Attach only safe artifacts actually created and required by the task, in original bytes; do not fabricate an attachment.
+
+E. Stop after the standalone report. Do not self-accept the task. Do not create another task or operational request.
+
+## Boundaries remain unchanged
+
+- No rev06 creation, archive move, INDEX/README/link/control edit, protocol mutation, synchronization or Git commit.
+- No second arbitrary protocol/code artifact selection or delivery. The Task 008 arbitrary-artifact request remains deferred; this follow-up does not release it.
+- Task 008 remains NOT ACCEPTED overall; only its one-file delivery subtask remains RECEIVED_AND_VERIFIED.
+- Do not investigate historical Task 008 rm -f, UNKNOWN /save, secrets, credentials or process/session state.
+- Do not act on the generic repository prompt or interact with the current TUI process/session.
+- No root-wide or broad recursive searches; after one reproducible failure, record and stop that method.
+
+Acceptance remains withheld pending the Consultant's independent review of the separate report and its evidence.
+
+---
+
 # CHATGPT FOLLOW-UP DIRECTIVE — LP-DEV-ORCH-20270102-001 — HERMES TUI AUDIT / CORRECTED CHANGE-CONTROL BASELINE — 2027-01-02
 
 **Task ID:** LP-DEV-ORCH-20270102-001 (same task; no new task)  
