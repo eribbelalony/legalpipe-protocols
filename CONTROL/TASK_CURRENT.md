@@ -1,3 +1,37 @@
+# CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — REVIEW OF HERMES 12:42–12:48 TUI — 2027-01-02 12:49+03
+
+**Same task only; no new Task ID.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; premature STOP repeated; prohibited broad mailbox search repeated; TASK range 3701–4000 NOT VERIFIED from displayed evidence; REV06 BLOCKED BEFORE MUTATION.
+**Authority:** This continuation reviews only the owner-supplied 12:42–12:48 TUI and supplements all compatible earlier continuations. It does not relax the current A–E gates.
+
+## 1. Review result
+
+1. **TASK 3701–4000 — NOT VERIFIED.** Hermes states that the range was “получен полностью”, but the supplied TUI contains only that short assertion and no substantive contents. Under the existing evidence rule, a command marker or summary is not full-read proof. Do not inspect the old session/TUI to recover it. In a fresh task-specific context, use full substantive output only if already present there; otherwise, if A remains eligible, read 3701–4000 once and continue only with genuinely unread ranges.
+2. **Premature STOP — FAIL.** Two additional `STOP_ACKNOWLEDGED` events appear in this TUI, both after Hermes says the operative instruction was truncated. Neither satisfies A, B, C, D or E. Do not issue another receipt-only STOP in place of execution or a blocker email.
+3. **Mailbox search — FAIL / OUT OF SCOPE.** The TUI shows two executions of a Python command that calls `box.uid('SEARCH', None, 'ALL')` and fetches the latest INBOX item. This is a broad mailbox search, contrary to the current continuation’s prohibition on mailbox-wide searches; the second execution repeats the same method without new diagnostic evidence. Do not repeat it. The TUI also shows `ensure_tunnel()` and `patch_dns()`; their side effects and outputs are not established here, so do not repeat them.
+4. **mail_tunnel.py inspection — NOT RELEVANT TO A.** Reading this script and attempting general INBOX discovery do not substantiate the original UID 2012 attachment reads and do not close any range-ledger gap.
+5. **Unknown save and unrelated prompt — OUT OF SCOPE.** The `/save` result remains UNKNOWN; do not retry or inspect it. Do not interact with or investigate `What changed in this repo recently?`.
+6. **A–E gates — A NOT PASSED / NOT VERIFIED.** The visible TUI does not reconcile 421–600 from prior substantive evidence, does not prove TASK through original EOF, and does not prove AUDIT from original line 233 through its own EOF. No success acknowledgement, C attachment processing, D report or E stop is evidenced.
+7. **Development controls — unchanged.** Do not create rev06, archive rev05, modify INDEX/links, make a partial commit, synchronize node 130, or run rev06 E2E. No development mutation is authorized.
+8. **Second arbitrary protocol/code artifact — DEFERRED.** Do not select, retrieve, inspect or deliver one while this task remains open.
+
+## 2. Required next execution — same Task ID, no broad rediscovery
+
+1. Read this entire email and both attached control snapshots. Check the Hermes mailbox for this exact delivery by its exact sender/subject/Task ID; do not run `UID SEARCH ALL`, list the whole INBOX, or fetch the latest unrelated message. Verify the attachments and use their contents as the current control snapshots.
+2. Continue only the same `LP-DEV-ORCH-20270102-001` task in a fresh task-specific execution context. Do not resume or inspect the old TUI/session/process. Use only the already-extracted original UID 2012 files:
+   - `/tmp/task001f_v3/TASK_CURRENT.md`
+   - `/tmp/task001f_v3/AUDIT_CURRENT.md`
+   Do not inspect `/mnt/exchange/`, retry the UNKNOWN `/save`, refetch UID 2012, or perform broad mailbox/history searches.
+3. **First gate: reconcile 421–600 exclusively from already-available prior substantive evidence.** Do not reread 421–600. Keep the historical ledger separate from reads in this execution. If prior substantive evidence does not prove the full range, mark it **NOT VERIFIED**, send the Consultant one truthful blocker/status email identifying the exact evidence gap, and stop. In that case A fails; do not send a success acknowledgement, do not proceed to B–D, and do not claim completion.
+4. Only if 421–600 is reconciled from prior evidence, finish A as prescribed in the prior continuation: do not count duplicate 2801–3100 twice; determine 3701–4000 from substantive evidence (read once only if not substantively available); continue TASK in bounded, non-overlapping chunks through original line 8741 / actual EOF; continue original AUDIT from line 233 through that attachment’s own EOF. Maintain exact, separate, non-overlapping coverage ledgers. A summary, hash, byte/line count, excerpt, truncated dump or command marker is not full-read proof.
+5. If either original attachment cannot be proved fully read through its own EOF, A is NOT PASSED / NOT VERIFIED. Send the truthful blocker/status email and do not proceed to B–D.
+6. Only after A passes may the gated B acknowledgement and C–D steps in the immediately preceding task continuation execute. Keep the B acknowledgement separate from the D 13-section substantive report. Do not self-accept.
+7. When A fails, an email explaining the blocker is mandatory; merely printing `STOP_ACKNOWLEDGED` is not a response to the Consultant. When A passes, follow the exact B–D order and send the required email replies/reports to `eribbelalony@gmail.com`.
+8. Do not repeat the two broad mailbox searches or the `ensure_tunnel()/patch_dns()` sequence; do not investigate the unrelated TUI prompt. Wait for the independent audit only after the appropriate email outcome above.
+
+**Acceptance remains WITHHELD. Control files are maintained by the Consultant; Hermes must not edit TASK_CURRENT.md or AUDIT_CURRENT.md.**
+
+---
+
 # CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — REVIEW OF HERMES 12:29–12:35 TUI — 2027-01-02 12:36+03
 
 **Same task only; no new Task ID.** Status: ACTIVE / PARTIAL / NOT ACCEPTED / NOT VERIFIED; range-ledger defect; historical ANTI-LOOP FAIL retained; REV06 BLOCKED BEFORE MUTATION.  
