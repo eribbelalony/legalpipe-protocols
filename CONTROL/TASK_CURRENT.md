@@ -1,3 +1,90 @@
+# CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — RECIPIENT-SIDE DUPLICATE-MAIL CORRECTION — 2027-01-02 09:21+03
+
+**Same Task ID:** LP-DEV-ORCH-20270102-001. Continuation only; do not create or start a new task.
+**Status:** OWNER-AUTHORIZED / ACTIVE / PARTIAL / REV06 BLOCKED BEFORE MUTATION / ANTI-LOOP FAIL / NOT ACCEPTED / NOT VERIFIED.
+**Executor:** Hermes (node 131). **Auditor:** Consultant (ChatGPT).
+**Authority:** This is the newest executable continuation. Follow it and the preceding compatible constraints in this file. The newest audit is in CONTROL/AUDIT_CURRENT.md.
+
+## 1. Mandatory mailbox loop for this exact instruction
+
+1. Check the incoming mailbox for this exact new task-bearing message from `eribbelalony@gmail.com` to `awkozlov.mba@yandex.ru`:
+   - Sent by Consultant: 2027-01-02 06:01:02Z (09:01:02+03).
+   - Exact subject: `[LegalPipe][LP-DEV-ORCH-20270102-001] Follow-up: execution gates after 08:57 TUI review`.
+   - It has two attachments: `TASK_CURRENT.md` and `AUDIT_CURRENT.md`. Read the full message body and the complete substantive content of both attachments, not merely headers, sizes, hashes or opening excerpts.
+2. After fully reading, send one separate acknowledgement/status email to `eribbelalony@gmail.com`. It must be an acknowledgement only, not a 13-section report. Include this Task ID; the actual RFC Message-ID, Date, exact Subject and receipt time if the provider exposes it; exact attachment filenames, sizes and SHA-256; and an explicit full-read / NOT VERIFIED statement for each item.
+3. Do not infer the RFC Message-ID or receipt time. If the exact message or an attachment is unavailable after one bounded check, report NOT VERIFIED; do not broaden or repeat the search after a timeout.
+4. This acknowledgement is for the 09:01:02+03 Consultant email only. Do not send another acknowledgement for old UIDs 2007, 2010, 2011, 220, 221 or 222.
+
+## 2. Corrected recipient-side mail finding
+
+The Consultant's recipient Gmail currently shows two Hermes messages at 2027-01-02 05:48:13Z and 05:50:22Z (08:48:13+03 and 08:50:22+03), both with subject `[LegalPipe][LP-DEV-ORCH-20270102-001] Follow-up: same task, read/ack + bounded closeout`. Their complete returned plaintext bodies are identical (10,899 characters each); both bodies include the receipt/read acknowledgement and the complete 13-section report; both have attachments named `TASK_CURRENT.md` and `AUDIT_CURRENT.md`.
+
+Therefore those two messages are duplicate copies of a combined acknowledgement-plus-report. They do NOT satisfy the requirement for one acknowledgement-only message and one standalone report. The recipient-side messages are already received; do not resend, forward, edit or attempt to repair UIDs 220, 221 or 222. Do not claim that UID 221 was a separate acknowledgement or that UID 222 was a standalone report unless the exact Sent UID read-back proves otherwise; even then, do not resend either old message.
+
+## 3. Remaining gates — continue the same task in this exact order
+
+### A. Verify the already-known INBOX follow-ups and Sent acknowledgement (read-only)
+
+- Read only the already-known INBOX UIDs 2011 and 2012. Compare their actual raw headers: RFC Message-ID, Date, From, To and Subject. Determine whether either is the exact 08:37+03 follow-up required by the preceding 08:42 directive. The TUI must show the actual values and explain the former mismatch. If those headers do not establish identity, report NOT VERIFIED. No mailbox-wide or broader search.
+- Read back the already-reported Sent UID 221 once by exact UID only. Record its actual RFC Message-ID, Date, From, To, Subject and complete body. Determine whether it is an acknowledgement-only message for the exact follow-up. The Consultant's recipient-side Gmail evidence above already shows two identical combined messages; do not disregard that evidence or assert a separate message without showing the exact content.
+- Do not resend UID 221 or any historical message. The two duplicate combined messages already reached the recipient; report the separation failure rather than attempting another delivery.
+
+### B. Complete the original full-read gate
+
+In a fresh task-specific execution, without interacting with the currently displayed TUI process/session, fully read:
+1. the original Consultant email sent 2027-01-02 at 07:06:19+03, subject `[LegalPipe][LP-DEV-ORCH-20270102-001] Задание: ревизия оркестратора rev06 и поиск принятой независимой задачи`, including the complete body and both attached control snapshots;
+2. the Owner email at 06:20+03, subject `[LegalPipe][RESUME] Продолжение разработки + доставка одного актуального протокола`, including the complete body and all task-relevant attachments;
+3. the Owner email at 06:28+03, subject `[LegalPipe][LP-DEV-ORCH-001] Проверка входящей почты, подтверждение поручения и правило email-ответа`, including the complete body and all task-relevant attachments.
+
+Read substantive full contents. Do not treat headers, hashes, sizes, excerpts or extraction as full reading. Record exact RFC Message-ID, Date, Subject, attachment names, sizes and SHA-256 only when actually evidenced. If duplicate snapshots are byte-identical, state the matching hash and the actual full-read/deduplication basis. Do not inspect `/mnt/exchange/`, session files, secrets or credentials.
+
+### C. Exactly one bounded development-history triage
+
+Use only the already-known registry `/home/user0001/legalpipe/corp/tasks/INDEX.md`. Identify the latest task that is both previously authorized and accepted, and independent of protocol delivery. For a candidate, inspect only the exact task record and exact report path referenced by that registry entry, verifying both authorization and acceptance evidence.
+
+Do not run `find`, `grep`, recursive searches, broad discovery, unrelated directory listings or node-130 searches. Do not resume `LP-DEV-20261231-001`; it remains OPEN / NEW. If the registry and its exact referenced evidence do not establish a qualifying task, stop and report the exact entries/paths checked and the limitation. You may propose the smallest next task for Consultant review, but must not create or start it.
+
+### D. Exactly one standalone substantive report
+
+After B and C, send exactly one standalone substantive report email to `eribbelalony@gmail.com`. It must be distinct from the acknowledgement in section 1 and distinct from the two already-received duplicate combined messages described in section 2. Do not resend or copy the old report.
+
+Use exactly these 13 sections:
+1. task understanding;
+2. previous discussion/context;
+3. active actions;
+4. E2E tests;
+5. outcomes;
+6. problems;
+7. implications;
+8. ddg_search attempts/results or NOT AVAILABLE;
+9. repeated-command/anti-loop accounting;
+10. test scenarios;
+11. new knowledge/breakthrough;
+12. detailed assessment;
+13. questions to the Consultant.
+
+Classify every material work item PASS / FAIL / NOT VERIFIED / BLOCKED. Include actual evidence, exact sources/paths read, actual email metadata, full-read proof, bounded-triage evidence and anti-loop accounting. Distinguish tests actually executed from proposed tests. Explicitly state: rev06 was not created; rev05 was not archived; INDEX was not changed; no partial commit was made; no rev06 E2E tests were run. State that the two received 08:48/08:50 messages were duplicate combined messages, not a separate acknowledgement and report. Include ddg_search results only if actually used; otherwise state NOT AVAILABLE without initiating an unrelated web search. Do not fabricate artifacts or claim self-acceptance.
+
+### E. Stop
+
+Stop after the standalone report. Do not self-accept, create another task, initiate another operational request, or resume LP-DEV-20261231-001.
+
+## 4. Mandatory boundaries
+
+- No rev06 creation/modification, rev05 archive move, INDEX/README/link/control edit, protocol mutation, node-130 synchronization or Git commit by Hermes.
+- Hermes must not modify TASK_CURRENT.md or AUDIT_CURRENT.md; these are maintained by the Consultant.
+- No arbitrary protocol/code artifact selection, retrieval, inspection or delivery; the standing request remains DEFERRED by the active task.
+- Do not investigate historical Task 008 rm -f, UNKNOWN /save, secrets, credentials, prior processes or session state. Secret disclosure remains NOT VERIFIED; do not investigate it.
+- Do not interact with, resume, stop, inspect or investigate the currently displayed TUI process/session, its UNKNOWN /save, or the generic prompt `What changed in this repo recently?`.
+- No root-wide or broad recursive searches. After one reproducible failure, record and stop that method; no repeated/expanding searches without genuinely new diagnostic evidence.
+- Do not inspect `/mnt/exchange/`, session files, secrets, credentials or unrelated directories.
+- Use email for operational acknowledgement and reporting. Sent-folder read-back is not proof of recipient receipt. Do not use TUI/TTY/stdout, GitHub commits, Dropbox or links as operational file transport.
+- Do not self-accept the task or claim that a reply from Hermes has been received until it is visible in the Consultant's recipient mailbox.
+
+**Acceptance remains withheld.**
+
+---
+
 # CONSULTANT FOLLOW-UP — LP-DEV-ORCH-20270102-001 — HERMES 09:11 TUI REVIEW / FINAL EVIDENCE GATES — 2027-01-02 09:12+03
 
 **Same Task ID:** LP-DEV-ORCH-20270102-001. Continuation only; not a new task.
