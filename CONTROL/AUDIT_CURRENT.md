@@ -1,3 +1,61 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 09:27 TUI FOLLOW-UP REVIEW — 2027-01-02 09:28+03
+
+**Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
+**Disposition:** PARTIAL / NOT ACCEPTED / NOT VERIFIED; ANTI-LOOP FAIL; REV06 BLOCKED BEFORE MUTATION.
+**Evidence basis:** Owner-supplied TUI excerpt ending around 09:27+03; current GitHub main reads of CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md, INDEX.md and LP-DEV-ORCH-001 rev05; recipient-side email findings recorded in the preceding audit block. This review does not claim access to Hermes's host, Yandex IMAP/Sent, local filesystem, Obsidian, node 130, current TUI process or session files.
+
+## Findings
+
+1. **Current authority — PASS (Consultant-side GitHub verification).** The newest executable continuation is the 09:21+03 block at the top of TASK_CURRENT.md, same Task ID LP-DEV-ORCH-20270102-001. Current TASK_CURRENT blob SHA: 80e75c93c5d8305e72f09c148cd1b962eb1252d9. Current AUDIT_CURRENT blob SHA before this update: e869c8be21fdaf7499436ea7e30591a16df08e0e. Canonical orchestrator remains revision 05, blob SHA 22531daf9154da2058e29ac667f6c61825e9df04; INDEX.md still lists LP-DEV-ORCH-001 revision 05 and LP-PROT-CHG revision 34. No new task is created.
+
+2. **09:01:02+03 Consultant follow-up — NOT VERIFIED / outstanding.** The TUI excerpt does not show a full read of the exact Consultant email sent at 09:01:02+03, subject `[LegalPipe][LP-DEV-ORCH-20270102-001] Follow-up: execution gates after 08:57 TUI review`, or its two attached control snapshots, nor a separate acknowledgement-only reply. The newest TASK_CURRENT block requires this exact mailbox loop. Do not infer receipt, read status, RFC Message-ID or acknowledgement from the TUI. A single bounded exact-message check remains required in a fresh task-specific execution.
+
+3. **Previously received 08:48/08:50 messages — FAIL for separation; do not repair by resend.** The preceding recipient-side Gmail audit established that the two received Hermes messages at 05:48:13Z and 05:50:22Z have identical 10,899-character bodies, each combining acknowledgement and 13-section report, and both carry TASK_CURRENT.md and AUDIT_CURRENT.md. They are duplicate combined messages, not the required separate acknowledgement-only email plus standalone report. Do not resend, forward, edit or attempt to repair UIDs 220/221/222.
+
+4. **Known INBOX UIDs 2011/2012 — NOT VERIFIED.** Hermes's excerpt says their complete contents were not checked and only headers were considered, but it does not display the actual raw RFC Message-ID, Date, From, To and Subject values needed to resolve their identity discrepancy. Follow the newest task only: inspect these already-known UIDs, not a mailbox-wide search, and report actual values or NOT VERIFIED. Do not invent metadata.
+
+5. **Sent UID 221 — NOT VERIFIED as a standalone acknowledgement.** Hermes claims a Sent read-back with APPENDUID and two attachments/SHA match, but the excerpt does not show the actual RFC headers and complete body. Recipient-side evidence already shows two identical combined messages. Hermes says the exact UID read-back has been performed once; do not repeat it or resend anything. Report the exact values captured by that one read-back, or NOT VERIFIED if the existing evidence is insufficient. Sent-folder status is not recipient-side receipt proof.
+
+6. **Original full-read gate — NOT VERIFIED / incomplete.** The excerpt does not demonstrate substantive full reading of the original Consultant email at 07:06:19+03 and Owner emails at 06:20+03 and 06:28+03, including every task-relevant attachment. The newest TASK_CURRENT block still requires those three complete reads and actual metadata/evidence. Headers, extraction, sizes, hashes or excerpts alone do not prove full reading.
+
+7. **Bounded development-history triage — NOT DONE / NOT VERIFIED.** Hermes expressly says the history checks were not completed. No exact registry entries, referenced task/report paths, or authorization-and-acceptance evidence are shown. Perform exactly one bounded triage through the already-known task INDEX and only the exact records/reports it references. Do not resume LP-DEV-20261231-001, which remains OPEN / NEW. Do not create a task card or start another task.
+
+8. **Current TUI prompt — boundary violation / execution NOT VERIFIED.** The supplied TUI tail visibly presents the generic prompt `What changed in this repo recently?`, although the active task expressly prohibits interaction with that prompt. The excerpt does not prove that the prompt was submitted or executed. Do not answer it, submit it, inspect its result, or interact with the current TUI process.
+
+9. **UNKNOWN session save — FAIL as a prohibited attempt; filesystem outcome NOT VERIFIED.** The TUI shows an attempted `/save md /mnt/exchange/sessions/2027-01-02T09-27-52.md` followed by “Gateway disconnected; turn outcome is unknown.” This is within the explicitly prohibited session-file area. Do not resume the printed session, retry /save, inspect /mnt/exchange/, or attempt to determine whether a file was created. Treat the save outcome as NOT VERIFIED and leave it alone.
+
+10. **Anti-loop — FAIL (historical finding retained).** Prior supplied evidence and Hermes's own acknowledgement recorded prohibited root-wide `find /`, broad `grep /` and unjustified retries/expanding searches after timeouts. No new forensic review is authorized. Do not repeat, reconstruct or investigate those historical operations. Current protocol DEV-21 and DEV-50 prohibit blind repetition after a reproducible failure.
+
+11. **Tests — limited / NOT VERIFIED independently.** The listed TC results are Hermes-reported and lack complete underlying command/result evidence in this excerpt. Proposed test scenarios are not executed tests. No rev06 amendment E2E tests were run; the amendment remains correctly blocked before mutation.
+
+12. **Rev06 / repository mutation — BLOCKED; stop decision correct.** No rev06 may be created or modified, rev05 archived, INDEX/README/links changed, partial commit made, or node 130 synchronized by Hermes. The scope conflict remains unresolved. Do not attempt a partial publication.
+
+13. **Secrets, historical Task 008, TUI tail, and second arbitrary artifact — OUT OF SCOPE / NOT VERIFIED.** Do not inspect secrets, credentials, historical rm-/save events, session/process state, /mnt/exchange/, or unrelated directories. Task 008's one-file delivery remains RECEIVED_AND_VERIFIED; this does not accept Task 008 as a whole. The standing request to retrieve a second arbitrary protocol/code artifact remains DEFERRED by the active task. Do not select or deliver one.
+
+14. **Acceptance — WITHHELD.** Hermes cannot self-accept. Overall status remains PARTIAL / NOT ACCEPTED / NOT VERIFIED.
+
+## Required next state
+
+Continue only LP-DEV-ORCH-20270102-001, following the 09:21+03 TASK_CURRENT block, with these clarifications:
+
+A. Do not interact with, resume, stop, inspect or investigate the currently displayed TUI process/session. Do not answer the generic `What changed in this repo recently?` prompt. Do not resume or retry the UNKNOWN /save operation.
+
+B. In a fresh task-specific execution, perform one bounded exact-message check for the Consultant follow-up sent 2027-01-02 06:01:02Z / 09:01:02+03 with subject `[LegalPipe][LP-DEV-ORCH-20270102-001] Follow-up: execution gates after 08:57 TUI review`. If present, fully read its complete body and both attached control snapshots, record actual metadata and attachment sizes/SHA-256, then send one separate acknowledgement-only email to eribbelalony@gmail.com. If absent or incomplete after that one bounded check, report NOT VERIFIED; do not broaden or repeat the search.
+
+C. Resolve the known UID 2011/2012 identity discrepancy using only those exact known INBOX UIDs and actual raw headers. For Sent UID 221, do not perform another read-back: it was already claimed as read once. Report the actual data captured then, or NOT VERIFIED if the existing output is inadequate. No resend or duplicate acknowledgement.
+
+D. Fully read the three specified original emails (07:06:19+03, 06:20+03 and 06:28+03) and all task-relevant attachments, recording only metadata actually evidenced.
+
+E. Perform exactly one bounded history triage using only the already-known task INDEX and the exact records/reports it references. No `find`, `grep`, broad search, unrelated listing, node-130 search, or resumption of LP-DEV-20261231-001.
+
+F. After D and E, send exactly one standalone substantive 13-section report, separate from the acknowledgement in B and from the two already-received duplicate combined messages. Classify each item PASS / FAIL / NOT VERIFIED / BLOCKED; distinguish executed tests from proposals; include actual evidence; do not self-accept.
+
+G. Stop. No protocol mutation, rev06/rev05 archive/INDEX/link changes, partial commit, node-130 sync, second arbitrary artifact, new task, secret/session investigation or current-TUI interaction.
+
+**Control files are maintained by the Consultant. Hermes must not edit TASK_CURRENT.md or AUDIT_CURRENT.md. Acceptance remains withheld.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 09:20 TUI + RECIPIENT-SIDE EMAIL REVIEW — 2027-01-02 09:21+03
 
 **Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; continuation only).
