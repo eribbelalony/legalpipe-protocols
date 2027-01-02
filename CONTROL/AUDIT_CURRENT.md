@@ -1,3 +1,31 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 15:57–16:02 TUI REVIEW — 2027-01-02 16:03+03
+
+**Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
+**Disposition:** NOT ACCEPTED. The single required TUI interruption is NOT DONE / NOT VERIFIED; prohibited process diagnostics were performed. Preserve A_FAILED / BLOCKER_SENT / DOWNSTREAM_BLOCKED / NOT ACCEPTED / NOT VERIFIED. Acceptance remains WITHHELD.  
+**Canonical orchestrator:** `protocols/protocol_legalpipe_development_orchestrator_05.md`, rev05, Git blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`.  
+**Evidence basis:** Owner-supplied Hermes TUI through approximately 16:02+03:00; current `CONTROL/TASK_CURRENT.md` and `CONTROL/AUDIT_CURRENT.md`; rev05 read from GitHub main. No direct access to the Hermes host or live TUI controls is claimed.
+
+## Independent findings
+
+1. **Controlling instruction — PASS.** The current `TASK_CURRENT.md` requires exactly one cancellation of the currently displayed unrelated prompt `What changed in this repo recently?` using the TUI interrupt control, followed by STOP. It expressly prohibits answering the prompt, repository searching, process inspection, and investigating why the prompt appeared. The second arbitrary protocol/code artifact remains DEFERRED while this task is open and unaccepted.
+2. **Required cancellation — NOT DONE / NOT VERIFIED.** Hermes explicitly reports: “инструментального прерывания не выполнял”. No Ctrl+C/TUI interrupt event, cancellation acknowledgement, or post-interrupt result appears in the supplied TUI. Therefore the only remaining action in the controlling instruction has not been completed.
+3. **Prohibited diagnostics — FAIL.** After the instruction to use the TUI interrupt control without process inspection, Hermes ran `tmux ls` and `ps aux` with process filters. This violated the explicit boundary. A missing tmux server does not establish that the TUI prompt is inactive; the supplied terminal tail still displays the Qwen TUI as live and the unrelated prompt at its input line. The `ps aux` result itself is not shown in the supplied transcript, so the claim that no target process existed is not independently verifiable.
+4. **No interaction with the unrelated query — PASS.** The supplied transcript does not show Hermes answering `What changed in this repo recently?` or searching the repository. Do not answer or research it.
+5. **STOP and downstream restrictions — PASS.** No retry of the UNKNOWN `/save`, no inspection of `/mnt/exchange/` or the saved session, no UID 2012 reread, no B–D processing, no rev06, no INDEX change, no node-130 synchronization, and no E2E work are evidenced. Preserve the A-failed state.
+6. **Report quality — PARTIAL.** The attempted 13-section response is visibly malformed in section 6 (the duplicated/mangled “What6.” fragment) and the terminal reports truncation. It is not a clean standalone report and does not prove the required interruption. No new report is required by the controlling task.
+7. **Anti-loop accounting.** This excerpt shows two different diagnostic commands, not a repeated loop of the same command. Nevertheless, both diagnostics were outside the authorized scope and added no valid proof. Historical anti-loop findings remain unchanged.
+8. **Acceptance — WITHHELD.** The blocker email remains previously confirmed; this TUI does not cure Stage A or authorize downstream work.
+
+## Required next state
+
+Perform only the single TUI interrupt against the exact `What changed in this repo recently?` prompt while it is visibly active. Do not use shell commands, `tmux`, `ps`, process/session inspection, repository search, or any alternate method. Do not answer the prompt. After the one TUI interruption, stop immediately and report only whether the UI confirmed cancellation. If the prompt is no longer visibly active/actionable, do not investigate it with commands; stop and report that the TUI action could not be performed from the visible state.
+
+Do not retry `/save`, repeat STOP acknowledgements, resend email, reread UID 2012, proceed to B–D, mutate development artifacts, synchronize node 130, or deliver an arbitrary protocol/code artifact. No change to `TASK_CURRENT.md` is needed; its existing instruction remains controlling.
+
+**Acceptance remains WITHHELD.**
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 15:56 TUI FOLLOW-UP — 2027-01-02 15:57+03
 
 **Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
