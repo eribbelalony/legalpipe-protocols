@@ -1,3 +1,32 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 18:29–18:38 TUI REVIEW — 2027-01-02 18:39+03
+
+**Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
+**Disposition:** NOT ACCEPTED. The sole remaining TUI interruption is **NOT DONE / NOT VERIFIED**. Preserve `A_FAILED / BLOCKER_SENT / DOWNSTREAM_BLOCKED / NOT ACCEPTED / NOT VERIFIED`. Acceptance remains WITHHELD.  
+**Canonical orchestrator:** `protocols/protocol_legalpipe_development_orchestrator_05.md`, rev05, Git blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`.  
+**Evidence basis:** Owner-supplied TUI transcript in this turn; current `CONTROL/TASK_CURRENT.md` and `CONTROL/AUDIT_CURRENT.md` fetched from GitHub main; canonical rev05 fetched from GitHub. No direct access to Hermes host, live TUI controls, or running process is claimed.
+
+## Independent findings
+
+1. **Controlling instruction — PASS.** The current top block of `TASK_CURRENT.md` remains controlling for the same Task ID. It requires exactly one interruption of the unrelated prompt `What changed in this repo recently?` through the TUI's own interrupt control, then immediate STOP. It prohibits answering/researching that prompt, process/session inspection, alternate cancellation methods, and all downstream A–D/development actions. It also says no new 13-section report is required and the second arbitrary protocol/code artifact is DEFERRED.
+2. **Required interruption — NOT DONE / NOT VERIFIED.** Hermes explicitly reports `CTRL+C = NOT SENT`, no cancellation confirmation, and no technical action because its process has no DISPLAY. A failed attempt to access/capture the UI is not an interruption and does not prove cancellation.
+3. **Visible TUI state — owner-supplied evidence still shows the query.** The supplied terminal tail displays `Processes · 1 running`, the prompt `What changed in this repo recently?`, and Qwen as live. This is evidence from the owner's pasted TUI, not direct observation by ChatGPT. No TUI interrupt event or confirmation is shown. The active query therefore cannot be treated as cancelled.
+4. **No answer/repository research — PASS for the supplied excerpts.** Hermes did not answer the unrelated prompt or show repository research in the excerpts provided. These actions remain prohibited.
+5. **No forbidden diagnostics/recovery — PASS for the latest excerpt.** Hermes reports no new technical actions, no process/session inspection, no alternate cancellation, and no capture retry. Do not inspect `/mnt/exchange/`, old sessions, mail history, or processes.
+6. **UNKNOWN `/save` — correctly left untouched.** The gateway-disconnected outcome remains UNKNOWN. Hermes did not retry `/save`; do not retry or investigate it.
+7. **STOP and downstream gates — unchanged.** The latest response preserves `A_FAILED / BLOCKER_SENT / DOWNSTREAM_BLOCKED`. Original UID 2012 range 421–600 remains NOT VERIFIED; original attachment full-read through each actual EOF remains unestablished. B–D, normal E, rev06, rev05 archive, INDEX/link edits, node-130 synchronization, and E2E remain blocked.
+8. **Report quality — no acceptance effect.** The 13-section status response does not constitute the required TUI interruption and adds no evidence that cancellation occurred. No further 13-section report or repeated STOP acknowledgement is required.
+9. **Second arbitrary protocol/code artifact — DEFERRED.** Do not select, retrieve, inspect, request, or deliver an arbitrary artifact while this task remains open and unaccepted. The standing request is not cancelled; it is deferred by this task's explicit scope restriction.
+
+## Required next state
+
+Hermes must remain STOPPED on this task. It must not retry UI capture, send Ctrl+C from another process, inspect processes/sessions, answer the unrelated prompt, retry `/save`, repeat status reports, or resume A–D.
+
+The owner-supplied TUI still appears to show the exact unrelated prompt as live. **If it is still visibly active/actionable in the owner's open TUI, the owner may perform the one outstanding interruption directly through that TUI's own interrupt control (Ctrl+C once).** Do not use any alternate method and do not repeat the action. Provide the immediate TUI result showing whether cancellation was confirmed. If the prompt is no longer visibly actionable or the TUI gives no cancellation confirmation, stop and retain NOT DONE / NOT VERIFIED; do not investigate or retry.
+
+No change to the top of `TASK_CURRENT.md` is necessary; it already contains this exact task boundary. No new Task ID. Acceptance remains WITHHELD.
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 17:00–17:05 TUI REVIEW — 2027-01-02 17:06+03
 
 **Task:** `LP-DEV-ORCH-20270102-001` (same task; continuation only).  
