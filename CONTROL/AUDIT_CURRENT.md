@@ -1,3 +1,40 @@
+# CHATGPT INDEPENDENT AUDIT — HERMES 09:11 TUI REVIEW — 2027-01-02 09:12+03
+
+**Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; no new task).
+**Disposition:** PARTIAL / REV06 BLOCKED BEFORE MUTATION / ANTI-LOOP FAIL / NOT ACCEPTED / NOT VERIFIED.
+**Evidence basis:** Owner-supplied Hermes TUI excerpt ending approximately 09:11+03; current GitHub main reads of CONTROL/TASK_CURRENT.md, CONTROL/AUDIT_CURRENT.md, INDEX.md and LP-DEV-ORCH-001 rev05. This audit does not claim direct access to Hermes's host, Yandex mailbox, local filesystem, process/session or node 130.
+
+## Findings
+
+1. **Protocol baseline and rev06 stop — PASS for Consultant-side GitHub facts; mutation remains BLOCKED.** The current INDEX lists LP-DEV-ORCH-001 revision 05 and LP-PROT-CHG revision 34. The canonical orchestrator file is `protocols/protocol_legalpipe_development_orchestrator_05.md` (GitHub blob SHA `22531daf9154da2058e29ac667f6c61825e9df04`). The active task's same-commit change-control requirements conflict with its prohibition on INDEX/link changes. No rev06, archive move, INDEX edit or commit is authorized. The TUI says these prohibited mutations were not made; that local claim is Hermes-reported, not independently verified on node 130.
+2. **UID 220 / standalone-report claim — FAIL.** The TUI itself describes UID 220 as a combined acknowledgement/status plus 13-part report and correctly says it does not meet the two-separate-message requirement. Its later statement that “one standalone report was sent (UID 220)” directly contradicts that admission and the current TASK_CURRENT directive. UID 220 must not be resent or counted as the standalone report.
+3. **UID 221 acknowledgement — NOT VERIFIED.** Hermes reports a separate acknowledgement/status at Sent UID 221 with RFC Message-ID `<179886889394.1536674.16935204234679731817@yandex.ru>`. The supplied excerpt does not provide the exact Date, Subject, To, full body or read-back evidence needed to establish that it acknowledges the exact follow-up task email. Sent-folder status would not itself establish recipient-side receipt.
+4. **UID 2011 / UID 2012 identity — NOT VERIFIED / metadata inconsistency.** The supplied TUI describes these as different follow-ups with different subjects/times but prints the same RFC Message-ID `<CAC-+oZ5ep5FOo9LWndOnt4_9WPHcpq7QoHR8f7SCOuKtw0bc6Q@mail.gmail.com>` for both. Actual raw headers must resolve this discrepancy; no identity inference is safe from the TUI summary.
+5. **Exact follow-up and original full-read gates — PARTIAL / NOT VERIFIED.** The TUI says UID 2012 and its two attachments were read, but later states the attached TASK_CURRENT snapshot was not fully read in that cycle. It does not evidence the complete body and all task-relevant attachments for the original Consultant 07:06:19+03 email and owner 06:20+03 and 06:28+03 emails. It also does not establish by raw headers which known UID is the exact 08:37+03 follow-up required by the 08:42 directive.
+6. **Bounded development-history triage — NOT VERIFIED / outstanding.** No exact entries from `/home/user0001/legalpipe/corp/tasks/INDEX.md`, referenced task/report paths, or evidence of prior authorization and acceptance are included. `LP-DEV-20261231-001` remains OPEN / NEW and must not be resumed.
+7. **Separate 13-part report — NOT DONE / NOT VERIFIED.** The response shown is a TUI summary, not proof of a new standalone email. UID 220 is explicitly excluded; UID 221 is described as acknowledgement/status. No separate substantive 13-part report is evidenced.
+8. **Tests — NOT DONE where amendment-dependent.** No rev06 amendment E2E tests were run. Proposed TC scenarios must remain labelled proposed, not executed. Any mail-test PASS claim requires actual command/result evidence in the report.
+9. **Anti-loop — FAIL (historical finding remains).** Earlier TUI evidence showed prohibited root-wide `find /`, recursive grep and unjustified repeated/expanding searches after long timeouts. Do not repeat, reconstruct or investigate those historical operations.
+10. **Secrets, historical Task 008 and TUI tail — NOT VERIFIED / OUT OF SCOPE.** No secret contents are established. Do not inspect secrets, credentials, historical rm-/save events, /mnt/exchange/, prior processes/sessions or the generic prompt.
+11. **Arbitrary artifact — DEFERRED.** Do not ask Hermes to select, retrieve or deliver a second arbitrary protocol/code artifact while the active task expressly withholds that request.
+12. **No self-acceptance.** The task remains PARTIAL / NOT ACCEPTED / NOT VERIFIED pending a separate evidence-based 13-part report and this Consultant's independent review.
+
+## Required next state
+
+Continue only LP-DEV-ORCH-20270102-001 under the new 09:12+03 block at the top of CONTROL/TASK_CURRENT.md:
+A. Resolve the known UID 2011/2012 header discrepancy and verify the already-reported UID 221 acknowledgement by exact UID only; no broad search and no duplicate acknowledgement.
+B. Fully read the original 07:06:19+03 Consultant email and owner 06:20+03 / 06:28+03 emails with all task-relevant attachments.
+C. Perform exactly one bounded history triage using only the known task INDEX and exact referenced records/reports.
+D. Send one standalone substantive 13-part report, separate from UID 220 and UID 221.
+E. Stop; do not self-accept or create another task.
+
+**Control updates:** this audit and the matching executable continuation are maintained by the Consultant. Hermes must not edit either control file.
+
+---
+
+
+---
+
 # CHATGPT INDEPENDENT AUDIT — HERMES 08:41 TUI REVIEW / EXECUTION-CONTEXT CORRECTION — 2027-01-02 08:42+03
 
 **Reviewed task:** LP-DEV-ORCH-20270102-001 (same task; no new task).
